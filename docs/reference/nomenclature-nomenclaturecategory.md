@@ -237,6 +237,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturecategoriesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `<=0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterNomenclatureCategoriesV1Pages(ctx context.Context, request NomenclatureV1CategoryListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureCategoryListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

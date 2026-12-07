@@ -1685,6 +1685,35 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclatureassemblychartsv3-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `<=0` means unlimited, omitting the field is unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `count`.
+Each page retains `preparedCharts`, `deletedAssemblyChartIds`, and `knownRevision`. Keep the starting `knownRevision` fixed across the traversal. Save the returned revision for the next sync after processing all pages.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterNomenclatureAssemblyChartsV3Pages(ctx context.Context, request NomenclatureV3AssemblyChartListRequest, timeoutSeconds *int) iter.Seq2[*AssemblyChartListResponseV3, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureAssemblyChartsV3Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

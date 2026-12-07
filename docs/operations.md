@@ -4,7 +4,7 @@
 
 Open a group to find links to request and response models. The status links open the corresponding response details.
 
-[Nested models](reference/models.md) · [Handling errors](errors.md)
+[Nested models](reference/models.md) · [Paginated operations and limits](pagination-methods.md) · [Handling errors](errors.md)
 
 ## Addresses
 

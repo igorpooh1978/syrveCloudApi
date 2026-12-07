@@ -82,6 +82,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturealcoholclassesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureAlcoholClassesV1Pages(ctx context.Context, request NomenclatureV1AlcoholClassListRequest, timeoutSeconds *int) iter.Seq2[*AlcoholClassListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureAlcoholClassesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureAlcoholClassesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -177,6 +214,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclatureallergengroupsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureAllergenGroupsV1Pages(ctx context.Context, request NomenclatureV1AllergenGroupListRequest, timeoutSeconds *int) iter.Seq2[*AllergenGroupListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureAllergenGroupsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureAllergenGroupsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -274,6 +348,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclatureamountunitsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureAmountUnitsV1Pages(ctx context.Context, request NomenclatureV1AmountUnitListRequest, timeoutSeconds *int) iter.Seq2[*AmountUnitListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureAmountUnitsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureAmountUnitsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -369,6 +480,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclaturecontainersv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureContainersV1Pages(ctx context.Context, request NomenclatureV1ContainerListRequest, timeoutSeconds *int) iter.Seq2[*ContainerListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureContainersV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureContainersV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -466,6 +614,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturecustomcategoriesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureCustomCategoriesV1Pages(ctx context.Context, request NomenclatureV1CustomCategoryListRequest, timeoutSeconds *int) iter.Seq2[*CustomCategoryListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureCustomCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureCustomCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -561,6 +746,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclaturediscounttypesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureDiscountTypesV1Pages(ctx context.Context, request NomenclatureV1DiscountTypeListRequest, timeoutSeconds *int) iter.Seq2[*DiscountTypeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureDiscountTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureDiscountTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -658,6 +880,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturemenusv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureMenusV1Pages(ctx context.Context, request NomenclatureV1MenuListRequest, timeoutSeconds *int) iter.Seq2[*MenuSectionListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureMenusV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureMenusV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -754,6 +1013,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturemodifierschemasv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureModifierSchemasV1Pages(ctx context.Context, request NomenclatureV1ModifierSchemaListRequest, timeoutSeconds *int) iter.Seq2[*ModifierSchemaListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureModifierSchemasV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureModifierSchemasV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -849,6 +1145,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclaturenutritioncomponentsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureNutritionComponentsV1Pages(ctx context.Context, request NomenclatureV1NutritionComponentListRequest, timeoutSeconds *int) iter.Seq2[*NutritionComponentListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureNutritionComponentsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureNutritionComponentsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -1124,6 +1457,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturepayinouttypesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclaturePayInOutTypesV1Pages(ctx context.Context, request NomenclatureV1PayInOutTypeListRequest, timeoutSeconds *int) iter.Seq2[*PayInOutTypeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclaturePayInOutTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclaturePayInOutTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -1219,6 +1589,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclatureplacetypesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclaturePlaceTypesV1Pages(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) iter.Seq2[*PlaceTypeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclaturePlaceTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclaturePlaceTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -1316,6 +1723,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclatureproducersv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureProducersV1Pages(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) iter.Seq2[*ProducerListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureProducersV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureProducersV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -1411,6 +1855,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclatureproductsizesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureProductSizesV1Pages(ctx context.Context, request NomenclatureV1ProductSizeListRequest, timeoutSeconds *int) iter.Seq2[*ProductSizeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductSizesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductSizesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -1508,6 +1989,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclatureproducttagsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureProductTagsV1Pages(ctx context.Context, request NomenclatureV1ProductTagListRequest, timeoutSeconds *int) iter.Seq2[*ProductTagListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductTagsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductTagsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -1603,6 +2121,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclaturescheduletypesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureScheduleTypesV1Pages(ctx context.Context, request NomenclatureV1ScheduleTypeListRequest, timeoutSeconds *int) iter.Seq2[*ScheduleTypeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureScheduleTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureScheduleTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 

@@ -316,6 +316,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listpurchasingworkflowsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, SDK starts at 100.
+
+`offset` advances by the number of records in `workflows`. The iterator stops on an empty page.
+
+~~~go
+IterPurchasingWorkflowsV1Pages(ctx context.Context, request PurchasingV1WorkflowsListRequest) iter.Seq2[*WorkflowWorkflowListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterPurchasingWorkflowsV1Pages(ctx, request) {
+    if err != nil {
+        return err
+    }
+    if page.Workflows != nil {
+        fmt.Println(len(*page.Workflows))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllPurchasingWorkflowsV1(ctx, request)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

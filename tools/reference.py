@@ -507,7 +507,7 @@ def request_example(schema, schemas):
 
 
 
-def operation_doc(op, schemas, positions, schema_names, model_links, operation_links):
+def operation_doc(op, schemas, positions, schema_names, model_links, operation_links, pagination):
     response_codes = op.spec["responses"]
     lines = [f"## {op.name}", "", f"[Back to the operation table](#{index_anchor(op)})", "",
              f"`{op.route}`", "", operation_purpose(op), ""]
@@ -578,6 +578,7 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
     if not op.empty_result:
         lines.append("// Use result here.")
     lines.extend(["```", ""])
+    lines.extend(pagination.get(op.route, []))
     lines.extend([
         "### Responses", "",
         "| HTTP | Condition | Syrve response body | Go result |",
@@ -808,7 +809,7 @@ def generate_model_pages(schemas, positions, schema_names, operation_links, usag
     return links, entries
 
 
-def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
+def generate_reference(operations, spec, state, wire_code, alias_code, aliases, pagination):
     groups = {}
     for operation in operations:
         groups.setdefault(next(iter(operation.tags), "Other"), []).append(operation)
@@ -821,7 +822,7 @@ def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
         "Open a group to find links to request and response models. "
         "The status links open the corresponding response details.",
         "",
-        "[Nested models](reference/models.md) · [Handling errors](errors.md)",
+        "[Nested models](reference/models.md) · [Paginated operations and limits](pagination-methods.md) · [Handling errors](errors.md)",
         "",
     ]
     positions, schema_names = type_index(wire_code)
@@ -856,7 +857,7 @@ def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
             page.append(f"| {named_anchor(index_anchor(op))} `{op.route}` | [`{op.name}`]({link}){status} | {request} | {response} | {success} | {errors or '—'} |")
         page.append("")
         for op in rows:
-            page.extend(operation_doc(op, schemas, positions, schema_names, model_links, operation_links))
+            page.extend(operation_doc(op, schemas, positions, schema_names, model_links, operation_links, pagination))
         entries[filename] = "\n".join(page)
     return "\n".join(index), entries
 

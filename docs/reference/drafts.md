@@ -86,6 +86,42 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="getdeliveriesdraftsbyfilterv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, API default 50, SDK starts at 50.
+
+`offset` advances by the number of records in `drafts`. The iterator stops on an empty page.
+Rate-limit group — `Drafts: receiving`.
+
+~~~go
+IterDeliveriesDraftsByFilterV1Pages(ctx context.Context, request *V1DeliveriesDraftsByFilterRequest, timeoutSeconds *int) iter.Seq2[*ContractsDeliveriesDraftsFilterDraftsResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterDeliveriesDraftsByFilterV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    fmt.Println(len(page.Drafts))
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllDeliveriesDraftsByFilterV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

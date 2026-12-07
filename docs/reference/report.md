@@ -75,6 +75,45 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="getloyaltysyrvecustomertransactionsbydatev1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`pageSize` · max unspecified, supply a positive page size.
+
+Zero-based page number. The iterator stops on an empty page.
+Supply an explicit positive `pageSize`. The server may apply a lower page size, so a short page does not finish the traversal.
+Rate-limit group — `Guests: transactions`.
+
+~~~go
+IterLoyaltySyrveCustomerTransactionsByDateV1Pages(ctx context.Context, request *V1LoyaltySyrveCustomerTransactionsByDateRequest, timeoutSeconds *int) iter.Seq2[*IikoNetReportGetTransactionsReportByPeriodResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterLoyaltySyrveCustomerTransactionsByDateV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Transactions != nil {
+        fmt.Println(len(*page.Transactions))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllLoyaltySyrveCustomerTransactionsByDateV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -163,6 +202,36 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="getloyaltysyrvecustomertransactionsbyrevisionv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`pageSize` · max unspecified, supply a positive page size.
+
+Cursor using `revision` and `lastTransactionId`. The iterator stops on an empty page.
+The SDK copies `lastRevision` and `lastTransactionId` to the next request. A nonempty page without a usable advancing cursor returns an error.
+Supply an explicit positive `pageSize`. The server may apply a lower page size, so a short page does not finish the traversal.
+Rate-limit group — `Guests: transactions`.
+
+~~~go
+IterLoyaltySyrveCustomerTransactionsByRevisionV1Pages(ctx context.Context, request *V1LoyaltySyrveCustomerTransactionsByRevisionRequest, timeoutSeconds *int) iter.Seq2[*IikoNetReportGetTransactionsReportByRevisionResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterLoyaltySyrveCustomerTransactionsByRevisionV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Transactions != nil {
+        fmt.Println(len(*page.Transactions))
+    }
+}
+~~~
 
 ### Responses
 

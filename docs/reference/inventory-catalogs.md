@@ -160,6 +160,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listinventoryaccountingcategoriesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `entities`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterInventoryAccountingCategoriesV1Pages(ctx context.Context, request InventoryV1AccountingCategoriesListRequest, timeoutSeconds *int) iter.Seq2[*AccountingCategoryListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryAccountingCategoriesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryAccountingCategoriesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -336,6 +374,44 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listinventoryconceptionsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `entities`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterInventoryConceptionsV1Pages(ctx context.Context, request InventoryV1ConceptionsListRequest, timeoutSeconds *int) iter.Seq2[*ConceptionListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryConceptionsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryConceptionsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 
@@ -515,6 +591,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listinventorymeasureunitsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `entities`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterInventoryMeasureUnitsV1Pages(ctx context.Context, request InventoryV1MeasureUnitsListRequest, timeoutSeconds *int) iter.Seq2[*MeasureUnitListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryMeasureUnitsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryMeasureUnitsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -691,6 +805,44 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listinventorypaymenttypesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `entities`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterInventoryPaymentTypesV1Pages(ctx context.Context, request InventoryV1PaymentTypesListRequest, timeoutSeconds *int) iter.Seq2[*PaymentTypeListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryPaymentTypesV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Entities != nil {
+        fmt.Println(len(*page.Entities))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryPaymentTypesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 

@@ -350,6 +350,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclatureproductsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureProductsV1Pages(ctx context.Context, request NomenclatureV1ProductListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureProductListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -1085,6 +1122,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclatureproductsv2-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterNomenclatureProductsV2Pages(ctx context.Context, request NomenclatureV2ProductListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureProductListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureProductsV2Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureProductsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 

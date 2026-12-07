@@ -379,6 +379,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listfinanceaccountsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, SDK starts at 100.
+
+`offset` advances by the number of records in `accounts`. The iterator stops on an empty page.
+`count` is the number of records on the current page.
+
+~~~go
+IterFinanceAccountsV1Pages(ctx context.Context, request FinanceV1AccountListRequest, timeoutSeconds *int) iter.Seq2[*FinanceAccountsAccountListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterFinanceAccountsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Accounts != nil {
+        fmt.Println(len(*page.Accounts))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllFinanceAccountsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

@@ -175,6 +175,45 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="getloyaltysyrvecouponsbyseriesv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`pageSize` · max unspecified, supply a positive page size.
+
+Page number from an explicit `page`. The iterator stops on an empty page.
+Supply an explicit positive `pageSize`. The server may apply a lower page size, so a short page does not finish the traversal.
+Rate-limit group — `Loyalty: coupons`.
+
+~~~go
+IterLoyaltySyrveCouponsBySeriesV1Pages(ctx context.Context, request *V1LoyaltySyrveCouponsBySeriesRequest, timeoutSeconds *int) iter.Seq2[*IikoNetLoyaltyResultNotActivatedCouponResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterLoyaltySyrveCouponsBySeriesV1Pages(ctx, &request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.NotActivatedCoupon != nil {
+        fmt.Println(len(*page.NotActivatedCoupon))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllLoyaltySyrveCouponsBySeriesV1(ctx, &request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

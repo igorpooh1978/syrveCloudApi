@@ -26,6 +26,8 @@ Review required and nullable fields, success and error schemas, operation tags, 
 
 The check also tracks recognized `limit` and `offset` constraints from OpenAPI descriptions. Changes appear under `pagination`. Verify the limits of each method and handle request-rate limits separately from page size.
 
+The pagination reference and `pagination.gen.go` are generated from OpenAPI by `tools/pagination.py`. When adding a paginated route, verify its page size, continuation fields, record array, and count semantics. Preserve auxiliary arrays and cursors in the full-page iterator.
+
 ## Daily check
 
 The Codex schedule compares the Syrve Cloud EU contract daily. Before changing files, fetch the remote default branch and check relevant issues, pull requests, and task branches. Record the active issue, owner, branch, environment, and baseline SHA. Keep all generated code, reference, examples, and release notes in one pull request per issue.
