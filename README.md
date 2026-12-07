@@ -31,7 +31,7 @@ Use the same connection for [menus](docs/reference/menu.md), [orders](docs/refer
 | Connect, list organizations, and read settings | [Connection guide](docs/client.md) · [Runnable example](examples/organizations/main.go) |
 | Use separate keys and tokens per customer | [Customer API keys and tokens](docs/client.md#customer-api-keys-and-tokens) |
 | Reuse a token across restarts and refresh after HTTP 401 | [Redis and Memcached examples](docs/token-store.md) |
-| Page through the catalog and handle HTTP 429 | [Pagination and rate limits](docs/pagination.md) |
+| Collect or iterate through the product catalog with HTTP 429 retry | [Pagination and rate limits](docs/pagination.md) |
 | Diagnose unsuccessful requests | [APIError and HTTP statuses](docs/errors.md) |
 | Connect application logging | [SDK logging](docs/logging.md) |
 | Find request and response models, fields, and examples | [All operations](docs/operations.md) · [Nested models](docs/reference/models.md) |

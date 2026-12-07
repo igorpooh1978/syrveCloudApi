@@ -2,39 +2,46 @@
 
 ## Reading the product catalog
 
-Use `limit` from 1 to 1000 and a zero-based `offset` with [`ListNomenclatureProductsV2`](reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). `items` holds the current page and `totalCount` counts records matching the filters. Check each method's request table for its limits. Some methods assign special behavior to `0`. [Syrve Cloud EU OpenAPI](https://api-eu.syrve.live/api-docs/docs)
-
-The example reads 100 records per request. Start with `offset = 0`. On error, the function returns the offset at which to resume. Keep the same filters for every page and advance `offset` by the number of records received. When no total is available, the loop stops on an empty page. Import `context` and `github.com/igorpooh1978/syrveCloudApi`.
+Use `ListAllNomenclatureProductsV2` to collect all catalog products matching the request filters. The SDK reads the pages in order and returns a slice.
 
 ~~~go
-func readProducts(
-    ctx context.Context,
-    conn *syrvecloud.Connection,
-    request syrvecloud.NomenclatureV2ProductListRequest,
-    offset int,
-    consume func([]syrvecloud.NomenclatureProductResponse) error,
-) (int, error) {
-    request.Limit = new(100)
-    for {
-        request.Offset = &offset
-        page, err := conn.ListNomenclatureProductsV2(ctx, request, nil)
-        if err != nil {
-            return offset, err
-        }
-        if page.Items == nil || len(*page.Items) == 0 {
-            return offset, nil
-        }
-        if err := consume(*page.Items); err != nil {
-            return offset, err
-        }
-        offset += len(*page.Items)
-        if page.TotalCount != nil && offset >= *page.TotalCount {
-            return offset, nil
-        }
+products, err := conn.ListAllNomenclatureProductsV2(
+    ctx, syrvecloud.NomenclatureV2ProductListRequest{}, nil,
+)
+if err != nil {
+    return err
+}
+fmt.Println(len(products))
+~~~
+
+For large catalogs, use `IterNomenclatureProductsV2` to process one product at a time. Breaking the loop stops it from fetching another page.
+
+~~~go
+request := syrvecloud.NomenclatureV2ProductListRequest{Limit: new(250)}
+for product, err := range conn.IterNomenclatureProductsV2(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if err := process(product); err != nil {
+        return err
     }
 }
 ~~~
 
+In this example, `process` is an application function that takes a `syrvecloud.NomenclatureProductResponse` and returns an `error`.
+
+| Parameter | Behavior |
+| --- | --- |
+| `request.Limit` | Page size from 1 to 1000. Nil uses 100 |
+| `request.Offset` | Starting position. Nil starts at 0 |
+| `request.Filters` | The same filters apply to every page |
+| `timeoutSeconds` | API processing timeout per request. Nil uses 15 seconds |
+| `ctx` | Bounds the entire traversal, including retry waits |
+
+The offset increases by the number of products received. The iterator stops at `totalCount` or on an empty page. If a later page fails, the iterator yields the error after any products it has already yielded. `ListAllNomenclatureProductsV2` returns a nil slice and the error. To request a single page, call [`ListNomenclatureProductsV2`](reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). Check the reference for pagination rules on other endpoints. [Syrve Cloud EU OpenAPI](https://api-eu.syrve.live/api-docs/docs)
+
 ## HTTP 429
 
-A request with a valid page size can still receive `429 Too Many Requests`. The SDK returns an [`*APIError`](errors.md#http-429) and preserves the `Retry-After` header when present. The application can resume with the same `offset` after the delay. Configure request pacing for your Syrve integration. The OpenAPI operation documents the status without specifying a numeric request quota. [Syrve Cloud API](https://api-eu.syrve.live/docs)
+After a 429, the iterator retries the same `offset` up to three times per page. It accepts both the delay in seconds and the HTTP-date form of `Retry-After`. If the header is missing or invalid, the waits are 1, 2, and 4 seconds. When the retry budget is exhausted, the SDK returns the last [`APIError`](errors.md#http-429). Context cancellation or a deadline interrupts the wait.
+
+Coordinate concurrent catalog reads that use the same credentials. The Syrve Cloud operation documents HTTP 429 without specifying a numeric request quota. [Syrve Cloud API](https://api-eu.syrve.live/docs)
