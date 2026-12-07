@@ -39,8 +39,8 @@ The JSON model is [`StockBalanceListRequest`](models-stock.md#stockbalancelistre
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Data for balance / `at`. | `string` | required | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
 | `productGroupIds` | IDs of product / group. | array of `string` (`uuid`) | optional | — |
 | `productIds` | IDs of product. | array of `string` (`uuid`) | optional | — |

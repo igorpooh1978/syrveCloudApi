@@ -7170,6 +7170,375 @@
       ]
     }
   },
+  "pagination": {
+    "schemas/AccountingCategoryListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/AlcoholClassListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AlcoholClassListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AlcoholClassListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AlcoholClassListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AllergenGroupListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AllergenGroupListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AllergenGroupListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AllergenGroupListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AmountUnitListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AmountUnitListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AmountUnitListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/AmountUnitListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/AssemblyChartListRequestV3/properties/limit": {
+      "omittedUnlimited": true,
+      "unlimited": "<=0"
+    },
+    "schemas/AssemblyChartListRequestV3/properties/offset": {
+      "default": 0
+    },
+    "schemas/AttendanceTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/CashRegisterListRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/CashRegisterListRequest/properties/offset": {
+      "default": 0,
+      "minimum": 0
+    },
+    "schemas/CashRegisterListResponse/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/CashRegisterListResponse/properties/offset": {
+      "default": 0,
+      "minimum": 0
+    },
+    "schemas/ConceptionListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/ContainerListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ContainerListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ContainerListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ContainerListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/CustomCategoryListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/CustomCategoryListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/CustomCategoryListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/CustomCategoryListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/DiscountTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/DiscountTypeListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/DiscountTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/DiscountTypeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/GetCounteragentsRequest/properties/limit": {
+      "maximum": 500,
+      "minimum": 1
+    },
+    "schemas/IndependentPriceListListRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000
+    },
+    "schemas/IndependentPriceListListRequest/properties/offset": {
+      "default": 0
+    },
+    "schemas/ListPositionsRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000
+    },
+    "schemas/ListPositionsRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ListPositionsResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/MeasureUnitListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/MenuSectionListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/MenuSectionListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/MenuSectionListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/MenuSectionListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ModifierSchemaListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ModifierSchemaListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ModifierSchemaListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ModifierSchemaListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NomenclatureCategoryListRequest/properties/limit": {
+      "unlimited": "<=0"
+    },
+    "schemas/NomenclatureCategoryListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NomenclatureCategoryListResponse/properties/limit": {
+      "unlimited": "<=0"
+    },
+    "schemas/NomenclatureCategoryListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NomenclatureGroupListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/NomenclatureGroupListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NomenclatureProductListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/NomenclatureProductListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NomenclatureProductListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/NomenclatureProductListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NutritionComponentListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/NutritionComponentListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/NutritionComponentListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/NutritionComponentListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/PayInOutTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PayInOutTypeListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/PayInOutTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PayInOutTypeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/PaymentTypeListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/PlaceTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PlaceTypeListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/PlaceTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PlaceTypeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProducerListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProducerListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProducerListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProducerListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProductScaleListResponse/properties/limit": {
+      "unlimited": "<=0"
+    },
+    "schemas/ProductScaleListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProductSizeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProductSizeListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProductSizeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProductSizeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProductTagListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProductTagListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ProductTagListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ProductTagListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ScheduleTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ScheduleTypeListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/ScheduleTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/ScheduleTypeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/StockBalanceListRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/StockBalanceListRequest/properties/offset": {
+      "default": 0,
+      "minimum": 0
+    },
+    "schemas/StockOperationsCalculateRequest/properties/limit": {
+      "countOnly": 0,
+      "default": 1000,
+      "maximum": 10000,
+      "minimum": 0
+    },
+    "schemas/StockOperationsCalculateRequest/properties/offset": {
+      "default": 0,
+      "minimum": 0
+    },
+    "schemas/StoragesListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/StoresListRequest/properties/limit": {
+      "unlimited": "0"
+    },
+    "schemas/iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRequest/properties/limit": {
+      "default": 50
+    },
+    "schemas/internal_attendance.AttendanceListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_attendance.AttendanceListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_attendance.AttendanceTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_schedule.ScheduleListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_schedule.ScheduleListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_schedule.ScheduleTypeListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_schedule.ScheduleTypeListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    }
+  },
   "schemas": {
     "AccountTransactionsListRequest": "0dcf7a5ab441d619389211c143cc88796d712aa3483283ddd6e4610e117ba913",
     "AccountTransactionsResponse": "cc00c77811daced3bb0d4001979c30d55f6a8182e874ba974e23fb6d57c82f97",

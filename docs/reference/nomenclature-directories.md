@@ -55,8 +55,8 @@ The JSON model is [`AlcoholClassListRequest`](models-alcohol.md#alcoholclasslist
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -103,8 +103,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AlcoholClass`](models-alcohol.md#alcoholclass) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -151,8 +151,8 @@ The JSON model is [`AllergenGroupListRequest`](models-allergen.md#allergengroupl
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesAllergenGroupFilter`](models-internal-entities-allergen-group.md#internal-entities-allergen-group-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -199,8 +199,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AllergenGroup`](models-allergen.md#allergengroup) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -247,8 +247,8 @@ The JSON model is [`AmountUnitListRequest`](models-amount.md#amountunitlistreque
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -295,8 +295,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AmountUnit`](models-amount.md#amountunit) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -343,8 +343,8 @@ The JSON model is [`ContainerListRequest`](models-container.md#containerlistrequ
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -391,8 +391,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`Container`](models-container.md#container) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -439,8 +439,8 @@ The JSON model is [`CustomCategoryListRequest`](models-custom.md#customcategoryl
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -487,8 +487,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`CustomCategory`](models-custom.md#customcategory) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -535,8 +535,8 @@ The JSON model is [`DiscountTypeListRequest`](models-discount.md#discounttypelis
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesDiscountTypeFilter`](models-internal-entities-discount-type.md#internal-entities-discount-type-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -583,8 +583,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`DiscountType`](models-discount.md#discounttype) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -631,8 +631,8 @@ The JSON model is [`MenuSectionListRequest`](models-menu.md#menusectionlistreque
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesMenuSectionFilter`](models-internal-entities-menu-section.md#internal-entities-menu-section-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -679,8 +679,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`MenuSection`](models-menu.md#menusection) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -727,8 +727,8 @@ The JSON model is [`ModifierSchemaListRequest`](models-modifier.md#modifierschem
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -775,8 +775,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ModifierSchema`](models-modifier.md#modifierschema) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -823,8 +823,8 @@ The JSON model is [`NutritionComponentListRequest`](models-nutrition.md#nutritio
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -871,8 +871,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`NutritionComponent`](models-nutrition.md#nutritioncomponent) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1097,8 +1097,8 @@ The JSON model is [`PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequ
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesPayInOutTypeFilter`](models-internal-entities-pay-in-out-type.md#internal-entities-pay-in-out-type-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1145,8 +1145,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`PayInOutType`](models-pay.md#payinouttype) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1193,8 +1193,8 @@ The JSON model is [`PlaceTypeListRequest`](models-place.md#placetypelistrequest)
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesPlaceTypeFilter`](models-internal-entities-place-type.md#internal-entities-place-type-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1241,8 +1241,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`PlaceType`](models-place.md#placetype) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1289,8 +1289,8 @@ The JSON model is [`ProducerListRequest`](models-producer.md#producerlistrequest
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesProducerFilter`](models-internal-entities-producer.md#internal-entities-producer-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1337,8 +1337,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`Producer`](models-producer.md#producer) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1385,8 +1385,8 @@ The JSON model is [`ProductSizeListRequest`](models-product.md#productsizelistre
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1433,8 +1433,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ProductSize`](models-product.md#productsize) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1481,8 +1481,8 @@ The JSON model is [`ProductTagListRequest`](models-product.md#producttaglistrequ
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesProductTagFilter`](models-internal-entities-product-tag.md#internal-entities-product-tag-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1529,8 +1529,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ProductTag`](models-product.md#producttag) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1577,8 +1577,8 @@ The JSON model is [`ScheduleTypeListRequest`](models-schedule.md#scheduletypelis
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesScheduleTypeFilter`](models-internal-entities-schedule-type.md#internal-entities-schedule-type-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1625,8 +1625,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleType`](models-schedule.md#scheduletype) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.

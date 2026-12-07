@@ -274,7 +274,7 @@ The JSON model is [`GetCounteragentsRequest`](models-get.md#getcounteragentsrequ
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=500` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 | `type` | Type of record or operation. See the model for supported values. | array of `string` | optional | — |

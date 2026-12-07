@@ -22,6 +22,7 @@ jobs:
       - run: test -z "$(gofmt -l .)"
       - run: go mod tidy -diff
       - run: go vet ./...
+      - run: python3 -m unittest discover -s tools
       - run: go test -race -shuffle=on ./...
 
       - name: Validate release notes

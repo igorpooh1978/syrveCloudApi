@@ -133,8 +133,8 @@ The JSON model is [`ListPositionsRequest`](models-list.md#listpositionsrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EmployeePositionFilterItem`](models-employee.md#employeepositionfilteritem) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `revisionFrom` | Data for revision / from. | `integer` | optional | — |
 
 ### Example body
@@ -183,7 +183,7 @@ List in `items`.
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`EmployeePositionDTO`](models-employee.md#employeepositiondto) | optional | — |
 | `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.

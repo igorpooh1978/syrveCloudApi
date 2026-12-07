@@ -22,8 +22,8 @@ OpenAPI `CashRegisterListRequest`. Go [`CashRegisterListRequest`](../../api.gen.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 | `search` | See the OpenAPI schema description for details. | `string` | optional | — |
 | `terminalGroupIds` | IDs of the POS terminal groups. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | array of `string` | optional | — |
@@ -39,8 +39,8 @@ OpenAPI `CashRegisterListResponse`. Go [`CashRegisterListResponse`](../../api.ge
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`CashRegisterListItem`](models-cash.md#cashregisterlistitem) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by

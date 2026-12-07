@@ -11,7 +11,7 @@ OpenAPI `StoresListRequest`. Go [`StoresListRequest`](../../api.gen.go#L12931).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`FilterConditionV1`](models-filter.md#filterconditionv1) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
 Used by

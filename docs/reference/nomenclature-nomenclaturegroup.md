@@ -251,8 +251,8 @@ The JSON model is [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenc
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | required | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | required | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | required | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | `minimum=0` |
 
 ### Example body
 
@@ -738,8 +738,8 @@ The JSON model is [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenc
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | required | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | required | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | required | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | `minimum=0` |
 
 ### Example body
 

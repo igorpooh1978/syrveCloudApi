@@ -282,8 +282,8 @@ OpenAPI `NomenclatureCategoryListRequest`. Go [`NomenclatureCategoryListRequest`
 | --- | --- | --- | --- | --- |
 | `ids` | See the OpenAPI schema description for details. | array of `string` (`uuid`) | optional | — |
 | `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `<=0` means no page size limit |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 Used by
 
@@ -296,8 +296,8 @@ OpenAPI `NomenclatureCategoryListResponse`. Go [`NomenclatureCategoryListRespons
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`NomenclatureCategoryResponse`](models-nomenclature.md#nomenclaturecategoryresponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `<=0` means no page size limit |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by
@@ -455,8 +455,8 @@ OpenAPI `NomenclatureGroupListRequest`. Go [`NomenclatureGroupListRequest`](../.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | required | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | required | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | required | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | `minimum=0` |
 
 Used by
 
@@ -857,8 +857,8 @@ OpenAPI `NomenclatureProductListRequest`. Go [`NomenclatureProductListRequest`](
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Catalog filters. A record must satisfy every supplied condition. | array of [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 Used by
 
@@ -872,8 +872,8 @@ OpenAPI `NomenclatureProductListResponse`. Go [`NomenclatureProductListResponse`
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Product records returned for this page. | array of [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by

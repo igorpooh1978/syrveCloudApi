@@ -42,8 +42,8 @@ OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Data for balance / `at`. | `string` | required | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
 | `productGroupIds` | IDs of product / group. | array of `string` (`uuid`) | optional | — |
 | `productIds` | IDs of product. | array of `string` (`uuid`) | optional | — |
@@ -108,8 +108,8 @@ OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`
 | --- | --- | --- | --- | --- |
 | `dateFrom` | Start of the requested date range. OpenAPI specifies UTC. | `string` (`date-time`) | required | — |
 | `dateTo` | End of the requested date range. OpenAPI specifies UTC. | `string` (`date-time`) | required | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=0`, `maximum=10000`, `default=1000`, `0` returns only `totalCount` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `operationTypes` | List of operation / `types`. | array of `string` | optional | — |
 | `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
 | `productGroupIds` | IDs of product / group. | array of `string` (`uuid`) | optional | — |
