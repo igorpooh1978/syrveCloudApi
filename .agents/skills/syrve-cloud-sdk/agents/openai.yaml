@@ -1,0 +1,4 @@
+interface:
+  display_name: "Syrve Cloud Go SDK"
+  short_description: "Find, call, and verify Syrve Cloud HTTP methods"
+  default_prompt: "Use $syrve-cloud-sdk to locate the documented Go method and show its required and optional parameters."
