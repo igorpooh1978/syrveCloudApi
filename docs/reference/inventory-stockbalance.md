@@ -2,52 +2,52 @@
 
 # Inventory.StockBalance
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListRequest`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
+| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListRequest`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
 
 ## ListInventoryStockBalancesV1
 
-[К строке в таблице](#index-listinventorystockbalancesv1)
+[Back to the operation table](#index-listinventorystockbalancesv1)
 
 `POST /api/inventory/v1/stock_balance/list`
 
-Получает список данные ресурса `stock_balance` в группе «Inventory.StockBalance».
+Lists the `stock_balance` resource in Inventory.StockBalance.
 
 ```go
 ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanceListRequest, timeoutSeconds *int) (*StockBalanceListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorystockbalancesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1StockBalanceListRequest`](../../models.gen.go#L2259).
+Pass a [`InventoryV1StockBalanceListRequest`](../../models.gen.go#L2259) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`StockBalanceListRequest`](models-stock.md#stockbalancelistrequest).
+The JSON model is [`StockBalanceListRequest`](models-stock.md#stockbalancelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productGroupIds` | Список идентификаторов — товар / группа. | массив `string` (`uuid`) | необязательное | — |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | необязательное | — |
-| `shouldIncludeDetails` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
+| `balanceAt` | Data for balance / `at`. | `string` | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productGroupIds` | IDs of product / group. | array of `string` (`uuid`) | optional | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | optional | — |
+| `shouldIncludeDetails` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -56,9 +56,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1StockBalanceListRequest
@@ -69,41 +69,41 @@ result, err := conn.ListInventoryStockBalancesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystockbalancesv1-http-200) | Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2 | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12634) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorystockbalancesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystockbalancesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listinventorystockbalancesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystockbalancesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystockbalancesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorystockbalancesv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventorystockbalancesv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorystockbalancesv1-http-200) | Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12634) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorystockbalancesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystockbalancesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorystockbalancesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystockbalancesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystockbalancesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorystockbalancesv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventorystockbalancesv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryStockBalancesV1 HTTP 200
 
-Поля `balanceAt`, `currencyCode`, `generatedAt` и ещё 2.
+Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
-| `currencyCode` | Код — валюта. | `string` | необязательное | — |
-| `generatedAt` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`StockBalanceItem`](models-stock.md#stockbalanceitem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `balanceAt` | Data for balance / `at`. | `string` | optional | — |
+| `currencyCode` | Code for currency. | `string` | optional | — |
+| `generatedAt` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`StockBalanceItem`](models-stock.md#stockbalanceitem) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

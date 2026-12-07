@@ -116,7 +116,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	groupLink := regexp.MustCompile(`\]\(reference/([a-z0-9-]+\.md)#таблица-операций\)`)
+	groupLink := regexp.MustCompile(`\]\(reference/([a-z0-9-]+\.md)#operation-table\)`)
 	rowPattern := regexp.MustCompile("(?m)^\\| <a name=\"index-([a-z0-9]+)\"></a> `([^\n`]+)` \\| \\[`([A-Za-z0-9]+)`\\]\\(#([a-z0-9]+)\\)")
 	type indexRow struct {
 		page, source, route, name, anchor, rowAnchor string
@@ -167,7 +167,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 		section, _, _ = strings.Cut(section, "\n## ")
 		if !ok || anchor != strings.ToLower(name) || row.rowAnchor != anchor ||
 			!strings.Contains(section, "`"+route+"`") || !strings.Contains(section, "](#index-"+anchor+")") ||
-			!strings.Contains(section, "conn."+name+"(") || !strings.Contains(section, "### Ответы") {
+			!strings.Contains(section, "conn."+name+"(") || !strings.Contains(section, "### Responses") {
 			t.Errorf("%s has no linked reference section with a return to the table", route)
 			continue
 		}
@@ -186,7 +186,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 				t.Errorf("%s index does not link to its HTTP %s error", route, status)
 			}
 		}
-		if requestCell != "Без тела" {
+		if requestCell != "No body" {
 			checkModelBacklink(t, pages, requestCell, filename+"#"+anchor+"-request")
 		}
 		for _, row := range statusRow.FindAllStringSubmatch(section, -1) {
@@ -210,7 +210,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 				t.Error("authentication row must show the wire model and SDK Token")
 			}
 		case method.Type.NumOut() == 1:
-			if responseCell != "Без тела" {
+			if responseCell != "No body" {
 				t.Errorf("%s documents a response model for a bodyless operation", route)
 			}
 		default:
@@ -232,7 +232,7 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 		}
 		_, requestType, hasRequest := strings.Cut(section, "var request syrvecloud.")
 		if !hasRequest {
-			if name != "RefreshAccessToken" && requestCell != "Без тела" {
+			if name != "RefreshAccessToken" && requestCell != "No body" {
 				t.Errorf("%s documents a request model for a bodyless operation", route)
 			}
 			continue
@@ -245,8 +245,8 @@ func TestOperationReferenceCoversContract(t *testing.T) {
 			t.Errorf("%s has no request argument", route)
 			continue
 		}
-		if !strings.Contains(section, "| JSON-поле | Назначение |") &&
-			!strings.Contains(section, "OpenAPI не перечисляет отдельные поля для этого тела.") {
+		if !strings.Contains(section, "| JSON field | Description |") &&
+			!strings.Contains(section, "OpenAPI does not list individual fields for this body.") {
 			t.Errorf("%s has no request field descriptions", route)
 		}
 		checkReferenceExample(t, route+" request", section, method.Type.In(2))

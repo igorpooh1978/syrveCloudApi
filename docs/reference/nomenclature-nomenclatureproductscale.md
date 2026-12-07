@@ -2,58 +2,58 @@
 
 # Nomenclature.NomenclatureProductScale
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/create` | [`CreateNomenclatureProductScaleV1`](#createnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleCreateRequest`](models-product.md#productsizecreaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#createnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#createnomenclatureproductscalev1-http-400), [401](#createnomenclatureproductscalev1-http-401), [403](#createnomenclatureproductscalev1-http-403), [429](#createnomenclatureproductscalev1-http-429), [500](#createnomenclatureproductscalev1-http-500), [502](#createnomenclatureproductscalev1-http-502) |
-| <a name="index-deletenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/delete` | [`DeleteNomenclatureProductScaleV1`](#deletenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleDeleteRequest`](models-product.md#productsizedeleterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#deletenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#deletenomenclatureproductscalev1-http-400), [401](#deletenomenclatureproductscalev1-http-401), [403](#deletenomenclatureproductscalev1-http-403), [404](#deletenomenclatureproductscalev1-http-404), [429](#deletenomenclatureproductscalev1-http-429), [500](#deletenomenclatureproductscalev1-http-500), [502](#deletenomenclatureproductscalev1-http-502) |
-| <a name="index-getnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/get` | [`GetNomenclatureProductScaleV1`](#getnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleGetRequest`](models-product.md#productsizegetrequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#getnomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureproductscalev1-http-400), [401](#getnomenclatureproductscalev1-http-401), [403](#getnomenclatureproductscalev1-http-403), [404](#getnomenclatureproductscalev1-http-404), [429](#getnomenclatureproductscalev1-http-429), [500](#getnomenclatureproductscalev1-http-500), [502](#getnomenclatureproductscalev1-http-502) |
-| <a name="index-listnomenclatureproductscalesv1"></a> `POST /api/nomenclature/v1/product-scale/list` | [`ListNomenclatureProductScalesV1`](#listnomenclatureproductscalesv1) | [`NomenclatureV1ProductScaleListRequest`](models-product.md#productsizelistrequest) | [`*ProductScaleListResponse`](models-product.md#productscalelistresponse) | [200](#listnomenclatureproductscalesv1-http-200) — Список в `items` | [400](#listnomenclatureproductscalesv1-http-400), [401](#listnomenclatureproductscalesv1-http-401), [403](#listnomenclatureproductscalesv1-http-403), [429](#listnomenclatureproductscalesv1-http-429), [500](#listnomenclatureproductscalesv1-http-500), [502](#listnomenclatureproductscalesv1-http-502) |
-| <a name="index-updatenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/update` | [`UpdateNomenclatureProductScaleV1`](#updatenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleUpdateRequest`](models-product.md#productsizeupdaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#updatenomenclatureproductscalev1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#updatenomenclatureproductscalev1-http-400), [401](#updatenomenclatureproductscalev1-http-401), [403](#updatenomenclatureproductscalev1-http-403), [404](#updatenomenclatureproductscalev1-http-404), [429](#updatenomenclatureproductscalev1-http-429), [500](#updatenomenclatureproductscalev1-http-500), [502](#updatenomenclatureproductscalev1-http-502) |
+| <a name="index-createnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/create` | [`CreateNomenclatureProductScaleV1`](#createnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleCreateRequest`](models-product.md#productsizecreaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#createnomenclatureproductscalev1-http-200) — Fields `id`, `isDeleted`, `name` and 1 more | [400](#createnomenclatureproductscalev1-http-400), [401](#createnomenclatureproductscalev1-http-401), [403](#createnomenclatureproductscalev1-http-403), [429](#createnomenclatureproductscalev1-http-429), [500](#createnomenclatureproductscalev1-http-500), [502](#createnomenclatureproductscalev1-http-502) |
+| <a name="index-deletenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/delete` | [`DeleteNomenclatureProductScaleV1`](#deletenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleDeleteRequest`](models-product.md#productsizedeleterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#deletenomenclatureproductscalev1-http-200) — Fields `id`, `isDeleted`, `name` and 1 more | [400](#deletenomenclatureproductscalev1-http-400), [401](#deletenomenclatureproductscalev1-http-401), [403](#deletenomenclatureproductscalev1-http-403), [404](#deletenomenclatureproductscalev1-http-404), [429](#deletenomenclatureproductscalev1-http-429), [500](#deletenomenclatureproductscalev1-http-500), [502](#deletenomenclatureproductscalev1-http-502) |
+| <a name="index-getnomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/get` | [`GetNomenclatureProductScaleV1`](#getnomenclatureproductscalev1) | [`NomenclatureV1ProductScaleGetRequest`](models-product.md#productsizegetrequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#getnomenclatureproductscalev1-http-200) — Fields `id`, `isDeleted`, `name` and 1 more | [400](#getnomenclatureproductscalev1-http-400), [401](#getnomenclatureproductscalev1-http-401), [403](#getnomenclatureproductscalev1-http-403), [404](#getnomenclatureproductscalev1-http-404), [429](#getnomenclatureproductscalev1-http-429), [500](#getnomenclatureproductscalev1-http-500), [502](#getnomenclatureproductscalev1-http-502) |
+| <a name="index-listnomenclatureproductscalesv1"></a> `POST /api/nomenclature/v1/product-scale/list` | [`ListNomenclatureProductScalesV1`](#listnomenclatureproductscalesv1) | [`NomenclatureV1ProductScaleListRequest`](models-product.md#productsizelistrequest) | [`*ProductScaleListResponse`](models-product.md#productscalelistresponse) | [200](#listnomenclatureproductscalesv1-http-200) — List in `items` | [400](#listnomenclatureproductscalesv1-http-400), [401](#listnomenclatureproductscalesv1-http-401), [403](#listnomenclatureproductscalesv1-http-403), [429](#listnomenclatureproductscalesv1-http-429), [500](#listnomenclatureproductscalesv1-http-500), [502](#listnomenclatureproductscalesv1-http-502) |
+| <a name="index-updatenomenclatureproductscalev1"></a> `POST /api/nomenclature/v1/product-scale/update` | [`UpdateNomenclatureProductScaleV1`](#updatenomenclatureproductscalev1) | [`NomenclatureV1ProductScaleUpdateRequest`](models-product.md#productsizeupdaterequest) | [`*ProductScaleResponse`](models-product.md#productscaleresponse) | [200](#updatenomenclatureproductscalev1-http-200) — Fields `id`, `isDeleted`, `name` and 1 more | [400](#updatenomenclatureproductscalev1-http-400), [401](#updatenomenclatureproductscalev1-http-401), [403](#updatenomenclatureproductscalev1-http-403), [404](#updatenomenclatureproductscalev1-http-404), [429](#updatenomenclatureproductscalev1-http-429), [500](#updatenomenclatureproductscalev1-http-500), [502](#updatenomenclatureproductscalev1-http-502) |
 
 ## CreateNomenclatureProductScaleV1
 
-[К строке в таблице](#index-createnomenclatureproductscalev1)
+[Back to the operation table](#index-createnomenclatureproductscalev1)
 
 `POST /api/nomenclature/v1/product-scale/create`
 
-Создаёт данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
+Creates the `product-scale` resource in Nomenclature.NomenclatureProductScale.
 
 ```go
 CreateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleCreateRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureproductscalev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleCreateRequest`](../../models.gen.go#L2538).
+Pass a [`NomenclatureV1ProductScaleCreateRequest`](../../models.gen.go#L2538) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeCreateRequest`](models-product.md#productsizecreaterequest).
+The JSON model is [`ProductSizeCreateRequest`](models-product.md#productsizecreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeCreateFields`](models-product.md#productsizecreatefields) | необязательное | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeCreateFields`](models-product.md#productsizecreatefields) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductScaleCreateRequest
@@ -64,36 +64,36 @@ result, err := conn.CreateNomenclatureProductScaleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createnomenclatureproductscalev1-http-200) | Поля `id`, `isDeleted`, `name` и ещё 1 | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductscalev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductscalev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductscalev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductscalev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductscalev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductscalev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createnomenclatureproductscalev1-http-200) | Fields `id`, `isDeleted`, `name` and 1 more | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductscalev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductscalev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductscalev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductscalev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductscalev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductscalev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureProductScaleV1 HTTP 200
 
-Поля `id`, `isDeleted`, `name` и ещё 1.
+Fields `id`, `isDeleted`, `name` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeResponse`](models-product.md#productsizeresponse) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeResponse`](models-product.md#productsizeresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -104,43 +104,43 @@ if err != nil {
 
 ## DeleteNomenclatureProductScaleV1
 
-[К строке в таблице](#index-deletenomenclatureproductscalev1)
+[Back to the operation table](#index-deletenomenclatureproductscalev1)
 
 `POST /api/nomenclature/v1/product-scale/delete`
 
-Удаляет данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
+Deletes the `product-scale` resource in Nomenclature.NomenclatureProductScale.
 
 ```go
 DeleteNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleDeleteRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureproductscalev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleDeleteRequest`](../../models.gen.go#L2541).
+Pass a [`NomenclatureV1ProductScaleDeleteRequest`](../../models.gen.go#L2541) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeDeleteRequest`](models-product.md#productsizedeleterequest).
+The JSON model is [`ProductSizeDeleteRequest`](models-product.md#productsizedeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductScaleDeleteRequest
@@ -151,37 +151,37 @@ result, err := conn.DeleteNomenclatureProductScaleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureproductscalev1-http-200) | Поля `id`, `isDeleted`, `name` и ещё 1 | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductscalev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductscalev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductscalev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deletenomenclatureproductscalev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductscalev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductscalev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductscalev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureproductscalev1-http-200) | Fields `id`, `isDeleted`, `name` and 1 more | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductscalev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductscalev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductscalev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deletenomenclatureproductscalev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductscalev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductscalev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductscalev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureProductScaleV1 HTTP 200
 
-Поля `id`, `isDeleted`, `name` и ещё 1.
+Fields `id`, `isDeleted`, `name` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeResponse`](models-product.md#productsizeresponse) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeResponse`](models-product.md#productsizeresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -192,43 +192,43 @@ if err != nil {
 
 ## GetNomenclatureProductScaleV1
 
-[К строке в таблице](#index-getnomenclatureproductscalev1)
+[Back to the operation table](#index-getnomenclatureproductscalev1)
 
 `POST /api/nomenclature/v1/product-scale/get`
 
-Читает данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
+Reads the `product-scale` resource in Nomenclature.NomenclatureProductScale.
 
 ```go
 GetNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleGetRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureproductscalev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleGetRequest`](../../models.gen.go#L2544).
+Pass a [`NomenclatureV1ProductScaleGetRequest`](../../models.gen.go#L2544) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeGetRequest`](models-product.md#productsizegetrequest).
+The JSON model is [`ProductSizeGetRequest`](models-product.md#productsizegetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductScaleGetRequest
@@ -239,37 +239,37 @@ result, err := conn.GetNomenclatureProductScaleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureproductscalev1-http-200) | Поля `id`, `isDeleted`, `name` и ещё 1 | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureproductscalev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureproductscalev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureproductscalev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureproductscalev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureproductscalev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureproductscalev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureproductscalev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureproductscalev1-http-200) | Fields `id`, `isDeleted`, `name` and 1 more | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureproductscalev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureproductscalev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureproductscalev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureproductscalev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureproductscalev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureproductscalev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureproductscalev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureProductScaleV1 HTTP 200
 
-Поля `id`, `isDeleted`, `name` и ещё 1.
+Fields `id`, `isDeleted`, `name` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeResponse`](models-product.md#productsizeresponse) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeResponse`](models-product.md#productsizeresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -280,37 +280,37 @@ if err != nil {
 
 ## ListNomenclatureProductScalesV1
 
-[К строке в таблице](#index-listnomenclatureproductscalesv1)
+[Back to the operation table](#index-listnomenclatureproductscalesv1)
 
 `POST /api/nomenclature/v1/product-scale/list`
 
-Получает список данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
+Lists the `product-scale` resource in Nomenclature.NomenclatureProductScale.
 
 ```go
 ListNomenclatureProductScalesV1(ctx context.Context, request NomenclatureV1ProductScaleListRequest, timeoutSeconds *int) (*ProductScaleListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproductscalesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleListRequest`](../../models.gen.go#L2547).
+Pass a [`NomenclatureV1ProductScaleListRequest`](../../models.gen.go#L2547) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeListRequest`](models-product.md#productsizelistrequest).
+The JSON model is [`ProductSizeListRequest`](models-product.md#productsizelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -318,9 +318,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductScaleListRequest
@@ -331,36 +331,36 @@ result, err := conn.ListNomenclatureProductScalesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductscalesv1-http-200) | Список в `items` | [`ProductScaleListResponse`](models-product.md#productscalelistresponse) | [`*ProductScaleListResponse`](../../api.gen.go#L11169) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductscalesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductscalesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductscalesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductscalesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductscalesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureproductscalesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproductscalesv1-http-200) | List in `items` | [`ProductScaleListResponse`](models-product.md#productscalelistresponse) | [`*ProductScaleListResponse`](../../api.gen.go#L11169) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductscalesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductscalesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductscalesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductscalesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductscalesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureproductscalesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProductScalesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ProductScaleResponse`](models-product.md#productscaleresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ProductScaleResponse`](models-product.md#productscaleresponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -377,45 +377,45 @@ if err != nil {
 
 ## UpdateNomenclatureProductScaleV1
 
-[К строке в таблице](#index-updatenomenclatureproductscalev1)
+[Back to the operation table](#index-updatenomenclatureproductscalev1)
 
 `POST /api/nomenclature/v1/product-scale/update`
 
-Обновляет данные ресурса `product-scale` в группе «Nomenclature.NomenclatureProductScale».
+Updates the `product-scale` resource in Nomenclature.NomenclatureProductScale.
 
 ```go
 UpdateNomenclatureProductScaleV1(ctx context.Context, request NomenclatureV1ProductScaleUpdateRequest, timeoutSeconds *int) (*ProductScaleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureproductscalev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductScaleUpdateRequest`](../../models.gen.go#L2550).
+Pass a [`NomenclatureV1ProductScaleUpdateRequest`](../../models.gen.go#L2550) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeUpdateRequest`](models-product.md#productsizeupdaterequest).
+The JSON model is [`ProductSizeUpdateRequest`](models-product.md#productsizeupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeUpdateFields`](models-product.md#productsizeupdatefields) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeUpdateFields`](models-product.md#productsizeupdatefields) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductScaleUpdateRequest
@@ -426,37 +426,37 @@ result, err := conn.UpdateNomenclatureProductScaleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductscalev1-http-200) | Поля `id`, `isDeleted`, `name` и ещё 1 | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductscalev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductscalev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductscalev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductscalev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductscalev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductscalev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductscalev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureproductscalev1-http-200) | Fields `id`, `isDeleted`, `name` and 1 more | [`ProductScaleResponse`](models-product.md#productscaleresponse) | [`*ProductScaleResponse`](../../api.gen.go#L11184) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductscalev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductscalev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductscalev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductscalev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductscalev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductscalev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductscalev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureProductScaleV1 HTTP 200
 
-Поля `id`, `isDeleted`, `name` и ещё 1.
+Fields `id`, `isDeleted`, `name` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `productSizes` | Список — товар / `sizes`. | массив [`ProductSizeResponse`](models-product.md#productsizeresponse) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `productSizes` | List of product / `sizes`. | array of [`ProductSizeResponse`](models-product.md#productsizeresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

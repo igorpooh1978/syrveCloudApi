@@ -2,49 +2,49 @@
 
 # Addresses
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getcitiesv1"></a> `POST /api/1/cities` | [`GetCitiesV1`](#getcitiesv1) | [`*V1CitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest) | [`*ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [200](#getcitiesv1-http-200) — Список городов в `cities` | [400](#getcitiesv1-http-400), [401](#getcitiesv1-http-401), [408](#getcitiesv1-http-408), [500](#getcitiesv1-http-500) |
-| <a name="index-getregionsv1"></a> `POST /api/1/regions` | [`GetRegionsV1`](#getregionsv1) | [`*V1RegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest) | [`*ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [200](#getregionsv1-http-200) — Список районов в `regions` | [400](#getregionsv1-http-400), [401](#getregionsv1-http-401), [408](#getregionsv1-http-408), [500](#getregionsv1-http-500) |
-| <a name="index-getstreetsbycityv1"></a> `POST /api/1/streets/by_city` | [`GetStreetsByCityV1`](#getstreetsbycityv1) | [`*V1StreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest) | [`*ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [200](#getstreetsbycityv1-http-200) — Улицы выбранного города в `streets` | [400](#getstreetsbycityv1-http-400), [401](#getstreetsbycityv1-http-401), [408](#getstreetsbycityv1-http-408), [500](#getstreetsbycityv1-http-500) |
-| <a name="index-getstreetsbyidv1"></a> `POST /api/1/streets/by_id` | [`GetStreetsByIDV1`](#getstreetsbyidv1) | [`*V1StreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest) | [`*ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [200](#getstreetsbyidv1-http-200) — Найденные по идентификаторам улицы в `streets` | [400](#getstreetsbyidv1-http-400), [401](#getstreetsbyidv1-http-401), [408](#getstreetsbyidv1-http-408), [500](#getstreetsbyidv1-http-500) |
+| <a name="index-getcitiesv1"></a> `POST /api/1/cities` | [`GetCitiesV1`](#getcitiesv1) | [`*V1CitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest) | [`*ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [200](#getcitiesv1-http-200) — Cities in `cities` | [400](#getcitiesv1-http-400), [401](#getcitiesv1-http-401), [408](#getcitiesv1-http-408), [500](#getcitiesv1-http-500) |
+| <a name="index-getregionsv1"></a> `POST /api/1/regions` | [`GetRegionsV1`](#getregionsv1) | [`*V1RegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest) | [`*ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [200](#getregionsv1-http-200) — Regions in `regions` | [400](#getregionsv1-http-400), [401](#getregionsv1-http-401), [408](#getregionsv1-http-408), [500](#getregionsv1-http-500) |
+| <a name="index-getstreetsbycityv1"></a> `POST /api/1/streets/by_city` | [`GetStreetsByCityV1`](#getstreetsbycityv1) | [`*V1StreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest) | [`*ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [200](#getstreetsbycityv1-http-200) — Streets in the selected city in `streets` | [400](#getstreetsbycityv1-http-400), [401](#getstreetsbycityv1-http-401), [408](#getstreetsbycityv1-http-408), [500](#getstreetsbycityv1-http-500) |
+| <a name="index-getstreetsbyidv1"></a> `POST /api/1/streets/by_id` | [`GetStreetsByIDV1`](#getstreetsbyidv1) | [`*V1StreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest) | [`*ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [200](#getstreetsbyidv1-http-200) — Matching streets in `streets` | [400](#getstreetsbyidv1-http-400), [401](#getstreetsbyidv1-http-401), [408](#getstreetsbyidv1-http-408), [500](#getstreetsbyidv1-http-500) |
 
 ## GetCitiesV1
 
-[К строке в таблице](#index-getcitiesv1)
+[Back to the operation table](#index-getcitiesv1)
 
 `POST /api/1/cities`
 
-Получает данные для `cities` в группе «Addresses».
+Reads `cities` data in Addresses.
 
 ```go
 GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) (*ContractsAddressCitiesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getcitiesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1CitiesRequest`](../../models.gen.go#L2817).
+Pass a [`*V1CitiesRequest`](../../models.gen.go#L2817) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsAddressCitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest).
+The JSON model is [`ContractsAddressCitiesRequest`](models-address.md#iikotransport-publicapi-contracts-address-citiesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -54,9 +54,9 @@ GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) 
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1CitiesRequest
@@ -67,32 +67,32 @@ result, err := conn.GetCitiesV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getcitiesv1-http-200) | Список городов в `cities` | [`ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*ContractsAddressCitiesResponse`](../../models.gen.go#L63) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getcitiesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getcitiesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getcitiesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getcitiesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getcitiesv1-http-200) | Cities in `cities` | [`ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*ContractsAddressCitiesResponse`](../../models.gen.go#L63) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getcitiesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getcitiesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getcitiesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getcitiesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetCitiesV1 HTTP 200
 
-Список городов в `cities`.
+Cities in `cities`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cities` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -114,35 +114,35 @@ if err != nil {
 
 ## GetRegionsV1
 
-[К строке в таблице](#index-getregionsv1)
+[Back to the operation table](#index-getregionsv1)
 
 `POST /api/1/regions`
 
-Получает данные для `regions` в группе «Addresses».
+Reads `regions` data in Addresses.
 
 ```go
 GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int) (*ContractsAddressRegionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getregionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1RegionsRequest`](../../models.gen.go#L3114).
+Pass a [`*V1RegionsRequest`](../../models.gen.go#L3114) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsAddressRegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest).
+The JSON model is [`ContractsAddressRegionsRequest`](models-address.md#iikotransport-publicapi-contracts-address-regionsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -152,9 +152,9 @@ GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1RegionsRequest
@@ -165,32 +165,32 @@ result, err := conn.GetRegionsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getregionsv1-http-200) | Список районов в `regions` | [`ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*ContractsAddressRegionsResponse`](../../models.gen.go#L84) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getregionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getregionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getregionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getregionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getregionsv1-http-200) | Regions in `regions` | [`ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*ContractsAddressRegionsResponse`](../../models.gen.go#L84) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getregionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getregionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getregionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getregionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetRegionsV1 HTTP 200
 
-Список районов в `regions`.
+Regions in `regions`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `regions` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -212,37 +212,37 @@ if err != nil {
 
 ## GetStreetsByCityV1
 
-[К строке в таблице](#index-getstreetsbycityv1)
+[Back to the operation table](#index-getstreetsbycityv1)
 
 `POST /api/1/streets/by_city`
 
-Получает данные для `streets/by_city` в группе «Addresses».
+Reads `streets/by_city` data in Addresses.
 
 ```go
 GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeoutSeconds *int) (*ContractsAddressStreetsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getstreetsbycityv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StreetsByCityRequest`](../../models.gen.go#L3171).
+Pass a [`*V1StreetsByCityRequest`](../../models.gen.go#L3171) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsAddressStreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest).
+The JSON model is [`ContractsAddressStreetsByCityRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbycityrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cityId` | Идентификатор — город. | `string` (`uuid`) | обязательное | — |
-| `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `cityId` | ID of city. | `string` (`uuid`) | required | — |
+| `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -251,9 +251,9 @@ GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeout
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StreetsByCityRequest
@@ -264,32 +264,32 @@ result, err := conn.GetStreetsByCityV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbycityv1-http-200) | Улицы выбранного города в `streets` | [`ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*ContractsAddressStreetsResponse`](../../models.gen.go#L102) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbycityv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbycityv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbycityv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbycityv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstreetsbycityv1-http-200) | Streets in the selected city in `streets` | [`ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*ContractsAddressStreetsResponse`](../../models.gen.go#L102) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbycityv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbycityv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbycityv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbycityv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetStreetsByCityV1 HTTP 200
 
-Улицы выбранного города в `streets`.
+Streets in the selected city in `streets`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `streets` | See the OpenAPI schema description for details. | array of [`ContractsAddressStreet`](models-address.md#iikotransport-publicapi-contracts-address-street) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -306,37 +306,37 @@ if err != nil {
 
 ## GetStreetsByIDV1
 
-[К строке в таблице](#index-getstreetsbyidv1)
+[Back to the operation table](#index-getstreetsbyidv1)
 
 `POST /api/1/streets/by_id`
 
-Получает данные для `streets/by_id` в группе «Addresses».
+Reads `streets/by_id` data in Addresses.
 
 ```go
 GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeconds *int) (*ContractsAddressStreetsByIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getstreetsbyidv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StreetsByIdRequest`](../../models.gen.go#L3174).
+Pass a [`*V1StreetsByIdRequest`](../../models.gen.go#L3174) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsAddressStreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest).
+The JSON model is [`ContractsAddressStreetsByIdRequest`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `classifierIds` | Список идентификаторов — `classifier`. | массив `string` | необязательное, допускает `null` | — |
-| `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `classifierIds` | IDs of `classifier`. | array of `string` | optional, nullable | — |
+| `ids` | See the OpenAPI schema description for details. | array of `string` (`uuid`) | optional, nullable | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -344,9 +344,9 @@ GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeco
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StreetsByIdRequest
@@ -357,32 +357,32 @@ result, err := conn.GetStreetsByIDV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbyidv1-http-200) | Найденные по идентификаторам улицы в `streets` | [`ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*ContractsAddressStreetsByIdResponse`](../../models.gen.go#L99) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbyidv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbyidv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstreetsbyidv1-http-200) | Matching streets in `streets` | [`ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*ContractsAddressStreetsByIdResponse`](../../models.gen.go#L99) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbyidv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbyidv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbyidv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstreetsbyidv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetStreetsByIDV1 HTTP 200
 
-Найденные по идентификаторам улицы в `streets`.
+Matching streets in `streets`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | необязательное | — |
-| `streets` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | необязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | optional | — |
+| `streets` | See the OpenAPI schema description for details. | array of [`ContractsAddressStreetById`](models-address.md#iikotransport-publicapi-contracts-address-streetbyid) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

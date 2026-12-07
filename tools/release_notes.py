@@ -6,7 +6,7 @@ import re
 import sys
 
 CHANGELOG = Path(__file__).resolve().parents[1] / "CHANGELOG.md"
-SECTIONS = ("Добавлено", "Изменено", "Устарело", "Удалено")
+SECTIONS = ("Added", "Changed", "Deprecated", "Removed")
 
 
 def release_notes(tag, changelog):

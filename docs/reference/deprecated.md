@@ -2,67 +2,67 @@
 
 # Deprecated
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getorganizationslegacyv1"></a> `GET /api/1/organizations` | [`GetOrganizationsLegacyV1`](#getorganizationslegacyv1) · deprecated | Без тела | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [200](#getorganizationslegacyv1-http-200) — Список в `organizations` | [400](#getorganizationslegacyv1-http-400), [401](#getorganizationslegacyv1-http-401), [408](#getorganizationslegacyv1-http-408), [500](#getorganizationslegacyv1-http-500) |
+| <a name="index-getorganizationslegacyv1"></a> `GET /api/1/organizations` | [`GetOrganizationsLegacyV1`](#getorganizationslegacyv1) · deprecated | No body | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [200](#getorganizationslegacyv1-http-200) — List in `organizations` | [400](#getorganizationslegacyv1-http-400), [401](#getorganizationslegacyv1-http-401), [408](#getorganizationslegacyv1-http-408), [500](#getorganizationslegacyv1-http-500) |
 
 ## GetOrganizationsLegacyV1
 
-[К строке в таблице](#index-getorganizationslegacyv1)
+[Back to the operation table](#index-getorganizationslegacyv1)
 
 `GET /api/1/organizations`
 
-Возвращает сокращённый список организаций. Для новых интеграций используйте [GetOrganizations](organizations.md#getorganizations).
+Returns an abbreviated list of organizations. For new integrations use [GetOrganizations](organizations.md#getorganizations).
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetOrganizationsLegacyV1(ctx context.Context, timeoutSeconds *int) (*ContractsOrganizationsGetSimpleOrganizationsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
-OpenAPI описывает вызов без тела.
+OpenAPI defines this operation without a body.
 
-### Вызов
+### Go example
 
 ```go
 result, err := conn.GetOrganizationsLegacyV1(ctx, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getorganizationslegacyv1-http-200) | Список в `organizations` | [`ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1038) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationslegacyv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationslegacyv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationslegacyv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationslegacyv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorganizationslegacyv1-http-200) | List in `organizations` | [`ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1038) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationslegacyv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationslegacyv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationslegacyv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationslegacyv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetOrganizationsLegacyV1 HTTP 200
 
-Список в `organizations`.
+List in `organizations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. См. [GetOrganizations](organizations.md#getorganizations). | массив [`ContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `organizations` | Organizations selected by the request and visible to the API key. See [GetOrganizations](organizations.md#getorganizations). | array of [`ContractsOrganizationsSimpleOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-simpleorganizationinfo) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

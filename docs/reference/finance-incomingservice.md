@@ -2,52 +2,52 @@
 
 # Finance.IncomingService
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/cancel` | [`CancelFinanceIncomingServiceV1`](#cancelfinanceincomingservicev1) | [`FinanceV1IncomingServiceCancelRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#cancelfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelfinanceincomingservicev1-http-400), [401](#cancelfinanceincomingservicev1-http-401), [405](#cancelfinanceincomingservicev1-http-405), [429](#cancelfinanceincomingservicev1-http-429), [500](#cancelfinanceincomingservicev1-http-500) |
-| <a name="index-createfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/create` | [`CreateFinanceIncomingServiceV1`](#createfinanceincomingservicev1) | [`FinanceV1IncomingServiceCreateRequest`](models-incoming.md#incomingservicecreaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [201](#createfinanceincomingservicev1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createfinanceincomingservicev1-http-400), [401](#createfinanceincomingservicev1-http-401), [405](#createfinanceincomingservicev1-http-405), [429](#createfinanceincomingservicev1-http-429), [500](#createfinanceincomingservicev1-http-500) |
-| <a name="index-getfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/get` | [`GetFinanceIncomingServiceV1`](#getfinanceincomingservicev1) | [`FinanceV1IncomingServiceGetRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [200](#getfinanceincomingservicev1-http-200) — Поля `comment`, `conception`, `contractDate` и ещё 21 | [400](#getfinanceincomingservicev1-http-400), [401](#getfinanceincomingservicev1-http-401), [405](#getfinanceincomingservicev1-http-405), [429](#getfinanceincomingservicev1-http-429), [500](#getfinanceincomingservicev1-http-500) |
-| <a name="index-listfinanceincomingservicesv1"></a> `POST /api/finance/v1/incoming_service/list` | [`ListFinanceIncomingServicesV1`](#listfinanceincomingservicesv1) | [`FinanceV1IncomingServiceListRequest`](models-list.md#listrequest) | [`*[]IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | [200](#listfinanceincomingservicesv1-http-200) — Массив элементов `IncomingServiceListItem` | [400](#listfinanceincomingservicesv1-http-400), [401](#listfinanceincomingservicesv1-http-401), [405](#listfinanceincomingservicesv1-http-405), [429](#listfinanceincomingservicesv1-http-429), [500](#listfinanceincomingservicesv1-http-500) |
-| <a name="index-postfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/post` | [`PostFinanceIncomingServiceV1`](#postfinanceincomingservicev1) | [`FinanceV1IncomingServicePostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#postfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postfinanceincomingservicev1-http-400), [401](#postfinanceincomingservicev1-http-401), [405](#postfinanceincomingservicev1-http-405), [429](#postfinanceincomingservicev1-http-429), [500](#postfinanceincomingservicev1-http-500) |
-| <a name="index-unpostfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/unpost` | [`UnpostFinanceIncomingServiceV1`](#unpostfinanceincomingservicev1) | [`FinanceV1IncomingServiceUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#unpostfinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostfinanceincomingservicev1-http-400), [401](#unpostfinanceincomingservicev1-http-401), [405](#unpostfinanceincomingservicev1-http-405), [429](#unpostfinanceincomingservicev1-http-429), [500](#unpostfinanceincomingservicev1-http-500) |
-| <a name="index-updatefinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/update` | [`UpdateFinanceIncomingServiceV1`](#updatefinanceincomingservicev1) | [`FinanceV1IncomingServiceUpdateRequest`](models-incoming.md#incomingserviceupdaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#updatefinanceincomingservicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updatefinanceincomingservicev1-http-400), [401](#updatefinanceincomingservicev1-http-401), [405](#updatefinanceincomingservicev1-http-405), [429](#updatefinanceincomingservicev1-http-429), [500](#updatefinanceincomingservicev1-http-500) |
+| <a name="index-cancelfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/cancel` | [`CancelFinanceIncomingServiceV1`](#cancelfinanceincomingservicev1) | [`FinanceV1IncomingServiceCancelRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#cancelfinanceincomingservicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelfinanceincomingservicev1-http-400), [401](#cancelfinanceincomingservicev1-http-401), [405](#cancelfinanceincomingservicev1-http-405), [429](#cancelfinanceincomingservicev1-http-429), [500](#cancelfinanceincomingservicev1-http-500) |
+| <a name="index-createfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/create` | [`CreateFinanceIncomingServiceV1`](#createfinanceincomingservicev1) | [`FinanceV1IncomingServiceCreateRequest`](models-incoming.md#incomingservicecreaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [201](#createfinanceincomingservicev1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createfinanceincomingservicev1-http-400), [401](#createfinanceincomingservicev1-http-401), [405](#createfinanceincomingservicev1-http-405), [429](#createfinanceincomingservicev1-http-429), [500](#createfinanceincomingservicev1-http-500) |
+| <a name="index-getfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/get` | [`GetFinanceIncomingServiceV1`](#getfinanceincomingservicev1) | [`FinanceV1IncomingServiceGetRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [200](#getfinanceincomingservicev1-http-200) — Fields `comment`, `conception`, `contractDate` and 21 more | [400](#getfinanceincomingservicev1-http-400), [401](#getfinanceincomingservicev1-http-401), [405](#getfinanceincomingservicev1-http-405), [429](#getfinanceincomingservicev1-http-429), [500](#getfinanceincomingservicev1-http-500) |
+| <a name="index-listfinanceincomingservicesv1"></a> `POST /api/finance/v1/incoming_service/list` | [`ListFinanceIncomingServicesV1`](#listfinanceincomingservicesv1) | [`FinanceV1IncomingServiceListRequest`](models-list.md#listrequest) | [`*[]IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | [200](#listfinanceincomingservicesv1-http-200) — Array of `IncomingServiceListItem` items | [400](#listfinanceincomingservicesv1-http-400), [401](#listfinanceincomingservicesv1-http-401), [405](#listfinanceincomingservicesv1-http-405), [429](#listfinanceincomingservicesv1-http-429), [500](#listfinanceincomingservicesv1-http-500) |
+| <a name="index-postfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/post` | [`PostFinanceIncomingServiceV1`](#postfinanceincomingservicev1) | [`FinanceV1IncomingServicePostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#postfinanceincomingservicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postfinanceincomingservicev1-http-400), [401](#postfinanceincomingservicev1-http-401), [405](#postfinanceincomingservicev1-http-405), [429](#postfinanceincomingservicev1-http-429), [500](#postfinanceincomingservicev1-http-500) |
+| <a name="index-unpostfinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/unpost` | [`UnpostFinanceIncomingServiceV1`](#unpostfinanceincomingservicev1) | [`FinanceV1IncomingServiceUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#unpostfinanceincomingservicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostfinanceincomingservicev1-http-400), [401](#unpostfinanceincomingservicev1-http-401), [405](#unpostfinanceincomingservicev1-http-405), [429](#unpostfinanceincomingservicev1-http-429), [500](#unpostfinanceincomingservicev1-http-500) |
+| <a name="index-updatefinanceincomingservicev1"></a> `POST /api/finance/v1/incoming_service/update` | [`UpdateFinanceIncomingServiceV1`](#updatefinanceincomingservicev1) | [`FinanceV1IncomingServiceUpdateRequest`](models-incoming.md#incomingserviceupdaterequest) | [`*IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [200](#updatefinanceincomingservicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updatefinanceincomingservicev1-http-400), [401](#updatefinanceincomingservicev1-http-401), [405](#updatefinanceincomingservicev1-http-405), [429](#updatefinanceincomingservicev1-http-429), [500](#updatefinanceincomingservicev1-http-500) |
 
 ## CancelFinanceIncomingServiceV1
 
-[К строке в таблице](#index-cancelfinanceincomingservicev1)
+[Back to the operation table](#index-cancelfinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/cancel`
 
-Отменяет данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Cancels the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCancelRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelfinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceCancelRequest`](../../models.gen.go#L1635).
+Pass a [`FinanceV1IncomingServiceCancelRequest`](../../models.gen.go#L1635) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -56,9 +56,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceCancelRequest
@@ -69,34 +69,34 @@ result, err := conn.CancelFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelfinanceincomingservicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelfinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelfinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelfinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelfinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelfinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelfinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelFinanceIncomingServiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -106,52 +106,52 @@ if err != nil {
 
 ## CreateFinanceIncomingServiceV1
 
-[К строке в таблице](#index-createfinanceincomingservicev1)
+[Back to the operation table](#index-createfinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/create`
 
-Создаёт данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Creates the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceCreateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createfinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceCreateRequest`](../../models.gen.go#L1638).
+Pass a [`FinanceV1IncomingServiceCreateRequest`](../../models.gen.go#L1638) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IncomingServiceCreateRequest`](models-incoming.md#incomingservicecreaterequest).
+The JSON model is [`IncomingServiceCreateRequest`](models-incoming.md#incomingservicecreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `contractDate` | Дата — `contract`. | `string` | необязательное | — |
-| `contractNumber` | Номер — `contract`. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
-| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
-| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
-| `invoice` | Данные — накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingServiceCreateItem`](models-incoming.md#incomingservicecreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `contractDate` | Date for `contract`. | `string` | optional | — |
+| `contractNumber` | Number for `contract`. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | required | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `employeePassToAccount` | Data for employee / `pass` / to / account. | `string` | optional | — |
+| `incomingDate` | Date for `incoming`. | `string` | optional | — |
+| `incomingDocumentNumber` | Number for `incoming` / document. | `string` | optional | — |
+| `invoice` | Data for invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingServiceCreateItem`](models-incoming.md#incomingservicecreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -170,9 +170,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceCreateRequest
@@ -183,34 +183,34 @@ result, err := conn.CreateFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceincomingservicev1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createfinanceincomingservicev1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createfinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createfinanceincomingservicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createfinanceincomingservicev1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateFinanceIncomingServiceV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -220,36 +220,36 @@ if err != nil {
 
 ## GetFinanceIncomingServiceV1
 
-[К строке в таблице](#index-getfinanceincomingservicev1)
+[Back to the operation table](#index-getfinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/get`
 
-Читает данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Reads the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceGetRequest, timeoutSeconds *int) (*IncomingServiceGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getfinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceGetRequest`](../../models.gen.go#L1641).
+Pass a [`FinanceV1IncomingServiceGetRequest`](../../models.gen.go#L1641) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -258,9 +258,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceGetRequest
@@ -271,55 +271,55 @@ result, err := conn.GetFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceincomingservicev1-http-200) | Поля `comment`, `conception`, `contractDate` и ещё 21 | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6747) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getfinanceincomingservicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getfinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getfinanceincomingservicev1-http-200) | Fields `comment`, `conception`, `contractDate` and 21 more | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6747) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetFinanceIncomingServiceV1 HTTP 200
 
-Поля `comment`, `conception`, `contractDate` и ещё 21.
+Fields `comment`, `conception`, `contractDate` and 21 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `contractDate` | Дата — `contract`. | `string` | необязательное | — |
-| `contractNumber` | Номер — `contract`. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
-| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
-| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
-| `invoice` | Данные — накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingServiceGetItem`](models-incoming.md#incomingservicegetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `sum` | Денежная сумма по позиции или документу. | `number` | необязательное | — |
-| `sumWithoutVat` | Денежная сумма без НДС. | `number` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `contractDate` | Date for `contract`. | `string` | optional | — |
+| `contractNumber` | Number for `contract`. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `employeePassToAccount` | Data for employee / `pass` / to / account. | `string` | optional | — |
+| `incomingDate` | Date for `incoming`. | `string` | optional | — |
+| `incomingDocumentNumber` | Number for `incoming` / document. | `string` | optional | — |
+| `invoice` | Data for invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingServiceGetItem`](models-incoming.md#incomingservicegetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `sum` | Monetary total for the record or line item. | `number` | optional | — |
+| `sumWithoutVat` | Monetary total excluding VAT. | `number` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -331,40 +331,40 @@ if err != nil {
 
 ## ListFinanceIncomingServicesV1
 
-[К строке в таблице](#index-listfinanceincomingservicesv1)
+[Back to the operation table](#index-listfinanceincomingservicesv1)
 
 `POST /api/finance/v1/incoming_service/list`
 
-Получает список данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Lists the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServiceListRequest, timeoutSeconds *int) (*[]IncomingServiceListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceincomingservicesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceListRequest`](../../models.gen.go#L1644).
+Pass a [`FinanceV1IncomingServiceListRequest`](../../models.gen.go#L1644) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -374,9 +374,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceListRequest
@@ -387,28 +387,28 @@ result, err := conn.ListFinanceIncomingServicesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceincomingservicesv1-http-200) | Массив элементов `IncomingServiceListItem` | массив [`IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | `*[]IncomingServiceListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceincomingservicesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceincomingservicesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listfinanceincomingservicesv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceincomingservicesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceincomingservicesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinanceincomingservicesv1-http-200) | Array of `IncomingServiceListItem` items | array of [`IncomingServiceListItem`](models-incoming.md#incomingservicelistitem) | `*[]IncomingServiceListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceincomingservicesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceincomingservicesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listfinanceincomingservicesv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceincomingservicesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceincomingservicesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceIncomingServicesV1 HTTP 200
 
-Массив элементов `IncomingServiceListItem`.
+Array of `IncomingServiceListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -418,36 +418,36 @@ if err != nil {
 
 ## PostFinanceIncomingServiceV1
 
-[К строке в таблице](#index-postfinanceincomingservicev1)
+[Back to the operation table](#index-postfinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/post`
 
-Проводит данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Posts the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServicePostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postfinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServicePostRequest`](../../models.gen.go#L1647).
+Pass a [`FinanceV1IncomingServicePostRequest`](../../models.gen.go#L1647) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -456,9 +456,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServicePostRequest
@@ -469,34 +469,34 @@ result, err := conn.PostFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postfinanceincomingservicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postfinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postfinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postfinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postfinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postfinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postfinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostFinanceIncomingServiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -506,36 +506,36 @@ if err != nil {
 
 ## UnpostFinanceIncomingServiceV1
 
-[К строке в таблице](#index-unpostfinanceincomingservicev1)
+[Back to the operation table](#index-unpostfinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/unpost`
 
-Отменяет проведение данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Reverses posting for the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUnpostRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostfinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceUnpostRequest`](../../models.gen.go#L1650).
+Pass a [`FinanceV1IncomingServiceUnpostRequest`](../../models.gen.go#L1650) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -544,9 +544,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceUnpostRequest
@@ -557,34 +557,34 @@ result, err := conn.UnpostFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostfinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostfinanceincomingservicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostfinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostfinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostfinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostfinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostfinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostfinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostFinanceIncomingServiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -594,52 +594,52 @@ if err != nil {
 
 ## UpdateFinanceIncomingServiceV1
 
-[К строке в таблице](#index-updatefinanceincomingservicev1)
+[Back to the operation table](#index-updatefinanceincomingservicev1)
 
 `POST /api/finance/v1/incoming_service/update`
 
-Обновляет данные ресурса `incoming_service` в группе «Finance.IncomingService».
+Updates the `incoming_service` resource in Finance.IncomingService.
 
 ```go
 UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServiceUpdateRequest, timeoutSeconds *int) (*IncomingServiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatefinanceincomingservicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1IncomingServiceUpdateRequest`](../../models.gen.go#L1653).
+Pass a [`FinanceV1IncomingServiceUpdateRequest`](../../models.gen.go#L1653) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IncomingServiceUpdateRequest`](models-incoming.md#incomingserviceupdaterequest).
+The JSON model is [`IncomingServiceUpdateRequest`](models-incoming.md#incomingserviceupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `contractDate` | Дата — `contract`. | `string` | необязательное | — |
-| `contractNumber` | Номер — `contract`. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `employeePassToAccount` | Данные — сотрудник / `pass` / конечная граница или получатель / счёт. | `string` | необязательное | — |
-| `incomingDate` | Дата — `incoming`. | `string` | необязательное | — |
-| `incomingDocumentNumber` | Номер — `incoming` / документ. | `string` | необязательное | — |
-| `invoice` | Данные — накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomingServiceCreateItem`](models-incoming.md#incomingservicecreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `contractDate` | Date for `contract`. | `string` | optional | — |
+| `contractNumber` | Number for `contract`. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | required | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `employeePassToAccount` | Data for employee / `pass` / to / account. | `string` | optional | — |
+| `incomingDate` | Date for `incoming`. | `string` | optional | — |
+| `incomingDocumentNumber` | Number for `incoming` / document. | `string` | optional | — |
+| `invoice` | Data for invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingServiceCreateItem`](models-incoming.md#incomingservicecreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -660,9 +660,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1IncomingServiceUpdateRequest
@@ -673,34 +673,34 @@ result, err := conn.UpdateFinanceIncomingServiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceincomingservicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceincomingservicev1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceincomingservicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatefinanceincomingservicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinanceincomingservicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinanceincomingservicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatefinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceincomingservicev1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatefinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinanceincomingservicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinanceincomingservicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateFinanceIncomingServiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

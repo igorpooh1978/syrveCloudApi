@@ -2,47 +2,47 @@
 
 # Customer categories
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category` | [`GetLoyaltySyrveCustomerCategoryV1`](#getloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest) | [`*IikoNetCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [200](#getloyaltysyrvecustomercategoryv1-http-200) — Список в `guestCategories` | [400](#getloyaltysyrvecustomercategoryv1-http-400), [401](#getloyaltysyrvecustomercategoryv1-http-401), [408](#getloyaltysyrvecustomercategoryv1-http-408), [500](#getloyaltysyrvecustomercategoryv1-http-500) |
-| <a name="index-addloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category/add` | [`AddLoyaltySyrveCustomerCategoryV1`](#addloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryAddRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [200](#addloyaltysyrvecustomercategoryv1-http-200) — JSON-объект без объявленных полей | [400](#addloyaltysyrvecustomercategoryv1-http-400), [401](#addloyaltysyrvecustomercategoryv1-http-401), [408](#addloyaltysyrvecustomercategoryv1-http-408), [500](#addloyaltysyrvecustomercategoryv1-http-500) |
-| <a name="index-removeloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category/remove` | [`RemoveLoyaltySyrveCustomerCategoryV1`](#removeloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryRemoveRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [200](#removeloyaltysyrvecustomercategoryv1-http-200) — JSON-объект без объявленных полей | [400](#removeloyaltysyrvecustomercategoryv1-http-400), [401](#removeloyaltysyrvecustomercategoryv1-http-401), [408](#removeloyaltysyrvecustomercategoryv1-http-408), [500](#removeloyaltysyrvecustomercategoryv1-http-500) |
+| <a name="index-getloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category` | [`GetLoyaltySyrveCustomerCategoryV1`](#getloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest) | [`*IikoNetCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [200](#getloyaltysyrvecustomercategoryv1-http-200) — List in `guestCategories` | [400](#getloyaltysyrvecustomercategoryv1-http-400), [401](#getloyaltysyrvecustomercategoryv1-http-401), [408](#getloyaltysyrvecustomercategoryv1-http-408), [500](#getloyaltysyrvecustomercategoryv1-http-500) |
+| <a name="index-addloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category/add` | [`AddLoyaltySyrveCustomerCategoryV1`](#addloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryAddRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [200](#addloyaltysyrvecustomercategoryv1-http-200) — JSON object without declared fields | [400](#addloyaltysyrvecustomercategoryv1-http-400), [401](#addloyaltysyrvecustomercategoryv1-http-401), [408](#addloyaltysyrvecustomercategoryv1-http-408), [500](#addloyaltysyrvecustomercategoryv1-http-500) |
+| <a name="index-removeloyaltysyrvecustomercategoryv1"></a> `POST /api/1/loyalty/syrve/customer_category/remove` | [`RemoveLoyaltySyrveCustomerCategoryV1`](#removeloyaltysyrvecustomercategoryv1) | [`*V1LoyaltySyrveCustomerCategoryRemoveRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [200](#removeloyaltysyrvecustomercategoryv1-http-200) — JSON object without declared fields | [400](#removeloyaltysyrvecustomercategoryv1-http-400), [401](#removeloyaltysyrvecustomercategoryv1-http-401), [408](#removeloyaltysyrvecustomercategoryv1-http-408), [500](#removeloyaltysyrvecustomercategoryv1-http-500) |
 
 ## GetLoyaltySyrveCustomerCategoryV1
 
-[К строке в таблице](#index-getloyaltysyrvecustomercategoryv1)
+[Back to the operation table](#index-getloyaltysyrvecustomercategoryv1)
 
 `POST /api/1/loyalty/syrve/customer_category`
 
-Получает данные для `syrve/customer_category` в группе «Customer categories».
+Reads `syrve/customer_category` data in Customer categories.
 
 ```go
 GetLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrveCustomerCategoryRequest, timeoutSeconds *int) (*IikoNetCustomerGetCategoriesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecustomercategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCustomerCategoryRequest`](../../models.gen.go#L3006).
+Pass a [`*V1LoyaltySyrveCustomerCategoryRequest`](../../models.gen.go#L3006) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetCustomerGetCategoriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest).
+The JSON model is [`IikoNetCustomerGetCategoriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ GetLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrveCu
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCustomerCategoryRequest
@@ -63,31 +63,31 @@ result, err := conn.GetLoyaltySyrveCustomerCategoryV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecustomercategoryv1-http-200) | Список в `guestCategories` | [`IikoNetCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [`*IikoNetCustomerGetCategoriesResponse`](../../models.gen.go#L1734) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomercategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomercategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomercategoryv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomercategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecustomercategoryv1-http-200) | List in `guestCategories` | [`IikoNetCustomerGetCategoriesResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse) | [`*IikoNetCustomerGetCategoriesResponse`](../../models.gen.go#L1734) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomercategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomercategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomercategoryv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomercategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCustomerCategoryV1 HTTP 200
 
-Список в `guestCategories`.
+List in `guestCategories`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `guestCategories` | Список — гость / `categories`. | массив [`IikoNetCustomerGuestCategoryShortInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestcategoryshortinfo) | необязательное | — |
+| `guestCategories` | List of guest / `categories`. | array of [`IikoNetCustomerGuestCategoryShortInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-guestcategoryshortinfo) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -95,37 +95,37 @@ if err != nil {
 
 ## AddLoyaltySyrveCustomerCategoryV1
 
-[К строке в таблице](#index-addloyaltysyrvecustomercategoryv1)
+[Back to the operation table](#index-addloyaltysyrvecustomercategoryv1)
 
 `POST /api/1/loyalty/syrve/customer_category/add`
 
-Добавляет данные ресурса `customer_category` в группе «Customer categories».
+Adds the `customer_category` resource in Customer categories.
 
 ```go
 AddLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrveCustomerCategoryAddRequest, timeoutSeconds *int) (*IikoNetCustomerChangeCategoryForCustomerResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="addloyaltysyrvecustomercategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCustomerCategoryAddRequest`](../../models.gen.go#L3000).
+Pass a [`*V1LoyaltySyrveCustomerCategoryAddRequest`](../../models.gen.go#L3000) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetCustomerChangeCategoryForCustomerRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest).
+The JSON model is [`IikoNetCustomerChangeCategoryForCustomerRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | обязательное | — |
-| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | required | — |
+| `customerId` | ID of customer. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -135,9 +135,9 @@ AddLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrveCu
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCustomerCategoryAddRequest
@@ -148,27 +148,27 @@ result, err := conn.AddLoyaltySyrveCustomerCategoryV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#addloyaltysyrvecustomercategoryv1-http-200) | JSON-объект без объявленных полей | [`IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1707) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addloyaltysyrvecustomercategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addloyaltysyrvecustomercategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="addloyaltysyrvecustomercategoryv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addloyaltysyrvecustomercategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addloyaltysyrvecustomercategoryv1-http-200) | JSON object without declared fields | [`IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1707) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addloyaltysyrvecustomercategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addloyaltysyrvecustomercategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="addloyaltysyrvecustomercategoryv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addloyaltysyrvecustomercategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### AddLoyaltySyrveCustomerCategoryV1 HTTP 200
 
-JSON-объект без объявленных полей.
+JSON object without declared fields.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -176,37 +176,37 @@ JSON-объект без объявленных полей.
 
 ## RemoveLoyaltySyrveCustomerCategoryV1
 
-[К строке в таблице](#index-removeloyaltysyrvecustomercategoryv1)
+[Back to the operation table](#index-removeloyaltysyrvecustomercategoryv1)
 
 `POST /api/1/loyalty/syrve/customer_category/remove`
 
-Убирает данные ресурса `customer_category` в группе «Customer categories».
+Removes the `customer_category` resource in Customer categories.
 
 ```go
 RemoveLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrveCustomerCategoryRemoveRequest, timeoutSeconds *int) (*IikoNetCustomerChangeCategoryForCustomerResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="removeloyaltysyrvecustomercategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCustomerCategoryRemoveRequest`](../../models.gen.go#L3003).
+Pass a [`*V1LoyaltySyrveCustomerCategoryRemoveRequest`](../../models.gen.go#L3003) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetCustomerChangeCategoryForCustomerRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest).
+The JSON model is [`IikoNetCustomerChangeCategoryForCustomerRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | обязательное | — |
-| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | required | — |
+| `customerId` | ID of customer. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -216,9 +216,9 @@ RemoveLoyaltySyrveCustomerCategoryV1(ctx context.Context, request *V1LoyaltySyrv
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCustomerCategoryRemoveRequest
@@ -229,27 +229,27 @@ result, err := conn.RemoveLoyaltySyrveCustomerCategoryV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#removeloyaltysyrvecustomercategoryv1-http-200) | JSON-объект без объявленных полей | [`IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1707) |
-| [400 Bad Request](../errors.md#http-400) | <a name="removeloyaltysyrvecustomercategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="removeloyaltysyrvecustomercategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="removeloyaltysyrvecustomercategoryv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="removeloyaltysyrvecustomercategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#removeloyaltysyrvecustomercategoryv1-http-200) | JSON object without declared fields | [`IikoNetCustomerChangeCategoryForCustomerResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse) | [`*IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1707) |
+| [400 Bad Request](../errors.md#http-400) | <a name="removeloyaltysyrvecustomercategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="removeloyaltysyrvecustomercategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="removeloyaltysyrvecustomercategoryv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="removeloyaltysyrvecustomercategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RemoveLoyaltySyrveCustomerCategoryV1 HTTP 200
 
-JSON-объект без объявленных полей.
+JSON object without declared fields.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

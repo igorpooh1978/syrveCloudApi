@@ -1,23 +1,23 @@
-# Работа с syrveCloudApi
+# Working with syrveCloudApi
 
-- Начинайте с [README](README.md) и [индекса HTTP-операций](docs/operations.md). По каждой ссылке есть сигнатура метода `Connection`, параметры, вызов и ответы. Для задачи по API загрузите [навык syrve-cloud-sdk](.agents/skills/syrve-cloud-sdk/SKILL.md).
-- Сверяйте HTTP-метод, путь, параметры и коды ответа по [официальной OpenAPI](https://api-eu.syrve.live/api-docs/docs). Используйте нужную версию метода и пометки deprecated из индекса.
-- В прикладном коде используйте `Connect` и один `Connection` на клиентский API-ключ. Поведение токенов, хранилища и ошибок описано в [документации подключения](docs/client.md).
-- Для восстановления токена после перезапуска подключайте `Config.TokenStore` по [проверенным примерам Redis и Memcached](docs/token-store.md). Изолируйте записи по полному `TokenScope`. Возвращайте нулевой `Token` только при промахе. Обновление по `401` и повтор типизированного запроса выполняет `Connection`.
-- Меняйте `api.gen.go`, `methods.gen.go`, `models.gen.go` и `docs/reference/` через `python tools/openapi.py generate`. Одновременно обновляйте справочник и отпечатки. Порядок проверок описан в [документации сопровождения](docs/maintenance.md).
-- Для проверки HTTP используйте локальный TLS-сервер из `test/contract`. Перед изменениями на действующей организации согласуйте организацию и конкретные операции. Храните реальные учётные данные вне репозитория.
+- Start with the [README](README.md), [operation index](docs/operations.md), and [Syrve Cloud SDK skill](.agents/skills/syrve-cloud-sdk/SKILL.md). Use the operation page to verify the SDK signature, fields, examples, and HTTP responses.
+- Verify methods, paths, required fields, status codes, and deprecations against the [Syrve Cloud EU OpenAPI source](https://api-eu.syrve.live/api-docs/docs).
+- Use one `Connection` per API key. For tokens that must survive a restart, use the [Redis or Memcached example](docs/token-store.md). Use the full `TokenScope` and return a zero token on a cache miss. The SDK refreshes and retries typed requests once after a 401. Keep secrets out of logs, fixtures, and examples.
+- Regenerate `api.gen.go`, `methods.gen.go`, `models.gen.go`, and the reference with `python tools/openapi.py generate`. Follow the [maintenance guide](docs/maintenance.md). Use local TLS fixtures in `test/contract`. Confirm the organization and allowed operations before using a live Syrve environment.
+- Write documentation, issues, pull requests, maintenance reports, and release notes in English.
 
-## GitHub Issues и PR
+## GitHub issues and pull requests
 
-- Ведите задачи SDK через [GitHub Issues](https://github.com/igorpooh1978/syrveCloudApi/issues). Перед началом укажите владельца, рабочую ветку и SHA актуальной `main`. Для планов используйте метку `status:planned`, для исполнения и проверки — `status:active`.
-- Связывайте PR с Issue. После успешных обязательных проверок сливайте PR в `main` с учётом правил защиты ветки. Проверьте слияние и закрытие Issue, затем снимите `status:active`. Если задачу исключили из плана, закройте её с причиной `not planned`.
+- Fetch the remote default branch and record its SHA. Check open and closed issues, draft and merged pull requests, and remote task branches before changing anything.
+- Record ownership, working branch, environment, and baseline SHA in the [issue](https://github.com/igorpooh1978/syrveCloudApi/issues). Use `status:planned` for pending work and `status:active` for work in progress.
+- Link the pull request to the issue. Run the required checks and merge into `main` once they pass and branch rules allow it. Verify the merge and issue closure, then remove `status:active`.
 
-## Ежедневная проверка
+## Daily OpenAPI check
 
-- Сверяйте только OpenAPI Syrve EU. Используйте `python tools/openapi.py check` и [порядок сопровождения](docs/maintenance.md#ежедневная-сверка).
-- При изменениях сначала найдите соответствующий Issue или PR. Обновляйте код, примеры, описание полей и HTTP-ответов в одном PR.
+- Check Syrve Cloud EU with `python tools/openapi.py check`. Follow the [daily check procedure](docs/maintenance.md#daily-check) when the contract changes.
+- Update the SDK, examples, model fields, HTTP responses, links, and changelog in the same pull request.
 
-## Имена Go и заметки к сборкам
+## Names and release notes
 
-- В публичных сигнатурах и примерах используйте `V1CitiesRequest` и `ContractsAddressCity`. Сохраняйте версию и предметную область в имени, убирайте технические суффиксы и повторяющиеся части namespace. Алиасы генерируются в `models.gen.go`. Сохраняйте опубликованные имена, существующие алиасы и якоря документации при регенерации.
-- Для каждой версии заполните в [CHANGELOG.md](CHANGELOG.md) разделы «Добавлено», «Изменено», «Устарело» и «Удалено». В «Устарело» записывайте элементы с `deprecated`, в «Удалено» — исчезнувшие из SDK. Сборка с тегом проверяет эти разделы и выводит заметки в GitHub Actions. Публикуйте ту же запись при выпуске GitHub Release.
+- Use short public Go names such as `V1CitiesRequest` and `ContractsAddressCity`. Keep the route version and domain where they distinguish a type. Preserve published aliases and documentation anchors when regenerating.
+- Include Added, Changed, Deprecated, and Removed in the [changelog](CHANGELOG.md) for each tagged release. The tag workflow validates these sections. Use the same text in the GitHub release.

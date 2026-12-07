@@ -2,60 +2,60 @@
 
 # Inventory.Catalogs
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/get` | [`GetInventoryAccountingCategoriesV1`](#getinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesGetRequest`](models-accounting.md#accountingcategorygetbyidrequest) | [`*AccountingCategory`](models-accounting.md#accountingcategory) | [200](#getinventoryaccountingcategoriesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryaccountingcategoriesv1-http-400), [401](#getinventoryaccountingcategoriesv1-http-401), [404](#getinventoryaccountingcategoriesv1-http-404), [429](#getinventoryaccountingcategoriesv1-http-429), [500](#getinventoryaccountingcategoriesv1-http-500) |
-| <a name="index-listinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/list` | [`ListInventoryAccountingCategoriesV1`](#listinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesListRequest`](models-accounting.md#accountingcategorylistrequest) | [`*AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [200](#listinventoryaccountingcategoriesv1-http-200) — Список в `entities` | [400](#listinventoryaccountingcategoriesv1-http-400), [401](#listinventoryaccountingcategoriesv1-http-401), [429](#listinventoryaccountingcategoriesv1-http-429), [500](#listinventoryaccountingcategoriesv1-http-500) |
-| <a name="index-getinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/get` | [`GetInventoryConceptionsV1`](#getinventoryconceptionsv1) | [`InventoryV1ConceptionsGetRequest`](models-conception.md#conceptiongetbyidrequest) | [`*Conception`](models-conception.md#conception) | [200](#getinventoryconceptionsv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventoryconceptionsv1-http-400), [401](#getinventoryconceptionsv1-http-401), [404](#getinventoryconceptionsv1-http-404), [429](#getinventoryconceptionsv1-http-429), [500](#getinventoryconceptionsv1-http-500) |
-| <a name="index-listinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/list` | [`ListInventoryConceptionsV1`](#listinventoryconceptionsv1) | [`InventoryV1ConceptionsListRequest`](models-conception.md#conceptionlistrequest) | [`*ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [200](#listinventoryconceptionsv1-http-200) — Список в `entities` | [400](#listinventoryconceptionsv1-http-400), [401](#listinventoryconceptionsv1-http-401), [429](#listinventoryconceptionsv1-http-429), [500](#listinventoryconceptionsv1-http-500) |
-| <a name="index-getinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/get` | [`GetInventoryMeasureUnitsV1`](#getinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsGetRequest`](models-measure.md#measureunitgetbyidrequest) | [`*MeasureUnit`](models-measure.md#measureunit) | [200](#getinventorymeasureunitsv1-http-200) — Поля `code`, `fullName`, `id` и ещё 2 | [400](#getinventorymeasureunitsv1-http-400), [401](#getinventorymeasureunitsv1-http-401), [404](#getinventorymeasureunitsv1-http-404), [429](#getinventorymeasureunitsv1-http-429), [500](#getinventorymeasureunitsv1-http-500) |
-| <a name="index-listinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/list` | [`ListInventoryMeasureUnitsV1`](#listinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsListRequest`](models-measure.md#measureunitlistrequest) | [`*MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [200](#listinventorymeasureunitsv1-http-200) — Список в `entities` | [400](#listinventorymeasureunitsv1-http-400), [401](#listinventorymeasureunitsv1-http-401), [429](#listinventorymeasureunitsv1-http-429), [500](#listinventorymeasureunitsv1-http-500) |
-| <a name="index-getinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/get` | [`GetInventoryPaymentTypesV1`](#getinventorypaymenttypesv1) | [`InventoryV1PaymentTypesGetRequest`](models-payment.md#paymenttypegetbyidrequest) | [`*PaymentType`](models-payment.md#paymenttype) | [200](#getinventorypaymenttypesv1-http-200) — Поля `code`, `id`, `isDeleted` и ещё 1 | [400](#getinventorypaymenttypesv1-http-400), [401](#getinventorypaymenttypesv1-http-401), [404](#getinventorypaymenttypesv1-http-404), [429](#getinventorypaymenttypesv1-http-429), [500](#getinventorypaymenttypesv1-http-500) |
-| <a name="index-listinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/list` | [`ListInventoryPaymentTypesV1`](#listinventorypaymenttypesv1) | [`InventoryV1PaymentTypesListRequest`](models-payment.md#paymenttypelistrequest) | [`*PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [200](#listinventorypaymenttypesv1-http-200) — Список в `entities` | [400](#listinventorypaymenttypesv1-http-400), [401](#listinventorypaymenttypesv1-http-401), [429](#listinventorypaymenttypesv1-http-429), [500](#listinventorypaymenttypesv1-http-500) |
+| <a name="index-getinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/get` | [`GetInventoryAccountingCategoriesV1`](#getinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesGetRequest`](models-accounting.md#accountingcategorygetbyidrequest) | [`*AccountingCategory`](models-accounting.md#accountingcategory) | [200](#getinventoryaccountingcategoriesv1-http-200) — Fields `code`, `id`, `isDeleted` and 1 more | [400](#getinventoryaccountingcategoriesv1-http-400), [401](#getinventoryaccountingcategoriesv1-http-401), [404](#getinventoryaccountingcategoriesv1-http-404), [429](#getinventoryaccountingcategoriesv1-http-429), [500](#getinventoryaccountingcategoriesv1-http-500) |
+| <a name="index-listinventoryaccountingcategoriesv1"></a> `POST /api/inventory/v1/accounting_categories/list` | [`ListInventoryAccountingCategoriesV1`](#listinventoryaccountingcategoriesv1) | [`InventoryV1AccountingCategoriesListRequest`](models-accounting.md#accountingcategorylistrequest) | [`*AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [200](#listinventoryaccountingcategoriesv1-http-200) — List in `entities` | [400](#listinventoryaccountingcategoriesv1-http-400), [401](#listinventoryaccountingcategoriesv1-http-401), [429](#listinventoryaccountingcategoriesv1-http-429), [500](#listinventoryaccountingcategoriesv1-http-500) |
+| <a name="index-getinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/get` | [`GetInventoryConceptionsV1`](#getinventoryconceptionsv1) | [`InventoryV1ConceptionsGetRequest`](models-conception.md#conceptiongetbyidrequest) | [`*Conception`](models-conception.md#conception) | [200](#getinventoryconceptionsv1-http-200) — Fields `code`, `id`, `isDeleted` and 1 more | [400](#getinventoryconceptionsv1-http-400), [401](#getinventoryconceptionsv1-http-401), [404](#getinventoryconceptionsv1-http-404), [429](#getinventoryconceptionsv1-http-429), [500](#getinventoryconceptionsv1-http-500) |
+| <a name="index-listinventoryconceptionsv1"></a> `POST /api/inventory/v1/conceptions/list` | [`ListInventoryConceptionsV1`](#listinventoryconceptionsv1) | [`InventoryV1ConceptionsListRequest`](models-conception.md#conceptionlistrequest) | [`*ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [200](#listinventoryconceptionsv1-http-200) — List in `entities` | [400](#listinventoryconceptionsv1-http-400), [401](#listinventoryconceptionsv1-http-401), [429](#listinventoryconceptionsv1-http-429), [500](#listinventoryconceptionsv1-http-500) |
+| <a name="index-getinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/get` | [`GetInventoryMeasureUnitsV1`](#getinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsGetRequest`](models-measure.md#measureunitgetbyidrequest) | [`*MeasureUnit`](models-measure.md#measureunit) | [200](#getinventorymeasureunitsv1-http-200) — Fields `code`, `fullName`, `id` and 2 more | [400](#getinventorymeasureunitsv1-http-400), [401](#getinventorymeasureunitsv1-http-401), [404](#getinventorymeasureunitsv1-http-404), [429](#getinventorymeasureunitsv1-http-429), [500](#getinventorymeasureunitsv1-http-500) |
+| <a name="index-listinventorymeasureunitsv1"></a> `POST /api/inventory/v1/measure_units/list` | [`ListInventoryMeasureUnitsV1`](#listinventorymeasureunitsv1) | [`InventoryV1MeasureUnitsListRequest`](models-measure.md#measureunitlistrequest) | [`*MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [200](#listinventorymeasureunitsv1-http-200) — List in `entities` | [400](#listinventorymeasureunitsv1-http-400), [401](#listinventorymeasureunitsv1-http-401), [429](#listinventorymeasureunitsv1-http-429), [500](#listinventorymeasureunitsv1-http-500) |
+| <a name="index-getinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/get` | [`GetInventoryPaymentTypesV1`](#getinventorypaymenttypesv1) | [`InventoryV1PaymentTypesGetRequest`](models-payment.md#paymenttypegetbyidrequest) | [`*PaymentType`](models-payment.md#paymenttype) | [200](#getinventorypaymenttypesv1-http-200) — Fields `code`, `id`, `isDeleted` and 1 more | [400](#getinventorypaymenttypesv1-http-400), [401](#getinventorypaymenttypesv1-http-401), [404](#getinventorypaymenttypesv1-http-404), [429](#getinventorypaymenttypesv1-http-429), [500](#getinventorypaymenttypesv1-http-500) |
+| <a name="index-listinventorypaymenttypesv1"></a> `POST /api/inventory/v1/payment_types/list` | [`ListInventoryPaymentTypesV1`](#listinventorypaymenttypesv1) | [`InventoryV1PaymentTypesListRequest`](models-payment.md#paymenttypelistrequest) | [`*PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [200](#listinventorypaymenttypesv1-http-200) — List in `entities` | [400](#listinventorypaymenttypesv1-http-400), [401](#listinventorypaymenttypesv1-http-401), [429](#listinventorypaymenttypesv1-http-429), [500](#listinventorypaymenttypesv1-http-500) |
 
 ## GetInventoryAccountingCategoriesV1
 
-[К строке в таблице](#index-getinventoryaccountingcategoriesv1)
+[Back to the operation table](#index-getinventoryaccountingcategoriesv1)
 
 `POST /api/inventory/v1/accounting_categories/get`
 
-Читает данные ресурса `accounting_categories` в группе «Inventory.Catalogs».
+Reads the `accounting_categories` resource in Inventory.Catalogs.
 
 ```go
 GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesGetRequest, timeoutSeconds *int) (*AccountingCategory, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventoryaccountingcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1AccountingCategoriesGetRequest`](../../models.gen.go#L1989).
+Pass a [`InventoryV1AccountingCategoriesGetRequest`](../../models.gen.go#L1989) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AccountingCategoryGetByIDRequest`](models-accounting.md#accountingcategorygetbyidrequest).
+The JSON model is [`AccountingCategoryGetByIDRequest`](models-accounting.md#accountingcategorygetbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1AccountingCategoriesGetRequest
@@ -66,35 +66,35 @@ result, err := conn.GetInventoryAccountingCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryaccountingcategoriesv1-http-200) | Поля `code`, `id`, `isDeleted` и ещё 1 | [`AccountingCategory`](models-accounting.md#accountingcategory) | [`*AccountingCategory`](../../api.gen.go#L2308) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryaccountingcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryaccountingcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventoryaccountingcategoriesv1-http-404"></a> Не найдена сущность «категория бухгалтерского учёта». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryaccountingcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryaccountingcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventoryaccountingcategoriesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`AccountingCategory`](models-accounting.md#accountingcategory) | [`*AccountingCategory`](../../api.gen.go#L2308) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryaccountingcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryaccountingcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventoryaccountingcategoriesv1-http-404"></a> Resource not found (accounting category). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryaccountingcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryaccountingcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryAccountingCategoriesV1 HTTP 200
 
-Поля `code`, `id`, `isDeleted` и ещё 1.
+Fields `code`, `id`, `isDeleted` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -105,38 +105,38 @@ if err != nil {
 
 ## ListInventoryAccountingCategoriesV1
 
-[К строке в таблице](#index-listinventoryaccountingcategoriesv1)
+[Back to the operation table](#index-listinventoryaccountingcategoriesv1)
 
 `POST /api/inventory/v1/accounting_categories/list`
 
-Получает список данные ресурса `accounting_categories` в группе «Inventory.Catalogs».
+Lists the `accounting_categories` resource in Inventory.Catalogs.
 
 ```go
 ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1AccountingCategoriesListRequest, timeoutSeconds *int) (*AccountingCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryaccountingcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1AccountingCategoriesListRequest`](../../models.gen.go#L1992).
+Pass a [`InventoryV1AccountingCategoriesListRequest`](../../models.gen.go#L1992) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AccountingCategoryListRequest`](models-accounting.md#accountingcategorylistrequest).
+The JSON model is [`AccountingCategoryListRequest`](models-accounting.md#accountingcategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -144,9 +144,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1AccountingCategoriesListRequest
@@ -157,34 +157,34 @@ result, err := conn.ListInventoryAccountingCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryaccountingcategoriesv1-http-200) | Список в `entities` | [`AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [`*AccountingCategoryListResponse`](../../api.gen.go#L2344) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryaccountingcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryaccountingcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryaccountingcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryaccountingcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryaccountingcategoriesv1-http-200) | List in `entities` | [`AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [`*AccountingCategoryListResponse`](../../api.gen.go#L2344) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryaccountingcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryaccountingcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryaccountingcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryaccountingcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryAccountingCategoriesV1 HTTP 200
 
-Список в `entities`.
+List in `entities`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `entities` | Коллекция записей, возвращённых текущей операцией. | массив [`AccountingCategory`](models-accounting.md#accountingcategory) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `entities` | Entities returned or affected by the operation. | array of [`AccountingCategory`](models-accounting.md#accountingcategory) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -196,43 +196,43 @@ if err != nil {
 
 ## GetInventoryConceptionsV1
 
-[К строке в таблице](#index-getinventoryconceptionsv1)
+[Back to the operation table](#index-getinventoryconceptionsv1)
 
 `POST /api/inventory/v1/conceptions/get`
 
-Читает данные ресурса `conceptions` в группе «Inventory.Catalogs».
+Reads the `conceptions` resource in Inventory.Catalogs.
 
 ```go
 GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGetRequest, timeoutSeconds *int) (*Conception, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventoryconceptionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1ConceptionsGetRequest`](../../models.gen.go#L1995).
+Pass a [`InventoryV1ConceptionsGetRequest`](../../models.gen.go#L1995) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ConceptionGetByIDRequest`](models-conception.md#conceptiongetbyidrequest).
+The JSON model is [`ConceptionGetByIDRequest`](models-conception.md#conceptiongetbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1ConceptionsGetRequest
@@ -243,35 +243,35 @@ result, err := conn.GetInventoryConceptionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryconceptionsv1-http-200) | Поля `code`, `id`, `isDeleted` и ещё 1 | [`Conception`](models-conception.md#conception) | [`*Conception`](../../api.gen.go#L3242) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryconceptionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryconceptionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventoryconceptionsv1-http-404"></a> Не найдена сущность «концепция». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryconceptionsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryconceptionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventoryconceptionsv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`Conception`](models-conception.md#conception) | [`*Conception`](../../api.gen.go#L3242) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryconceptionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryconceptionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventoryconceptionsv1-http-404"></a> Resource not found (conception). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryconceptionsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryconceptionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryConceptionsV1 HTTP 200
 
-Поля `code`, `id`, `isDeleted` и ещё 1.
+Fields `code`, `id`, `isDeleted` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -282,38 +282,38 @@ if err != nil {
 
 ## ListInventoryConceptionsV1
 
-[К строке в таблице](#index-listinventoryconceptionsv1)
+[Back to the operation table](#index-listinventoryconceptionsv1)
 
 `POST /api/inventory/v1/conceptions/list`
 
-Получает список данные ресурса `conceptions` в группе «Inventory.Catalogs».
+Lists the `conceptions` resource in Inventory.Catalogs.
 
 ```go
 ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsListRequest, timeoutSeconds *int) (*ConceptionListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryconceptionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1ConceptionsListRequest`](../../models.gen.go#L1998).
+Pass a [`InventoryV1ConceptionsListRequest`](../../models.gen.go#L1998) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ConceptionListRequest`](models-conception.md#conceptionlistrequest).
+The JSON model is [`ConceptionListRequest`](models-conception.md#conceptionlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -321,9 +321,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1ConceptionsListRequest
@@ -334,34 +334,34 @@ result, err := conn.ListInventoryConceptionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryconceptionsv1-http-200) | Список в `entities` | [`ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [`*ConceptionListResponse`](../../api.gen.go#L3278) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryconceptionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryconceptionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryconceptionsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryconceptionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryconceptionsv1-http-200) | List in `entities` | [`ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [`*ConceptionListResponse`](../../api.gen.go#L3278) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryconceptionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryconceptionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryconceptionsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryconceptionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryConceptionsV1 HTTP 200
 
-Список в `entities`.
+List in `entities`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `entities` | Коллекция записей, возвращённых текущей операцией. | массив [`Conception`](models-conception.md#conception) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `entities` | Entities returned or affected by the operation. | array of [`Conception`](models-conception.md#conception) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -373,43 +373,43 @@ if err != nil {
 
 ## GetInventoryMeasureUnitsV1
 
-[К строке в таблице](#index-getinventorymeasureunitsv1)
+[Back to the operation table](#index-getinventorymeasureunitsv1)
 
 `POST /api/inventory/v1/measure_units/get`
 
-Читает данные ресурса `measure_units` в группе «Inventory.Catalogs».
+Reads the `measure_units` resource in Inventory.Catalogs.
 
 ```go
 GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsGetRequest, timeoutSeconds *int) (*MeasureUnit, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorymeasureunitsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1MeasureUnitsGetRequest`](../../models.gen.go#L2151).
+Pass a [`InventoryV1MeasureUnitsGetRequest`](../../models.gen.go#L2151) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`MeasureUnitGetByIDRequest`](models-measure.md#measureunitgetbyidrequest).
+The JSON model is [`MeasureUnitGetByIDRequest`](models-measure.md#measureunitgetbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1MeasureUnitsGetRequest
@@ -420,36 +420,36 @@ result, err := conn.GetInventoryMeasureUnitsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorymeasureunitsv1-http-200) | Поля `code`, `fullName`, `id` и ещё 2 | [`MeasureUnit`](models-measure.md#measureunit) | [`*MeasureUnit`](../../api.gen.go#L7776) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorymeasureunitsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorymeasureunitsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorymeasureunitsv1-http-404"></a> Не найдена сущность «единица измерения». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorymeasureunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorymeasureunitsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorymeasureunitsv1-http-200) | Fields `code`, `fullName`, `id` and 2 more | [`MeasureUnit`](models-measure.md#measureunit) | [`*MeasureUnit`](../../api.gen.go#L7776) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorymeasureunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorymeasureunitsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorymeasureunitsv1-http-404"></a> Resource not found (unit of measure). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorymeasureunitsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorymeasureunitsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryMeasureUnitsV1 HTTP 200
 
-Поля `code`, `fullName`, `id` и ещё 2.
+Fields `code`, `fullName`, `id` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `fullName` | Название — `full`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `fullName` | Name of `full`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -460,38 +460,38 @@ if err != nil {
 
 ## ListInventoryMeasureUnitsV1
 
-[К строке в таблице](#index-listinventorymeasureunitsv1)
+[Back to the operation table](#index-listinventorymeasureunitsv1)
 
 `POST /api/inventory/v1/measure_units/list`
 
-Получает список данные ресурса `measure_units` в группе «Inventory.Catalogs».
+Lists the `measure_units` resource in Inventory.Catalogs.
 
 ```go
 ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsListRequest, timeoutSeconds *int) (*MeasureUnitListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorymeasureunitsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1MeasureUnitsListRequest`](../../models.gen.go#L2154).
+Pass a [`InventoryV1MeasureUnitsListRequest`](../../models.gen.go#L2154) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`MeasureUnitListRequest`](models-measure.md#measureunitlistrequest).
+The JSON model is [`MeasureUnitListRequest`](models-measure.md#measureunitlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -499,9 +499,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1MeasureUnitsListRequest
@@ -512,34 +512,34 @@ result, err := conn.ListInventoryMeasureUnitsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorymeasureunitsv1-http-200) | Список в `entities` | [`MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [`*MeasureUnitListResponse`](../../api.gen.go#L7815) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorymeasureunitsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorymeasureunitsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorymeasureunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorymeasureunitsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorymeasureunitsv1-http-200) | List in `entities` | [`MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [`*MeasureUnitListResponse`](../../api.gen.go#L7815) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorymeasureunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorymeasureunitsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorymeasureunitsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorymeasureunitsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryMeasureUnitsV1 HTTP 200
 
-Список в `entities`.
+List in `entities`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `entities` | Коллекция записей, возвращённых текущей операцией. | массив [`MeasureUnit`](models-measure.md#measureunit) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `entities` | Entities returned or affected by the operation. | array of [`MeasureUnit`](models-measure.md#measureunit) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -551,43 +551,43 @@ if err != nil {
 
 ## GetInventoryPaymentTypesV1
 
-[К строке в таблице](#index-getinventorypaymenttypesv1)
+[Back to the operation table](#index-getinventorypaymenttypesv1)
 
 `POST /api/inventory/v1/payment_types/get`
 
-Читает данные ресурса `payment_types` в группе «Inventory.Catalogs».
+Reads the `payment_types` resource in Inventory.Catalogs.
 
 ```go
 GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesGetRequest, timeoutSeconds *int) (*PaymentType, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorypaymenttypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1PaymentTypesGetRequest`](../../models.gen.go#L2190).
+Pass a [`InventoryV1PaymentTypesGetRequest`](../../models.gen.go#L2190) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PaymentTypeGetByIDRequest`](models-payment.md#paymenttypegetbyidrequest).
+The JSON model is [`PaymentTypeGetByIDRequest`](models-payment.md#paymenttypegetbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1PaymentTypesGetRequest
@@ -598,35 +598,35 @@ result, err := conn.GetInventoryPaymentTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorypaymenttypesv1-http-200) | Поля `code`, `id`, `isDeleted` и ещё 1 | [`PaymentType`](models-payment.md#paymenttype) | [`*PaymentType`](../../api.gen.go#L10752) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorypaymenttypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorypaymenttypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorypaymenttypesv1-http-404"></a> Не найдена сущность «тип оплаты». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorypaymenttypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorypaymenttypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorypaymenttypesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`PaymentType`](models-payment.md#paymenttype) | [`*PaymentType`](../../api.gen.go#L10752) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorypaymenttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorypaymenttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorypaymenttypesv1-http-404"></a> Resource not found (payment type). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorypaymenttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorypaymenttypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryPaymentTypesV1 HTTP 200
 
-Поля `code`, `id`, `isDeleted` и ещё 1.
+Fields `code`, `id`, `isDeleted` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -637,38 +637,38 @@ if err != nil {
 
 ## ListInventoryPaymentTypesV1
 
-[К строке в таблице](#index-listinventorypaymenttypesv1)
+[Back to the operation table](#index-listinventorypaymenttypesv1)
 
 `POST /api/inventory/v1/payment_types/list`
 
-Получает список данные ресурса `payment_types` в группе «Inventory.Catalogs».
+Lists the `payment_types` resource in Inventory.Catalogs.
 
 ```go
 ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesListRequest, timeoutSeconds *int) (*PaymentTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorypaymenttypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1PaymentTypesListRequest`](../../models.gen.go#L2193).
+Pass a [`InventoryV1PaymentTypesListRequest`](../../models.gen.go#L2193) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PaymentTypeListRequest`](models-payment.md#paymenttypelistrequest).
+The JSON model is [`PaymentTypeListRequest`](models-payment.md#paymenttypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -676,9 +676,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1PaymentTypesListRequest
@@ -689,34 +689,34 @@ result, err := conn.ListInventoryPaymentTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorypaymenttypesv1-http-200) | Список в `entities` | [`PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [`*PaymentTypeListResponse`](../../api.gen.go#L10788) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorypaymenttypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorypaymenttypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorypaymenttypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorypaymenttypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorypaymenttypesv1-http-200) | List in `entities` | [`PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [`*PaymentTypeListResponse`](../../api.gen.go#L10788) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorypaymenttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorypaymenttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorypaymenttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorypaymenttypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryPaymentTypesV1 HTTP 200
 
-Список в `entities`.
+List in `entities`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `entities` | Коллекция записей, возвращённых текущей операцией. | массив [`PaymentType`](models-payment.md#paymenttype) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `entities` | Entities returned or affected by the operation. | array of [`PaymentType`](models-payment.md#paymenttype) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

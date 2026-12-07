@@ -2,46 +2,46 @@
 
 # Finance.DocumentTransactions
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancedocumenttransactionsv1"></a> `POST /api/finance/v1/document_transactions/list` | [`ListFinanceDocumentTransactionsV1`](#listfinancedocumenttransactionsv1) | [`FinanceV1DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest) | [`*[]DocumentTransactionItem`](models-document.md#documenttransactionitem) | [200](#listfinancedocumenttransactionsv1-http-200) — Массив элементов `DocumentTransactionItem` | — |
+| <a name="index-listfinancedocumenttransactionsv1"></a> `POST /api/finance/v1/document_transactions/list` | [`ListFinanceDocumentTransactionsV1`](#listfinancedocumenttransactionsv1) | [`FinanceV1DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest) | [`*[]DocumentTransactionItem`](models-document.md#documenttransactionitem) | [200](#listfinancedocumenttransactionsv1-http-200) — Array of `DocumentTransactionItem` items | — |
 
 ## ListFinanceDocumentTransactionsV1
 
-[К строке в таблице](#index-listfinancedocumenttransactionsv1)
+[Back to the operation table](#index-listfinancedocumenttransactionsv1)
 
 `POST /api/finance/v1/document_transactions/list`
 
-Получает список данные ресурса `document_transactions` в группе «Finance.DocumentTransactions».
+Lists the `document_transactions` resource in Finance.DocumentTransactions.
 
 ```go
 ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1DocumentTransactionsListRequest, timeoutSeconds *int) (*[]DocumentTransactionItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinancedocumenttransactionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1632).
+Pass a [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1632) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest).
+The JSON model is [`DocumentTransactionsListRequest`](models-document.md#documenttransactionslistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1DocumentTransactionsListRequest
@@ -63,23 +63,23 @@ result, err := conn.ListFinanceDocumentTransactionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancedocumenttransactionsv1-http-200) | Массив элементов `DocumentTransactionItem` | массив [`DocumentTransactionItem`](models-document.md#documenttransactionitem) | `*[]DocumentTransactionItem` |
+| [200 OK](#listfinancedocumenttransactionsv1-http-200) | Array of `DocumentTransactionItem` items | array of [`DocumentTransactionItem`](models-document.md#documenttransactionitem) | `*[]DocumentTransactionItem` |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceDocumentTransactionsV1 HTTP 200
 
-Массив элементов `DocumentTransactionItem`.
+Array of `DocumentTransactionItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [

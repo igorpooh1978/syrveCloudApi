@@ -2,59 +2,59 @@
 
 # Inventory.DisassembleDocument
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/cancel` | [`CancelInventoryDisassembleDocumentV1`](#cancelinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#cancelinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorydisassembledocumentv1-http-400), [401](#cancelinventorydisassembledocumentv1-http-401), [405](#cancelinventorydisassembledocumentv1-http-405), [429](#cancelinventorydisassembledocumentv1-http-429), [500](#cancelinventorydisassembledocumentv1-http-500) |
-| <a name="index-createinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV1`](#createinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv1-http-400), [401](#createinventorydisassembledocumentv1-http-401), [403](#createinventorydisassembledocumentv1-http-403), [429](#createinventorydisassembledocumentv1-http-429), [500](#createinventorydisassembledocumentv1-http-500), [502](#createinventorydisassembledocumentv1-http-502) |
-| <a name="index-getinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/get` | [`GetInventoryDisassembleDocumentV1`](#getinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [200](#getinventorydisassembledocumentv1-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv1-http-400), [401](#getinventorydisassembledocumentv1-http-401), [403](#getinventorydisassembledocumentv1-http-403), [404](#getinventorydisassembledocumentv1-http-404), [429](#getinventorydisassembledocumentv1-http-429), [500](#getinventorydisassembledocumentv1-http-500), [502](#getinventorydisassembledocumentv1-http-502) |
-| <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Массив элементов `DisassembleDocumentListItem` | [400](#listinventorydisassembledocumentsv1-http-400) |
-| <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
-| <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
-| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
-| <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
-| <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
-| <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Поля `amount`, `amountUnit`, `comment` и ещё 13 | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
-| <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Массив элементов `DisassembleDocumentListItemV2` | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
-| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
+| <a name="index-cancelinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/cancel` | [`CancelInventoryDisassembleDocumentV1`](#cancelinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#cancelinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelinventorydisassembledocumentv1-http-400), [401](#cancelinventorydisassembledocumentv1-http-401), [405](#cancelinventorydisassembledocumentv1-http-405), [429](#cancelinventorydisassembledocumentv1-http-429), [500](#cancelinventorydisassembledocumentv1-http-500) |
+| <a name="index-createinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV1`](#createinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv1-http-400), [401](#createinventorydisassembledocumentv1-http-401), [403](#createinventorydisassembledocumentv1-http-403), [429](#createinventorydisassembledocumentv1-http-429), [500](#createinventorydisassembledocumentv1-http-500), [502](#createinventorydisassembledocumentv1-http-502) |
+| <a name="index-getinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/get` | [`GetInventoryDisassembleDocumentV1`](#getinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [200](#getinventorydisassembledocumentv1-http-200) — Fields `amount`, `amountUnit`, `comment` and 13 more | [400](#getinventorydisassembledocumentv1-http-400), [401](#getinventorydisassembledocumentv1-http-401), [403](#getinventorydisassembledocumentv1-http-403), [404](#getinventorydisassembledocumentv1-http-404), [429](#getinventorydisassembledocumentv1-http-429), [500](#getinventorydisassembledocumentv1-http-500), [502](#getinventorydisassembledocumentv1-http-502) |
+| <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Array of `DisassembleDocumentListItem` items | [400](#listinventorydisassembledocumentsv1-http-400) |
+| <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
+| <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
+| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
+| <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
+| <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
+| <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Fields `amount`, `amountUnit`, `comment` and 13 more | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
+| <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Array of `DisassembleDocumentListItemV2` items | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
+| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
 
 ## CancelInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-cancelinventorydisassembledocumentv1)
+[Back to the operation table](#index-cancelinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/cancel`
 
-Отменяет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Cancels the `disassemble_document` resource in Inventory.DisassembleDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCancelRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentCancelRequest`](../../models.gen.go#L2028).
+Pass a [`InventoryV1DisassembleDocumentCancelRequest`](../../models.gen.go#L2028) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -63,9 +63,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentCancelRequest
@@ -76,34 +76,34 @@ result, err := conn.CancelInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorydisassembledocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelInventoryDisassembleDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -113,48 +113,48 @@ if err != nil {
 
 ## CreateInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-createinventorydisassembledocumentv1)
+[Back to the operation table](#index-createinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/create`
 
-Создаёт данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Creates the `disassemble_document` resource in Inventory.DisassembleDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentCreateRequest`](../../models.gen.go#L2031).
+Pass a [`InventoryV1DisassembleDocumentCreateRequest`](../../models.gen.go#L2031) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequest).
+The JSON model is [`DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -175,9 +175,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentCreateRequest
@@ -188,35 +188,35 @@ result, err := conn.CreateInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorydisassembledocumentv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorydisassembledocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorydisassembledocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryDisassembleDocumentV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -226,38 +226,38 @@ if err != nil {
 
 ## GetInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-getinventorydisassembledocumentv1)
+[Back to the operation table](#index-getinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/get`
 
-Читает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Reads the `disassemble_document` resource in Inventory.DisassembleDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentGetRequest`](../../models.gen.go#L2034).
+Pass a [`InventoryV1DisassembleDocumentGetRequest`](../../models.gen.go#L2034) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -266,9 +266,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentGetRequest
@@ -279,50 +279,50 @@ result, err := conn.GetInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorydisassembledocumentv1-http-200) | Поля `amount`, `amountUnit`, `comment` и ещё 13 | [`DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [`*DisassembleDocumentGetResponse`](../../api.gen.go#L3908) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv1-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorydisassembledocumentv1-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [`*DisassembleDocumentGetResponse`](../../api.gen.go#L3908) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv1-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventorydisassembledocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryDisassembleDocumentV1 HTTP 200
 
-Поля `amount`, `amountUnit`, `comment` и ещё 13.
+Fields `amount`, `amountUnit`, `comment` and 13 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | необязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentGetItem`](models-disassemble.md#disassembledocumentgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | необязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | optional | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentGetItem`](models-disassemble.md#disassembledocumentgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storeFrom` | Source storage location. | `string` | optional | — |
+| `storeTo` | Destination storage location. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -334,42 +334,42 @@ if err != nil {
 
 ## ListInventoryDisassembleDocumentsV1
 
-[К строке в таблице](#index-listinventorydisassembledocumentsv1)
+[Back to the operation table](#index-listinventorydisassembledocumentsv1)
 
 `POST /api/inventory/v1/disassemble_document/list`
 
-Получает список данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Lists the `disassemble_document` resource in Inventory.DisassembleDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorydisassembledocumentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentListRequest`](../../models.gen.go#L2037).
+Pass a [`InventoryV1DisassembleDocumentListRequest`](../../models.gen.go#L2037) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -379,9 +379,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentListRequest
@@ -392,24 +392,24 @@ result, err := conn.ListInventoryDisassembleDocumentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorydisassembledocumentsv1-http-200) | Массив элементов `DisassembleDocumentListItem` | массив [`DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | `*[]DisassembleDocumentListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorydisassembledocumentsv1-http-200) | Array of `DisassembleDocumentListItem` items | array of [`DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | `*[]DisassembleDocumentListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryDisassembleDocumentsV1 HTTP 200
 
-Массив элементов `DisassembleDocumentListItem`.
+Array of `DisassembleDocumentListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -423,36 +423,36 @@ if err != nil {
 
 ## PostInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-postinventorydisassembledocumentv1)
+[Back to the operation table](#index-postinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/post`
 
-Проводит данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Posts the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentPostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentPostRequest`](../../models.gen.go#L2040).
+Pass a [`InventoryV1DisassembleDocumentPostRequest`](../../models.gen.go#L2040) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -461,9 +461,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentPostRequest
@@ -474,34 +474,34 @@ result, err := conn.PostInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventorydisassembledocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventoryDisassembleDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -511,36 +511,36 @@ if err != nil {
 
 ## UnpostInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-unpostinventorydisassembledocumentv1)
+[Back to the operation table](#index-unpostinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/unpost`
 
-Отменяет проведение данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Reverses posting for the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUnpostRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentUnpostRequest`](../../models.gen.go#L2043).
+Pass a [`InventoryV1DisassembleDocumentUnpostRequest`](../../models.gen.go#L2043) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -549,9 +549,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentUnpostRequest
@@ -562,34 +562,34 @@ result, err := conn.UnpostInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorydisassembledocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorydisassembledocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventoryDisassembleDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -599,48 +599,48 @@ if err != nil {
 
 ## UpdateInventoryDisassembleDocumentV1
 
-[К строке в таблице](#index-updateinventorydisassembledocumentv1)
+[Back to the operation table](#index-updateinventorydisassembledocumentv1)
 
 `POST /api/inventory/v1/disassemble_document/update`
 
-Обновляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Updates the `disassemble_document` resource in Inventory.DisassembleDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorydisassembledocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1DisassembleDocumentUpdateRequest`](../../models.gen.go#L2046).
+Pass a [`InventoryV1DisassembleDocumentUpdateRequest`](../../models.gen.go#L2046) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest).
+The JSON model is [`DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -663,9 +663,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1DisassembleDocumentUpdateRequest
@@ -676,35 +676,35 @@ result, err := conn.UpdateInventoryDisassembleDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorydisassembledocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorydisassembledocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorydisassembledocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorydisassembledocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryDisassembleDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -714,46 +714,46 @@ if err != nil {
 
 ## CreateInventoryDisassembleDocumentV2
 
-[К строке в таблице](#index-createinventorydisassembledocumentv2)
+[Back to the operation table](#index-createinventorydisassembledocumentv2)
 
 `POST /api/inventory/v2/disassemble_document/create`
 
-Создаёт данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Creates the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentCreateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorydisassembledocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentCreateRequest`](../../models.gen.go#L2313).
+Pass a [`InventoryV2DisassembleDocumentCreateRequest`](../../models.gen.go#L2313) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DisassembleDocumentCreateRequestV2`](models-disassemble.md#disassembledocumentcreaterequestv2).
+The JSON model is [`DisassembleDocumentCreateRequestV2`](models-disassemble.md#disassembledocumentcreaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -774,9 +774,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2DisassembleDocumentCreateRequest
@@ -787,33 +787,33 @@ result, err := conn.CreateInventoryDisassembleDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorydisassembledocumentv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorydisassembledocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryDisassembleDocumentV2 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -823,36 +823,36 @@ if err != nil {
 
 ## DeleteInventoryDisassembleDocumentV2
 
-[К строке в таблице](#index-deleteinventorydisassembledocumentv2)
+[Back to the operation table](#index-deleteinventorydisassembledocumentv2)
 
 `POST /api/inventory/v2/disassemble_document/delete`
 
-Удаляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Deletes the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentDeleteRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventorydisassembledocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentDeleteRequest`](../../models.gen.go#L2316).
+Pass a [`InventoryV2DisassembleDocumentDeleteRequest`](../../models.gen.go#L2316) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -861,9 +861,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2DisassembleDocumentDeleteRequest
@@ -874,34 +874,34 @@ result, err := conn.DeleteInventoryDisassembleDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorydisassembledocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorydisassembledocumentv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorydisassembledocumentv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorydisassembledocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorydisassembledocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorydisassembledocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryDisassembleDocumentV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -911,36 +911,36 @@ if err != nil {
 
 ## GetInventoryDisassembleDocumentV2
 
-[К строке в таблице](#index-getinventorydisassembledocumentv2)
+[Back to the operation table](#index-getinventorydisassembledocumentv2)
 
 `POST /api/inventory/v2/disassemble_document/get`
 
-Читает данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Reads the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentGetRequest, timeoutSeconds *int) (*DisassembleDocumentGetResponseV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorydisassembledocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentGetRequest`](../../models.gen.go#L2319).
+Pass a [`InventoryV2DisassembleDocumentGetRequest`](../../models.gen.go#L2319) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -949,9 +949,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2DisassembleDocumentGetRequest
@@ -962,48 +962,48 @@ result, err := conn.GetInventoryDisassembleDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorydisassembledocumentv2-http-200) | Поля `amount`, `amountUnit`, `comment` и ещё 13 | [`DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [`*DisassembleDocumentGetResponseV2`](../../api.gen.go#L3962) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorydisassembledocumentv2-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [`*DisassembleDocumentGetResponseV2`](../../api.gen.go#L3962) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryDisassembleDocumentV2 HTTP 200
 
-Поля `amount`, `amountUnit`, `comment` и ещё 13.
+Fields `amount`, `amountUnit`, `comment` and 13 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | необязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentGetItem`](models-disassemble.md#disassembledocumentgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | необязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | optional | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentGetItem`](models-disassemble.md#disassembledocumentgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storageFrom` | Storage location stock moves from. | `string` | optional | — |
+| `storageTo` | Storage location stock moves to. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1015,40 +1015,40 @@ if err != nil {
 
 ## ListInventoryDisassembleDocumentsV2
 
-[К строке в таблице](#index-listinventorydisassembledocumentsv2)
+[Back to the operation table](#index-listinventorydisassembledocumentsv2)
 
 `POST /api/inventory/v2/disassemble_document/list`
 
-Получает список данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Lists the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2DisassembleDocumentListRequest, timeoutSeconds *int) (*[]DisassembleDocumentListItemV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorydisassembledocumentsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentListRequest`](../../models.gen.go#L2322).
+Pass a [`InventoryV2DisassembleDocumentListRequest`](../../models.gen.go#L2322) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1058,9 +1058,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2DisassembleDocumentListRequest
@@ -1071,26 +1071,26 @@ result, err := conn.ListInventoryDisassembleDocumentsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorydisassembledocumentsv2-http-200) | Массив элементов `DisassembleDocumentListItemV2` | массив [`DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | `*[]DisassembleDocumentListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorydisassembledocumentsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorydisassembledocumentsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorydisassembledocumentsv2-http-200) | Array of `DisassembleDocumentListItemV2` items | array of [`DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | `*[]DisassembleDocumentListItemV2` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydisassembledocumentsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorydisassembledocumentsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorydisassembledocumentsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryDisassembleDocumentsV2 HTTP 200
 
-Массив элементов `DisassembleDocumentListItemV2`.
+Array of `DisassembleDocumentListItemV2` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -1104,46 +1104,46 @@ if err != nil {
 
 ## UpdateInventoryDisassembleDocumentV2
 
-[К строке в таблице](#index-updateinventorydisassembledocumentv2)
+[Back to the operation table](#index-updateinventorydisassembledocumentv2)
 
 `POST /api/inventory/v2/disassemble_document/update`
 
-Обновляет данные ресурса `disassemble_document` в группе «Inventory.DisassembleDocument».
+Updates the `disassemble_document` resource in Inventory.DisassembleDocument.
 
 ```go
 UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorydisassembledocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2DisassembleDocumentUpdateRequest`](../../models.gen.go#L2325).
+Pass a [`InventoryV2DisassembleDocumentUpdateRequest`](../../models.gen.go#L2325) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DisassembleDocumentUpdateRequestV2`](models-disassemble.md#disassembledocumentupdaterequestv2).
+The JSON model is [`DisassembleDocumentUpdateRequestV2`](models-disassemble.md#disassembledocumentupdaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DisassembleDocumentCreateItem`](models-disassemble.md#disassembledocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1166,9 +1166,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2DisassembleDocumentUpdateRequest
@@ -1179,33 +1179,33 @@ result, err := conn.UpdateInventoryDisassembleDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorydisassembledocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryDisassembleDocumentV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

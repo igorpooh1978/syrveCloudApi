@@ -2,46 +2,46 @@
 
 # Delivery restrictions
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getdeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions` | [`GetDeliveryRestrictionsV1`](#getdeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [200](#getdeliveryrestrictionsv1-http-200) — Список в `deliveryRestrictions` | [400](#getdeliveryrestrictionsv1-http-400), [401](#getdeliveryrestrictionsv1-http-401), [408](#getdeliveryrestrictionsv1-http-408), [500](#getdeliveryrestrictionsv1-http-500) |
-| <a name="index-alloweddeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions/allowed` | [`AllowedDeliveryRestrictionsV1`](#alloweddeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsAllowedRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [200](#alloweddeliveryrestrictionsv1-http-200) — Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3 | [400](#alloweddeliveryrestrictionsv1-http-400), [401](#alloweddeliveryrestrictionsv1-http-401), [408](#alloweddeliveryrestrictionsv1-http-408), [500](#alloweddeliveryrestrictionsv1-http-500) |
+| <a name="index-getdeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions` | [`GetDeliveryRestrictionsV1`](#getdeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [200](#getdeliveryrestrictionsv1-http-200) — List in `deliveryRestrictions` | [400](#getdeliveryrestrictionsv1-http-400), [401](#getdeliveryrestrictionsv1-http-401), [408](#getdeliveryrestrictionsv1-http-408), [500](#getdeliveryrestrictionsv1-http-500) |
+| <a name="index-alloweddeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions/allowed` | [`AllowedDeliveryRestrictionsV1`](#alloweddeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsAllowedRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [200](#alloweddeliveryrestrictionsv1-http-200) — Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more | [400](#alloweddeliveryrestrictionsv1-http-400), [401](#alloweddeliveryrestrictionsv1-http-401), [408](#alloweddeliveryrestrictionsv1-http-408), [500](#alloweddeliveryrestrictionsv1-http-500) |
 
 ## GetDeliveryRestrictionsV1
 
-[К строке в таблице](#index-getdeliveryrestrictionsv1)
+[Back to the operation table](#index-getdeliveryrestrictionsv1)
 
 `POST /api/1/delivery_restrictions`
 
-Получает данные для `delivery_restrictions` в группе «Delivery restrictions».
+Reads `delivery_restrictions` data in Delivery restrictions.
 
 ```go
 GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsRequest, timeoutSeconds *int) (*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveryrestrictionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L2940).
+Pass a [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L2940) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest).
+The JSON model is [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -51,9 +51,9 @@ GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsRe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveryRestrictionsRequest
@@ -64,32 +64,32 @@ result, err := conn.GetDeliveryRestrictionsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveryrestrictionsv1-http-200) | Список в `deliveryRestrictions` | [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L645) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveryrestrictionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveryrestrictionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveryrestrictionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveryrestrictionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveryrestrictionsv1-http-200) | List in `deliveryRestrictions` | [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L645) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveryrestrictionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveryrestrictionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveryrestrictionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveryrestrictionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveryRestrictionsV1 HTTP 200
 
-Список в `deliveryRestrictions`.
+List in `deliveryRestrictions`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `deliveryRestrictions` | Список — доставка / `restrictions`. | массив [`ContractsDeliveryRestrictionsDeliveryRestrictions`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictions) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `deliveryRestrictions` | List of delivery / `restrictions`. | array of [`ContractsDeliveryRestrictionsDeliveryRestrictions`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictions) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -166,43 +166,43 @@ if err != nil {
 
 ## AllowedDeliveryRestrictionsV1
 
-[К строке в таблице](#index-alloweddeliveryrestrictionsv1)
+[Back to the operation table](#index-alloweddeliveryrestrictionsv1)
 
 `POST /api/1/delivery_restrictions/allowed`
 
-Получает данные для `delivery_restrictions/allowed` в группе «Delivery restrictions».
+Reads `delivery_restrictions/allowed` data in Delivery restrictions.
 
 ```go
 AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsAllowedRequest, timeoutSeconds *int) (*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="alloweddeliveryrestrictionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L2937).
+Pass a [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L2937) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveryRestrictionsGetAllowedRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest).
+The JSON model is [`ContractsDeliveryRestrictionsGetAllowedRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `deliveryAddress` | Данные — доставка / адрес. | `allOf` ([`ContractsDeliveryRestrictionsRestrictionsAddress`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsaddress)) | необязательное, допускает `null` | — |
-| `deliveryDate` | Дата — доставка. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `deliverySum` | Денежная сумма — доставка. | `number` (`double`) | необязательное, допускает `null` | — |
-| `discountSum` | Денежная сумма скидки. | `number` (`double`) | необязательное, допускает `null` | — |
-| `isCourierDelivery` | Признак — курьер / доставка. | `boolean` | обязательное | — |
-| `orderItems` | Список — заказ / `items`. | массив [`ContractsDeliveryRestrictionsRestrictionsOrderItem`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsorderitem) | необязательное | — |
-| `orderLocation` | Данные — заказ / `location`. | `allOf` ([`ContractsDeliveryRestrictionsOrderLocation`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation)) | необязательное, допускает `null` | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
+| `deliveryAddress` | Data for delivery / address. | `allOf` ([`ContractsDeliveryRestrictionsRestrictionsAddress`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsaddress)) | optional, nullable | — |
+| `deliveryDate` | Date for delivery. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
+| `deliverySum` | Total for delivery. | `number` (`double`) | optional, nullable | — |
+| `discountSum` | Monetary value of the discount. | `number` (`double`) | optional, nullable | — |
+| `isCourierDelivery` | Indicates courier / delivery. | `boolean` | required | — |
+| `orderItems` | List of order / `items`. | array of [`ContractsDeliveryRestrictionsRestrictionsOrderItem`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsorderitem) | optional | — |
+| `orderLocation` | Data for order / `location`. | `allOf` ([`ContractsDeliveryRestrictionsOrderLocation`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation)) | optional, nullable | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional, nullable | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -213,9 +213,9 @@ AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictio
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveryRestrictionsAllowedRequest
@@ -226,37 +226,37 @@ result, err := conn.AllowedDeliveryRestrictionsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3 | [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L639) |
-| [400 Bad Request](../errors.md#http-400) | <a name="alloweddeliveryrestrictionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="alloweddeliveryrestrictionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="alloweddeliveryrestrictionsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="alloweddeliveryrestrictionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more | [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L639) |
+| [400 Bad Request](../errors.md#http-400) | <a name="alloweddeliveryrestrictionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="alloweddeliveryrestrictionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="alloweddeliveryrestrictionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="alloweddeliveryrestrictionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### AllowedDeliveryRestrictionsV1 HTTP 200
 
-Поля `addressExternalId`, `allowedItems`, `isAllowed` и ещё 3.
+Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `addressExternalId` | Идентификатор — адрес / внешняя система. | `string` | обязательное, допускает `null` | — |
-| `allowedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveryRestrictionsAllowedItemWithDuration`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-alloweditemwithduration) | обязательное | — |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `isAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
-| `location` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ContractsDeliveryRestrictionsOrderLocation`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation)) | обязательное, допускает `null` | — |
-| `rejectCause` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное, допускает `null` | — |
-| `rejectedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveryRestrictionsRejectItem`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-rejectitem) | обязательное | — |
+| `addressExternalId` | ID of address / external. | `string` | required, nullable | — |
+| `allowedItems` | See the OpenAPI schema description for details. | array of [`ContractsDeliveryRestrictionsAllowedItemWithDuration`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-alloweditemwithduration) | required | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `isAllowed` | See the OpenAPI schema description for details. | `boolean` | required | — |
+| `location` | See the OpenAPI schema description for details. | `allOf` ([`ContractsDeliveryRestrictionsOrderLocation`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation)) | required, nullable | — |
+| `rejectCause` | See the OpenAPI schema description for details. | `string` | required, nullable | — |
+| `rejectedItems` | See the OpenAPI schema description for details. | array of [`ContractsDeliveryRestrictionsRejectItem`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-rejectitem) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

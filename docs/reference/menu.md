@@ -2,56 +2,56 @@
 
 # Menu
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getcombov1"></a> `POST /api/1/combo` | [`GetComboV1`](#getcombov1) | [`*V1ComboRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforequest) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [200](#getcombov1-http-200) — Поля `Warnings`, `comboCategories`, `comboSpecifications` | [400](#getcombov1-http-400), [401](#getcombov1-http-401), [408](#getcombov1-http-408), [500](#getcombov1-http-500) |
-| <a name="index-calculatecombov1"></a> `POST /api/1/combo/calculate` | [`CalculateComboV1`](#calculatecombov1) | [`*V1ComboCalculateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [200](#calculatecombov1-http-200) — Поля `incorrectlyFilledGroups`, `price` | [400](#calculatecombov1-http-400), [401](#calculatecombov1-http-401), [408](#calculatecombov1-http-408), [500](#calculatecombov1-http-500) |
-| <a name="index-getnomenclaturev1"></a> `POST /api/1/nomenclature` | [`GetNomenclatureV1`](#getnomenclaturev1) | [`*V1NomenclatureRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest) | [`*ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [200](#getnomenclaturev1-http-200) — Поля `groups`, `productCategories`, `products` и ещё 1 | [400](#getnomenclaturev1-http-400), [401](#getnomenclaturev1-http-401), [408](#getnomenclaturev1-http-408), [500](#getnomenclaturev1-http-500) |
-| <a name="index-getstoplistsv1"></a> `POST /api/1/stop_lists` | [`GetStopListsV1`](#getstoplistsv1) | [`*V1StopListsRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsrequest) | [`*ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [200](#getstoplistsv1-http-200) — Список в `terminalGroupStopLists` | [400](#getstoplistsv1-http-400), [401](#getstoplistsv1-http-401), [408](#getstoplistsv1-http-408), [500](#getstoplistsv1-http-500) |
-| <a name="index-addstoplistsv1"></a> `POST /api/1/stop_lists/add` | [`AddStopListsV1`](#addstoplistsv1) | [`*V1StopListsAddRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addstoplistsv1-http-200) — Поля `correlationId` | [400](#addstoplistsv1-http-400), [401](#addstoplistsv1-http-401), [408](#addstoplistsv1-http-408), [500](#addstoplistsv1-http-500) |
-| <a name="index-checkstoplistsv1"></a> `POST /api/1/stop_lists/check` | [`CheckStopListsV1`](#checkstoplistsv1) | [`*V1StopListsCheckRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistrequest) | [`*ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [200](#checkstoplistsv1-http-200) — Список в `rejectedItems` | [400](#checkstoplistsv1-http-400), [401](#checkstoplistsv1-http-401), [408](#checkstoplistsv1-http-408), [500](#checkstoplistsv1-http-500) |
-| <a name="index-getstoplistsclearv1"></a> `POST /api/1/stop_lists/clear` | [`GetStopListsClearV1`](#getstoplistsclearv1) | [`*V1StopListsClearRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-clearstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getstoplistsclearv1-http-200) — Поля `correlationId` | [400](#getstoplistsclearv1-http-400), [401](#getstoplistsclearv1-http-401), [408](#getstoplistsclearv1-http-408), [500](#getstoplistsclearv1-http-500) |
-| <a name="index-removestoplistsv1"></a> `POST /api/1/stop_lists/remove` | [`RemoveStopListsV1`](#removestoplistsv1) | [`*V1StopListsRemoveRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#removestoplistsv1-http-200) — Поля `correlationId` | [400](#removestoplistsv1-http-400), [401](#removestoplistsv1-http-401), [408](#removestoplistsv1-http-408), [500](#removestoplistsv1-http-500) |
-| <a name="index-listexternalmenusv2"></a> `POST /api/2/menu` | [`ListExternalMenusV2`](#listexternalmenusv2) | Без тела | [`*ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [200](#listexternalmenusv2-http-200) — Внешние меню `externalMenus` и ценовые категории `priceCategories` | [400](#listexternalmenusv2-http-400), [401](#listexternalmenusv2-http-401), [408](#listexternalmenusv2-http-408), [500](#listexternalmenusv2-http-500) |
-| <a name="index-getexternalmenubyidv2"></a> `POST /api/2/menu/by_id` | [`GetExternalMenuByIDV2`](#getexternalmenubyidv2) | [`*V2MenuByIdRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) | [200](#getexternalmenubyidv2-http-200) — Формат JSON зависит от варианта ответа | [400](#getexternalmenubyidv2-http-400), [401](#getexternalmenubyidv2-http-401), [402](#getexternalmenubyidv2-http-402), [408](#getexternalmenubyidv2-http-408), [500](#getexternalmenubyidv2-http-500) |
-| <a name="index-getmenubyidv3"></a> `POST /api/menu/v3/by_id` | [`GetMenuByIDV3`](#getmenubyidv3) | [`*MenuV3ByIdRequest`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3) | [`*ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [200](#getmenubyidv3-http-200) — Поля `allergenGroups`, `buttonImageUrl`, `customerTagGroups` и ещё 10 | [400](#getmenubyidv3-http-400), [401](#getmenubyidv3-http-401), [408](#getmenubyidv3-http-408), [500](#getmenubyidv3-http-500) |
+| <a name="index-getcombov1"></a> `POST /api/1/combo` | [`GetComboV1`](#getcombov1) | [`*V1ComboRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforequest) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [200](#getcombov1-http-200) — Fields `Warnings`, `comboCategories`, `comboSpecifications` | [400](#getcombov1-http-400), [401](#getcombov1-http-401), [408](#getcombov1-http-408), [500](#getcombov1-http-500) |
+| <a name="index-calculatecombov1"></a> `POST /api/1/combo/calculate` | [`CalculateComboV1`](#calculatecombov1) | [`*V1ComboCalculateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [200](#calculatecombov1-http-200) — Fields `incorrectlyFilledGroups`, `price` | [400](#calculatecombov1-http-400), [401](#calculatecombov1-http-401), [408](#calculatecombov1-http-408), [500](#calculatecombov1-http-500) |
+| <a name="index-getnomenclaturev1"></a> `POST /api/1/nomenclature` | [`GetNomenclatureV1`](#getnomenclaturev1) | [`*V1NomenclatureRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest) | [`*ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [200](#getnomenclaturev1-http-200) — Fields `groups`, `productCategories`, `products` and 1 more | [400](#getnomenclaturev1-http-400), [401](#getnomenclaturev1-http-401), [408](#getnomenclaturev1-http-408), [500](#getnomenclaturev1-http-500) |
+| <a name="index-getstoplistsv1"></a> `POST /api/1/stop_lists` | [`GetStopListsV1`](#getstoplistsv1) | [`*V1StopListsRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsrequest) | [`*ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [200](#getstoplistsv1-http-200) — List in `terminalGroupStopLists` | [400](#getstoplistsv1-http-400), [401](#getstoplistsv1-http-401), [408](#getstoplistsv1-http-408), [500](#getstoplistsv1-http-500) |
+| <a name="index-addstoplistsv1"></a> `POST /api/1/stop_lists/add` | [`AddStopListsV1`](#addstoplistsv1) | [`*V1StopListsAddRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#addstoplistsv1-http-200) — Fields `correlationId` | [400](#addstoplistsv1-http-400), [401](#addstoplistsv1-http-401), [408](#addstoplistsv1-http-408), [500](#addstoplistsv1-http-500) |
+| <a name="index-checkstoplistsv1"></a> `POST /api/1/stop_lists/check` | [`CheckStopListsV1`](#checkstoplistsv1) | [`*V1StopListsCheckRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistrequest) | [`*ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [200](#checkstoplistsv1-http-200) — List in `rejectedItems` | [400](#checkstoplistsv1-http-400), [401](#checkstoplistsv1-http-401), [408](#checkstoplistsv1-http-408), [500](#checkstoplistsv1-http-500) |
+| <a name="index-getstoplistsclearv1"></a> `POST /api/1/stop_lists/clear` | [`GetStopListsClearV1`](#getstoplistsclearv1) | [`*V1StopListsClearRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-clearstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getstoplistsclearv1-http-200) — Fields `correlationId` | [400](#getstoplistsclearv1-http-400), [401](#getstoplistsclearv1-http-401), [408](#getstoplistsclearv1-http-408), [500](#getstoplistsclearv1-http-500) |
+| <a name="index-removestoplistsv1"></a> `POST /api/1/stop_lists/remove` | [`RemoveStopListsV1`](#removestoplistsv1) | [`*V1StopListsRemoveRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#removestoplistsv1-http-200) — Fields `correlationId` | [400](#removestoplistsv1-http-400), [401](#removestoplistsv1-http-401), [408](#removestoplistsv1-http-408), [500](#removestoplistsv1-http-500) |
+| <a name="index-listexternalmenusv2"></a> `POST /api/2/menu` | [`ListExternalMenusV2`](#listexternalmenusv2) | No body | [`*ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [200](#listexternalmenusv2-http-200) — External menus in `externalMenus` and price categories in `priceCategories` | [400](#listexternalmenusv2-http-400), [401](#listexternalmenusv2-http-401), [408](#listexternalmenusv2-http-408), [500](#listexternalmenusv2-http-500) |
+| <a name="index-getexternalmenubyidv2"></a> `POST /api/2/menu/by_id` | [`GetExternalMenuByIDV2`](#getexternalmenubyidv2) | [`*V2MenuByIdRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) | [200](#getexternalmenubyidv2-http-200) — JSON structure depends on the response variant | [400](#getexternalmenubyidv2-http-400), [401](#getexternalmenubyidv2-http-401), [402](#getexternalmenubyidv2-http-402), [408](#getexternalmenubyidv2-http-408), [500](#getexternalmenubyidv2-http-500) |
+| <a name="index-getmenubyidv3"></a> `POST /api/menu/v3/by_id` | [`GetMenuByIDV3`](#getmenubyidv3) | [`*MenuV3ByIdRequest`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3) | [`*ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [200](#getmenubyidv3-http-200) — Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more | [400](#getmenubyidv3-http-400), [401](#getmenubyidv3-http-401), [408](#getmenubyidv3-http-408), [500](#getmenubyidv3-http-500) |
 
 ## GetComboV1
 
-[К строке в таблице](#index-getcombov1)
+[Back to the operation table](#index-getcombov1)
 
 `POST /api/1/combo`
 
-Получает данные для `combo` в группе «Menu».
+Reads `combo` data in Menu.
 
 ```go
 GetComboV1(ctx context.Context, request *V1ComboRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultGetCombosInfoResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getcombov1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1ComboRequest`](../../models.gen.go#L2823).
+Pass a [`*V1ComboRequest`](../../models.gen.go#L2823) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultGetCombosInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforequest).
+The JSON model is [`IikoNetLoyaltyResultGetCombosInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `extraData` | Признак — `extra` / данные. | `boolean` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `extraData` | Flag for `extra` / data. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -59,9 +59,9 @@ GetComboV1(ctx context.Context, request *V1ComboRequest, timeoutSeconds *int) (*
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1ComboRequest
@@ -72,33 +72,33 @@ result, err := conn.GetComboV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getcombov1-http-200) | Поля `Warnings`, `comboCategories`, `comboSpecifications` | [`IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1848) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getcombov1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getcombov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getcombov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getcombov1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getcombov1-http-200) | Fields `Warnings`, `comboCategories`, `comboSpecifications` | [`IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1848) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getcombov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getcombov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getcombov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getcombov1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetComboV1 HTTP 200
 
-Поля `Warnings`, `comboCategories`, `comboSpecifications`.
+Fields `Warnings`, `comboCategories`, `comboSpecifications`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `Warnings` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultWarningInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo) | необязательное | — |
-| `comboCategories` | Список — комбо / `categories`. | массив [`IikoNetLoyaltyResultComboCategory`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combocategory) | необязательное | — |
-| `comboSpecifications` | Список — комбо / `specifications`. | массив [`IikoNetLoyaltyResultComboSpecification`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combospecification) | необязательное | — |
+| `Warnings` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultWarningInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo) | optional | — |
+| `comboCategories` | List of combo / `categories`. | array of [`IikoNetLoyaltyResultComboCategory`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combocategory) | optional | — |
+| `comboSpecifications` | List of combo / `specifications`. | array of [`IikoNetLoyaltyResultComboSpecification`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-combospecification) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -106,36 +106,36 @@ if err != nil {
 
 ## CalculateComboV1
 
-[К строке в таблице](#index-calculatecombov1)
+[Back to the operation table](#index-calculatecombov1)
 
 `POST /api/1/combo/calculate`
 
-Рассчитывает данные ресурса `combo` в группе «Menu».
+Calculates the `combo` resource in Menu.
 
 ```go
 CalculateComboV1(ctx context.Context, request *V1ComboCalculateRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCalculateComboPriceResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="calculatecombov1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1ComboCalculateRequest`](../../models.gen.go#L2820).
+Pass a [`*V1ComboCalculateRequest`](../../models.gen.go#L2820) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultCalculateComboPriceRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest).
+The JSON model is [`IikoNetLoyaltyResultCalculateComboPriceRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -149,9 +149,9 @@ CalculateComboV1(ctx context.Context, request *V1ComboCalculateRequest, timeoutS
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1ComboCalculateRequest
@@ -162,32 +162,32 @@ result, err := conn.CalculateComboV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculatecombov1-http-200) | Поля `incorrectlyFilledGroups`, `price` | [`IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1800) |
-| [400 Bad Request](../errors.md#http-400) | <a name="calculatecombov1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="calculatecombov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="calculatecombov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="calculatecombov1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#calculatecombov1-http-200) | Fields `incorrectlyFilledGroups`, `price` | [`IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1800) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculatecombov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculatecombov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="calculatecombov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculatecombov1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CalculateComboV1 HTTP 200
 
-Поля `incorrectlyFilledGroups`, `price`.
+Fields `incorrectlyFilledGroups`, `price`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `incorrectlyFilledGroups` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное | — |
-| `price` | Цена позиции в контексте этого документа или каталога. | `number` (`double`) | необязательное | — |
+| `incorrectlyFilledGroups` | See the OpenAPI schema description for details. | array of `string` (`uuid`) | optional | — |
+| `price` | Price of the item in this document or catalog. | `number` (`double`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -195,36 +195,36 @@ if err != nil {
 
 ## GetNomenclatureV1
 
-[К строке в таблице](#index-getnomenclaturev1)
+[Back to the operation table](#index-getnomenclaturev1)
 
 `POST /api/1/nomenclature`
 
-Получает данные для `nomenclature` в группе «Menu».
+Reads `nomenclature` data in Menu.
 
 ```go
 GetNomenclatureV1(ctx context.Context, request *V1NomenclatureRequest, timeoutSeconds *int) (*ContractsNomenclatureNomenclatureResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclaturev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1NomenclatureRequest`](../../models.gen.go#L3060).
+Pass a [`*V1NomenclatureRequest`](../../models.gen.go#L3060) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsNomenclatureNomenclatureRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest).
+The JSON model is [`ContractsNomenclatureNomenclatureRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclaturerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | необязательное, допускает `null` | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `startRevision` | Starting revision for the requested changes. | `integer` (`int64`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -232,9 +232,9 @@ GetNomenclatureV1(ctx context.Context, request *V1NomenclatureRequest, timeoutSe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1NomenclatureRequest
@@ -245,36 +245,36 @@ result, err := conn.GetNomenclatureV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclaturev1-http-200) | Поля `groups`, `productCategories`, `products` и ещё 1 | [`ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [`*ContractsNomenclatureNomenclatureResponse`](../../models.gen.go#L849) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclaturev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclaturev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getnomenclaturev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclaturev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclaturev1-http-200) | Fields `groups`, `productCategories`, `products` and 1 more | [`ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [`*ContractsNomenclatureNomenclatureResponse`](../../models.gen.go#L849) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclaturev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclaturev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getnomenclaturev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclaturev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureV1 HTTP 200
 
-Поля `groups`, `productCategories`, `products` и ещё 1.
+Fields `groups`, `productCategories`, `products` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `groups` | Группы, входящие в результат или конфигурацию. | массив [`ContractsNomenclatureProductsGroupInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productsgroupinfo) | обязательное | — |
-| `productCategories` | Список — товар / `categories`. | массив [`ContractsNomenclatureProductCategoryInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productcategoryinfo) | обязательное | — |
-| `products` | Товары, связанные с сущностью или возвращённые в выборке. | массив [`ContractsNomenclatureProductInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productinfo) | обязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | обязательное | — |
-| `sizes` | Варианты размера позиции. | массив [`ContractsNomenclatureSize`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-size) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `groups` | Groups linked to or returned by the operation. | array of [`ContractsNomenclatureProductsGroupInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productsgroupinfo) | required | — |
+| `productCategories` | List of product / `categories`. | array of [`ContractsNomenclatureProductCategoryInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productcategoryinfo) | required | — |
+| `products` | Products returned or supplied by the operation. | array of [`ContractsNomenclatureProductInfo`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-productinfo) | required | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` (`int64`) | required | — |
+| `sizes` | Sizes available for or associated with the item. | array of [`ContractsNomenclatureSize`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-size) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -319,37 +319,37 @@ if err != nil {
 
 ## GetStopListsV1
 
-[К строке в таблице](#index-getstoplistsv1)
+[Back to the operation table](#index-getstoplistsv1)
 
 `POST /api/1/stop_lists`
 
-Получает данные для `stop_lists` в группе «Menu».
+Reads `stop_lists` data in Menu.
 
 ```go
 GetStopListsV1(ctx context.Context, request *V1StopListsRequest, timeoutSeconds *int) (*ContractsStopListsStopListsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getstoplistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StopListsRequest`](../../models.gen.go#L3168).
+Pass a [`*V1StopListsRequest`](../../models.gen.go#L3168) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsStopListsStopListsRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsrequest).
+The JSON model is [`ContractsStopListsStopListsRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
-| `returnSize` | Включает в ответ — размер. | `boolean` | необязательное | — |
-| `terminalGroupsIds` | Список идентификаторов — терминал / `groups`. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
+| `returnSize` | Returns size. | `boolean` | optional | — |
+| `terminalGroupsIds` | IDs of terminal / `groups`. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | array of `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -359,9 +359,9 @@ GetStopListsV1(ctx context.Context, request *V1StopListsRequest, timeoutSeconds 
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StopListsRequest
@@ -372,32 +372,32 @@ result, err := conn.GetStopListsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstoplistsv1-http-200) | Список в `terminalGroupStopLists` | [`ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [`*ContractsStopListsStopListsResponse`](../../models.gen.go#L1212) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstoplistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstoplistsv1-http-200) | List in `terminalGroupStopLists` | [`ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [`*ContractsStopListsStopListsResponse`](../../models.gen.go#L1212) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstoplistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetStopListsV1 HTTP 200
 
-Список в `terminalGroupStopLists`.
+List in `terminalGroupStopLists`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `terminalGroupStopLists` | Список — терминал / группа / `stop` / `lists`. | массив [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -422,37 +422,37 @@ if err != nil {
 
 ## AddStopListsV1
 
-[К строке в таблице](#index-addstoplistsv1)
+[Back to the operation table](#index-addstoplistsv1)
 
 `POST /api/1/stop_lists/add`
 
-Добавляет данные ресурса `stop_lists` в группе «Menu».
+Adds the `stop_lists` resource in Menu.
 
 ```go
 AddStopListsV1(ctx context.Context, request *V1StopListsAddRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="addstoplistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StopListsAddRequest`](../../models.gen.go#L3156).
+Pass a [`*V1StopListsAddRequest`](../../models.gen.go#L3156) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsStopListsAddProductsToStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistrequest).
+The JSON model is [`ContractsStopListsAddProductsToStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsStopListsAddProductsToStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistitem) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsStopListsAddProductsToStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-addproductstostoplistitem) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -467,9 +467,9 @@ AddStopListsV1(ctx context.Context, request *V1StopListsAddRequest, timeoutSecon
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StopListsAddRequest
@@ -480,31 +480,31 @@ result, err := conn.AddStopListsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#addstoplistsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addstoplistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addstoplistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="addstoplistsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addstoplistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addstoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="addstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addstoplistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### AddStopListsV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -514,37 +514,37 @@ if err != nil {
 
 ## CheckStopListsV1
 
-[К строке в таблице](#index-checkstoplistsv1)
+[Back to the operation table](#index-checkstoplistsv1)
 
 `POST /api/1/stop_lists/check`
 
-Проверяет данные ресурса `stop_lists` в группе «Menu».
+Checks the `stop_lists` resource in Menu.
 
 ```go
 CheckStopListsV1(ctx context.Context, request *V1StopListsCheckRequest, timeoutSeconds *int) (*ContractsStopListsCheckStopListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="checkstoplistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StopListsCheckRequest`](../../models.gen.go#L3159).
+Pass a [`*V1StopListsCheckRequest`](../../models.gen.go#L3159) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsStopListsCheckStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistrequest).
+The JSON model is [`ContractsStopListsCheckStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsDeliveriesRequestCreateOrderOrderItem`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -559,9 +559,9 @@ CheckStopListsV1(ctx context.Context, request *V1StopListsCheckRequest, timeoutS
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StopListsCheckRequest
@@ -572,32 +572,32 @@ result, err := conn.CheckStopListsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#checkstoplistsv1-http-200) | Список в `rejectedItems` | [`ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [`*ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1194) |
-| [400 Bad Request](../errors.md#http-400) | <a name="checkstoplistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="checkstoplistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="checkstoplistsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="checkstoplistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#checkstoplistsv1-http-200) | List in `rejectedItems` | [`ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [`*ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1194) |
+| [400 Bad Request](../errors.md#http-400) | <a name="checkstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="checkstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="checkstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="checkstoplistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CheckStopListsV1 HTTP 200
 
-Список в `rejectedItems`.
+List in `rejectedItems`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `rejectedItems` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsStopListsStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistitem) | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `rejectedItems` | See the OpenAPI schema description for details. | array of [`ContractsStopListsStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistitem) | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -607,36 +607,36 @@ if err != nil {
 
 ## GetStopListsClearV1
 
-[К строке в таблице](#index-getstoplistsclearv1)
+[Back to the operation table](#index-getstoplistsclearv1)
 
 `POST /api/1/stop_lists/clear`
 
-Получает данные для `stop_lists/clear` в группе «Menu».
+Reads `stop_lists/clear` data in Menu.
 
 ```go
 GetStopListsClearV1(ctx context.Context, request *V1StopListsClearRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getstoplistsclearv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StopListsClearRequest`](../../models.gen.go#L3162).
+Pass a [`*V1StopListsClearRequest`](../../models.gen.go#L3162) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsStopListsClearStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-clearstoplistrequest).
+The JSON model is [`ContractsStopListsClearStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-clearstoplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -645,9 +645,9 @@ GetStopListsClearV1(ctx context.Context, request *V1StopListsClearRequest, timeo
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StopListsClearRequest
@@ -658,31 +658,31 @@ result, err := conn.GetStopListsClearV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstoplistsclearv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsclearv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsclearv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsclearv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getstoplistsclearv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getstoplistsclearv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsclearv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsclearv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsclearv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getstoplistsclearv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetStopListsClearV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -692,37 +692,37 @@ if err != nil {
 
 ## RemoveStopListsV1
 
-[К строке в таблице](#index-removestoplistsv1)
+[Back to the operation table](#index-removestoplistsv1)
 
 `POST /api/1/stop_lists/remove`
 
-Убирает данные ресурса `stop_lists` в группе «Menu».
+Removes the `stop_lists` resource in Menu.
 
 ```go
 RemoveStopListsV1(ctx context.Context, request *V1StopListsRemoveRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="removestoplistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1StopListsRemoveRequest`](../../models.gen.go#L3165).
+Pass a [`*V1StopListsRemoveRequest`](../../models.gen.go#L3165) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsStopListsRemoveProductsFromStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest).
+The JSON model is [`ContractsStopListsRemoveProductsFromStopListRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ContractsStopListsRemoveProductsFromStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistitem) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsStopListsRemoveProductsFromStopListItem`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistitem) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -736,9 +736,9 @@ RemoveStopListsV1(ctx context.Context, request *V1StopListsRemoveRequest, timeou
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1StopListsRemoveRequest
@@ -749,31 +749,31 @@ result, err := conn.RemoveStopListsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#removestoplistsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="removestoplistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="removestoplistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="removestoplistsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="removestoplistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#removestoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="removestoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="removestoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="removestoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="removestoplistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RemoveStopListsV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -783,56 +783,56 @@ if err != nil {
 
 ## ListExternalMenusV2
 
-[К строке в таблице](#index-listexternalmenusv2)
+[Back to the operation table](#index-listexternalmenusv2)
 
 `POST /api/2/menu`
 
-Получает список внешних меню и ценовых категорий. Содержимое конкретного меню читает [GetExternalMenuByIDV2](#getexternalmenubyidv2).
+Lists external menus and price categories. Read a selected menu with [GetExternalMenuByIDV2](#getexternalmenubyidv2).
 
 ```go
 ListExternalMenusV2(ctx context.Context, timeoutSeconds *int) (*ContractsNomenclatureMenusDataResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
-OpenAPI описывает вызов без тела.
+OpenAPI defines this operation without a body.
 
-### Вызов
+### Go example
 
 ```go
 result, err := conn.ListExternalMenusV2(ctx, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listexternalmenusv2-http-200) | Внешние меню `externalMenus` и ценовые категории `priceCategories` | [`ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [`*ContractsNomenclatureMenusDataResponse`](../../models.gen.go#L843) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listexternalmenusv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listexternalmenusv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="listexternalmenusv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listexternalmenusv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listexternalmenusv2-http-200) | External menus in `externalMenus` and price categories in `priceCategories` | [`ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [`*ContractsNomenclatureMenusDataResponse`](../../models.gen.go#L843) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listexternalmenusv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listexternalmenusv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="listexternalmenusv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listexternalmenusv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListExternalMenusV2 HTTP 200
 
-Внешние меню `externalMenus` и ценовые категории `priceCategories`.
+External menus in `externalMenus` and price categories in `priceCategories`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `externalMenus` | Список — внешняя система / `menus`. | массив [`ContractsNomenclatureExternalMenu`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-externalmenu) | необязательное, допускает `null` | — |
-| `priceCategories` | Список — цена / `categories`. | массив [`ContractsNomenclaturePriceCategory`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-pricecategory) | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `externalMenus` | List of external / `menus`. | array of [`ContractsNomenclatureExternalMenu`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-externalmenu) | optional, nullable | — |
+| `priceCategories` | List of price / `categories`. | array of [`ContractsNomenclaturePriceCategory`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-pricecategory) | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -842,41 +842,41 @@ if err != nil {
 
 ## GetExternalMenuByIDV2
 
-[К строке в таблице](#index-getexternalmenubyidv2)
+[Back to the operation table](#index-getexternalmenubyidv2)
 
 `POST /api/2/menu/by_id`
 
-Читает товары и настройки конкретного внешнего меню. Идентификатор меню можно получить через [ListExternalMenusV2](#listexternalmenusv2).
+Reads the items and settings of an external menu. Get the menu ID from [ListExternalMenusV2](#listexternalmenusv2).
 
 ```go
 GetExternalMenuByIDV2(ctx context.Context, request *V2MenuByIdRequest, timeoutSeconds *int) (*V2MenuById200JSONResponseBody, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getexternalmenubyidv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V2MenuByIdRequest`](../../models.gen.go#L3195).
+Pass a [`*V2MenuByIdRequest`](../../models.gen.go#L3195) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsNomenclatureMenuRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest).
+The JSON model is [`ContractsNomenclatureMenuRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `asyncMode` | Признак асинхронного режима. При включении учитывайте формат результата этого метода. | `boolean` | необязательное | — |
-| `externalMenuId` | Идентификатор внешнего меню. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | обязательное | — |
-| `language` | Язык, на котором запрашиваются локализованные данные. | `string` | необязательное, допускает `null` | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
-| `priceCategoryId` | Ценовая категория, для которой требуется получить меню. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | необязательное, допускает `null` | — |
-| `startRevision` | Ревизия, от которой запрашиваются изменения. | `integer` (`int64`) | необязательное, допускает `null` | — |
-| `version` | Версия структуры ответа внешнего меню. | `integer` (`int32`) | необязательное, допускает `null` | — |
+| `asyncMode` | Selects asynchronous processing. Check the returned command status where applicable. | `boolean` | optional | — |
+| `externalMenuId` | ID of the external menu. See [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | required | — |
+| `language` | Language requested for localized data. | `string` | optional, nullable | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
+| `priceCategoryId` | Price category for the requested menu. See [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | optional, nullable | — |
+| `startRevision` | Starting revision for the requested changes. | `integer` (`int64`) | optional, nullable | — |
+| `version` | Version of the external menu response format. | `integer` (`int32`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -887,9 +887,9 @@ GetExternalMenuByIDV2(ctx context.Context, request *V2MenuByIdRequest, timeoutSe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V2MenuByIdRequest
@@ -900,28 +900,28 @@ result, err := conn.GetExternalMenuByIDV2(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getexternalmenubyidv2-http-200) | Формат JSON зависит от варианта ответа | `oneOf` ([`ExternalMenuV2`](models-external.md#externalmenuv2), [`ExternalMenuV3`](models-external.md#externalmenuv3), [`ExternalMenuV4`](models-external.md#externalmenuv4)) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getexternalmenubyidv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getexternalmenubyidv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [402 Payment Required](../errors.md#http-402) | <a name="getexternalmenubyidv2-http-402"></a> Доступ ограничен. Проверьте код ошибки, состояние ключа и лицензии. | `object` | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getexternalmenubyidv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getexternalmenubyidv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getexternalmenubyidv2-http-200) | JSON structure depends on the response variant | `oneOf` ([`ExternalMenuV2`](models-external.md#externalmenuv2), [`ExternalMenuV3`](models-external.md#externalmenuv3), [`ExternalMenuV4`](models-external.md#externalmenuv4)) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getexternalmenubyidv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getexternalmenubyidv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [402 Payment Required](../errors.md#http-402) | <a name="getexternalmenubyidv2-http-402"></a> Access is restricted. Check the error code, API key, and license. | `object` | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getexternalmenubyidv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getexternalmenubyidv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetExternalMenuByIDV2 HTTP 200
 
-Формат JSON зависит от варианта ответа.
+JSON structure depends on the response variant.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -971,37 +971,37 @@ if err != nil {
 
 ## GetMenuByIDV3
 
-[К строке в таблице](#index-getmenubyidv3)
+[Back to the operation table](#index-getmenubyidv3)
 
 `POST /api/menu/v3/by_id`
 
-Получает данные для `menu/by_id` в группе «Menu».
+Reads `menu/by_id` data in Menu.
 
 ```go
 GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdRequest, timeoutSeconds *int) (*ContractsNomenclatureV3MenuV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getmenubyidv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*MenuV3ByIdRequest`](../../models.gen.go#L2424).
+Pass a [`*MenuV3ByIdRequest`](../../models.gen.go#L2424) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsNomenclatureV3MenuRequestV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3).
+The JSON model is [`ContractsNomenclatureV3MenuRequestV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `externalMenuId` | Идентификатор внешнего меню. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `priceCategoryId` | Идентификатор ценовой категории. См. [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `externalMenuId` | ID of the external menu. See [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `priceCategoryId` | ID of the price category. See [ListExternalMenusV2](menu.md#listexternalmenusv2). | `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1010,9 +1010,9 @@ GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdRequest, timeoutSeconds *i
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.MenuV3ByIdRequest
@@ -1023,43 +1023,43 @@ result, err := conn.GetMenuByIDV3(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getmenubyidv3-http-200) | Поля `allergenGroups`, `buttonImageUrl`, `customerTagGroups` и ещё 10 | [`ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [`*ContractsNomenclatureV3MenuV3`](../../models.gen.go#L921) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getmenubyidv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getmenubyidv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getmenubyidv3-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getmenubyidv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getmenubyidv3-http-200) | Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more | [`ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [`*ContractsNomenclatureV3MenuV3`](../../models.gen.go#L921) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getmenubyidv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getmenubyidv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getmenubyidv3-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getmenubyidv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetMenuByIDV3 HTTP 200
 
-Поля `allergenGroups`, `buttonImageUrl`, `customerTagGroups` и ещё 10.
+Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `allergenGroups` | Список — аллерген / `groups`. | массив [`ContractsNomenclatureV3AllergenGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-allergengroup) | необязательное, допускает `null` | `default=None` |
-| `buttonImageUrl` | URL изображения кнопки позиции в кассовом интерфейсе. | `string` | необязательное, допускает `null` | `default=None` |
-| `customerTagGroups` | Список — гость / тег / `groups`. | массив [`ContractsNomenclatureV3CustomerTagGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-customertaggroup) | необязательное, допускает `null` | `default=None` |
-| `description` | Текстовое описание записи. | `string` | необязательное, допускает `null` | `default=None` |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `itemsGroups` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsNomenclatureV3ItemsGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-itemsgroup) | необязательное, допускает `null` | `default=None` |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`ContractsNomenclatureV3Modifier`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-modifier) | необязательное, допускает `null` | `default=None` |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `overrideTaxCategories` | Список — `override` / налог / `categories`. | массив [`ContractsNomenclatureV3TaxCategoryOverride`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-taxcategoryoverride) | необязательное, допускает `null` | `default=None` |
-| `productCategories` | Список — товар / `categories`. | массив [`ContractsNomenclatureV3ProductCategory`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-productcategory) | необязательное, допускает `null` | `default=None` |
-| `products` | Товары, связанные с сущностью или возвращённые в выборке. | массив [`ContractsNomenclatureV3Product`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-product) | необязательное, допускает `null` | `default=None` |
-| `schedules` | Настроенные периоды расписания. | массив [`ContractsNomenclatureV3Schedule`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-schedule) | необязательное, допускает `null` | `default=None` |
-| `taxCategories` | Список — налог / `categories`. | массив [`ContractsNomenclatureV3TaxCategory`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-taxcategory) | необязательное, допускает `null` | `default=None` |
+| `allergenGroups` | List of allergen / `groups`. | array of [`ContractsNomenclatureV3AllergenGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-allergengroup) | optional, nullable | `default=None` |
+| `buttonImageUrl` | Image URL for the product button in the POS interface. | `string` | optional, nullable | `default=None` |
+| `customerTagGroups` | List of customer / tag / `groups`. | array of [`ContractsNomenclatureV3CustomerTagGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-customertaggroup) | optional, nullable | `default=None` |
+| `description` | Description of the record. | `string` | optional, nullable | `default=None` |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `itemsGroups` | See the OpenAPI schema description for details. | array of [`ContractsNomenclatureV3ItemsGroup`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-itemsgroup) | optional, nullable | `default=None` |
+| `modifiers` | Modifiers associated with the item or group. | array of [`ContractsNomenclatureV3Modifier`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-modifier) | optional, nullable | `default=None` |
+| `name` | Display name of the record. | `string` | required | — |
+| `overrideTaxCategories` | List of `override` / tax / `categories`. | array of [`ContractsNomenclatureV3TaxCategoryOverride`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-taxcategoryoverride) | optional, nullable | `default=None` |
+| `productCategories` | List of product / `categories`. | array of [`ContractsNomenclatureV3ProductCategory`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-productcategory) | optional, nullable | `default=None` |
+| `products` | Products returned or supplied by the operation. | array of [`ContractsNomenclatureV3Product`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-product) | optional, nullable | `default=None` |
+| `schedules` | Schedules that govern availability or operation. | array of [`ContractsNomenclatureV3Schedule`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-schedule) | optional, nullable | `default=None` |
+| `taxCategories` | List of tax / `categories`. | array of [`ContractsNomenclatureV3TaxCategory`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-taxcategory) | optional, nullable | `default=None` |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

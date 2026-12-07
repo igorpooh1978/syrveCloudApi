@@ -2,59 +2,59 @@
 
 # Inventory.InternalTransfer
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/cancel` | [`CancelInventoryInternalTransferV1`](#cancelinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCancelRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#cancelinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryinternaltransferv1-http-400), [401](#cancelinventoryinternaltransferv1-http-401), [405](#cancelinventoryinternaltransferv1-http-405), [429](#cancelinventoryinternaltransferv1-http-429), [500](#cancelinventoryinternaltransferv1-http-500) |
-| <a name="index-createinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/create` | [`CreateInventoryInternalTransferV1`](#createinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv1-http-400), [401](#createinventoryinternaltransferv1-http-401), [405](#createinventoryinternaltransferv1-http-405), [429](#createinventoryinternaltransferv1-http-429), [500](#createinventoryinternaltransferv1-http-500) |
-| <a name="index-getinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/get` | [`GetInventoryInternalTransferV1`](#getinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [200](#getinventoryinternaltransferv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv1-http-400), [401](#getinventoryinternaltransferv1-http-401), [403](#getinventoryinternaltransferv1-http-403), [405](#getinventoryinternaltransferv1-http-405), [429](#getinventoryinternaltransferv1-http-429), [500](#getinventoryinternaltransferv1-http-500), [502](#getinventoryinternaltransferv1-http-502) |
-| <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Массив элементов `TransferListItem` | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
-| <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
-| <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
-| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
-| <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
-| <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
-| <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
-| <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Массив элементов `TransferListItemV2` | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
-| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
+| <a name="index-cancelinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/cancel` | [`CancelInventoryInternalTransferV1`](#cancelinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCancelRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#cancelinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelinventoryinternaltransferv1-http-400), [401](#cancelinventoryinternaltransferv1-http-401), [405](#cancelinventoryinternaltransferv1-http-405), [429](#cancelinventoryinternaltransferv1-http-429), [500](#cancelinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/create` | [`CreateInventoryInternalTransferV1`](#createinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv1-http-400), [401](#createinventoryinternaltransferv1-http-401), [405](#createinventoryinternaltransferv1-http-405), [429](#createinventoryinternaltransferv1-http-429), [500](#createinventoryinternaltransferv1-http-500) |
+| <a name="index-getinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/get` | [`GetInventoryInternalTransferV1`](#getinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [200](#getinventoryinternaltransferv1-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventoryinternaltransferv1-http-400), [401](#getinventoryinternaltransferv1-http-401), [403](#getinventoryinternaltransferv1-http-403), [405](#getinventoryinternaltransferv1-http-405), [429](#getinventoryinternaltransferv1-http-429), [500](#getinventoryinternaltransferv1-http-500), [502](#getinventoryinternaltransferv1-http-502) |
+| <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Array of `TransferListItem` items | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
+| <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
+| <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
+| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
+| <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
+| <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
+| <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
+| <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Array of `TransferListItemV2` items | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
+| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
 
 ## CancelInventoryInternalTransferV1
 
-[К строке в таблице](#index-cancelinventoryinternaltransferv1)
+[Back to the operation table](#index-cancelinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/cancel`
 
-Отменяет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Cancels the `internal_transfer` resource in Inventory.InternalTransfer.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCancelRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferCancelRequest`](../../models.gen.go#L2130).
+Pass a [`InventoryV1InternalTransferCancelRequest`](../../models.gen.go#L2130) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -63,9 +63,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferCancelRequest
@@ -76,34 +76,34 @@ result, err := conn.CancelInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryinternaltransferv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelInventoryInternalTransferV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -113,47 +113,47 @@ if err != nil {
 
 ## CreateInventoryInternalTransferV1
 
-[К строке в таблице](#index-createinventoryinternaltransferv1)
+[Back to the operation table](#index-createinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/create`
 
-Создаёт данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Creates the `internal_transfer` resource in Inventory.InternalTransfer.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferCreateRequest`](../../models.gen.go#L2133).
+Pass a [`InventoryV1InternalTransferCreateRequest`](../../models.gen.go#L2133) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest).
+The JSON model is [`TransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -171,9 +171,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferCreateRequest
@@ -184,34 +184,34 @@ result, err := conn.CreateInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventoryinternaltransferv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryInternalTransferV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -221,38 +221,38 @@ if err != nil {
 
 ## GetInventoryInternalTransferV1
 
-[К строке в таблице](#index-getinventoryinternaltransferv1)
+[Back to the operation table](#index-getinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/get`
 
-Читает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Reads the `internal_transfer` resource in Inventory.InternalTransfer.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferGetRequest`](../../models.gen.go#L2136).
+Pass a [`InventoryV1InternalTransferGetRequest`](../../models.gen.go#L2136) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -261,9 +261,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferGetRequest
@@ -274,49 +274,49 @@ result, err := conn.GetInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*TransferGetResponse`](../../models.gen.go#L2790) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getinventoryinternaltransferv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventoryinternaltransferv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventoryinternaltransferv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*TransferGetResponse`](../../models.gen.go#L2790) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventoryinternaltransferv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventoryinternaltransferv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryInternalTransferV1 HTTP 200
 
-Поля `comment`, `conception`, `date` и ещё 12.
+Fields `comment`, `conception`, `date` and 12 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | необязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storeFrom` | Source storage location. | `string` | optional | — |
+| `storeTo` | Destination storage location. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -328,42 +328,42 @@ if err != nil {
 
 ## ListInventoryInternalTransfersV1
 
-[К строке в таблице](#index-listinventoryinternaltransfersv1)
+[Back to the operation table](#index-listinventoryinternaltransfersv1)
 
 `POST /api/inventory/v1/internal_transfer/list`
 
-Получает список данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Lists the `internal_transfer` resource in Inventory.InternalTransfer.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryinternaltransfersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferListRequest`](../../models.gen.go#L2139).
+Pass a [`InventoryV1InternalTransferListRequest`](../../models.gen.go#L2139) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -373,9 +373,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferListRequest
@@ -386,28 +386,28 @@ result, err := conn.ListInventoryInternalTransfersV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryinternaltransfersv1-http-200) | Массив элементов `TransferListItem` | массив [`TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | `*[]TransferListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryinternaltransfersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryinternaltransfersv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryinternaltransfersv1-http-200) | Array of `TransferListItem` items | array of [`TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | `*[]TransferListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryinternaltransfersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryinternaltransfersv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryInternalTransfersV1 HTTP 200
 
-Массив элементов `TransferListItem`.
+Array of `TransferListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -421,36 +421,36 @@ if err != nil {
 
 ## PostInventoryInternalTransferV1
 
-[К строке в таблице](#index-postinventoryinternaltransferv1)
+[Back to the operation table](#index-postinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/post`
 
-Проводит данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Posts the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferPostRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferPostRequest`](../../models.gen.go#L2142).
+Pass a [`InventoryV1InternalTransferPostRequest`](../../models.gen.go#L2142) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -459,9 +459,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferPostRequest
@@ -472,34 +472,34 @@ result, err := conn.PostInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryinternaltransferv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventoryInternalTransferV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -509,36 +509,36 @@ if err != nil {
 
 ## UnpostInventoryInternalTransferV1
 
-[К строке в таблице](#index-unpostinventoryinternaltransferv1)
+[Back to the operation table](#index-unpostinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/unpost`
 
-Отменяет проведение данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Reverses posting for the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUnpostRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferUnpostRequest`](../../models.gen.go#L2145).
+Pass a [`InventoryV1InternalTransferUnpostRequest`](../../models.gen.go#L2145) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -547,9 +547,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferUnpostRequest
@@ -560,34 +560,34 @@ result, err := conn.UnpostInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryinternaltransferv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventoryInternalTransferV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -597,47 +597,47 @@ if err != nil {
 
 ## UpdateInventoryInternalTransferV1
 
-[К строке в таблице](#index-updateinventoryinternaltransferv1)
+[Back to the operation table](#index-updateinventoryinternaltransferv1)
 
 `POST /api/inventory/v1/internal_transfer/update`
 
-Обновляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Updates the `internal_transfer` resource in Inventory.InternalTransfer.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventoryinternaltransferv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1InternalTransferUpdateRequest`](../../models.gen.go#L2148).
+Pass a [`InventoryV1InternalTransferUpdateRequest`](../../models.gen.go#L2148) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest).
+The JSON model is [`TransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -657,9 +657,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1InternalTransferUpdateRequest
@@ -670,34 +670,34 @@ result, err := conn.UpdateInventoryInternalTransferV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryinternaltransferv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryInternalTransferV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -707,45 +707,45 @@ if err != nil {
 
 ## CreateInventoryInternalTransferV2
 
-[К строке в таблице](#index-createinventoryinternaltransferv2)
+[Back to the operation table](#index-createinventoryinternaltransferv2)
 
 `POST /api/inventory/v2/internal_transfer/create`
 
-Создаёт данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Creates the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferCreateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventoryinternaltransferv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2InternalTransferCreateRequest`](../../models.gen.go#L2340).
+Pass a [`InventoryV2InternalTransferCreateRequest`](../../models.gen.go#L2340) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransferCreateRequestV2`](models-internaltransfer.md#internaltransfercreaterequestv2).
+The JSON model is [`TransferCreateRequestV2`](models-internaltransfer.md#internaltransfercreaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -763,9 +763,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2InternalTransferCreateRequest
@@ -776,33 +776,33 @@ result, err := conn.CreateInventoryInternalTransferV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventoryinternaltransferv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryInternalTransferV2 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -812,36 +812,36 @@ if err != nil {
 
 ## DeleteInventoryInternalTransferV2
 
-[К строке в таблице](#index-deleteinventoryinternaltransferv2)
+[Back to the operation table](#index-deleteinventoryinternaltransferv2)
 
 `POST /api/inventory/v2/internal_transfer/delete`
 
-Удаляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Deletes the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferDeleteRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventoryinternaltransferv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2InternalTransferDeleteRequest`](../../models.gen.go#L2343).
+Pass a [`InventoryV2InternalTransferDeleteRequest`](../../models.gen.go#L2343) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -850,9 +850,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2InternalTransferDeleteRequest
@@ -863,34 +863,34 @@ result, err := conn.DeleteInventoryInternalTransferV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryinternaltransferv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryinternaltransferv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryinternaltransferv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryinternaltransferv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryinternaltransferv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryInternalTransferV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -900,36 +900,36 @@ if err != nil {
 
 ## GetInventoryInternalTransferV2
 
-[К строке в таблице](#index-getinventoryinternaltransferv2)
+[Back to the operation table](#index-getinventoryinternaltransferv2)
 
 `POST /api/inventory/v2/internal_transfer/get`
 
-Читает данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Reads the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferGetRequest, timeoutSeconds *int) (*TransferGetResponseV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventoryinternaltransferv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2InternalTransferGetRequest`](../../models.gen.go#L2346).
+Pass a [`InventoryV2InternalTransferGetRequest`](../../models.gen.go#L2346) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -938,9 +938,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2InternalTransferGetRequest
@@ -951,47 +951,47 @@ result, err := conn.GetInventoryInternalTransferV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*TransferGetResponseV2`](../../models.gen.go#L2793) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventoryinternaltransferv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventoryinternaltransferv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*TransferGetResponseV2`](../../models.gen.go#L2793) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventoryinternaltransferv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryInternalTransferV2 HTTP 200
 
-Поля `comment`, `conception`, `date` и ещё 12.
+Fields `comment`, `conception`, `date` and 12 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | необязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferGetItem`](models-internaltransfer.md#internaltransfergetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storageFrom` | Storage location stock moves from. | `string` | optional | — |
+| `storageTo` | Storage location stock moves to. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1003,40 +1003,40 @@ if err != nil {
 
 ## ListInventoryInternalTransfersV2
 
-[К строке в таблице](#index-listinventoryinternaltransfersv2)
+[Back to the operation table](#index-listinventoryinternaltransfersv2)
 
 `POST /api/inventory/v2/internal_transfer/list`
 
-Получает список данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Lists the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2InternalTransferListRequest, timeoutSeconds *int) (*[]TransferListItemV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryinternaltransfersv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2InternalTransferListRequest`](../../models.gen.go#L2349).
+Pass a [`InventoryV2InternalTransferListRequest`](../../models.gen.go#L2349) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1046,9 +1046,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2InternalTransferListRequest
@@ -1059,26 +1059,26 @@ result, err := conn.ListInventoryInternalTransfersV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryinternaltransfersv2-http-200) | Массив элементов `TransferListItemV2` | массив [`TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | `*[]TransferListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryinternaltransfersv2-http-200) | Array of `TransferListItemV2` items | array of [`TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | `*[]TransferListItemV2` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryinternaltransfersv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryinternaltransfersv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryinternaltransfersv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryInternalTransfersV2 HTTP 200
 
-Массив элементов `TransferListItemV2`.
+Array of `TransferListItemV2` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -1092,45 +1092,45 @@ if err != nil {
 
 ## UpdateInventoryInternalTransferV2
 
-[К строке в таблице](#index-updateinventoryinternaltransferv2)
+[Back to the operation table](#index-updateinventoryinternaltransferv2)
 
 `POST /api/inventory/v2/internal_transfer/update`
 
-Обновляет данные ресурса `internal_transfer` в группе «Inventory.InternalTransfer».
+Updates the `internal_transfer` resource in Inventory.InternalTransfer.
 
 ```go
 UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventoryinternaltransferv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2InternalTransferUpdateRequest`](../../models.gen.go#L2352).
+Pass a [`InventoryV2InternalTransferUpdateRequest`](../../models.gen.go#L2352) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransferUpdateRequestV2`](models-internaltransfer.md#internaltransferupdaterequestv2).
+The JSON model is [`TransferUpdateRequestV2`](models-internaltransfer.md#internaltransferupdaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransferCreateItem`](models-internaltransfer.md#internaltransfercreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1150,9 +1150,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2InternalTransferUpdateRequest
@@ -1163,33 +1163,33 @@ result, err := conn.UpdateInventoryInternalTransferV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryInternalTransferV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

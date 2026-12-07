@@ -2,55 +2,55 @@
 
 # Employees.Schedule
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createemployeesschedulev1"></a> `POST /api/employees/v1/schedule/create` | [`CreateEmployeesScheduleV1`](#createemployeesschedulev1) | [`EmployeesV1ScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#createemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#createemployeesschedulev1-http-400), [401](#createemployeesschedulev1-http-401), [403](#createemployeesschedulev1-http-403), [404](#createemployeesschedulev1-http-404), [409](#createemployeesschedulev1-http-409), [422](#createemployeesschedulev1-http-422), [429](#createemployeesschedulev1-http-429), [500](#createemployeesschedulev1-http-500), [502](#createemployeesschedulev1-http-502) |
-| <a name="index-deleteemployeesschedulev1"></a> `POST /api/employees/v1/schedule/delete` | [`DeleteEmployeesScheduleV1`](#deleteemployeesschedulev1) | [`EmployeesV1ScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest) | [`*ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [200](#deleteemployeesschedulev1-http-200) — Поля `deleted`, `id` | [400](#deleteemployeesschedulev1-http-400), [401](#deleteemployeesschedulev1-http-401), [403](#deleteemployeesschedulev1-http-403), [404](#deleteemployeesschedulev1-http-404), [409](#deleteemployeesschedulev1-http-409), [422](#deleteemployeesschedulev1-http-422), [429](#deleteemployeesschedulev1-http-429), [500](#deleteemployeesschedulev1-http-500), [502](#deleteemployeesschedulev1-http-502) |
-| <a name="index-listemployeesschedulesv1"></a> `POST /api/employees/v1/schedule/list` | [`ListEmployeesSchedulesV1`](#listemployeesschedulesv1) | [`EmployeesV1ScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest) | [`*ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [200](#listemployeesschedulesv1-http-200) — Список в `items` | [400](#listemployeesschedulesv1-http-400), [401](#listemployeesschedulesv1-http-401), [403](#listemployeesschedulesv1-http-403), [404](#listemployeesschedulesv1-http-404), [409](#listemployeesschedulesv1-http-409), [429](#listemployeesschedulesv1-http-429), [500](#listemployeesschedulesv1-http-500), [502](#listemployeesschedulesv1-http-502) |
-| <a name="index-listemployeesschedulescheduletypesv1"></a> `POST /api/employees/v1/schedule/schedule_types/list` | [`ListEmployeesScheduleScheduleTypesV1`](#listemployeesschedulescheduletypesv1) | [`EmployeesV1ScheduleScheduleTypesListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest) | [`*ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [200](#listemployeesschedulescheduletypesv1-http-200) — Список в `items` | [400](#listemployeesschedulescheduletypesv1-http-400), [401](#listemployeesschedulescheduletypesv1-http-401), [403](#listemployeesschedulescheduletypesv1-http-403), [404](#listemployeesschedulescheduletypesv1-http-404), [429](#listemployeesschedulescheduletypesv1-http-429), [500](#listemployeesschedulescheduletypesv1-http-500), [502](#listemployeesschedulescheduletypesv1-http-502) |
-| <a name="index-updateemployeesschedulev1"></a> `POST /api/employees/v1/schedule/update` | [`UpdateEmployeesScheduleV1`](#updateemployeesschedulev1) | [`EmployeesV1ScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#updateemployeesschedulev1-http-200) — Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [400](#updateemployeesschedulev1-http-400), [401](#updateemployeesschedulev1-http-401), [403](#updateemployeesschedulev1-http-403), [404](#updateemployeesschedulev1-http-404), [409](#updateemployeesschedulev1-http-409), [422](#updateemployeesschedulev1-http-422), [429](#updateemployeesschedulev1-http-429), [500](#updateemployeesschedulev1-http-500), [502](#updateemployeesschedulev1-http-502) |
+| <a name="index-createemployeesschedulev1"></a> `POST /api/employees/v1/schedule/create` | [`CreateEmployeesScheduleV1`](#createemployeesschedulev1) | [`EmployeesV1ScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#createemployeesschedulev1-http-200) — Fields `created`, `dateFrom`, `dateTo` and 13 more | [400](#createemployeesschedulev1-http-400), [401](#createemployeesschedulev1-http-401), [403](#createemployeesschedulev1-http-403), [404](#createemployeesschedulev1-http-404), [409](#createemployeesschedulev1-http-409), [422](#createemployeesschedulev1-http-422), [429](#createemployeesschedulev1-http-429), [500](#createemployeesschedulev1-http-500), [502](#createemployeesschedulev1-http-502) |
+| <a name="index-deleteemployeesschedulev1"></a> `POST /api/employees/v1/schedule/delete` | [`DeleteEmployeesScheduleV1`](#deleteemployeesschedulev1) | [`EmployeesV1ScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest) | [`*ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [200](#deleteemployeesschedulev1-http-200) — Fields `deleted`, `id` | [400](#deleteemployeesschedulev1-http-400), [401](#deleteemployeesschedulev1-http-401), [403](#deleteemployeesschedulev1-http-403), [404](#deleteemployeesschedulev1-http-404), [409](#deleteemployeesschedulev1-http-409), [422](#deleteemployeesschedulev1-http-422), [429](#deleteemployeesschedulev1-http-429), [500](#deleteemployeesschedulev1-http-500), [502](#deleteemployeesschedulev1-http-502) |
+| <a name="index-listemployeesschedulesv1"></a> `POST /api/employees/v1/schedule/list` | [`ListEmployeesSchedulesV1`](#listemployeesschedulesv1) | [`EmployeesV1ScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest) | [`*ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [200](#listemployeesschedulesv1-http-200) — List in `items` | [400](#listemployeesschedulesv1-http-400), [401](#listemployeesschedulesv1-http-401), [403](#listemployeesschedulesv1-http-403), [404](#listemployeesschedulesv1-http-404), [409](#listemployeesschedulesv1-http-409), [429](#listemployeesschedulesv1-http-429), [500](#listemployeesschedulesv1-http-500), [502](#listemployeesschedulesv1-http-502) |
+| <a name="index-listemployeesschedulescheduletypesv1"></a> `POST /api/employees/v1/schedule/schedule_types/list` | [`ListEmployeesScheduleScheduleTypesV1`](#listemployeesschedulescheduletypesv1) | [`EmployeesV1ScheduleScheduleTypesListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest) | [`*ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [200](#listemployeesschedulescheduletypesv1-http-200) — List in `items` | [400](#listemployeesschedulescheduletypesv1-http-400), [401](#listemployeesschedulescheduletypesv1-http-401), [403](#listemployeesschedulescheduletypesv1-http-403), [404](#listemployeesschedulescheduletypesv1-http-404), [429](#listemployeesschedulescheduletypesv1-http-429), [500](#listemployeesschedulescheduletypesv1-http-500), [502](#listemployeesschedulescheduletypesv1-http-502) |
+| <a name="index-updateemployeesschedulev1"></a> `POST /api/employees/v1/schedule/update` | [`UpdateEmployeesScheduleV1`](#updateemployeesschedulev1) | [`EmployeesV1ScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest) | [`*ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [200](#updateemployeesschedulev1-http-200) — Fields `created`, `dateFrom`, `dateTo` and 13 more | [400](#updateemployeesschedulev1-http-400), [401](#updateemployeesschedulev1-http-401), [403](#updateemployeesschedulev1-http-403), [404](#updateemployeesschedulev1-http-404), [409](#updateemployeesschedulev1-http-409), [422](#updateemployeesschedulev1-http-422), [429](#updateemployeesschedulev1-http-429), [500](#updateemployeesschedulev1-http-500), [502](#updateemployeesschedulev1-http-502) |
 
 ## CreateEmployeesScheduleV1
 
-[К строке в таблице](#index-createemployeesschedulev1)
+[Back to the operation table](#index-createemployeesschedulev1)
 
 `POST /api/employees/v1/schedule/create`
 
-Создаёт данные ресурса `schedule` в группе «Employees.Schedule».
+Creates the `schedule` resource in Employees.Schedule.
 
 ```go
 CreateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleCreateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createemployeesschedulev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1ScheduleCreateRequest`](../../models.gen.go#L1425).
+Pass a [`EmployeesV1ScheduleCreateRequest`](../../models.gen.go#L1425) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest).
+The JSON model is [`ScheduleScheduleCreateRequest`](models-internal-schedule.md#internal-schedule-schedulecreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date-time`) | обязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date-time`) | обязательное | — |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
-| `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date-time`) | required | — |
+| `dateTo` | End of the requested date range. | `string` (`date-time`) | required | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `nonPaidMinutes` | Data for `non` / paid / `minutes`. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `roleId` | ID of role. | `string` (`uuid`) | optional | — |
+| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -61,9 +61,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1ScheduleCreateRequest
@@ -74,51 +74,51 @@ result, err := conn.CreateEmployeesScheduleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L2757) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesschedulev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesschedulev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesschedulev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L2757) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createemployeesschedulev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createemployeesschedulev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesschedulev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesschedulev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesschedulev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesschedulev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateEmployeesScheduleV1 HTTP 200
 
-Поля `created`, `dateFrom`, `dateTo` и ещё 13.
+Fields `created`, `dateFrom`, `dateTo` and 13 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `created` | Данные — создание. | `string` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` (`date-time`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date-time`) | необязательное | — |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | необязательное | — |
-| `employeeName` | Название — сотрудник. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `modified` | Данные — изменение. | `string` | необязательное | — |
-| `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
-| `roleName` | Название — роль. | `string` | необязательное | — |
-| `scheduleTypeCode` | Код — график / вид. | `string` | необязательное | — |
-| `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
-| `scheduleTypeName` | Название — график / вид. | `string` | необязательное | — |
+| `created` | Data for created. | `string` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date-time`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date-time`) | optional | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | optional | — |
+| `employeeName` | Name of employee. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `modified` | Data for modified. | `string` | optional | — |
+| `nonPaidMinutes` | Data for `non` / paid / `minutes`. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `organizationName` | Name of organization. | `string` | optional | — |
+| `paymentDetails` | Data for payment / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | optional | — |
+| `roleId` | ID of role. | `string` (`uuid`) | optional | — |
+| `roleName` | Name of role. | `string` | optional | — |
+| `scheduleTypeCode` | Code for schedule / type. | `string` | optional | — |
+| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | optional | — |
+| `scheduleTypeName` | Name of schedule / type. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -128,36 +128,36 @@ if err != nil {
 
 ## DeleteEmployeesScheduleV1
 
-[К строке в таблице](#index-deleteemployeesschedulev1)
+[Back to the operation table](#index-deleteemployeesschedulev1)
 
 `POST /api/employees/v1/schedule/delete`
 
-Удаляет данные ресурса `schedule` в группе «Employees.Schedule».
+Deletes the `schedule` resource in Employees.Schedule.
 
 ```go
 DeleteEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleDeleteRequest, timeoutSeconds *int) (*ScheduleScheduleDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteemployeesschedulev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1ScheduleDeleteRequest`](../../models.gen.go#L1428).
+Pass a [`EmployeesV1ScheduleDeleteRequest`](../../models.gen.go#L1428) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest).
+The JSON model is [`ScheduleScheduleDeleteRequest`](models-internal-schedule.md#internal-schedule-scheduledeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -166,9 +166,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1ScheduleDeleteRequest
@@ -179,37 +179,37 @@ result, err := conn.DeleteEmployeesScheduleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteemployeesschedulev1-http-200) | Поля `deleted`, `id` | [`ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*ScheduleScheduleDeleteResponse`](../../models.gen.go#L2745) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesschedulev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deleteemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="deleteemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="deleteemployeesschedulev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteemployeesschedulev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteemployeesschedulev1-http-200) | Fields `deleted`, `id` | [`ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*ScheduleScheduleDeleteResponse`](../../models.gen.go#L2745) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteemployeesschedulev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="deleteemployeesschedulev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deleteemployeesschedulev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteemployeesschedulev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteemployeesschedulev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteemployeesschedulev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteEmployeesScheduleV1 HTTP 200
 
-Поля `deleted`, `id`.
+Fields `deleted`, `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `deleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -219,41 +219,41 @@ if err != nil {
 
 ## ListEmployeesSchedulesV1
 
-[К строке в таблице](#index-listemployeesschedulesv1)
+[Back to the operation table](#index-listemployeesschedulesv1)
 
 `POST /api/employees/v1/schedule/list`
 
-Получает список данные ресурса `schedule` в группе «Employees.Schedule».
+Lists the `schedule` resource in Employees.Schedule.
 
 ```go
 ListEmployeesSchedulesV1(ctx context.Context, request EmployeesV1ScheduleListRequest, timeoutSeconds *int) (*ScheduleScheduleListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesschedulesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1ScheduleListRequest`](../../models.gen.go#L1431).
+Pass a [`EmployeesV1ScheduleListRequest`](../../models.gen.go#L1431) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest).
+The JSON model is [`ScheduleScheduleListRequest`](models-internal-schedule.md#internal-schedule-schedulelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | обязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | обязательное | — |
-| `employeeIds` | Список идентификаторов — сотрудник. | массив `string` (`uuid`) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
-| `withPaymentDetails` | Признак — `with` / оплата / `details`. | `boolean` | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | required | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | required | — |
+| `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
+| `withPaymentDetails` | Flag for `with` / payment / `details`. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -266,9 +266,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1ScheduleListRequest
@@ -279,38 +279,38 @@ result, err := conn.ListEmployeesSchedulesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulesv1-http-200) | Список в `items` | [`ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*ScheduleScheduleListResponse`](../../models.gen.go#L2751) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="listemployeesschedulesv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesschedulesv1-http-200) | List in `items` | [`ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*ScheduleScheduleListResponse`](../../models.gen.go#L2751) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="listemployeesschedulesv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesSchedulesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -326,37 +326,37 @@ if err != nil {
 
 ## ListEmployeesScheduleScheduleTypesV1
 
-[К строке в таблице](#index-listemployeesschedulescheduletypesv1)
+[Back to the operation table](#index-listemployeesschedulescheduletypesv1)
 
 `POST /api/employees/v1/schedule/schedule_types/list`
 
-Получает список данные ресурса `schedule_types` в группе «Employees.Schedule».
+Lists the `schedule_types` resource in Employees.Schedule.
 
 ```go
 ListEmployeesScheduleScheduleTypesV1(ctx context.Context, request EmployeesV1ScheduleScheduleTypesListRequest, timeoutSeconds *int) (*ScheduleScheduleTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesschedulescheduletypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1ScheduleScheduleTypesListRequest`](../../models.gen.go#L1434).
+Pass a [`EmployeesV1ScheduleScheduleTypesListRequest`](../../models.gen.go#L1434) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleScheduleTypeListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest).
+The JSON model is [`ScheduleScheduleTypeListRequest`](models-internal-schedule.md#internal-schedule-scheduletypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -367,9 +367,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1ScheduleScheduleTypesListRequest
@@ -380,37 +380,37 @@ result, err := conn.ListEmployeesScheduleScheduleTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | Список в `items` | [`ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*ScheduleScheduleTypeListResponse`](../../models.gen.go#L2763) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulescheduletypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulescheduletypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulescheduletypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulescheduletypesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulescheduletypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulescheduletypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulescheduletypesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | List in `items` | [`ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*ScheduleScheduleTypeListResponse`](../../models.gen.go#L2763) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulescheduletypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulescheduletypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulescheduletypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesschedulescheduletypesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesschedulescheduletypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesschedulescheduletypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesschedulescheduletypesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesScheduleScheduleTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -427,41 +427,41 @@ if err != nil {
 
 ## UpdateEmployeesScheduleV1
 
-[К строке в таблице](#index-updateemployeesschedulev1)
+[Back to the operation table](#index-updateemployeesschedulev1)
 
 `POST /api/employees/v1/schedule/update`
 
-Обновляет данные ресурса `schedule` в группе «Employees.Schedule».
+Updates the `schedule` resource in Employees.Schedule.
 
 ```go
 UpdateEmployeesScheduleV1(ctx context.Context, request EmployeesV1ScheduleUpdateRequest, timeoutSeconds *int) (*ScheduleScheduleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateemployeesschedulev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1ScheduleUpdateRequest`](../../models.gen.go#L1437).
+Pass a [`EmployeesV1ScheduleUpdateRequest`](../../models.gen.go#L1437) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest).
+The JSON model is [`ScheduleScheduleUpdateRequest`](models-internal-schedule.md#internal-schedule-scheduleupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date-time`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date-time`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
-| `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date-time`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date-time`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
+| `nonPaidMinutes` | Data for `non` / paid / `minutes`. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `roleId` | ID of role. | `string` (`uuid`) | optional | — |
+| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -470,9 +470,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1ScheduleUpdateRequest
@@ -483,51 +483,51 @@ result, err := conn.UpdateEmployeesScheduleV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesschedulev1-http-200) | Поля `created`, `dateFrom`, `dateTo` и ещё 13 | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L2757) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesschedulev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesschedulev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesschedulev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesschedulev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesschedulev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesschedulev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesschedulev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesschedulev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesschedulev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L2757) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesschedulev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesschedulev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesschedulev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesschedulev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesschedulev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesschedulev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateEmployeesScheduleV1 HTTP 200
 
-Поля `created`, `dateFrom`, `dateTo` и ещё 13.
+Fields `created`, `dateFrom`, `dateTo` and 13 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `created` | Данные — создание. | `string` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` (`date-time`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date-time`) | необязательное | — |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | необязательное | — |
-| `employeeName` | Название — сотрудник. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `modified` | Данные — изменение. | `string` | необязательное | — |
-| `nonPaidMinutes` | Данные — `non` / оплата / `minutes`. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `organizationName` | Название — организация. | `string` | необязательное | — |
-| `paymentDetails` | Данные — оплата / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | необязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное | — |
-| `roleName` | Название — роль. | `string` | необязательное | — |
-| `scheduleTypeCode` | Код — график / вид. | `string` | необязательное | — |
-| `scheduleTypeId` | Идентификатор — график / вид. | `string` (`uuid`) | необязательное | — |
-| `scheduleTypeName` | Название — график / вид. | `string` | необязательное | — |
+| `created` | Data for created. | `string` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date-time`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date-time`) | optional | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | optional | — |
+| `employeeName` | Name of employee. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `modified` | Data for modified. | `string` | optional | — |
+| `nonPaidMinutes` | Data for `non` / paid / `minutes`. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `organizationName` | Name of organization. | `string` | optional | — |
+| `paymentDetails` | Data for payment / `details`. | `allOf` ([`ScheduleSchedulePaymentDetails`](models-internal-schedule.md#internal-schedule-schedulepaymentdetails)) | optional | — |
+| `roleId` | ID of role. | `string` (`uuid`) | optional | — |
+| `roleName` | Name of role. | `string` | optional | — |
+| `scheduleTypeCode` | Code for schedule / type. | `string` | optional | — |
+| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | optional | — |
+| `scheduleTypeName` | Name of schedule / type. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

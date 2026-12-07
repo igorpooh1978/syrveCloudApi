@@ -1,20 +1,10 @@
-# Ответы Syrve Cloud и ошибки SDK
+# HTTP responses and SDK errors
 
-## Как читать результат
+## Handling results
 
-`Connection` проверяет HTTP-статус до разбора модели успеха. Для метода с сигнатурой `(*Result, error)` используйте результат только при `err == nil`.
+Check `err` before using the success result of a typed call. A failed operation returns the zero value for its success type, such as a nil response pointer, and the error. A non-2xx HTTP response becomes `*syrvecloud.APIError`. A transport or context failure has no HTTP response. A success with an invalid JSON body or an unexpected status can return a decoding or response error.
 
-| Что произошло | Что возвращает SDK | Действие вызывающего кода |
-| --- | --- | --- |
-| Документированный `200` или `201` с моделью JSON | Типизированный результат и `nil` | Читайте поля результата. Необязательные поля могут отсутствовать |
-| Документированный ответ без тела | `nil` у метода с результатом `error` | Считайте HTTP-вызов завершённым |
-| HTTP вне `2xx` после обработки сессией | `nil` и [`*APIError`](#поля-apierror) у метода с моделью | Смотрите `StatusCode`, `Code`, `Message` и `CorrelationID` |
-| Таймаут транспорта, отмена контекста или сбой сети | `nil` и ошибка Go у метода с моделью | Проверяйте `errors.Is` или `errors.As`. HTTP-ответ может отсутствовать |
-| Недокументированный `2xx`, отсутствие ожидаемого JSON или ошибка его декодирования | `nil` и ошибка ответа у метода с моделью | Сверьте статус, Content-Type и тело с контрактом маршрута |
-
-`RefreshAccessToken` возвращает значение `Token`. При ошибке оно будет нулевым. У методов с пустым ответом на успех единственный результат — `error`. Для вызовов через `Connection` тот же разбор ошибок применяется и к низкоуровневым методам `…WithResponse`.
-
-```go
+~~~go
 result, err := conn.ListNomenclatureProductsV2(ctx,
     syrvecloud.NomenclatureV2ProductListRequest{Limit: new(100)}, nil,
 )
@@ -24,110 +14,98 @@ if err != nil {
         log.Printf("Syrve %s %s: HTTP %d, code=%s, correlationId=%s",
             apiErr.Method, apiErr.Path, apiErr.StatusCode, apiErr.Code, apiErr.CorrelationID)
     }
-    return fmt.Errorf("получить номенклатуру: %w", err)
+    return err
 }
-// Здесь можно читать result.Items. Само поле Items необязательное.
-```
+if result.Items != nil {
+    fmt.Println(len(*result.Items))
+}
+~~~
 
-[Запрос, JSON ответа и статусы ListNomenclatureProductsV2](reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2)
+Import `errors`, `fmt`, `log`, and `github.com/igorpooh1978/syrveCloudApi` for this example.
 
-### HTTP-успех и состояние команды
+An HTTP 200 can signal that Syrve accepted an asynchronous command. Check the returned `creationStatus` and use the command's `correlationId` to look up its outcome. An outcome of `Error` can appear in the body of an HTTP 200. [Creating an order](reference/orders.md#createorderv1) · [Checking a command](reference/operations.md#getcommandstatusv1)
 
-При создании заказа HTTP `200` может означать, что Syrve приняла команду. Если `creationStatus` указывает на обработку, проверьте результат по `correlationId` через `GetCommandStatusV1`. При `state: Error` причина находится в данных команды даже при HTTP `200`. [Создание заказа](reference/orders.md#createorderv1) · [Статус команды](reference/operations.md#getcommandstatusv1) · [Руководство Syrve](https://api-eu.syrve.live/docs)
+## APIError fields
 
-## Поля APIError
-
-| Поле Go | Откуда берётся и как использовать |
+| Field | Meaning |
 | --- | --- |
-| `Method`, `Path` | Фактический HTTP-метод и путь запроса, на который пришла ошибка |
-| `StatusCode` | HTTP-статус ответа шлюза или Syrve |
-| `Code` | Основной код. SDK ищет его в `error`, `code` и `errorCode` |
-| `ErrorCode` | Дополнительный машинный код из `errorCode`, если он есть |
-| `Message` | Текст причины, например из `errorDescription`, `message` или `description` |
-| `CorrelationID` | Идентификатор из JSON или заголовка `X-Correlation-ID`, полезен для диагностики |
-| `RetryAfter` | Исходное значение заголовка `Retry-After`, если сервер его прислал |
-| `Details` | Дополнительный JSON из поля `details`, если он есть |
+| `Method`, `Path` | HTTP operation |
+| `StatusCode` | HTTP status from Syrve or an intermediary |
+| `CorrelationID` | Request identifier reported by the service |
+| `Code` | Most specific error code the SDK could extract |
+| `ErrorCode` | Value of the explicit `errorCode` field, when present |
+| `Message` | Service's explanation, when available |
+| `Details` | Structured error details when the response provides them |
+| `RetryAfter` | Raw Retry-After header, which may contain seconds or an HTTP date |
 
-Пример ошибки валидации. Поля конкретных DTO ошибки доступны по ссылкам в таблице ответов каждой операции.
+An error body might contain `{"error":"INVALID_REQUEST","errorDescription":"Missing required field"}` or include fields such as `code`, `errorCode`, and `message`. The SDK preserves status and available diagnostic headers even when the response body is empty, HTML, or invalid JSON. `err.Error()` contains the route and status. Treat diagnostic fields as application data when logging them.
 
-```json
-{
-  "correlationId": "00000000-0000-4000-8000-000000000001",
-  "error": "INVALID_BODY_JSON_FORMAT",
-  "errorDescription": "Missing required request field"
-}
-```
-
-Расширенный вариант может прислать `{"code":"Validation","errorCode":"INVALID","message":"Missing required request field"}`. Если шлюз прислал HTML, пустое или нечитаемое тело, `APIError` всё равно содержит статус и доступные заголовки. Текст `err.Error()` включает маршрут и статус. Содержимое `Message` и `Details` доступно отдельно для диагностики. [Форматы ошибок Syrve](https://api-eu.syrve.live/docs)
-
-## Когда возникает каждый статус
+## HTTP statuses
 
 ### HTTP 400
 
-Запрос отклонён из-за структуры JSON, формата, обязательного поля или бизнес-валидации. Сверьте таблицу полей метода, затем `Code` и `Message`. Повтор с теми же данными вернёт ту же ошибку, если причина остаётся. [Пример полей и статусов создания товара](reference/nomenclature-nomenclatureproduct.md#createnomenclatureproductv2)
+Syrve rejected the request format, parameters, or content. Review the operation's required fields and the reported error details.
 
 ### HTTP 401
 
-Для обычной операции это может быть просроченный или неверный токен либо ограничение API-ключа. SDK запрашивает новый токен и один раз повторяет исходный вызов, если тело можно воспроизвести. При ошибке обновления `APIError.Path` может указывать на `/api/v2/access_token`. При повторном `401` ошибки исходного метода больше не перезапускаются в рамках вызова.
-
-Если `401` пришёл от самого обмена токена, проверьте `appId`, `clientSecret`, `apiKey` и состояние лицензии или ключа. [Обмен токена](reference/authorization.md#refreshaccesstoken) · [Типовые причины Syrve](https://api-eu.syrve.live/docs)
+The Bearer token is missing, invalid, expired, or denied. A protected typed request is retried once after token refresh. A second 401 is returned to the caller. If the exchange itself returns 401, check the application credentials, API key, and permissions. [Token exchange](reference/authorization.md#refreshaccesstoken) · [TokenStore](token-store.md)
 
 ### HTTP 402
 
-Syrve может вернуть этот статус при тех же проблемах доступа, что и при `401`. Проверьте код ошибки, ключ и лицензию. SDK возвращает его как `APIError`. Автоматическое обновление сессии по HTTP-ответу запускается только при `401`. [Разъяснение Syrve](https://api-eu.syrve.live/docs)
+Syrve reports restricted access. Check the error details, key, and license. The SDK returns the response as an APIError.
 
 ### HTTP 403
 
-Токен есть, но операция или указанная организация недоступна с этим ключом. Начните с проверки организаций и прав. У отдельных маршрутов OpenAPI приводит свои условия, смотрите строку статуса в справочнике метода. [Доступные организации](reference/organizations.md#getorganizations)
+The current key cannot perform the operation or access the requested organization. Check organization scope and the route-specific conditions.
 
 ### HTTP 404
 
-Путь или сущность не найдены. Проверьте конкретное условие на странице метода. Например, документированное отсутствие пресета — повод сверить ID в списке пресетов, а не изменять URL. [Получение пресета](reference/reporting-olap.md#getreportingolappresetsv1)
+A resource could not be found. Verify its ID, organization, and the method's response description.
 
 ### HTTP 405
 
-Маршрут существует, но вызван другим HTTP-методом. Сверьте `Method` и точный путь в справочнике. [Индекс методов](operations.md)
+The route does not accept the HTTP method used. Confirm the method and path in OpenAPI.
 
 ### HTTP 408
 
-Время обработки истекло на стороне HTTP-сервиса. Это ответ с `APIError`, отличающийся от истёкшего локального контекста. Перед повтором изменяющей операции проверьте, не завершилась ли она на стороне Syrve. [Ошибки и повторы клиента](client.md#ошибки-и-повторы)
+The HTTP service timed out while processing the request. This is separate from local context cancellation. Confirm the outcome of a state-changing request before retrying it.
 
 ### HTTP 409
 
-Текущее состояние записи конфликтует с операцией. Для части складских документов изменение допускается только в состоянии `NEW`. Для контрагентов OpenAPI также описывает конфликт уникальных реквизитов. [Складской документ](reference/inventory-disassembledocument.md#updateinventorydisassembledocumentv1) · [Контрагенты](reference/inventory-counteragents.md#createinventorycounteragentsv1)
+The request conflicts with existing data or resource state. Examples include trying to edit a document outside draft status or creating a duplicate counterparty. [Inventory documents](reference/inventory-disassembledocument.md#updateinventorydisassembledocumentv1) · [Counterparties](reference/inventory-counteragents.md#createinventorycounteragentsv1)
 
 ### HTTP 410
 
-В `GetCommandStatusV1` передан неизвестный или устаревший `correlationId`. Сверьте, что он взят из ответа на нужную команду и принадлежит той же организации. [Проверка команды](reference/operations.md#getcommandstatusv1)
+In [GetCommandStatusV1](reference/operations.md#getcommandstatusv1), the command ID is unknown or its status is no longer retained. Use the ID from the original command and the same organization.
 
 ### HTTP 422
 
-Синтаксически разобранный запрос не удалось обработать. Уточните причину в JSON Syrve. Если ошибка связана с объёмом чтения, уменьшите период, число организаций или размер страницы. [Разъяснение Syrve](https://api-eu.syrve.live/docs)
+Syrve could parse the request but could not process its data. Consult the response details. Some read operations can exceed a supported volume.
 
 ### HTTP 423
 
-Syrve сообщает о блокировке. Проверьте ключ, лицензию или состояние организации по телу ответа. SDK передаёт ошибку вызывающему коду. [Разъяснение Syrve](https://api-eu.syrve.live/docs)
+Syrve reports a locked key or resource. Check the error details and current record or organization state.
 
 ### HTTP 429
 
-Превышен лимит вызовов API. Уменьшите частоту и учитывайте `RetryAfter`, если заголовок присутствует. SDK возвращает ошибку, расписание повторов задаёт интеграция. [Лимиты Syrve](https://api-eu.syrve.live/docs)
+A rate limit was exceeded. Reduce request frequency and honor `RetryAfter` when present.
 
 ### HTTP 500
 
-Внутренний сбой Syrve. Сохраните путь, код ошибки и `CorrelationID`. При повторяющихся сбоях передайте их в поддержку. Для операций записи сначала проверьте итог на стороне сервиса. [Диагностика Syrve](https://api-eu.syrve.live/docs)
+Syrve reported an internal error. Use the operation and correlation ID to investigate.
 
 ### HTTP 502
 
-Шлюз или внутренний сервис не обработал запрос. У некоторых методов контракт уточняет ошибку RMS. Читайте `Message` и условия конкретной операции, особенно перед повтором запроса записи. [Пример складской операции](reference/inventory-stockoperations.md)
+A gateway or upstream service failed. Some operations describe this as an RMS failure.
 
 ### HTTP 503
 
-Сервис временно недоступен. Проверьте состояние сервиса и контекст вызова, затем решите, безопасно ли повторение. [Пример диагностики Syrve](https://api-eu.syrve.live/docs)
+The service is temporarily unavailable.
 
 ### HTTP 504
 
-Шлюз не дождался ответа внутреннего сервиса. В некоторых методах OpenAPI прямо указывает на таймаут RMS. Из результата HTTP нельзя вывести итог уже отправленной команды записи. [Запрос остатков](reference/inventory-stockbalance.md)
+The gateway timed out waiting for an upstream service. For a state-changing operation, verify the outcome before resubmitting.
 
-### Коды приложения
+### Application error codes
 
-HTTP-статус показывает категорию ошибки, а `Code` или `ErrorCode` уточняет причину. Например, `INVALID_BODY_JSON_FORMAT` указывает на данные запроса, `ORGANIZATION_DENIED` — на права, `TOO_OLD_REVISION` — на слишком старую ревизию. Разбирайте категорию по HTTP, а конкретное действие выбирайте по коду и сообщению метода. [Коды приложения Syrve](https://api-eu.syrve.live/docs)
+Inspect `APIError.Code` and the rest of the response alongside the HTTP status. A route may use the same HTTP status for multiple business conditions. [Operation index](operations.md) · [Syrve Cloud API](https://api-eu.syrve.live/docs)

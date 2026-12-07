@@ -2,58 +2,58 @@
 
 # Discounts and promotions
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-calculateloyaltysyrvev1"></a> `POST /api/1/loyalty/syrve/calculate` | [`CalculateLoyaltySyrveV1`](#calculateloyaltysyrvev1) | [`*V1LoyaltySyrveCalculateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [200](#calculateloyaltysyrvev1-http-200) — Поля `Warnings`, `availablePayments`, `loyaltyProgramResults` и ещё 2 | [400](#calculateloyaltysyrvev1-http-400), [401](#calculateloyaltysyrvev1-http-401), [408](#calculateloyaltysyrvev1-http-408), [500](#calculateloyaltysyrvev1-http-500) |
-| <a name="index-getloyaltysyrvecouponsbyseriesv1"></a> `POST /api/1/loyalty/syrve/coupons/by_series` | [`GetLoyaltySyrveCouponsBySeriesV1`](#getloyaltysyrvecouponsbyseriesv1) | [`*V1LoyaltySyrveCouponsBySeriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [200](#getloyaltysyrvecouponsbyseriesv1-http-200) — Список в `notActivatedCoupon` | [400](#getloyaltysyrvecouponsbyseriesv1-http-400), [401](#getloyaltysyrvecouponsbyseriesv1-http-401), [408](#getloyaltysyrvecouponsbyseriesv1-http-408), [500](#getloyaltysyrvecouponsbyseriesv1-http-500) |
-| <a name="index-getloyaltysyrvecouponsinfov1"></a> `POST /api/1/loyalty/syrve/coupons/info` | [`GetLoyaltySyrveCouponsInfoV1`](#getloyaltysyrvecouponsinfov1) | [`*V1LoyaltySyrveCouponsInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest) | [`*IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [200](#getloyaltysyrvecouponsinfov1-http-200) — Список в `couponInfo` | [400](#getloyaltysyrvecouponsinfov1-http-400), [401](#getloyaltysyrvecouponsinfov1-http-401), [408](#getloyaltysyrvecouponsinfov1-http-408), [500](#getloyaltysyrvecouponsinfov1-http-500) |
-| <a name="index-getloyaltysyrvecouponsseriesv1"></a> `POST /api/1/loyalty/syrve/coupons/series` | [`GetLoyaltySyrveCouponsSeriesV1`](#getloyaltysyrvecouponsseriesv1) | [`*V1LoyaltySyrveCouponsSeriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [200](#getloyaltysyrvecouponsseriesv1-http-200) — Список в `seriesWithNotActivatedCoupons` | [400](#getloyaltysyrvecouponsseriesv1-http-400), [401](#getloyaltysyrvecouponsseriesv1-http-401), [408](#getloyaltysyrvecouponsseriesv1-http-408), [500](#getloyaltysyrvecouponsseriesv1-http-500) |
-| <a name="index-getloyaltysyrvemanualconditionv1"></a> `POST /api/1/loyalty/syrve/manual_condition` | [`GetLoyaltySyrveManualConditionV1`](#getloyaltysyrvemanualconditionv1) | [`*V1LoyaltySyrveManualConditionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [200](#getloyaltysyrvemanualconditionv1-http-200) — Список в `manualConditions` | [400](#getloyaltysyrvemanualconditionv1-http-400), [401](#getloyaltysyrvemanualconditionv1-http-401), [408](#getloyaltysyrvemanualconditionv1-http-408), [500](#getloyaltysyrvemanualconditionv1-http-500) |
-| <a name="index-getloyaltysyrveprogramv1"></a> `POST /api/1/loyalty/syrve/program` | [`GetLoyaltySyrveProgramV1`](#getloyaltysyrveprogramv1) | [`*V1LoyaltySyrveProgramRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest) | [`*IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [200](#getloyaltysyrveprogramv1-http-200) — Список в `Programs` | [400](#getloyaltysyrveprogramv1-http-400), [401](#getloyaltysyrveprogramv1-http-401), [408](#getloyaltysyrveprogramv1-http-408), [500](#getloyaltysyrveprogramv1-http-500) |
+| <a name="index-calculateloyaltysyrvev1"></a> `POST /api/1/loyalty/syrve/calculate` | [`CalculateLoyaltySyrveV1`](#calculateloyaltysyrvev1) | [`*V1LoyaltySyrveCalculateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [200](#calculateloyaltysyrvev1-http-200) — Fields `Warnings`, `availablePayments`, `loyaltyProgramResults` and 2 more | [400](#calculateloyaltysyrvev1-http-400), [401](#calculateloyaltysyrvev1-http-401), [408](#calculateloyaltysyrvev1-http-408), [500](#calculateloyaltysyrvev1-http-500) |
+| <a name="index-getloyaltysyrvecouponsbyseriesv1"></a> `POST /api/1/loyalty/syrve/coupons/by_series` | [`GetLoyaltySyrveCouponsBySeriesV1`](#getloyaltysyrvecouponsbyseriesv1) | [`*V1LoyaltySyrveCouponsBySeriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [200](#getloyaltysyrvecouponsbyseriesv1-http-200) — List in `notActivatedCoupon` | [400](#getloyaltysyrvecouponsbyseriesv1-http-400), [401](#getloyaltysyrvecouponsbyseriesv1-http-401), [408](#getloyaltysyrvecouponsbyseriesv1-http-408), [500](#getloyaltysyrvecouponsbyseriesv1-http-500) |
+| <a name="index-getloyaltysyrvecouponsinfov1"></a> `POST /api/1/loyalty/syrve/coupons/info` | [`GetLoyaltySyrveCouponsInfoV1`](#getloyaltysyrvecouponsinfov1) | [`*V1LoyaltySyrveCouponsInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest) | [`*IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [200](#getloyaltysyrvecouponsinfov1-http-200) — List in `couponInfo` | [400](#getloyaltysyrvecouponsinfov1-http-400), [401](#getloyaltysyrvecouponsinfov1-http-401), [408](#getloyaltysyrvecouponsinfov1-http-408), [500](#getloyaltysyrvecouponsinfov1-http-500) |
+| <a name="index-getloyaltysyrvecouponsseriesv1"></a> `POST /api/1/loyalty/syrve/coupons/series` | [`GetLoyaltySyrveCouponsSeriesV1`](#getloyaltysyrvecouponsseriesv1) | [`*V1LoyaltySyrveCouponsSeriesRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [200](#getloyaltysyrvecouponsseriesv1-http-200) — List in `seriesWithNotActivatedCoupons` | [400](#getloyaltysyrvecouponsseriesv1-http-400), [401](#getloyaltysyrvecouponsseriesv1-http-401), [408](#getloyaltysyrvecouponsseriesv1-http-408), [500](#getloyaltysyrvecouponsseriesv1-http-500) |
+| <a name="index-getloyaltysyrvemanualconditionv1"></a> `POST /api/1/loyalty/syrve/manual_condition` | [`GetLoyaltySyrveManualConditionV1`](#getloyaltysyrvemanualconditionv1) | [`*V1LoyaltySyrveManualConditionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [200](#getloyaltysyrvemanualconditionv1-http-200) — List in `manualConditions` | [400](#getloyaltysyrvemanualconditionv1-http-400), [401](#getloyaltysyrvemanualconditionv1-http-401), [408](#getloyaltysyrvemanualconditionv1-http-408), [500](#getloyaltysyrvemanualconditionv1-http-500) |
+| <a name="index-getloyaltysyrveprogramv1"></a> `POST /api/1/loyalty/syrve/program` | [`GetLoyaltySyrveProgramV1`](#getloyaltysyrveprogramv1) | [`*V1LoyaltySyrveProgramRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest) | [`*IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [200](#getloyaltysyrveprogramv1-http-200) — List in `Programs` | [400](#getloyaltysyrveprogramv1-http-400), [401](#getloyaltysyrveprogramv1-http-401), [408](#getloyaltysyrveprogramv1-http-408), [500](#getloyaltysyrveprogramv1-http-500) |
 
 ## CalculateLoyaltySyrveV1
 
-[К строке в таблице](#index-calculateloyaltysyrvev1)
+[Back to the operation table](#index-calculateloyaltysyrvev1)
 
 `POST /api/1/loyalty/syrve/calculate`
 
-Рассчитывает данные ресурса `syrve` в группе «Discounts and promotions».
+Calculates the `syrve` resource in Discounts and promotions.
 
 ```go
 CalculateLoyaltySyrveV1(ctx context.Context, request *V1LoyaltySyrveCalculateRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCalculateCheckinResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="calculateloyaltysyrvev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCalculateRequest`](../../models.gen.go#L2976).
+Pass a [`*V1LoyaltySyrveCalculateRequest`](../../models.gen.go#L2976) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultCalculateCheckinRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest).
+The JSON model is [`IikoNetLoyaltyResultCalculateCheckinRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `applicableManualConditions` | Список — `applicable` / ручной ввод / `conditions`. | массив `string` (`uuid`) | необязательное | — |
-| `availablePaymentMarketingCampaignIds` | Список идентификаторов — `available` / оплата / `marketing` / `campaign`. | массив `string` (`uuid`) | необязательное | — |
-| `coupon` | Купон лояльности, привязанный к записи. В модели заказа предпочтительное поле находится в loyaltyInfo. | `string` | необязательное | — |
-| `dynamicDiscounts` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultDynamicDiscount`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-dynamicdiscount) | необязательное | — |
-| `isLoyaltyTraceEnabled` | Признак — лояльность / `trace` / включение. | `boolean` | необязательное | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsDeliveriesRequestCreateOrderOrder`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-order)) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `referrerId` | Идентификатор — `referrer`. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `applicableManualConditions` | List of `applicable` / manual / `conditions`. | array of `string` (`uuid`) | optional | — |
+| `availablePaymentMarketingCampaignIds` | IDs of `available` / payment / `marketing` / `campaign`. | array of `string` (`uuid`) | optional | — |
+| `coupon` | Coupon associated with the operation. | `string` | optional | — |
+| `dynamicDiscounts` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultDynamicDiscount`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-dynamicdiscount) | optional | — |
+| `isLoyaltyTraceEnabled` | Indicates loyalty / `trace` / enabled. | `boolean` | optional | — |
+| `order` | Order details. The nested model defines items, payments, and related fields. | `allOf` ([`ContractsDeliveriesRequestCreateOrderOrder`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-request-createorder-order)) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `referrerId` | ID of `referrer`. | `string` (`uuid`) | optional, nullable | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -70,9 +70,9 @@ CalculateLoyaltySyrveV1(ctx context.Context, request *V1LoyaltySyrveCalculateReq
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCalculateRequest
@@ -83,35 +83,35 @@ result, err := conn.CalculateLoyaltySyrveV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateloyaltysyrvev1-http-200) | Поля `Warnings`, `availablePayments`, `loyaltyProgramResults` и ещё 2 | [`IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1794) |
-| [400 Bad Request](../errors.md#http-400) | <a name="calculateloyaltysyrvev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="calculateloyaltysyrvev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="calculateloyaltysyrvev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateloyaltysyrvev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#calculateloyaltysyrvev1-http-200) | Fields `Warnings`, `availablePayments`, `loyaltyProgramResults` and 2 more | [`IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1794) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateloyaltysyrvev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateloyaltysyrvev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="calculateloyaltysyrvev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateloyaltysyrvev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CalculateLoyaltySyrveV1 HTTP 200
 
-Поля `Warnings`, `availablePayments`, `loyaltyProgramResults` и ещё 2.
+Fields `Warnings`, `availablePayments`, `loyaltyProgramResults` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `Warnings` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultWarningInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo) | необязательное | — |
-| `availablePayments` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultAvailablePayment`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-availablepayment) | необязательное | — |
-| `loyaltyProgramResults` | Список — лояльность / `program` / `results`. | массив [`IikoNetLoyaltyResultLoyaltyProgramResult`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-loyaltyprogramresult) | необязательное | — |
-| `loyaltyTrace` | Данные — лояльность / `trace`. | `string` | необязательное | — |
-| `validationWarnings` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
+| `Warnings` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultWarningInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo) | optional | — |
+| `availablePayments` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultAvailablePayment`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-availablepayment) | optional | — |
+| `loyaltyProgramResults` | List of loyalty / `program` / `results`. | array of [`IikoNetLoyaltyResultLoyaltyProgramResult`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-loyaltyprogramresult) | optional | — |
+| `loyaltyTrace` | Data for loyalty / `trace`. | `string` | optional | — |
+| `validationWarnings` | See the OpenAPI schema description for details. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -119,38 +119,38 @@ if err != nil {
 
 ## GetLoyaltySyrveCouponsBySeriesV1
 
-[К строке в таблице](#index-getloyaltysyrvecouponsbyseriesv1)
+[Back to the operation table](#index-getloyaltysyrvecouponsbyseriesv1)
 
 `POST /api/1/loyalty/syrve/coupons/by_series`
 
-Получает данные для `coupons/by_series` в группе «Discounts and promotions».
+Reads `coupons/by_series` data in Discounts and promotions.
 
 ```go
 GetLoyaltySyrveCouponsBySeriesV1(ctx context.Context, request *V1LoyaltySyrveCouponsBySeriesRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultNotActivatedCouponResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecouponsbyseriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCouponsBySeriesRequest`](../../models.gen.go#L2985).
+Pass a [`*V1LoyaltySyrveCouponsBySeriesRequest`](../../models.gen.go#L2985) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultNotActivatedCouponRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest).
+The JSON model is [`IikoNetLoyaltyResultNotActivatedCouponRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `page` | Подробности приведены в описании схемы OpenAPI. | `integer` (`int32`) | необязательное | — |
-| `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
-| `series` | Серия документа или идентификатора соответствующей модели. | `string` | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `page` | See the OpenAPI schema description for details. | `integer` (`int32`) | optional | — |
+| `pageSize` | Data for `page` / size. | `integer` (`int32`) | optional | — |
+| `series` | Series to which the record belongs, such as a coupon series. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -159,9 +159,9 @@ GetLoyaltySyrveCouponsBySeriesV1(ctx context.Context, request *V1LoyaltySyrveCou
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCouponsBySeriesRequest
@@ -172,31 +172,31 @@ result, err := conn.GetLoyaltySyrveCouponsBySeriesV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsbyseriesv1-http-200) | Список в `notActivatedCoupon` | [`IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1875) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsbyseriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsbyseriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsbyseriesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsbyseriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecouponsbyseriesv1-http-200) | List in `notActivatedCoupon` | [`IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1875) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsbyseriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsbyseriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsbyseriesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsbyseriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCouponsBySeriesV1 HTTP 200
 
-Список в `notActivatedCoupon`.
+List in `notActivatedCoupon`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `notActivatedCoupon` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultNotActivatedCoupon`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcoupon) | необязательное | — |
+| `notActivatedCoupon` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultNotActivatedCoupon`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcoupon) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -204,37 +204,37 @@ if err != nil {
 
 ## GetLoyaltySyrveCouponsInfoV1
 
-[К строке в таблице](#index-getloyaltysyrvecouponsinfov1)
+[Back to the operation table](#index-getloyaltysyrvecouponsinfov1)
 
 `POST /api/1/loyalty/syrve/coupons/info`
 
-Получает данные для `coupons/info` в группе «Discounts and promotions».
+Reads `coupons/info` data in Discounts and promotions.
 
 ```go
 GetLoyaltySyrveCouponsInfoV1(ctx context.Context, request *V1LoyaltySyrveCouponsInfoRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultCouponInfoResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecouponsinfov1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCouponsInfoRequest`](../../models.gen.go#L2988).
+Pass a [`*V1LoyaltySyrveCouponsInfoRequest`](../../models.gen.go#L2988) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultCouponInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest).
+The JSON model is [`IikoNetLoyaltyResultCouponInfoRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `series` | Серия документа или идентификатора соответствующей модели. | `string` | необязательное | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `series` | Series to which the record belongs, such as a coupon series. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -243,9 +243,9 @@ GetLoyaltySyrveCouponsInfoV1(ctx context.Context, request *V1LoyaltySyrveCoupons
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCouponsInfoRequest
@@ -256,31 +256,31 @@ result, err := conn.GetLoyaltySyrveCouponsInfoV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsinfov1-http-200) | Список в `couponInfo` | [`IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [`*IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1827) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsinfov1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsinfov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsinfov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsinfov1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecouponsinfov1-http-200) | List in `couponInfo` | [`IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [`*IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1827) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsinfov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsinfov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsinfov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsinfov1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCouponsInfoV1 HTTP 200
 
-Список в `couponInfo`.
+List in `couponInfo`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `couponInfo` | Сведения — `coupon`. | массив [`IikoNetLoyaltyResultCouponInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinfo) | необязательное | — |
+| `couponInfo` | Details for `coupon`. | array of [`IikoNetLoyaltyResultCouponInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinfo) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -288,35 +288,35 @@ if err != nil {
 
 ## GetLoyaltySyrveCouponsSeriesV1
 
-[К строке в таблице](#index-getloyaltysyrvecouponsseriesv1)
+[Back to the operation table](#index-getloyaltysyrvecouponsseriesv1)
 
 `POST /api/1/loyalty/syrve/coupons/series`
 
-Получает данные для `coupons/series` в группе «Discounts and promotions».
+Reads `coupons/series` data in Discounts and promotions.
 
 ```go
 GetLoyaltySyrveCouponsSeriesV1(ctx context.Context, request *V1LoyaltySyrveCouponsSeriesRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecouponsseriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCouponsSeriesRequest`](../../models.gen.go#L2991).
+Pass a [`*V1LoyaltySyrveCouponsSeriesRequest`](../../models.gen.go#L2991) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest).
+The JSON model is [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -324,9 +324,9 @@ GetLoyaltySyrveCouponsSeriesV1(ctx context.Context, request *V1LoyaltySyrveCoupo
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCouponsSeriesRequest
@@ -337,31 +337,31 @@ result, err := conn.GetLoyaltySyrveCouponsSeriesV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsseriesv1-http-200) | Список в `seriesWithNotActivatedCoupons` | [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1887) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsseriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsseriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsseriesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsseriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecouponsseriesv1-http-200) | List in `seriesWithNotActivatedCoupons` | [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1887) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsseriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsseriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsseriesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecouponsseriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCouponsSeriesV1 HTTP 200
 
-Список в `seriesWithNotActivatedCoupons`.
+List in `seriesWithNotActivatedCoupons`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `seriesWithNotActivatedCoupons` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetLoyaltyResultSeriesWithNotActivatedCoupons`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcoupons) | необязательное | — |
+| `seriesWithNotActivatedCoupons` | See the OpenAPI schema description for details. | array of [`IikoNetLoyaltyResultSeriesWithNotActivatedCoupons`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcoupons) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -369,35 +369,35 @@ if err != nil {
 
 ## GetLoyaltySyrveManualConditionV1
 
-[К строке в таблице](#index-getloyaltysyrvemanualconditionv1)
+[Back to the operation table](#index-getloyaltysyrvemanualconditionv1)
 
 `POST /api/1/loyalty/syrve/manual_condition`
 
-Получает данные для `syrve/manual_condition` в группе «Discounts and promotions».
+Reads `syrve/manual_condition` data in Discounts and promotions.
 
 ```go
 GetLoyaltySyrveManualConditionV1(ctx context.Context, request *V1LoyaltySyrveManualConditionRequest, timeoutSeconds *int) (*IikoNetLoyaltyResultGetManualConditionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvemanualconditionv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveManualConditionRequest`](../../models.gen.go#L3042).
+Pass a [`*V1LoyaltySyrveManualConditionRequest`](../../models.gen.go#L3042) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetCommonGetByOrganizationIdRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest).
+The JSON model is [`IikoNetCommonGetByOrganizationIdRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -405,9 +405,9 @@ GetLoyaltySyrveManualConditionV1(ctx context.Context, request *V1LoyaltySyrveMan
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveManualConditionRequest
@@ -418,31 +418,31 @@ result, err := conn.GetLoyaltySyrveManualConditionV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvemanualconditionv1-http-200) | Список в `manualConditions` | [`IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1857) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvemanualconditionv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvemanualconditionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvemanualconditionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvemanualconditionv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvemanualconditionv1-http-200) | List in `manualConditions` | [`IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1857) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvemanualconditionv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvemanualconditionv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvemanualconditionv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvemanualconditionv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveManualConditionV1 HTTP 200
 
-Список в `manualConditions`.
+List in `manualConditions`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `manualConditions` | Список — ручной ввод / `conditions`. | массив [`IikoNetLoyaltyResultManualConditionInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-manualconditioninfo) | необязательное | — |
+| `manualConditions` | List of manual / `conditions`. | array of [`IikoNetLoyaltyResultManualConditionInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-manualconditioninfo) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -450,36 +450,36 @@ if err != nil {
 
 ## GetLoyaltySyrveProgramV1
 
-[К строке в таблице](#index-getloyaltysyrveprogramv1)
+[Back to the operation table](#index-getloyaltysyrveprogramv1)
 
 `POST /api/1/loyalty/syrve/program`
 
-Получает данные для `syrve/program` в группе «Discounts and promotions».
+Reads `syrve/program` data in Discounts and promotions.
 
 ```go
 GetLoyaltySyrveProgramV1(ctx context.Context, request *V1LoyaltySyrveProgramRequest, timeoutSeconds *int) (*IikoNetOrganizationGetProgramsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrveprogramv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveProgramRequest`](../../models.gen.go#L3051).
+Pass a [`*V1LoyaltySyrveProgramRequest`](../../models.gen.go#L3051) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetOrganizationGetProgramsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest).
+The JSON model is [`IikoNetOrganizationGetProgramsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `withoutMarketingCampaigns` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное, допускает `null` | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `withoutMarketingCampaigns` | See the OpenAPI schema description for details. | `boolean` | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -487,9 +487,9 @@ GetLoyaltySyrveProgramV1(ctx context.Context, request *V1LoyaltySyrveProgramRequ
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveProgramRequest
@@ -500,31 +500,31 @@ result, err := conn.GetLoyaltySyrveProgramV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrveprogramv1-http-200) | Список в `Programs` | [`IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [`*IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L1938) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrveprogramv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrveprogramv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrveprogramv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrveprogramv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrveprogramv1-http-200) | List in `Programs` | [`IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [`*IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L1938) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrveprogramv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrveprogramv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrveprogramv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrveprogramv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveProgramV1 HTTP 200
 
-Список в `Programs`.
+List in `Programs`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `Programs` | Подробности приведены в описании схемы OpenAPI. | массив [`IikoNetOrganizationLoyaltyProgram`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-loyaltyprogram) | необязательное | — |
+| `Programs` | See the OpenAPI schema description for details. | array of [`IikoNetOrganizationLoyaltyProgram`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-loyaltyprogram) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

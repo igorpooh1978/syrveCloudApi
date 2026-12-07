@@ -2,46 +2,46 @@
 
 # Finance.BalanceSheet
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancebalancesheetsv1"></a> `POST /api/finance/v1/balance-sheet/list` | [`ListFinanceBalanceSheetsV1`](#listfinancebalancesheetsv1) | [`FinanceV1BalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest) | [`*FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [200](#listfinancebalancesheetsv1-http-200) — Поля `balanceAt`, `balances` | [400](#listfinancebalancesheetsv1-http-400), [401](#listfinancebalancesheetsv1-http-401), [403](#listfinancebalancesheetsv1-http-403), [404](#listfinancebalancesheetsv1-http-404), [429](#listfinancebalancesheetsv1-http-429), [500](#listfinancebalancesheetsv1-http-500), [502](#listfinancebalancesheetsv1-http-502) |
+| <a name="index-listfinancebalancesheetsv1"></a> `POST /api/finance/v1/balance-sheet/list` | [`ListFinanceBalanceSheetsV1`](#listfinancebalancesheetsv1) | [`FinanceV1BalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest) | [`*FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [200](#listfinancebalancesheetsv1-http-200) — Fields `balanceAt`, `balances` | [400](#listfinancebalancesheetsv1-http-400), [401](#listfinancebalancesheetsv1-http-401), [403](#listfinancebalancesheetsv1-http-403), [404](#listfinancebalancesheetsv1-http-404), [429](#listfinancebalancesheetsv1-http-429), [500](#listfinancebalancesheetsv1-http-500), [502](#listfinancebalancesheetsv1-http-502) |
 
 ## ListFinanceBalanceSheetsV1
 
-[К строке в таблице](#index-listfinancebalancesheetsv1)
+[Back to the operation table](#index-listfinancebalancesheetsv1)
 
 `POST /api/finance/v1/balance-sheet/list`
 
-Получает список данные ресурса `balance-sheet` в группе «Finance.BalanceSheet».
+Lists the `balance-sheet` resource in Finance.BalanceSheet.
 
 ```go
 ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetListRequest, timeoutSeconds *int) (*FinanceBalancesheetBalanceSheetListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinancebalancesheetsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1BalanceSheetListRequest`](../../models.gen.go#L1608).
+Pass a [`FinanceV1BalanceSheetListRequest`](../../models.gen.go#L1608) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceBalancesheetBalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest).
+The JSON model is [`FinanceBalancesheetBalanceSheetListRequest`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
+| `balanceAt` | Data for balance / `at`. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -51,9 +51,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1BalanceSheetListRequest
@@ -64,35 +64,35 @@ result, err := conn.ListFinanceBalanceSheetsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancebalancesheetsv1-http-200) | Поля `balanceAt`, `balances` | [`FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1536) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinancebalancesheetsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancebalancesheetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinancebalancesheetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listfinancebalancesheetsv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancebalancesheetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancebalancesheetsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancebalancesheetsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinancebalancesheetsv1-http-200) | Fields `balanceAt`, `balances` | [`FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1536) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancebalancesheetsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancebalancesheetsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancebalancesheetsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listfinancebalancesheetsv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancebalancesheetsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancebalancesheetsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancebalancesheetsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceBalanceSheetsV1 HTTP 200
 
-Поля `balanceAt`, `balances`.
+Fields `balanceAt`, `balances`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `balanceAt` | Данные — остаток или баланс / `at`. | `string` | необязательное | — |
-| `balances` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | необязательное | — |
+| `balanceAt` | Data for balance / `at`. | `string` | optional | — |
+| `balances` | See the OpenAPI schema description for details. | array of [`FinanceBalancesheetBalanceItem`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balanceitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

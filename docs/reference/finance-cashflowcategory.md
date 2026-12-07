@@ -2,53 +2,53 @@
 
 # Finance.CashFlowCategory
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/create` | [`CreateFinanceCashFlowCategoryV1`](#createfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [201](#createfinancecashflowcategoryv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#createfinancecashflowcategoryv1-http-400), [401](#createfinancecashflowcategoryv1-http-401), [403](#createfinancecashflowcategoryv1-http-403), [404](#createfinancecashflowcategoryv1-http-404), [409](#createfinancecashflowcategoryv1-http-409), [422](#createfinancecashflowcategoryv1-http-422), [429](#createfinancecashflowcategoryv1-http-429), [500](#createfinancecashflowcategoryv1-http-500), [502](#createfinancecashflowcategoryv1-http-502) |
-| <a name="index-deletefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/delete` | [`DeleteFinanceCashFlowCategoryV1`](#deletefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#deletefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#deletefinancecashflowcategoryv1-http-400), [401](#deletefinancecashflowcategoryv1-http-401), [403](#deletefinancecashflowcategoryv1-http-403), [404](#deletefinancecashflowcategoryv1-http-404), [409](#deletefinancecashflowcategoryv1-http-409), [422](#deletefinancecashflowcategoryv1-http-422), [429](#deletefinancecashflowcategoryv1-http-429), [500](#deletefinancecashflowcategoryv1-http-500), [502](#deletefinancecashflowcategoryv1-http-502) |
-| <a name="index-getfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/get` | [`GetFinanceCashFlowCategoryV1`](#getfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#getfinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#getfinancecashflowcategoryv1-http-400), [401](#getfinancecashflowcategoryv1-http-401), [403](#getfinancecashflowcategoryv1-http-403), [404](#getfinancecashflowcategoryv1-http-404), [429](#getfinancecashflowcategoryv1-http-429), [500](#getfinancecashflowcategoryv1-http-500), [502](#getfinancecashflowcategoryv1-http-502) |
-| <a name="index-listfinancecashflowcategoriesv1"></a> `POST /api/finance/v1/cash-flow-category/list` | [`ListFinanceCashFlowCategoriesV1`](#listfinancecashflowcategoriesv1) | [`FinanceV1CashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [200](#listfinancecashflowcategoriesv1-http-200) — Поля `cashFlowCategories`, `count` | [400](#listfinancecashflowcategoriesv1-http-400), [401](#listfinancecashflowcategoriesv1-http-401), [403](#listfinancecashflowcategoriesv1-http-403), [429](#listfinancecashflowcategoriesv1-http-429), [500](#listfinancecashflowcategoriesv1-http-500), [502](#listfinancecashflowcategoriesv1-http-502) |
-| <a name="index-restorefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/restore` | [`RestoreFinanceCashFlowCategoryV1`](#restorefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#restorefinancecashflowcategoryv1-http-200) — Поля `affectedIds`, `id`, `isDeleted` | [400](#restorefinancecashflowcategoryv1-http-400), [401](#restorefinancecashflowcategoryv1-http-401), [403](#restorefinancecashflowcategoryv1-http-403), [404](#restorefinancecashflowcategoryv1-http-404), [409](#restorefinancecashflowcategoryv1-http-409), [422](#restorefinancecashflowcategoryv1-http-422), [429](#restorefinancecashflowcategoryv1-http-429), [500](#restorefinancecashflowcategoryv1-http-500), [502](#restorefinancecashflowcategoryv1-http-502) |
-| <a name="index-updatefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/update` | [`UpdateFinanceCashFlowCategoryV1`](#updatefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#updatefinancecashflowcategoryv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [400](#updatefinancecashflowcategoryv1-http-400), [401](#updatefinancecashflowcategoryv1-http-401), [403](#updatefinancecashflowcategoryv1-http-403), [404](#updatefinancecashflowcategoryv1-http-404), [409](#updatefinancecashflowcategoryv1-http-409), [422](#updatefinancecashflowcategoryv1-http-422), [429](#updatefinancecashflowcategoryv1-http-429), [500](#updatefinancecashflowcategoryv1-http-500), [502](#updatefinancecashflowcategoryv1-http-502) |
+| <a name="index-createfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/create` | [`CreateFinanceCashFlowCategoryV1`](#createfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [201](#createfinancecashflowcategoryv1-http-201) — Resource created with fields `code`, `createdAt`, `deletedAt` and 6 more | [400](#createfinancecashflowcategoryv1-http-400), [401](#createfinancecashflowcategoryv1-http-401), [403](#createfinancecashflowcategoryv1-http-403), [404](#createfinancecashflowcategoryv1-http-404), [409](#createfinancecashflowcategoryv1-http-409), [422](#createfinancecashflowcategoryv1-http-422), [429](#createfinancecashflowcategoryv1-http-429), [500](#createfinancecashflowcategoryv1-http-500), [502](#createfinancecashflowcategoryv1-http-502) |
+| <a name="index-deletefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/delete` | [`DeleteFinanceCashFlowCategoryV1`](#deletefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#deletefinancecashflowcategoryv1-http-200) — Fields `affectedIds`, `id`, `isDeleted` | [400](#deletefinancecashflowcategoryv1-http-400), [401](#deletefinancecashflowcategoryv1-http-401), [403](#deletefinancecashflowcategoryv1-http-403), [404](#deletefinancecashflowcategoryv1-http-404), [409](#deletefinancecashflowcategoryv1-http-409), [422](#deletefinancecashflowcategoryv1-http-422), [429](#deletefinancecashflowcategoryv1-http-429), [500](#deletefinancecashflowcategoryv1-http-500), [502](#deletefinancecashflowcategoryv1-http-502) |
+| <a name="index-getfinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/get` | [`GetFinanceCashFlowCategoryV1`](#getfinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#getfinancecashflowcategoryv1-http-200) — Fields `code`, `createdAt`, `deletedAt` and 6 more | [400](#getfinancecashflowcategoryv1-http-400), [401](#getfinancecashflowcategoryv1-http-401), [403](#getfinancecashflowcategoryv1-http-403), [404](#getfinancecashflowcategoryv1-http-404), [429](#getfinancecashflowcategoryv1-http-429), [500](#getfinancecashflowcategoryv1-http-500), [502](#getfinancecashflowcategoryv1-http-502) |
+| <a name="index-listfinancecashflowcategoriesv1"></a> `POST /api/finance/v1/cash-flow-category/list` | [`ListFinanceCashFlowCategoriesV1`](#listfinancecashflowcategoriesv1) | [`FinanceV1CashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [200](#listfinancecashflowcategoriesv1-http-200) — Fields `cashFlowCategories`, `count` | [400](#listfinancecashflowcategoriesv1-http-400), [401](#listfinancecashflowcategoriesv1-http-401), [403](#listfinancecashflowcategoriesv1-http-403), [429](#listfinancecashflowcategoriesv1-http-429), [500](#listfinancecashflowcategoriesv1-http-500), [502](#listfinancecashflowcategoriesv1-http-502) |
+| <a name="index-restorefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/restore` | [`RestoreFinanceCashFlowCategoryV1`](#restorefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [200](#restorefinancecashflowcategoryv1-http-200) — Fields `affectedIds`, `id`, `isDeleted` | [400](#restorefinancecashflowcategoryv1-http-400), [401](#restorefinancecashflowcategoryv1-http-401), [403](#restorefinancecashflowcategoryv1-http-403), [404](#restorefinancecashflowcategoryv1-http-404), [409](#restorefinancecashflowcategoryv1-http-409), [422](#restorefinancecashflowcategoryv1-http-422), [429](#restorefinancecashflowcategoryv1-http-429), [500](#restorefinancecashflowcategoryv1-http-500), [502](#restorefinancecashflowcategoryv1-http-502) |
+| <a name="index-updatefinancecashflowcategoryv1"></a> `POST /api/finance/v1/cash-flow-category/update` | [`UpdateFinanceCashFlowCategoryV1`](#updatefinancecashflowcategoryv1) | [`FinanceV1CashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [200](#updatefinancecashflowcategoryv1-http-200) — Fields `code`, `createdAt`, `deletedAt` and 6 more | [400](#updatefinancecashflowcategoryv1-http-400), [401](#updatefinancecashflowcategoryv1-http-401), [403](#updatefinancecashflowcategoryv1-http-403), [404](#updatefinancecashflowcategoryv1-http-404), [409](#updatefinancecashflowcategoryv1-http-409), [422](#updatefinancecashflowcategoryv1-http-422), [429](#updatefinancecashflowcategoryv1-http-429), [500](#updatefinancecashflowcategoryv1-http-500), [502](#updatefinancecashflowcategoryv1-http-502) |
 
 ## CreateFinanceCashFlowCategoryV1
 
-[К строке в таблице](#index-createfinancecashflowcategoryv1)
+[Back to the operation table](#index-createfinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/create`
 
-Создаёт данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Creates the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryCreateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createfinancecashflowcategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryCreateRequest`](../../models.gen.go#L1611).
+Pass a [`FinanceV1CashFlowCategoryCreateRequest`](../../models.gen.go#L1611) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -58,9 +58,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryCreateRequest
@@ -71,45 +71,45 @@ result, err := conn.CreateFinanceCashFlowCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinancecashflowcategoryv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createfinancecashflowcategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createfinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createfinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="createfinancecashflowcategoryv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinancecashflowcategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createfinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createfinancecashflowcategoryv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createfinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createfinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createfinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createfinancecashflowcategoryv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createfinancecashflowcategoryv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createfinancecashflowcategoryv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinancecashflowcategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinancecashflowcategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createfinancecashflowcategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateFinanceCashFlowCategoryV1 HTTP 201
 
-Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 6.
+Resource created with fields `code`, `createdAt`, `deletedAt` and 6 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -120,35 +120,35 @@ if err != nil {
 
 ## DeleteFinanceCashFlowCategoryV1
 
-[К строке в таблице](#index-deletefinancecashflowcategoryv1)
+[Back to the operation table](#index-deletefinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/delete`
 
-Удаляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Deletes the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryDeleteRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletefinancecashflowcategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryDeleteRequest`](../../models.gen.go#L1614).
+Pass a [`FinanceV1CashFlowCategoryDeleteRequest`](../../models.gen.go#L1614) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorydeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -156,9 +156,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryDeleteRequest
@@ -169,38 +169,38 @@ result, err := conn.DeleteFinanceCashFlowCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletefinancecashflowcategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deletefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="deletefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="deletefinancecashflowcategoryv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletefinancecashflowcategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deletefinancecashflowcategoryv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="deletefinancecashflowcategoryv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deletefinancecashflowcategoryv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletefinancecashflowcategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletefinancecashflowcategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletefinancecashflowcategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteFinanceCashFlowCategoryV1 HTTP 200
 
-Поля `affectedIds`, `id`, `isDeleted`.
+Fields `affectedIds`, `id`, `isDeleted`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `affectedIds` | Список идентификаторов — `affected`. | массив `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `affectedIds` | IDs of `affected`. | array of `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -210,35 +210,35 @@ if err != nil {
 
 ## GetFinanceCashFlowCategoryV1
 
-[К строке в таблице](#index-getfinancecashflowcategoryv1)
+[Back to the operation table](#index-getfinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/get`
 
-Читает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Reads the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryGetRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getfinancecashflowcategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryGetRequest`](../../models.gen.go#L1617).
+Pass a [`FinanceV1CashFlowCategoryGetRequest`](../../models.gen.go#L1617) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorygetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -246,9 +246,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryGetRequest
@@ -259,43 +259,43 @@ result, err := conn.GetFinanceCashFlowCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getfinancecashflowcategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getfinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getfinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getfinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinancecashflowcategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getfinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getfinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getfinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getfinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getfinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getfinancecashflowcategoryv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinancecashflowcategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinancecashflowcategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getfinancecashflowcategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetFinanceCashFlowCategoryV1 HTTP 200
 
-Поля `code`, `createdAt`, `deletedAt` и ещё 6.
+Fields `code`, `createdAt`, `deletedAt` and 6 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -306,37 +306,37 @@ if err != nil {
 
 ## ListFinanceCashFlowCategoriesV1
 
-[К строке в таблице](#index-listfinancecashflowcategoriesv1)
+[Back to the operation table](#index-listfinancecashflowcategoriesv1)
 
 `POST /api/finance/v1/cash-flow-category/list`
 
-Получает список данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Lists the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCategoryListRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinancecashflowcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryListRequest`](../../models.gen.go#L1620).
+Pass a [`FinanceV1CashFlowCategoryListRequest`](../../models.gen.go#L1620) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`FinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
+| `filters` | Conditions that select records. | array of [`FinanceCashflowcategoriesFilter`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-filter) | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | required | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -348,9 +348,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryListRequest
@@ -361,36 +361,36 @@ result, err := conn.ListFinanceCashFlowCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Поля `cashFlowCategories`, `count` | [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1557) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinancecashflowcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancecashflowcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinancecashflowcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancecashflowcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancecashflowcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancecashflowcategoriesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Fields `cashFlowCategories`, `count` | [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1557) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancecashflowcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancecashflowcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancecashflowcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancecashflowcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancecashflowcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancecashflowcategoriesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceCashFlowCategoriesV1 HTTP 200
 
-Поля `cashFlowCategories`, `count`.
+Fields `cashFlowCategories`, `count`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cashFlowCategories` | Список — наличные / `flow` / `categories`. | массив [`FinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | необязательное | — |
-| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `cashFlowCategories` | List of cash / `flow` / `categories`. | array of [`FinanceCashflowcategoriesCashFlowCategory`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategory) | optional | — |
+| `count` | Number of items or records. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -401,36 +401,36 @@ if err != nil {
 
 ## RestoreFinanceCashFlowCategoryV1
 
-[К строке в таблице](#index-restorefinancecashflowcategoryv1)
+[Back to the operation table](#index-restorefinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/restore`
 
-Восстанавливает данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Restores the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryRestoreRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorefinancecashflowcategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryRestoreRequest`](../../models.gen.go#L1623).
+Pass a [`FinanceV1CashFlowCategoryRestoreRequest`](../../models.gen.go#L1623) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryrestorerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `restoreDescendants` | See the OpenAPI schema description for details. | `boolean` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -439,9 +439,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryRestoreRequest
@@ -452,38 +452,38 @@ result, err := conn.RestoreFinanceCashFlowCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Поля `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorefinancecashflowcategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="restorefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="restorefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="restorefinancecashflowcategoryv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorefinancecashflowcategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="restorefinancecashflowcategoryv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="restorefinancecashflowcategoryv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="restorefinancecashflowcategoryv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorefinancecashflowcategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorefinancecashflowcategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorefinancecashflowcategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreFinanceCashFlowCategoryV1 HTTP 200
 
-Поля `affectedIds`, `id`, `isDeleted`.
+Fields `affectedIds`, `id`, `isDeleted`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `affectedIds` | Список идентификаторов — `affected`. | массив `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `affectedIds` | IDs of `affected`. | array of `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -493,39 +493,39 @@ if err != nil {
 
 ## UpdateFinanceCashFlowCategoryV1
 
-[К строке в таблице](#index-updatefinancecashflowcategoryv1)
+[Back to the operation table](#index-updatefinancecashflowcategoryv1)
 
 `POST /api/finance/v1/cash-flow-category/update`
 
-Обновляет данные ресурса `cash-flow-category` в группе «Finance.CashFlowCategory».
+Updates the `cash-flow-category` resource in Finance.CashFlowCategory.
 
 ```go
 UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCategoryUpdateRequest, timeoutSeconds *int) (*FinanceCashflowcategoriesCashFlowCategoryResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatefinancecashflowcategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1CashFlowCategoryUpdateRequest`](../../models.gen.go#L1626).
+Pass a [`FinanceV1CashFlowCategoryUpdateRequest`](../../models.gen.go#L1626) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest).
+The JSON model is [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -536,9 +536,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1CashFlowCategoryUpdateRequest
@@ -549,45 +549,45 @@ result, err := conn.UpdateFinanceCashFlowCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 6 | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatefinancecashflowcategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinancecashflowcategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatefinancecashflowcategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updatefinancecashflowcategoryv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updatefinancecashflowcategoryv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="updatefinancecashflowcategoryv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinancecashflowcategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinancecashflowcategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatefinancecashflowcategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatefinancecashflowcategoryv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updatefinancecashflowcategoryv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updatefinancecashflowcategoryv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinancecashflowcategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinancecashflowcategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatefinancecashflowcategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateFinanceCashFlowCategoryV1 HTTP 200
 
-Поля `code`, `createdAt`, `deletedAt` и ещё 6.
+Fields `code`, `createdAt`, `deletedAt` and 6 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

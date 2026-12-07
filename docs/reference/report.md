@@ -2,51 +2,51 @@
 
 # Report
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getloyaltysyrvecustomertransactionsbydatev1"></a> `POST /api/1/loyalty/syrve/customer/transactions/by_date` | [`GetLoyaltySyrveCustomerTransactionsByDateV1`](#getloyaltysyrvecustomertransactionsbydatev1) | [`*V1LoyaltySyrveCustomerTransactionsByDateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [200](#getloyaltysyrvecustomertransactionsbydatev1-http-200) — Поля `pageNumber`, `pageSize`, `transactions` | [400](#getloyaltysyrvecustomertransactionsbydatev1-http-400), [401](#getloyaltysyrvecustomertransactionsbydatev1-http-401), [408](#getloyaltysyrvecustomertransactionsbydatev1-http-408), [500](#getloyaltysyrvecustomertransactionsbydatev1-http-500) |
-| <a name="index-getloyaltysyrvecustomertransactionsbyrevisionv1"></a> `POST /api/1/loyalty/syrve/customer/transactions/by_revision` | [`GetLoyaltySyrveCustomerTransactionsByRevisionV1`](#getloyaltysyrvecustomertransactionsbyrevisionv1) | [`*V1LoyaltySyrveCustomerTransactionsByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [200](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-200) — Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [400](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-400), [401](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-401), [408](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-408), [500](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-500) |
+| <a name="index-getloyaltysyrvecustomertransactionsbydatev1"></a> `POST /api/1/loyalty/syrve/customer/transactions/by_date` | [`GetLoyaltySyrveCustomerTransactionsByDateV1`](#getloyaltysyrvecustomertransactionsbydatev1) | [`*V1LoyaltySyrveCustomerTransactionsByDateRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [200](#getloyaltysyrvecustomertransactionsbydatev1-http-200) — Fields `pageNumber`, `pageSize`, `transactions` | [400](#getloyaltysyrvecustomertransactionsbydatev1-http-400), [401](#getloyaltysyrvecustomertransactionsbydatev1-http-401), [408](#getloyaltysyrvecustomertransactionsbydatev1-http-408), [500](#getloyaltysyrvecustomertransactionsbydatev1-http-500) |
+| <a name="index-getloyaltysyrvecustomertransactionsbyrevisionv1"></a> `POST /api/1/loyalty/syrve/customer/transactions/by_revision` | [`GetLoyaltySyrveCustomerTransactionsByRevisionV1`](#getloyaltysyrvecustomertransactionsbyrevisionv1) | [`*V1LoyaltySyrveCustomerTransactionsByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [200](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-200) — Fields `lastRevision`, `lastTransactionId`, `pageSize` and 1 more | [400](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-400), [401](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-401), [408](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-408), [500](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-500) |
 
 ## GetLoyaltySyrveCustomerTransactionsByDateV1
 
-[К строке в таблице](#index-getloyaltysyrvecustomertransactionsbydatev1)
+[Back to the operation table](#index-getloyaltysyrvecustomertransactionsbydatev1)
 
 `POST /api/1/loyalty/syrve/customer/transactions/by_date`
 
-Получает данные для `transactions/by_date` в группе «Report».
+Reads `transactions/by_date` data in Report.
 
 ```go
 GetLoyaltySyrveCustomerTransactionsByDateV1(ctx context.Context, request *V1LoyaltySyrveCustomerTransactionsByDateRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByPeriodResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecustomertransactionsbydatev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCustomerTransactionsByDateRequest`](../../models.gen.go#L3018).
+Pass a [`*V1LoyaltySyrveCustomerTransactionsByDateRequest`](../../models.gen.go#L3018) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetReportGetTransactionsReportByPeriodRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest).
+The JSON model is [`IikoNetReportGetTransactionsReportByPeriodRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
-| `dateFrom` | Начальная граница периода. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
-| `dateTo` | Конечная граница периода. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `pageNumber` | Номер — `page`. | `integer` (`int32`) | обязательное | — |
-| `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | обязательное | — |
+| `customerId` | ID of customer. | `string` (`uuid`) | required | — |
+| `dateFrom` | Start of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | required | — |
+| `dateTo` | End of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `pageNumber` | Number for `page`. | `integer` (`int32`) | required | — |
+| `pageSize` | Data for `page` / size. | `integer` (`int32`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -59,9 +59,9 @@ GetLoyaltySyrveCustomerTransactionsByDateV1(ctx context.Context, request *V1Loya
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCustomerTransactionsByDateRequest
@@ -72,33 +72,33 @@ result, err := conn.GetLoyaltySyrveCustomerTransactionsByDateV1(ctx, &request, n
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecustomertransactionsbydatev1-http-200) | Поля `pageNumber`, `pageSize`, `transactions` | [`IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](../../models.gen.go#L1968) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecustomertransactionsbydatev1-http-200) | Fields `pageNumber`, `pageSize`, `transactions` | [`IikoNetReportGetTransactionsReportByPeriodResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse) | [`*IikoNetReportGetTransactionsReportByPeriodResponse`](../../models.gen.go#L1968) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomertransactionsbydatev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCustomerTransactionsByDateV1 HTTP 200
 
-Поля `pageNumber`, `pageSize`, `transactions`.
+Fields `pageNumber`, `pageSize`, `transactions`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `pageNumber` | Номер — `page`. | `integer` (`int32`) | необязательное | — |
-| `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+| `pageNumber` | Number for `page`. | `integer` (`int32`) | optional | — |
+| `pageSize` | Data for `page` / size. | `integer` (`int32`) | optional | — |
+| `transactions` | Transactions linked to the operation. | array of [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -106,39 +106,39 @@ if err != nil {
 
 ## GetLoyaltySyrveCustomerTransactionsByRevisionV1
 
-[К строке в таблице](#index-getloyaltysyrvecustomertransactionsbyrevisionv1)
+[Back to the operation table](#index-getloyaltysyrvecustomertransactionsbyrevisionv1)
 
 `POST /api/1/loyalty/syrve/customer/transactions/by_revision`
 
-Получает данные для `transactions/by_revision` в группе «Report».
+Reads `transactions/by_revision` data in Report.
 
 ```go
 GetLoyaltySyrveCustomerTransactionsByRevisionV1(ctx context.Context, request *V1LoyaltySyrveCustomerTransactionsByRevisionRequest, timeoutSeconds *int) (*IikoNetReportGetTransactionsReportByRevisionResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCustomerTransactionsByRevisionRequest`](../../models.gen.go#L3021).
+Pass a [`*V1LoyaltySyrveCustomerTransactionsByRevisionRequest`](../../models.gen.go#L3021) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetReportGetTransactionsReportByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest).
+The JSON model is [`IikoNetReportGetTransactionsReportByRevisionRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `customerId` | Идентификатор — гость. | `string` (`uuid`) | обязательное | — |
-| `lastTransactionId` | Идентификатор — `last` / транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | обязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` (`int64`) | необязательное | — |
+| `customerId` | ID of customer. | `string` (`uuid`) | required | — |
+| `lastTransactionId` | ID of `last` / transaction. | `string` (`uuid`) | optional, nullable | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `pageSize` | Data for `page` / size. | `integer` (`int32`) | required | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` (`int64`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -148,9 +148,9 @@ GetLoyaltySyrveCustomerTransactionsByRevisionV1(ctx context.Context, request *V1
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCustomerTransactionsByRevisionRequest
@@ -161,34 +161,34 @@ result, err := conn.GetLoyaltySyrveCustomerTransactionsByRevisionV1(ctx, &reques
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-200) | Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1 | [`IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](../../models.gen.go#L1974) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getloyaltysyrvecustomertransactionsbyrevisionv1-http-200) | Fields `lastRevision`, `lastTransactionId`, `pageSize` and 1 more | [`IikoNetReportGetTransactionsReportByRevisionResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse) | [`*IikoNetReportGetTransactionsReportByRevisionResponse`](../../models.gen.go#L1974) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getloyaltysyrvecustomertransactionsbyrevisionv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetLoyaltySyrveCustomerTransactionsByRevisionV1 HTTP 200
 
-Поля `lastRevision`, `lastTransactionId`, `pageSize` и ещё 1.
+Fields `lastRevision`, `lastTransactionId`, `pageSize` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `lastRevision` | Ревизия — `last`. | `integer` (`int64`) | необязательное | — |
-| `lastTransactionId` | Идентификатор — `last` / транзакция. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `pageSize` | Данные — `page` / размер. | `integer` (`int32`) | необязательное | — |
-| `transactions` | Транзакции, относящиеся к запросу. | массив [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | необязательное | — |
+| `lastRevision` | Revision of `last`. | `integer` (`int64`) | optional | — |
+| `lastTransactionId` | ID of `last` / transaction. | `string` (`uuid`) | optional, nullable | — |
+| `pageSize` | Data for `page` / size. | `integer` (`int32`) | optional | — |
+| `transactions` | Transactions linked to the operation. | array of [`IikoNetReportTransportTransactionsReportItem`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

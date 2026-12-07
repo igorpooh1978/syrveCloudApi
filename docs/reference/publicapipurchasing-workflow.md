@@ -2,54 +2,54 @@
 
 # PublicApiPurchasing.Workflow
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-activatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/activate` | [`ActivatePurchasingWorkflowsV1`](#activatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsActivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#activatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#activatepurchasingworkflowsv1-http-400), [429](#activatepurchasingworkflowsv1-http-429), [500](#activatepurchasingworkflowsv1-http-500) |
-| <a name="index-deactivatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/deactivate` | [`DeactivatePurchasingWorkflowsV1`](#deactivatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsDeactivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#deactivatepurchasingworkflowsv1-http-200) — Поля `active`, `id` | [400](#deactivatepurchasingworkflowsv1-http-400), [429](#deactivatepurchasingworkflowsv1-http-429), [500](#deactivatepurchasingworkflowsv1-http-500) |
-| <a name="index-getpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/get` | [`GetPurchasingWorkflowsV1`](#getpurchasingworkflowsv1) | [`PurchasingV1WorkflowsGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest) | [`*Workflow`](models-workflow.md#workflow) | [200](#getpurchasingworkflowsv1-http-200) — Поля `account`, `active`, `createdAt` и ещё 10 | [400](#getpurchasingworkflowsv1-http-400), [404](#getpurchasingworkflowsv1-http-404), [429](#getpurchasingworkflowsv1-http-429), [500](#getpurchasingworkflowsv1-http-500) |
-| <a name="index-listpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/list` | [`ListPurchasingWorkflowsV1`](#listpurchasingworkflowsv1) | [`PurchasingV1WorkflowsListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest) | [`*WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [200](#listpurchasingworkflowsv1-http-200) — Список в `workflows` | [400](#listpurchasingworkflowsv1-http-400), [429](#listpurchasingworkflowsv1-http-429), [500](#listpurchasingworkflowsv1-http-500) |
+| <a name="index-activatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/activate` | [`ActivatePurchasingWorkflowsV1`](#activatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsActivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#activatepurchasingworkflowsv1-http-200) — Fields `active`, `id` | [400](#activatepurchasingworkflowsv1-http-400), [429](#activatepurchasingworkflowsv1-http-429), [500](#activatepurchasingworkflowsv1-http-500) |
+| <a name="index-deactivatepurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/deactivate` | [`DeactivatePurchasingWorkflowsV1`](#deactivatepurchasingworkflowsv1) | [`PurchasingV1WorkflowsDeactivateRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest) | [`*WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [200](#deactivatepurchasingworkflowsv1-http-200) — Fields `active`, `id` | [400](#deactivatepurchasingworkflowsv1-http-400), [429](#deactivatepurchasingworkflowsv1-http-429), [500](#deactivatepurchasingworkflowsv1-http-500) |
+| <a name="index-getpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/get` | [`GetPurchasingWorkflowsV1`](#getpurchasingworkflowsv1) | [`PurchasingV1WorkflowsGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest) | [`*Workflow`](models-workflow.md#workflow) | [200](#getpurchasingworkflowsv1-http-200) — Fields `account`, `active`, `createdAt` and 10 more | [400](#getpurchasingworkflowsv1-http-400), [404](#getpurchasingworkflowsv1-http-404), [429](#getpurchasingworkflowsv1-http-429), [500](#getpurchasingworkflowsv1-http-500) |
+| <a name="index-listpurchasingworkflowsv1"></a> `POST /api/purchasing/v1/workflows/list` | [`ListPurchasingWorkflowsV1`](#listpurchasingworkflowsv1) | [`PurchasingV1WorkflowsListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest) | [`*WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [200](#listpurchasingworkflowsv1-http-200) — List in `workflows` | [400](#listpurchasingworkflowsv1-http-400), [429](#listpurchasingworkflowsv1-http-429), [500](#listpurchasingworkflowsv1-http-500) |
 
 ## ActivatePurchasingWorkflowsV1
 
-[К строке в таблице](#index-activatepurchasingworkflowsv1)
+[Back to the operation table](#index-activatepurchasingworkflowsv1)
 
 `POST /api/purchasing/v1/workflows/activate`
 
-Активирует данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
+Activates the `workflows` resource in PublicApiPurchasing.Workflow.
 
 ```go
 ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsActivateRequest) (*WorkflowWorkflowStatusToggleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="activatepurchasingworkflowsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsActivateRequest`](../../models.gen.go#L2712).
+Pass a [`PurchasingV1WorkflowsActivateRequest`](../../models.gen.go#L2712) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+The JSON model is [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1WorkflowsActivateRequest
@@ -60,31 +60,31 @@ result, err := conn.ActivatePurchasingWorkflowsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#activatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3207) |
-| [400 Bad Request](../errors.md#http-400) | <a name="activatepurchasingworkflowsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="activatepurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="activatepurchasingworkflowsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#activatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3207) |
+| [400 Bad Request](../errors.md#http-400) | <a name="activatepurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="activatepurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="activatepurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ActivatePurchasingWorkflowsV1 HTTP 200
 
-Поля `active`, `id`.
+Fields `active`, `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `active` | Признак — активность. | `boolean` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
+| `active` | Flag for active. | `boolean` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -94,41 +94,41 @@ if err != nil {
 
 ## DeactivatePurchasingWorkflowsV1
 
-[К строке в таблице](#index-deactivatepurchasingworkflowsv1)
+[Back to the operation table](#index-deactivatepurchasingworkflowsv1)
 
 `POST /api/purchasing/v1/workflows/deactivate`
 
-Деактивирует данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
+Deactivates the `workflows` resource in PublicApiPurchasing.Workflow.
 
 ```go
 DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsDeactivateRequest) (*WorkflowWorkflowStatusToggleResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="deactivatepurchasingworkflowsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsDeactivateRequest`](../../models.gen.go#L2715).
+Pass a [`PurchasingV1WorkflowsDeactivateRequest`](../../models.gen.go#L2715) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
+The JSON model is [`WorkflowWorkflowToggleRequest`](models-internal-workflow.md#internal-workflow-workflowtogglerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1WorkflowsDeactivateRequest
@@ -139,31 +139,31 @@ result, err := conn.DeactivatePurchasingWorkflowsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Поля `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3207) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deactivatepurchasingworkflowsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deactivatepurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deactivatepurchasingworkflowsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3207) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deactivatepurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deactivatepurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deactivatepurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeactivatePurchasingWorkflowsV1 HTTP 200
 
-Поля `active`, `id`.
+Fields `active`, `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `active` | Признак — активность. | `boolean` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
+| `active` | Flag for active. | `boolean` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -173,41 +173,41 @@ if err != nil {
 
 ## GetPurchasingWorkflowsV1
 
-[К строке в таблице](#index-getpurchasingworkflowsv1)
+[Back to the operation table](#index-getpurchasingworkflowsv1)
 
 `POST /api/purchasing/v1/workflows/get`
 
-Читает данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
+Reads the `workflows` resource in PublicApiPurchasing.Workflow.
 
 ```go
 GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetRequest) (*Workflow, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="getpurchasingworkflowsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsGetRequest`](../../models.gen.go#L2718).
+Pass a [`PurchasingV1WorkflowsGetRequest`](../../models.gen.go#L2718) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WorkflowWorkflowGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest).
+The JSON model is [`WorkflowWorkflowGetRequest`](models-internal-workflow.md#internal-workflow-workflowgetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1WorkflowsGetRequest
@@ -218,43 +218,43 @@ result, err := conn.GetPurchasingWorkflowsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingworkflowsv1-http-200) | Поля `account`, `active`, `createdAt` и ещё 10 | [`Workflow`](models-workflow.md#workflow) | [`*Workflow`](../../api.gen.go#L13876) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingworkflowsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getpurchasingworkflowsv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingworkflowsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getpurchasingworkflowsv1-http-200) | Fields `account`, `active`, `createdAt` and 10 more | [`Workflow`](models-workflow.md#workflow) | [`*Workflow`](../../api.gen.go#L13876) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getpurchasingworkflowsv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetPurchasingWorkflowsV1 HTTP 200
 
-Поля `account`, `active`, `createdAt` и ещё 10.
+Fields `account`, `active`, `createdAt` and 10 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `account` | Данные — счёт. | `integer` | необязательное | — |
-| `active` | Признак — активность. | `boolean` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `createdBy` | Данные — создание / `by`. | `string` | необязательное | — |
-| `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `orderType` | Вид — заказ. | `string` | необязательное | — |
-| `settings` | Данные — настройки. | `string` | необязательное | — |
-| `updatedAt` | Данные — обновление / `at`. | `string` | необязательное | — |
-| `updatedBy` | Данные — обновление / `by`. | `string` | необязательное | — |
-| `workflowType` | Вид — `workflow`. | `string` | необязательное | — |
+| `account` | Data for account. | `integer` | optional | — |
+| `active` | Flag for active. | `boolean` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `createdBy` | Data for created / `by`. | `string` | optional | — |
+| `deleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `orderType` | Type of order. | `string` | optional | — |
+| `settings` | Data for settings. | `string` | optional | — |
+| `updatedAt` | Data for updated / `at`. | `string` | optional | — |
+| `updatedBy` | Data for updated / `by`. | `string` | optional | — |
+| `workflowType` | Type of `workflow`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -265,34 +265,34 @@ if err != nil {
 
 ## ListPurchasingWorkflowsV1
 
-[К строке в таблице](#index-listpurchasingworkflowsv1)
+[Back to the operation table](#index-listpurchasingworkflowsv1)
 
 `POST /api/purchasing/v1/workflows/list`
 
-Получает список данные ресурса `workflows` в группе «PublicApiPurchasing.Workflow».
+Lists the `workflows` resource in PublicApiPurchasing.Workflow.
 
 ```go
 ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsListRequest) (*WorkflowWorkflowListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="listpurchasingworkflowsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1WorkflowsListRequest`](../../models.gen.go#L2721).
+Pass a [`PurchasingV1WorkflowsListRequest`](../../models.gen.go#L2721) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WorkflowWorkflowListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest).
+The JSON model is [`WorkflowWorkflowListRequest`](models-internal-workflow.md#internal-workflow-workflowlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -300,9 +300,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1WorkflowsListRequest
@@ -313,30 +313,30 @@ result, err := conn.ListPurchasingWorkflowsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingworkflowsv1-http-200) | Список в `workflows` | [`WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*WorkflowWorkflowListResponse`](../../models.gen.go#L3204) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingworkflowsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingworkflowsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingworkflowsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listpurchasingworkflowsv1-http-200) | List in `workflows` | [`WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*WorkflowWorkflowListResponse`](../../models.gen.go#L3204) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListPurchasingWorkflowsV1 HTTP 200
 
-Список в `workflows`.
+List in `workflows`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `workflows` | Syrve не уточняет назначение поля в OpenAPI. | массив [`ShortWorkflow`](models-short.md#shortworkflow) | необязательное | — |
+| `workflows` | Syrve does not describe this field in OpenAPI. | array of [`ShortWorkflow`](models-short.md#shortworkflow) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

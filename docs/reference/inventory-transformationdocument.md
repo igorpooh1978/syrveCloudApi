@@ -2,54 +2,54 @@
 
 # Inventory.TransformationDocument
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/cancel` | [`CancelInventoryTransformationDocumentV1`](#cancelinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#cancelinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorytransformationdocumentv1-http-400), [401](#cancelinventorytransformationdocumentv1-http-401), [405](#cancelinventorytransformationdocumentv1-http-405), [429](#cancelinventorytransformationdocumentv1-http-429), [500](#cancelinventorytransformationdocumentv1-http-500) |
-| <a name="index-createinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/create` | [`CreateInventoryTransformationDocumentV1`](#createinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCreateRequest`](models-transformation.md#transformationdocumentcreaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [201](#createinventorytransformationdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv1-http-400), [401](#createinventorytransformationdocumentv1-http-401), [405](#createinventorytransformationdocumentv1-http-405), [429](#createinventorytransformationdocumentv1-http-429), [500](#createinventorytransformationdocumentv1-http-500) |
-| <a name="index-getinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/get` | [`GetInventoryTransformationDocumentV1`](#getinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentGetRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [200](#getinventorytransformationdocumentv1-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorytransformationdocumentv1-http-400), [401](#getinventorytransformationdocumentv1-http-401), [405](#getinventorytransformationdocumentv1-http-405), [429](#getinventorytransformationdocumentv1-http-429), [500](#getinventorytransformationdocumentv1-http-500) |
-| <a name="index-listinventorytransformationdocumentsv1"></a> `POST /api/inventory/v1/transformation_document/list` | [`ListInventoryTransformationDocumentsV1`](#listinventorytransformationdocumentsv1) · deprecated | [`InventoryV1TransformationDocumentListRequest`](models-list.md#listrequest) | [`*[]TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | [200](#listinventorytransformationdocumentsv1-http-200) — Массив элементов `TransformationDocumentListItem` | [400](#listinventorytransformationdocumentsv1-http-400), [401](#listinventorytransformationdocumentsv1-http-401), [405](#listinventorytransformationdocumentsv1-http-405), [429](#listinventorytransformationdocumentsv1-http-429), [500](#listinventorytransformationdocumentsv1-http-500) |
-| <a name="index-postinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/post` | [`PostInventoryTransformationDocumentV1`](#postinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentPostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#postinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv1-http-400), [401](#postinventorytransformationdocumentv1-http-401), [405](#postinventorytransformationdocumentv1-http-405), [429](#postinventorytransformationdocumentv1-http-429), [500](#postinventorytransformationdocumentv1-http-500) |
-| <a name="index-unpostinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV1`](#unpostinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#unpostinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv1-http-400), [401](#unpostinventorytransformationdocumentv1-http-401), [405](#unpostinventorytransformationdocumentv1-http-405), [429](#unpostinventorytransformationdocumentv1-http-429), [500](#unpostinventorytransformationdocumentv1-http-500) |
-| <a name="index-updateinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/update` | [`UpdateInventoryTransformationDocumentV1`](#updateinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUpdateRequest`](models-transformation.md#transformationdocumentupdaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#updateinventorytransformationdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv1-http-400), [401](#updateinventorytransformationdocumentv1-http-401), [405](#updateinventorytransformationdocumentv1-http-405), [429](#updateinventorytransformationdocumentv1-http-429), [500](#updateinventorytransformationdocumentv1-http-500) |
+| <a name="index-cancelinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/cancel` | [`CancelInventoryTransformationDocumentV1`](#cancelinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#cancelinventorytransformationdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelinventorytransformationdocumentv1-http-400), [401](#cancelinventorytransformationdocumentv1-http-401), [405](#cancelinventorytransformationdocumentv1-http-405), [429](#cancelinventorytransformationdocumentv1-http-429), [500](#cancelinventorytransformationdocumentv1-http-500) |
+| <a name="index-createinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/create` | [`CreateInventoryTransformationDocumentV1`](#createinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentCreateRequest`](models-transformation.md#transformationdocumentcreaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [201](#createinventorytransformationdocumentv1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorytransformationdocumentv1-http-400), [401](#createinventorytransformationdocumentv1-http-401), [405](#createinventorytransformationdocumentv1-http-405), [429](#createinventorytransformationdocumentv1-http-429), [500](#createinventorytransformationdocumentv1-http-500) |
+| <a name="index-getinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/get` | [`GetInventoryTransformationDocumentV1`](#getinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentGetRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [200](#getinventorytransformationdocumentv1-http-200) — Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [400](#getinventorytransformationdocumentv1-http-400), [401](#getinventorytransformationdocumentv1-http-401), [405](#getinventorytransformationdocumentv1-http-405), [429](#getinventorytransformationdocumentv1-http-429), [500](#getinventorytransformationdocumentv1-http-500) |
+| <a name="index-listinventorytransformationdocumentsv1"></a> `POST /api/inventory/v1/transformation_document/list` | [`ListInventoryTransformationDocumentsV1`](#listinventorytransformationdocumentsv1) · deprecated | [`InventoryV1TransformationDocumentListRequest`](models-list.md#listrequest) | [`*[]TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | [200](#listinventorytransformationdocumentsv1-http-200) — Array of `TransformationDocumentListItem` items | [400](#listinventorytransformationdocumentsv1-http-400), [401](#listinventorytransformationdocumentsv1-http-401), [405](#listinventorytransformationdocumentsv1-http-405), [429](#listinventorytransformationdocumentsv1-http-429), [500](#listinventorytransformationdocumentsv1-http-500) |
+| <a name="index-postinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/post` | [`PostInventoryTransformationDocumentV1`](#postinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentPostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#postinventorytransformationdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorytransformationdocumentv1-http-400), [401](#postinventorytransformationdocumentv1-http-401), [405](#postinventorytransformationdocumentv1-http-405), [429](#postinventorytransformationdocumentv1-http-429), [500](#postinventorytransformationdocumentv1-http-500) |
+| <a name="index-unpostinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/unpost` | [`UnpostInventoryTransformationDocumentV1`](#unpostinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#unpostinventorytransformationdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorytransformationdocumentv1-http-400), [401](#unpostinventorytransformationdocumentv1-http-401), [405](#unpostinventorytransformationdocumentv1-http-405), [429](#unpostinventorytransformationdocumentv1-http-429), [500](#unpostinventorytransformationdocumentv1-http-500) |
+| <a name="index-updateinventorytransformationdocumentv1"></a> `POST /api/inventory/v1/transformation_document/update` | [`UpdateInventoryTransformationDocumentV1`](#updateinventorytransformationdocumentv1) · deprecated | [`InventoryV1TransformationDocumentUpdateRequest`](models-transformation.md#transformationdocumentupdaterequest) | [`*TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [200](#updateinventorytransformationdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorytransformationdocumentv1-http-400), [401](#updateinventorytransformationdocumentv1-http-401), [405](#updateinventorytransformationdocumentv1-http-405), [429](#updateinventorytransformationdocumentv1-http-429), [500](#updateinventorytransformationdocumentv1-http-500) |
 
 ## CancelInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-cancelinventorytransformationdocumentv1)
+[Back to the operation table](#index-cancelinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/cancel`
 
-Отменяет данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Cancels the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCancelRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentCancelRequest`](../../models.gen.go#L2268).
+Pass a [`InventoryV1TransformationDocumentCancelRequest`](../../models.gen.go#L2268) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -58,9 +58,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentCancelRequest
@@ -71,34 +71,34 @@ result, err := conn.CancelInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorytransformationdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorytransformationdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelInventoryTransformationDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -108,51 +108,51 @@ if err != nil {
 
 ## CreateInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-createinventorytransformationdocumentv1)
+[Back to the operation table](#index-createinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/create`
 
-Создаёт данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Creates the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentCreateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentCreateRequest`](../../models.gen.go#L2271).
+Pass a [`InventoryV1TransformationDocumentCreateRequest`](../../models.gen.go#L2271) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransformationDocumentCreateRequest`](models-transformation.md#transformationdocumentcreaterequest).
+The JSON model is [`TransformationDocumentCreateRequest`](models-transformation.md#transformationdocumentcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | обязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransformationDocumentCreateItem`](models-transformation.md#transformationdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | required | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransformationDocumentCreateItem`](models-transformation.md#transformationdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -173,9 +173,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentCreateRequest
@@ -186,34 +186,34 @@ result, err := conn.CreateInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorytransformationdocumentv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorytransformationdocumentv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorytransformationdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorytransformationdocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryTransformationDocumentV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -223,38 +223,38 @@ if err != nil {
 
 ## GetInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-getinventorytransformationdocumentv1)
+[Back to the operation table](#index-getinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/get`
 
-Читает данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Reads the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentGetRequest, timeoutSeconds *int) (*TransformationDocumentGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentGetRequest`](../../models.gen.go#L2274).
+Pass a [`InventoryV1TransformationDocumentGetRequest`](../../models.gen.go#L2274) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -263,9 +263,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentGetRequest
@@ -276,51 +276,51 @@ result, err := conn.GetInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorytransformationdocumentv1-http-200) | Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [`TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [`*TransformationDocumentGetResponse`](../../api.gen.go#L13570) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorytransformationdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorytransformationdocumentv1-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [`*TransformationDocumentGetResponse`](../../api.gen.go#L13570) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryTransformationDocumentV1 HTTP 200
 
-Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16.
+Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | необязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransformationDocumentGetItem`](models-transformation.md#transformationdocumentgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | необязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | optional | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransformationDocumentGetItem`](models-transformation.md#transformationdocumentgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storeFrom` | Source storage location. | `string` | optional | — |
+| `storeTo` | Destination storage location. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -332,42 +332,42 @@ if err != nil {
 
 ## ListInventoryTransformationDocumentsV1
 
-[К строке в таблице](#index-listinventorytransformationdocumentsv1)
+[Back to the operation table](#index-listinventorytransformationdocumentsv1)
 
 `POST /api/inventory/v1/transformation_document/list`
 
-Получает список данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Lists the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1TransformationDocumentListRequest, timeoutSeconds *int) (*[]TransformationDocumentListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorytransformationdocumentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentListRequest`](../../models.gen.go#L2277).
+Pass a [`InventoryV1TransformationDocumentListRequest`](../../models.gen.go#L2277) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -377,9 +377,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentListRequest
@@ -390,28 +390,28 @@ result, err := conn.ListInventoryTransformationDocumentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorytransformationdocumentsv1-http-200) | Массив элементов `TransformationDocumentListItem` | массив [`TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | `*[]TransformationDocumentListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorytransformationdocumentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorytransformationdocumentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorytransformationdocumentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorytransformationdocumentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorytransformationdocumentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorytransformationdocumentsv1-http-200) | Array of `TransformationDocumentListItem` items | array of [`TransformationDocumentListItem`](models-transformation.md#transformationdocumentlistitem) | `*[]TransformationDocumentListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorytransformationdocumentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorytransformationdocumentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorytransformationdocumentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorytransformationdocumentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorytransformationdocumentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryTransformationDocumentsV1 HTTP 200
 
-Массив элементов `TransformationDocumentListItem`.
+Array of `TransformationDocumentListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -425,38 +425,38 @@ if err != nil {
 
 ## PostInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-postinventorytransformationdocumentv1)
+[Back to the operation table](#index-postinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/post`
 
-Проводит данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Posts the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentPostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentPostRequest`](../../models.gen.go#L2280).
+Pass a [`InventoryV1TransformationDocumentPostRequest`](../../models.gen.go#L2280) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -465,9 +465,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentPostRequest
@@ -478,34 +478,34 @@ result, err := conn.PostInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorytransformationdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventorytransformationdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventoryTransformationDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -515,38 +515,38 @@ if err != nil {
 
 ## UnpostInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-unpostinventorytransformationdocumentv1)
+[Back to the operation table](#index-unpostinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/unpost`
 
-Отменяет проведение данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Reverses posting for the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUnpostRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentUnpostRequest`](../../models.gen.go#L2283).
+Pass a [`InventoryV1TransformationDocumentUnpostRequest`](../../models.gen.go#L2283) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -555,9 +555,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentUnpostRequest
@@ -568,34 +568,34 @@ result, err := conn.UnpostInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorytransformationdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorytransformationdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventoryTransformationDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -605,51 +605,51 @@ if err != nil {
 
 ## UpdateInventoryTransformationDocumentV1
 
-[К строке в таблице](#index-updateinventorytransformationdocumentv1)
+[Back to the operation table](#index-updateinventorytransformationdocumentv1)
 
 `POST /api/inventory/v1/transformation_document/update`
 
-Обновляет данные ресурса `transformation_document` в группе «Inventory.TransformationDocument».
+Updates the `transformation_document` resource in Inventory.TransformationDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1TransformationDocumentUpdateRequest, timeoutSeconds *int) (*TransformationDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorytransformationdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1TransformationDocumentUpdateRequest`](../../models.gen.go#L2286).
+Pass a [`InventoryV1TransformationDocumentUpdateRequest`](../../models.gen.go#L2286) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TransformationDocumentUpdateRequest`](models-transformation.md#transformationdocumentupdaterequest).
+The JSON model is [`TransformationDocumentUpdateRequest`](models-transformation.md#transformationdocumentupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | обязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransformationDocumentCreateItem`](models-transformation.md#transformationdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
-| `storeTo` | Склад-получатель перемещения. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | required | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransformationDocumentCreateItem`](models-transformation.md#transformationdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
+| `storeTo` | Destination storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -672,9 +672,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1TransformationDocumentUpdateRequest
@@ -685,34 +685,34 @@ result, err := conn.UpdateInventoryTransformationDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorytransformationdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorytransformationdocumentv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorytransformationdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorytransformationdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorytransformationdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorytransformationdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13690) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorytransformationdocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorytransformationdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorytransformationdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryTransformationDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

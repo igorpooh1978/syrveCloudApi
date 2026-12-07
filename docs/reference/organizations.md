@@ -2,49 +2,49 @@
 
 # Organizations
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getorganizations"></a> `POST /api/1/organizations` | [`GetOrganizations`](#getorganizations) | [`*OrganizationsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsrequest) | [`*OrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsresponse) | [200](#getorganizations-http-200) — Список в `organizations` | [400](#getorganizations-http-400), [401](#getorganizations-http-401), [408](#getorganizations-http-408), [500](#getorganizations-http-500) |
-| <a name="index-getorganizationssettings"></a> `POST /api/1/organizations/settings` | [`GetOrganizationsSettings`](#getorganizationssettings) | [`*OrganizationsSettingsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsrequest) | [`*OrganizationsSettingsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsresponse) | [200](#getorganizationssettings-http-200) — Список в `organizations` | [400](#getorganizationssettings-http-400), [401](#getorganizationssettings-http-401), [408](#getorganizationssettings-http-408), [500](#getorganizationssettings-http-500) |
+| <a name="index-getorganizations"></a> `POST /api/1/organizations` | [`GetOrganizations`](#getorganizations) | [`*OrganizationsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsrequest) | [`*OrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsresponse) | [200](#getorganizations-http-200) — List in `organizations` | [400](#getorganizations-http-400), [401](#getorganizations-http-401), [408](#getorganizations-http-408), [500](#getorganizations-http-500) |
+| <a name="index-getorganizationssettings"></a> `POST /api/1/organizations/settings` | [`GetOrganizationsSettings`](#getorganizationssettings) | [`*OrganizationsSettingsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsrequest) | [`*OrganizationsSettingsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsresponse) | [200](#getorganizationssettings-http-200) — List in `organizations` | [400](#getorganizationssettings-http-400), [401](#getorganizationssettings-http-401), [408](#getorganizationssettings-http-408), [500](#getorganizationssettings-http-500) |
 
 ## GetOrganizations
 
-[К строке в таблице](#index-getorganizations)
+[Back to the operation table](#index-getorganizations)
 
 `POST /api/1/organizations`
 
-Возвращает организации, доступные текущему API-ключу. Их идентификаторы используются в запросах меню, заказов и настроек.
+Returns the organizations available to the API key. Use their IDs to request menus, orders, and settings.
 
 ```go
 GetOrganizations(ctx context.Context, request *OrganizationsRequest, timeoutSeconds *int) (*OrganizationsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getorganizations-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — `*OrganizationsRequest`.
+Pass a `*OrganizationsRequest` as `request`.
 
-При `nil` отправляется пустой объект `{}`.
+Pass `nil` to send an empty JSON object `{}`.
 
-Модель JSON — [`ContractsOrganizationsGetOrganizationsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsrequest).
+The JSON model is [`ContractsOrganizationsGetOrganizationsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `includeDisabled` | Добавляет в выборку отключённые записи. | `boolean` | необязательное | — |
-| `organizationIds` | Ограничивает выдачу указанными организациями. Без фильтра Syrve возвращает организации, доступные API-ключу. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `returnAdditionalInfo` | Расширяет сведения об организации, например добавляет версию RMS и адрес. | `boolean` | необязательное | — |
-| `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
+| `includeDisabled` | Whether to include disabled records. | `boolean` | optional | — |
+| `organizationIds` | Limits the response to the selected organizations. Omit the list to read the organizations visible to the API key. | array of `string` (`uuid`) | optional, nullable | — |
+| `returnAdditionalInfo` | Whether to include organization details such as the RMS version and address. | `boolean` | optional | — |
+| `returnExternalData` | Keys of the external data to include in the response. | array of `string` | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -54,9 +54,9 @@ GetOrganizations(ctx context.Context, request *OrganizationsRequest, timeoutSeco
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.OrganizationsRequest
@@ -67,32 +67,32 @@ result, err := conn.GetOrganizations(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getorganizations-http-200) | Список в `organizations` | [`ContractsOrganizationsGetOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsresponse) | `*OrganizationsResponse` |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorganizations-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizations-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizations-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizations-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorganizations-http-200) | List in `organizations` | [`ContractsOrganizationsGetOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getorganizationsresponse) | `*OrganizationsResponse` |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorganizations-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizations-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizations-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizations-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetOrganizations HTTP 200
 
-Список в `organizations`.
+List in `organizations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Организации, попавшие в ответ с учётом прав API-ключа и параметров запроса. | массив [`ContractsOrganizationsOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationinfo) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `organizations` | Organizations selected by the request and visible to the API key. | array of [`ContractsOrganizationsOrganizationInfo`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationinfo) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -109,38 +109,38 @@ if err != nil {
 
 ## GetOrganizationsSettings
 
-[К строке в таблице](#index-getorganizationssettings)
+[Back to the operation table](#index-getorganizationssettings)
 
 `POST /api/1/organizations/settings`
 
-Читает настройки выбранных организаций. Идентификаторы можно получить через [GetOrganizations](#getorganizations).
+Reads settings for selected organizations. Get their IDs from [GetOrganizations](#getorganizations).
 
 ```go
 GetOrganizationsSettings(ctx context.Context, request *OrganizationsSettingsRequest, timeoutSeconds *int) (*OrganizationsSettingsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getorganizationssettings-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — `*OrganizationsSettingsRequest`.
+Pass a `*OrganizationsSettingsRequest` as `request`.
 
-При `nil` отправляется пустой объект `{}`.
+Pass `nil` to send an empty JSON object `{}`.
 
-Модель JSON — [`ContractsOrganizationsOrganizationsSettingsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsrequest).
+The JSON model is [`ContractsOrganizationsOrganizationsSettingsRequest`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `includeDisabled` | Добавляет в выборку отключённые записи. | `boolean` | необязательное | — |
-| `organizationIds` | Организации, для которых нужны настройки. Если список пропущен, учитываются организации текущего API-ключа. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `parameters` | Список групп настроек, которые требуется включить в ответ. | массив [`ContractsOrganizationsOrganizationSettingsParameters`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettingsparameters) | необязательное | — |
-| `returnExternalData` | Ключи внешних данных, которые нужно включить в ответ. | массив `string` | необязательное, допускает `null` | — |
+| `includeDisabled` | Whether to include disabled records. | `boolean` | optional | — |
+| `organizationIds` | Organizations whose settings are requested. Omit the list to use the organizations visible to the API key. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional, nullable | — |
+| `parameters` | Settings groups to include in the response. | array of [`ContractsOrganizationsOrganizationSettingsParameters`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettingsparameters) | optional | — |
+| `returnExternalData` | Keys of the external data to include in the response. | array of `string` | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -150,9 +150,9 @@ GetOrganizationsSettings(ctx context.Context, request *OrganizationsSettingsRequ
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.OrganizationsSettingsRequest
@@ -163,32 +163,32 @@ result, err := conn.GetOrganizationsSettings(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getorganizationssettings-http-200) | Список в `organizations` | [`ContractsOrganizationsOrganizationsSettingsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsresponse) | `*OrganizationsSettingsResponse` |
-| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationssettings-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationssettings-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationssettings-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationssettings-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getorganizationssettings-http-200) | List in `organizations` | [`ContractsOrganizationsOrganizationsSettingsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationssettingsresponse) | `*OrganizationsSettingsResponse` |
+| [400 Bad Request](../errors.md#http-400) | <a name="getorganizationssettings-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationssettings-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationssettings-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getorganizationssettings-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetOrganizationsSettings HTTP 200
 
-Список в `organizations`.
+List in `organizations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizations` | Настройки организаций, выбранных по API-ключу и фильтрам запроса. | массив [`ContractsOrganizationsOrganizationSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettings) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `organizations` | Settings for the organizations selected by the API key and request filters. | array of [`ContractsOrganizationsOrganizationSettings`](models-organizations.md#iikotransport-publicapi-contracts-organizations-organizationsettings) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

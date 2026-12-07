@@ -2,63 +2,63 @@
 
 # Nomenclature.Directories
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listnomenclaturealcoholclassesv1"></a> `POST /api/nomenclature/v1/alcohol-class/list` | [`ListNomenclatureAlcoholClassesV1`](#listnomenclaturealcoholclassesv1) | [`NomenclatureV1AlcoholClassListRequest`](models-alcohol.md#alcoholclasslistrequest) | [`*AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [200](#listnomenclaturealcoholclassesv1-http-200) — Список в `items` | [400](#listnomenclaturealcoholclassesv1-http-400), [401](#listnomenclaturealcoholclassesv1-http-401), [403](#listnomenclaturealcoholclassesv1-http-403), [429](#listnomenclaturealcoholclassesv1-http-429), [500](#listnomenclaturealcoholclassesv1-http-500) |
-| <a name="index-listnomenclatureallergengroupsv1"></a> `POST /api/nomenclature/v1/allergen-group/list` | [`ListNomenclatureAllergenGroupsV1`](#listnomenclatureallergengroupsv1) | [`NomenclatureV1AllergenGroupListRequest`](models-allergen.md#allergengrouplistrequest) | [`*AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [200](#listnomenclatureallergengroupsv1-http-200) — Список в `items` | [400](#listnomenclatureallergengroupsv1-http-400), [401](#listnomenclatureallergengroupsv1-http-401), [403](#listnomenclatureallergengroupsv1-http-403), [429](#listnomenclatureallergengroupsv1-http-429), [500](#listnomenclatureallergengroupsv1-http-500) |
-| <a name="index-listnomenclatureamountunitsv1"></a> `POST /api/nomenclature/v1/amount-unit/list` | [`ListNomenclatureAmountUnitsV1`](#listnomenclatureamountunitsv1) | [`NomenclatureV1AmountUnitListRequest`](models-amount.md#amountunitlistrequest) | [`*AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [200](#listnomenclatureamountunitsv1-http-200) — Список в `items` | [400](#listnomenclatureamountunitsv1-http-400), [401](#listnomenclatureamountunitsv1-http-401), [403](#listnomenclatureamountunitsv1-http-403), [429](#listnomenclatureamountunitsv1-http-429), [500](#listnomenclatureamountunitsv1-http-500) |
-| <a name="index-listnomenclaturecontainersv1"></a> `POST /api/nomenclature/v1/container/list` | [`ListNomenclatureContainersV1`](#listnomenclaturecontainersv1) | [`NomenclatureV1ContainerListRequest`](models-container.md#containerlistrequest) | [`*ContainerListResponse`](models-container.md#containerlistresponse) | [200](#listnomenclaturecontainersv1-http-200) — Список в `items` | [400](#listnomenclaturecontainersv1-http-400), [401](#listnomenclaturecontainersv1-http-401), [403](#listnomenclaturecontainersv1-http-403), [429](#listnomenclaturecontainersv1-http-429), [500](#listnomenclaturecontainersv1-http-500) |
-| <a name="index-listnomenclaturecustomcategoriesv1"></a> `POST /api/nomenclature/v1/custom-category/list` | [`ListNomenclatureCustomCategoriesV1`](#listnomenclaturecustomcategoriesv1) | [`NomenclatureV1CustomCategoryListRequest`](models-custom.md#customcategorylistrequest) | [`*CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [200](#listnomenclaturecustomcategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecustomcategoriesv1-http-400), [401](#listnomenclaturecustomcategoriesv1-http-401), [403](#listnomenclaturecustomcategoriesv1-http-403), [429](#listnomenclaturecustomcategoriesv1-http-429), [500](#listnomenclaturecustomcategoriesv1-http-500) |
-| <a name="index-listnomenclaturediscounttypesv1"></a> `POST /api/nomenclature/v1/discount-type/list` | [`ListNomenclatureDiscountTypesV1`](#listnomenclaturediscounttypesv1) | [`NomenclatureV1DiscountTypeListRequest`](models-discount.md#discounttypelistrequest) | [`*DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [200](#listnomenclaturediscounttypesv1-http-200) — Список в `items` | [400](#listnomenclaturediscounttypesv1-http-400), [401](#listnomenclaturediscounttypesv1-http-401), [403](#listnomenclaturediscounttypesv1-http-403), [429](#listnomenclaturediscounttypesv1-http-429), [500](#listnomenclaturediscounttypesv1-http-500) |
-| <a name="index-listnomenclaturemenusv1"></a> `POST /api/nomenclature/v1/menu/list` | [`ListNomenclatureMenusV1`](#listnomenclaturemenusv1) | [`NomenclatureV1MenuListRequest`](models-menu.md#menusectionlistrequest) | [`*MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [200](#listnomenclaturemenusv1-http-200) — Список в `items` | [400](#listnomenclaturemenusv1-http-400), [401](#listnomenclaturemenusv1-http-401), [403](#listnomenclaturemenusv1-http-403), [429](#listnomenclaturemenusv1-http-429), [500](#listnomenclaturemenusv1-http-500) |
-| <a name="index-listnomenclaturemodifierschemasv1"></a> `POST /api/nomenclature/v1/modifier-schema/list` | [`ListNomenclatureModifierSchemasV1`](#listnomenclaturemodifierschemasv1) | [`NomenclatureV1ModifierSchemaListRequest`](models-modifier.md#modifierschemalistrequest) | [`*ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [200](#listnomenclaturemodifierschemasv1-http-200) — Список в `items` | [400](#listnomenclaturemodifierschemasv1-http-400), [401](#listnomenclaturemodifierschemasv1-http-401), [403](#listnomenclaturemodifierschemasv1-http-403), [429](#listnomenclaturemodifierschemasv1-http-429), [500](#listnomenclaturemodifierschemasv1-http-500) |
-| <a name="index-listnomenclaturenutritioncomponentsv1"></a> `POST /api/nomenclature/v1/nutrition-component/list` | [`ListNomenclatureNutritionComponentsV1`](#listnomenclaturenutritioncomponentsv1) | [`NomenclatureV1NutritionComponentListRequest`](models-nutrition.md#nutritioncomponentlistrequest) | [`*NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [200](#listnomenclaturenutritioncomponentsv1-http-200) — Список в `items` | [400](#listnomenclaturenutritioncomponentsv1-http-400), [401](#listnomenclaturenutritioncomponentsv1-http-401), [403](#listnomenclaturenutritioncomponentsv1-http-403), [429](#listnomenclaturenutritioncomponentsv1-http-429), [500](#listnomenclaturenutritioncomponentsv1-http-500) |
-| <a name="index-getnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get` | [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#getnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest) | [`*OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [200](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Поля `id`, `isDeleted`, `name` и ещё 1 | [400](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [404](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404), [429](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
-| <a name="index-listnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list` | [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#listnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [200](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Список в `items` | [400](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [429](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
-| <a name="index-listnomenclaturepayinouttypesv1"></a> `POST /api/nomenclature/v1/pay-in-out-type/list` | [`ListNomenclaturePayInOutTypesV1`](#listnomenclaturepayinouttypesv1) | [`NomenclatureV1PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequest) | [`*PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [200](#listnomenclaturepayinouttypesv1-http-200) — Список в `items` | [400](#listnomenclaturepayinouttypesv1-http-400), [401](#listnomenclaturepayinouttypesv1-http-401), [403](#listnomenclaturepayinouttypesv1-http-403), [429](#listnomenclaturepayinouttypesv1-http-429), [500](#listnomenclaturepayinouttypesv1-http-500) |
-| <a name="index-listnomenclatureplacetypesv1"></a> `POST /api/nomenclature/v1/place-type/list` | [`ListNomenclaturePlaceTypesV1`](#listnomenclatureplacetypesv1) | [`NomenclatureV1PlaceTypeListRequest`](models-place.md#placetypelistrequest) | [`*PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [200](#listnomenclatureplacetypesv1-http-200) — Список в `items` | [400](#listnomenclatureplacetypesv1-http-400), [401](#listnomenclatureplacetypesv1-http-401), [403](#listnomenclatureplacetypesv1-http-403), [429](#listnomenclatureplacetypesv1-http-429), [500](#listnomenclatureplacetypesv1-http-500) |
-| <a name="index-listnomenclatureproducersv1"></a> `POST /api/nomenclature/v1/producer/list` | [`ListNomenclatureProducersV1`](#listnomenclatureproducersv1) | [`NomenclatureV1ProducerListRequest`](models-producer.md#producerlistrequest) | [`*ProducerListResponse`](models-producer.md#producerlistresponse) | [200](#listnomenclatureproducersv1-http-200) — Список в `items` | [400](#listnomenclatureproducersv1-http-400), [401](#listnomenclatureproducersv1-http-401), [403](#listnomenclatureproducersv1-http-403), [429](#listnomenclatureproducersv1-http-429), [500](#listnomenclatureproducersv1-http-500) |
-| <a name="index-listnomenclatureproductsizesv1"></a> `POST /api/nomenclature/v1/product-size/list` | [`ListNomenclatureProductSizesV1`](#listnomenclatureproductsizesv1) | [`NomenclatureV1ProductSizeListRequest`](models-product.md#productsizelistrequest) | [`*ProductSizeListResponse`](models-product.md#productsizelistresponse) | [200](#listnomenclatureproductsizesv1-http-200) — Список в `items` | [400](#listnomenclatureproductsizesv1-http-400), [401](#listnomenclatureproductsizesv1-http-401), [403](#listnomenclatureproductsizesv1-http-403), [429](#listnomenclatureproductsizesv1-http-429), [500](#listnomenclatureproductsizesv1-http-500) |
-| <a name="index-listnomenclatureproducttagsv1"></a> `POST /api/nomenclature/v1/product-tag/list` | [`ListNomenclatureProductTagsV1`](#listnomenclatureproducttagsv1) | [`NomenclatureV1ProductTagListRequest`](models-product.md#producttaglistrequest) | [`*ProductTagListResponse`](models-product.md#producttaglistresponse) | [200](#listnomenclatureproducttagsv1-http-200) — Список в `items` | [400](#listnomenclatureproducttagsv1-http-400), [401](#listnomenclatureproducttagsv1-http-401), [403](#listnomenclatureproducttagsv1-http-403), [429](#listnomenclatureproducttagsv1-http-429), [500](#listnomenclatureproducttagsv1-http-500) |
-| <a name="index-listnomenclaturescheduletypesv1"></a> `POST /api/nomenclature/v1/schedule-type/list` | [`ListNomenclatureScheduleTypesV1`](#listnomenclaturescheduletypesv1) | [`NomenclatureV1ScheduleTypeListRequest`](models-schedule.md#scheduletypelistrequest) | [`*ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [200](#listnomenclaturescheduletypesv1-http-200) — Список в `items` | [400](#listnomenclaturescheduletypesv1-http-400), [401](#listnomenclaturescheduletypesv1-http-401), [403](#listnomenclaturescheduletypesv1-http-403), [429](#listnomenclaturescheduletypesv1-http-429), [500](#listnomenclaturescheduletypesv1-http-500) |
+| <a name="index-listnomenclaturealcoholclassesv1"></a> `POST /api/nomenclature/v1/alcohol-class/list` | [`ListNomenclatureAlcoholClassesV1`](#listnomenclaturealcoholclassesv1) | [`NomenclatureV1AlcoholClassListRequest`](models-alcohol.md#alcoholclasslistrequest) | [`*AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [200](#listnomenclaturealcoholclassesv1-http-200) — List in `items` | [400](#listnomenclaturealcoholclassesv1-http-400), [401](#listnomenclaturealcoholclassesv1-http-401), [403](#listnomenclaturealcoholclassesv1-http-403), [429](#listnomenclaturealcoholclassesv1-http-429), [500](#listnomenclaturealcoholclassesv1-http-500) |
+| <a name="index-listnomenclatureallergengroupsv1"></a> `POST /api/nomenclature/v1/allergen-group/list` | [`ListNomenclatureAllergenGroupsV1`](#listnomenclatureallergengroupsv1) | [`NomenclatureV1AllergenGroupListRequest`](models-allergen.md#allergengrouplistrequest) | [`*AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [200](#listnomenclatureallergengroupsv1-http-200) — List in `items` | [400](#listnomenclatureallergengroupsv1-http-400), [401](#listnomenclatureallergengroupsv1-http-401), [403](#listnomenclatureallergengroupsv1-http-403), [429](#listnomenclatureallergengroupsv1-http-429), [500](#listnomenclatureallergengroupsv1-http-500) |
+| <a name="index-listnomenclatureamountunitsv1"></a> `POST /api/nomenclature/v1/amount-unit/list` | [`ListNomenclatureAmountUnitsV1`](#listnomenclatureamountunitsv1) | [`NomenclatureV1AmountUnitListRequest`](models-amount.md#amountunitlistrequest) | [`*AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [200](#listnomenclatureamountunitsv1-http-200) — List in `items` | [400](#listnomenclatureamountunitsv1-http-400), [401](#listnomenclatureamountunitsv1-http-401), [403](#listnomenclatureamountunitsv1-http-403), [429](#listnomenclatureamountunitsv1-http-429), [500](#listnomenclatureamountunitsv1-http-500) |
+| <a name="index-listnomenclaturecontainersv1"></a> `POST /api/nomenclature/v1/container/list` | [`ListNomenclatureContainersV1`](#listnomenclaturecontainersv1) | [`NomenclatureV1ContainerListRequest`](models-container.md#containerlistrequest) | [`*ContainerListResponse`](models-container.md#containerlistresponse) | [200](#listnomenclaturecontainersv1-http-200) — List in `items` | [400](#listnomenclaturecontainersv1-http-400), [401](#listnomenclaturecontainersv1-http-401), [403](#listnomenclaturecontainersv1-http-403), [429](#listnomenclaturecontainersv1-http-429), [500](#listnomenclaturecontainersv1-http-500) |
+| <a name="index-listnomenclaturecustomcategoriesv1"></a> `POST /api/nomenclature/v1/custom-category/list` | [`ListNomenclatureCustomCategoriesV1`](#listnomenclaturecustomcategoriesv1) | [`NomenclatureV1CustomCategoryListRequest`](models-custom.md#customcategorylistrequest) | [`*CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [200](#listnomenclaturecustomcategoriesv1-http-200) — List in `items` | [400](#listnomenclaturecustomcategoriesv1-http-400), [401](#listnomenclaturecustomcategoriesv1-http-401), [403](#listnomenclaturecustomcategoriesv1-http-403), [429](#listnomenclaturecustomcategoriesv1-http-429), [500](#listnomenclaturecustomcategoriesv1-http-500) |
+| <a name="index-listnomenclaturediscounttypesv1"></a> `POST /api/nomenclature/v1/discount-type/list` | [`ListNomenclatureDiscountTypesV1`](#listnomenclaturediscounttypesv1) | [`NomenclatureV1DiscountTypeListRequest`](models-discount.md#discounttypelistrequest) | [`*DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [200](#listnomenclaturediscounttypesv1-http-200) — List in `items` | [400](#listnomenclaturediscounttypesv1-http-400), [401](#listnomenclaturediscounttypesv1-http-401), [403](#listnomenclaturediscounttypesv1-http-403), [429](#listnomenclaturediscounttypesv1-http-429), [500](#listnomenclaturediscounttypesv1-http-500) |
+| <a name="index-listnomenclaturemenusv1"></a> `POST /api/nomenclature/v1/menu/list` | [`ListNomenclatureMenusV1`](#listnomenclaturemenusv1) | [`NomenclatureV1MenuListRequest`](models-menu.md#menusectionlistrequest) | [`*MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [200](#listnomenclaturemenusv1-http-200) — List in `items` | [400](#listnomenclaturemenusv1-http-400), [401](#listnomenclaturemenusv1-http-401), [403](#listnomenclaturemenusv1-http-403), [429](#listnomenclaturemenusv1-http-429), [500](#listnomenclaturemenusv1-http-500) |
+| <a name="index-listnomenclaturemodifierschemasv1"></a> `POST /api/nomenclature/v1/modifier-schema/list` | [`ListNomenclatureModifierSchemasV1`](#listnomenclaturemodifierschemasv1) | [`NomenclatureV1ModifierSchemaListRequest`](models-modifier.md#modifierschemalistrequest) | [`*ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [200](#listnomenclaturemodifierschemasv1-http-200) — List in `items` | [400](#listnomenclaturemodifierschemasv1-http-400), [401](#listnomenclaturemodifierschemasv1-http-401), [403](#listnomenclaturemodifierschemasv1-http-403), [429](#listnomenclaturemodifierschemasv1-http-429), [500](#listnomenclaturemodifierschemasv1-http-500) |
+| <a name="index-listnomenclaturenutritioncomponentsv1"></a> `POST /api/nomenclature/v1/nutrition-component/list` | [`ListNomenclatureNutritionComponentsV1`](#listnomenclaturenutritioncomponentsv1) | [`NomenclatureV1NutritionComponentListRequest`](models-nutrition.md#nutritioncomponentlistrequest) | [`*NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [200](#listnomenclaturenutritioncomponentsv1-http-200) — List in `items` | [400](#listnomenclaturenutritioncomponentsv1-http-400), [401](#listnomenclaturenutritioncomponentsv1-http-401), [403](#listnomenclaturenutritioncomponentsv1-http-403), [429](#listnomenclaturenutritioncomponentsv1-http-429), [500](#listnomenclaturenutritioncomponentsv1-http-500) |
+| <a name="index-getnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get` | [`GetNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#getnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest) | [`*OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [200](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — Fields `id`, `isDeleted`, `name` and 1 more | [400](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [404](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404), [429](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
+| <a name="index-listnomenclatureoutereconomicactivitynomenclaturecodesv1"></a> `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list` | [`ListNomenclatureOuterEconomicActivityNomenclatureCodesV1`](#listnomenclatureoutereconomicactivitynomenclaturecodesv1) | [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [200](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) — List in `items` | [400](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400), [401](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401), [403](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403), [429](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429), [500](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500), [502](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502) |
+| <a name="index-listnomenclaturepayinouttypesv1"></a> `POST /api/nomenclature/v1/pay-in-out-type/list` | [`ListNomenclaturePayInOutTypesV1`](#listnomenclaturepayinouttypesv1) | [`NomenclatureV1PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequest) | [`*PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [200](#listnomenclaturepayinouttypesv1-http-200) — List in `items` | [400](#listnomenclaturepayinouttypesv1-http-400), [401](#listnomenclaturepayinouttypesv1-http-401), [403](#listnomenclaturepayinouttypesv1-http-403), [429](#listnomenclaturepayinouttypesv1-http-429), [500](#listnomenclaturepayinouttypesv1-http-500) |
+| <a name="index-listnomenclatureplacetypesv1"></a> `POST /api/nomenclature/v1/place-type/list` | [`ListNomenclaturePlaceTypesV1`](#listnomenclatureplacetypesv1) | [`NomenclatureV1PlaceTypeListRequest`](models-place.md#placetypelistrequest) | [`*PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [200](#listnomenclatureplacetypesv1-http-200) — List in `items` | [400](#listnomenclatureplacetypesv1-http-400), [401](#listnomenclatureplacetypesv1-http-401), [403](#listnomenclatureplacetypesv1-http-403), [429](#listnomenclatureplacetypesv1-http-429), [500](#listnomenclatureplacetypesv1-http-500) |
+| <a name="index-listnomenclatureproducersv1"></a> `POST /api/nomenclature/v1/producer/list` | [`ListNomenclatureProducersV1`](#listnomenclatureproducersv1) | [`NomenclatureV1ProducerListRequest`](models-producer.md#producerlistrequest) | [`*ProducerListResponse`](models-producer.md#producerlistresponse) | [200](#listnomenclatureproducersv1-http-200) — List in `items` | [400](#listnomenclatureproducersv1-http-400), [401](#listnomenclatureproducersv1-http-401), [403](#listnomenclatureproducersv1-http-403), [429](#listnomenclatureproducersv1-http-429), [500](#listnomenclatureproducersv1-http-500) |
+| <a name="index-listnomenclatureproductsizesv1"></a> `POST /api/nomenclature/v1/product-size/list` | [`ListNomenclatureProductSizesV1`](#listnomenclatureproductsizesv1) | [`NomenclatureV1ProductSizeListRequest`](models-product.md#productsizelistrequest) | [`*ProductSizeListResponse`](models-product.md#productsizelistresponse) | [200](#listnomenclatureproductsizesv1-http-200) — List in `items` | [400](#listnomenclatureproductsizesv1-http-400), [401](#listnomenclatureproductsizesv1-http-401), [403](#listnomenclatureproductsizesv1-http-403), [429](#listnomenclatureproductsizesv1-http-429), [500](#listnomenclatureproductsizesv1-http-500) |
+| <a name="index-listnomenclatureproducttagsv1"></a> `POST /api/nomenclature/v1/product-tag/list` | [`ListNomenclatureProductTagsV1`](#listnomenclatureproducttagsv1) | [`NomenclatureV1ProductTagListRequest`](models-product.md#producttaglistrequest) | [`*ProductTagListResponse`](models-product.md#producttaglistresponse) | [200](#listnomenclatureproducttagsv1-http-200) — List in `items` | [400](#listnomenclatureproducttagsv1-http-400), [401](#listnomenclatureproducttagsv1-http-401), [403](#listnomenclatureproducttagsv1-http-403), [429](#listnomenclatureproducttagsv1-http-429), [500](#listnomenclatureproducttagsv1-http-500) |
+| <a name="index-listnomenclaturescheduletypesv1"></a> `POST /api/nomenclature/v1/schedule-type/list` | [`ListNomenclatureScheduleTypesV1`](#listnomenclaturescheduletypesv1) | [`NomenclatureV1ScheduleTypeListRequest`](models-schedule.md#scheduletypelistrequest) | [`*ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [200](#listnomenclaturescheduletypesv1-http-200) — List in `items` | [400](#listnomenclaturescheduletypesv1-http-400), [401](#listnomenclaturescheduletypesv1-http-401), [403](#listnomenclaturescheduletypesv1-http-403), [429](#listnomenclaturescheduletypesv1-http-429), [500](#listnomenclaturescheduletypesv1-http-500) |
 
 ## ListNomenclatureAlcoholClassesV1
 
-[К строке в таблице](#index-listnomenclaturealcoholclassesv1)
+[Back to the operation table](#index-listnomenclaturealcoholclassesv1)
 
 `POST /api/nomenclature/v1/alcohol-class/list`
 
-Получает список данные ресурса `alcohol-class` в группе «Nomenclature.Directories».
+Lists the `alcohol-class` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureAlcoholClassesV1(ctx context.Context, request NomenclatureV1AlcoholClassListRequest, timeoutSeconds *int) (*AlcoholClassListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturealcoholclassesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AlcoholClassListRequest`](../../models.gen.go#L2439).
+Pass a [`NomenclatureV1AlcoholClassListRequest`](../../models.gen.go#L2439) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AlcoholClassListRequest`](models-alcohol.md#alcoholclasslistrequest).
+The JSON model is [`AlcoholClassListRequest`](models-alcohol.md#alcoholclasslistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesAlcoholClassFilter`](models-internal-entities-alcohol-class.md#internal-entities-alcohol-class-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -66,9 +66,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AlcoholClassListRequest
@@ -79,35 +79,35 @@ result, err := conn.ListNomenclatureAlcoholClassesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturealcoholclassesv1-http-200) | Список в `items` | [`AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [`*AlcoholClassListResponse`](../../api.gen.go#L2398) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturealcoholclassesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturealcoholclassesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturealcoholclassesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturealcoholclassesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturealcoholclassesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturealcoholclassesv1-http-200) | List in `items` | [`AlcoholClassListResponse`](models-alcohol.md#alcoholclasslistresponse) | [`*AlcoholClassListResponse`](../../api.gen.go#L2398) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturealcoholclassesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturealcoholclassesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturealcoholclassesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturealcoholclassesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturealcoholclassesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAlcoholClassesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AlcoholClass`](models-alcohol.md#alcoholclass) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AlcoholClass`](models-alcohol.md#alcoholclass) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -124,37 +124,37 @@ if err != nil {
 
 ## ListNomenclatureAllergenGroupsV1
 
-[К строке в таблице](#index-listnomenclatureallergengroupsv1)
+[Back to the operation table](#index-listnomenclatureallergengroupsv1)
 
 `POST /api/nomenclature/v1/allergen-group/list`
 
-Получает список данные ресурса `allergen-group` в группе «Nomenclature.Directories».
+Lists the `allergen-group` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureAllergenGroupsV1(ctx context.Context, request NomenclatureV1AllergenGroupListRequest, timeoutSeconds *int) (*AllergenGroupListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureallergengroupsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AllergenGroupListRequest`](../../models.gen.go#L2442).
+Pass a [`NomenclatureV1AllergenGroupListRequest`](../../models.gen.go#L2442) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AllergenGroupListRequest`](models-allergen.md#allergengrouplistrequest).
+The JSON model is [`AllergenGroupListRequest`](models-allergen.md#allergengrouplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAllergenGroupFilter`](models-internal-entities-allergen-group.md#internal-entities-allergen-group-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesAllergenGroupFilter`](models-internal-entities-allergen-group.md#internal-entities-allergen-group-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -162,9 +162,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AllergenGroupListRequest
@@ -175,35 +175,35 @@ result, err := conn.ListNomenclatureAllergenGroupsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureallergengroupsv1-http-200) | Список в `items` | [`AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [`*AllergenGroupListResponse`](../../api.gen.go#L2455) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureallergengroupsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureallergengroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureallergengroupsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureallergengroupsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureallergengroupsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureallergengroupsv1-http-200) | List in `items` | [`AllergenGroupListResponse`](models-allergen.md#allergengrouplistresponse) | [`*AllergenGroupListResponse`](../../api.gen.go#L2455) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureallergengroupsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureallergengroupsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureallergengroupsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureallergengroupsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureallergengroupsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAllergenGroupsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AllergenGroup`](models-allergen.md#allergengroup) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AllergenGroup`](models-allergen.md#allergengroup) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -220,37 +220,37 @@ if err != nil {
 
 ## ListNomenclatureAmountUnitsV1
 
-[К строке в таблице](#index-listnomenclatureamountunitsv1)
+[Back to the operation table](#index-listnomenclatureamountunitsv1)
 
 `POST /api/nomenclature/v1/amount-unit/list`
 
-Получает список данные ресурса `amount-unit` в группе «Nomenclature.Directories».
+Lists the `amount-unit` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureAmountUnitsV1(ctx context.Context, request NomenclatureV1AmountUnitListRequest, timeoutSeconds *int) (*AmountUnitListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureamountunitsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AmountUnitListRequest`](../../models.gen.go#L2445).
+Pass a [`NomenclatureV1AmountUnitListRequest`](../../models.gen.go#L2445) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AmountUnitListRequest`](models-amount.md#amountunitlistrequest).
+The JSON model is [`AmountUnitListRequest`](models-amount.md#amountunitlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesAmountUnitFilter`](models-internal-entities-amount-unit.md#internal-entities-amount-unit-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -258,9 +258,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AmountUnitListRequest
@@ -271,35 +271,35 @@ result, err := conn.ListNomenclatureAmountUnitsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureamountunitsv1-http-200) | Список в `items` | [`AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [`*AmountUnitListResponse`](../../api.gen.go#L2497) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureamountunitsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureamountunitsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureamountunitsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureamountunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureamountunitsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureamountunitsv1-http-200) | List in `items` | [`AmountUnitListResponse`](models-amount.md#amountunitlistresponse) | [`*AmountUnitListResponse`](../../api.gen.go#L2497) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureamountunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureamountunitsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureamountunitsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureamountunitsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureamountunitsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAmountUnitsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AmountUnit`](models-amount.md#amountunit) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AmountUnit`](models-amount.md#amountunit) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -316,37 +316,37 @@ if err != nil {
 
 ## ListNomenclatureContainersV1
 
-[К строке в таблице](#index-listnomenclaturecontainersv1)
+[Back to the operation table](#index-listnomenclaturecontainersv1)
 
 `POST /api/nomenclature/v1/container/list`
 
-Получает список данные ресурса `container` в группе «Nomenclature.Directories».
+Lists the `container` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureContainersV1(ctx context.Context, request NomenclatureV1ContainerListRequest, timeoutSeconds *int) (*ContainerListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturecontainersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ContainerListRequest`](../../models.gen.go#L2478).
+Pass a [`NomenclatureV1ContainerListRequest`](../../models.gen.go#L2478) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ContainerListRequest`](models-container.md#containerlistrequest).
+The JSON model is [`ContainerListRequest`](models-container.md#containerlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -354,9 +354,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ContainerListRequest
@@ -367,35 +367,35 @@ result, err := conn.ListNomenclatureContainersV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturecontainersv1-http-200) | Список в `items` | [`ContainerListResponse`](models-container.md#containerlistresponse) | [`*ContainerListResponse`](../../api.gen.go#L3317) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecontainersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecontainersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecontainersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecontainersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecontainersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturecontainersv1-http-200) | List in `items` | [`ContainerListResponse`](models-container.md#containerlistresponse) | [`*ContainerListResponse`](../../api.gen.go#L3317) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecontainersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecontainersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecontainersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecontainersv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecontainersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureContainersV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`Container`](models-container.md#container) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`Container`](models-container.md#container) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -412,37 +412,37 @@ if err != nil {
 
 ## ListNomenclatureCustomCategoriesV1
 
-[К строке в таблице](#index-listnomenclaturecustomcategoriesv1)
+[Back to the operation table](#index-listnomenclaturecustomcategoriesv1)
 
 `POST /api/nomenclature/v1/custom-category/list`
 
-Получает список данные ресурса `custom-category` в группе «Nomenclature.Directories».
+Lists the `custom-category` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureCustomCategoriesV1(ctx context.Context, request NomenclatureV1CustomCategoryListRequest, timeoutSeconds *int) (*CustomCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturecustomcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CustomCategoryListRequest`](../../models.gen.go#L2481).
+Pass a [`NomenclatureV1CustomCategoryListRequest`](../../models.gen.go#L2481) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CustomCategoryListRequest`](models-custom.md#customcategorylistrequest).
+The JSON model is [`CustomCategoryListRequest`](models-custom.md#customcategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -450,9 +450,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CustomCategoryListRequest
@@ -463,35 +463,35 @@ result, err := conn.ListNomenclatureCustomCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturecustomcategoriesv1-http-200) | Список в `items` | [`CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [`*CustomCategoryListResponse`](../../api.gen.go#L3743) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecustomcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecustomcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecustomcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecustomcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecustomcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturecustomcategoriesv1-http-200) | List in `items` | [`CustomCategoryListResponse`](models-custom.md#customcategorylistresponse) | [`*CustomCategoryListResponse`](../../api.gen.go#L3743) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecustomcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecustomcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecustomcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecustomcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecustomcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureCustomCategoriesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CustomCategory`](models-custom.md#customcategory) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`CustomCategory`](models-custom.md#customcategory) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -508,37 +508,37 @@ if err != nil {
 
 ## ListNomenclatureDiscountTypesV1
 
-[К строке в таблице](#index-listnomenclaturediscounttypesv1)
+[Back to the operation table](#index-listnomenclaturediscounttypesv1)
 
 `POST /api/nomenclature/v1/discount-type/list`
 
-Получает список данные ресурса `discount-type` в группе «Nomenclature.Directories».
+Lists the `discount-type` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureDiscountTypesV1(ctx context.Context, request NomenclatureV1DiscountTypeListRequest, timeoutSeconds *int) (*DiscountTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturediscounttypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1DiscountTypeListRequest`](../../models.gen.go#L2484).
+Pass a [`NomenclatureV1DiscountTypeListRequest`](../../models.gen.go#L2484) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DiscountTypeListRequest`](models-discount.md#discounttypelistrequest).
+The JSON model is [`DiscountTypeListRequest`](models-discount.md#discounttypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesDiscountTypeFilter`](models-internal-entities-discount-type.md#internal-entities-discount-type-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesDiscountTypeFilter`](models-internal-entities-discount-type.md#internal-entities-discount-type-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -546,9 +546,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1DiscountTypeListRequest
@@ -559,35 +559,35 @@ result, err := conn.ListNomenclatureDiscountTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturediscounttypesv1-http-200) | Список в `items` | [`DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [`*DiscountTypeListResponse`](../../api.gen.go#L4298) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturediscounttypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturediscounttypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturediscounttypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturediscounttypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturediscounttypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturediscounttypesv1-http-200) | List in `items` | [`DiscountTypeListResponse`](models-discount.md#discounttypelistresponse) | [`*DiscountTypeListResponse`](../../api.gen.go#L4298) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturediscounttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturediscounttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturediscounttypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturediscounttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturediscounttypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureDiscountTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`DiscountType`](models-discount.md#discounttype) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DiscountType`](models-discount.md#discounttype) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -604,37 +604,37 @@ if err != nil {
 
 ## ListNomenclatureMenusV1
 
-[К строке в таблице](#index-listnomenclaturemenusv1)
+[Back to the operation table](#index-listnomenclaturemenusv1)
 
 `POST /api/nomenclature/v1/menu/list`
 
-Получает список данные ресурса `menu` в группе «Nomenclature.Directories».
+Lists the `menu` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureMenusV1(ctx context.Context, request NomenclatureV1MenuListRequest, timeoutSeconds *int) (*MenuSectionListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturemenusv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1MenuListRequest`](../../models.gen.go#L2502).
+Pass a [`NomenclatureV1MenuListRequest`](../../models.gen.go#L2502) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`MenuSectionListRequest`](models-menu.md#menusectionlistrequest).
+The JSON model is [`MenuSectionListRequest`](models-menu.md#menusectionlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesMenuSectionFilter`](models-internal-entities-menu-section.md#internal-entities-menu-section-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesMenuSectionFilter`](models-internal-entities-menu-section.md#internal-entities-menu-section-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -642,9 +642,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1MenuListRequest
@@ -655,35 +655,35 @@ result, err := conn.ListNomenclatureMenusV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturemenusv1-http-200) | Список в `items` | [`MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [`*MenuSectionListResponse`](../../api.gen.go#L7854) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturemenusv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturemenusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturemenusv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturemenusv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturemenusv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturemenusv1-http-200) | List in `items` | [`MenuSectionListResponse`](models-menu.md#menusectionlistresponse) | [`*MenuSectionListResponse`](../../api.gen.go#L7854) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturemenusv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturemenusv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturemenusv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturemenusv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturemenusv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureMenusV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`MenuSection`](models-menu.md#menusection) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`MenuSection`](models-menu.md#menusection) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -700,37 +700,37 @@ if err != nil {
 
 ## ListNomenclatureModifierSchemasV1
 
-[К строке в таблице](#index-listnomenclaturemodifierschemasv1)
+[Back to the operation table](#index-listnomenclaturemodifierschemasv1)
 
 `POST /api/nomenclature/v1/modifier-schema/list`
 
-Получает список данные ресурса `modifier-schema` в группе «Nomenclature.Directories».
+Lists the `modifier-schema` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureModifierSchemasV1(ctx context.Context, request NomenclatureV1ModifierSchemaListRequest, timeoutSeconds *int) (*ModifierSchemaListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturemodifierschemasv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ModifierSchemaListRequest`](../../models.gen.go#L2505).
+Pass a [`NomenclatureV1ModifierSchemaListRequest`](../../models.gen.go#L2505) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ModifierSchemaListRequest`](models-modifier.md#modifierschemalistrequest).
+The JSON model is [`ModifierSchemaListRequest`](models-modifier.md#modifierschemalistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -738,9 +738,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ModifierSchemaListRequest
@@ -751,35 +751,35 @@ result, err := conn.ListNomenclatureModifierSchemasV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturemodifierschemasv1-http-200) | Список в `items` | [`ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [`*ModifierSchemaListResponse`](../../api.gen.go#L7929) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturemodifierschemasv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturemodifierschemasv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturemodifierschemasv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturemodifierschemasv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturemodifierschemasv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturemodifierschemasv1-http-200) | List in `items` | [`ModifierSchemaListResponse`](models-modifier.md#modifierschemalistresponse) | [`*ModifierSchemaListResponse`](../../api.gen.go#L7929) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturemodifierschemasv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturemodifierschemasv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturemodifierschemasv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturemodifierschemasv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturemodifierschemasv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureModifierSchemasV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ModifierSchema`](models-modifier.md#modifierschema) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ModifierSchema`](models-modifier.md#modifierschema) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -796,37 +796,37 @@ if err != nil {
 
 ## ListNomenclatureNutritionComponentsV1
 
-[К строке в таблице](#index-listnomenclaturenutritioncomponentsv1)
+[Back to the operation table](#index-listnomenclaturenutritioncomponentsv1)
 
 `POST /api/nomenclature/v1/nutrition-component/list`
 
-Получает список данные ресурса `nutrition-component` в группе «Nomenclature.Directories».
+Lists the `nutrition-component` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureNutritionComponentsV1(ctx context.Context, request NomenclatureV1NutritionComponentListRequest, timeoutSeconds *int) (*NutritionComponentListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturenutritioncomponentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1NutritionComponentListRequest`](../../models.gen.go#L2508).
+Pass a [`NomenclatureV1NutritionComponentListRequest`](../../models.gen.go#L2508) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NutritionComponentListRequest`](models-nutrition.md#nutritioncomponentlistrequest).
+The JSON model is [`NutritionComponentListRequest`](models-nutrition.md#nutritioncomponentlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesNutritionComponentFilter`](models-internal-entities-nutrition-component.md#internal-entities-nutrition-component-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -834,9 +834,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1NutritionComponentListRequest
@@ -847,35 +847,35 @@ result, err := conn.ListNomenclatureNutritionComponentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturenutritioncomponentsv1-http-200) | Список в `items` | [`NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [`*NutritionComponentListResponse`](../../api.gen.go#L9636) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturenutritioncomponentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturenutritioncomponentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturenutritioncomponentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturenutritioncomponentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturenutritioncomponentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturenutritioncomponentsv1-http-200) | List in `items` | [`NutritionComponentListResponse`](models-nutrition.md#nutritioncomponentlistresponse) | [`*NutritionComponentListResponse`](../../api.gen.go#L9636) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturenutritioncomponentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturenutritioncomponentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturenutritioncomponentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturenutritioncomponentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturenutritioncomponentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureNutritionComponentsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`NutritionComponent`](models-nutrition.md#nutritioncomponent) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`NutritionComponent`](models-nutrition.md#nutritioncomponent) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -892,43 +892,43 @@ if err != nil {
 
 ## GetNomenclatureOuterEconomicActivityNomenclatureCodesV1
 
-[К строке в таблице](#index-getnomenclatureoutereconomicactivitynomenclaturecodesv1)
+[Back to the operation table](#index-getnomenclatureoutereconomicactivitynomenclaturecodesv1)
 
 `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/get`
 
-Читает данные ресурса `outer_economic_activity_nomenclature_codes` в группе «Nomenclature.Directories».
+Reads the `outer_economic_activity_nomenclature_codes` resource in Nomenclature.Directories.
 
 ```go
 GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCode, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](../../models.gen.go#L2511).
+Pass a [`NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest`](../../models.gen.go#L2511) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OuterEconomicActivityNomenclatureCodeGetRequest`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest).
+The JSON model is [`OuterEconomicActivityNomenclatureCodeGetRequest`](models-outer.md#outereconomicactivitynomenclaturecodegetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesGetRequest
@@ -939,37 +939,37 @@ result, err := conn.GetNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx,
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) | Поля `id`, `isDeleted`, `name` и ещё 1 | [`OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [`*OuterEconomicActivityNomenclatureCode`](../../api.gen.go#L10062) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) | Fields `id`, `isDeleted`, `name` and 1 more | [`OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | [`*OuterEconomicActivityNomenclatureCode`](../../api.gen.go#L10062) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureOuterEconomicActivityNomenclatureCodesV1 HTTP 200
 
-Поля `id`, `isDeleted`, `name` и ещё 1.
+Fields `id`, `isDeleted`, `name` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `outerEanCode` | Код — `outerean`. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `outerEanCode` | Code for `outerean`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -980,43 +980,43 @@ if err != nil {
 
 ## ListNomenclatureOuterEconomicActivityNomenclatureCodesV1
 
-[К строке в таблице](#index-listnomenclatureoutereconomicactivitynomenclaturecodesv1)
+[Back to the operation table](#index-listnomenclatureoutereconomicactivitynomenclaturecodesv1)
 
 `POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list`
 
-Получает список данные ресурса `outer_economic_activity_nomenclature_codes` в группе «Nomenclature.Directories».
+Lists the `outer_economic_activity_nomenclature_codes` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx context.Context, request NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest, timeoutSeconds *int) (*OuterEconomicActivityNomenclatureCodeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](../../models.gen.go#L2514).
+Pass a [`NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest`](../../models.gen.go#L2514) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OuterEconomicActivityNomenclatureCodeListRequest`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest).
+The JSON model is [`OuterEconomicActivityNomenclatureCodeListRequest`](models-outer.md#outereconomicactivitynomenclaturecodelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
+| `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1OuterEconomicActivityNomenclatureCodesListRequest
@@ -1027,34 +1027,34 @@ result, err := conn.ListNomenclatureOuterEconomicActivityNomenclatureCodesV1(ctx
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) | Список в `items` | [`OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](../../api.gen.go#L10089) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-200) | List in `items` | [`OuterEconomicActivityNomenclatureCodeListResponse`](models-outer.md#outereconomicactivitynomenclaturecodelistresponse) | [`*OuterEconomicActivityNomenclatureCodeListResponse`](../../api.gen.go#L10089) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureoutereconomicactivitynomenclaturecodesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureOuterEconomicActivityNomenclatureCodesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`OuterEconomicActivityNomenclatureCode`](models-outer.md#outereconomicactivitynomenclaturecode) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1070,37 +1070,37 @@ if err != nil {
 
 ## ListNomenclaturePayInOutTypesV1
 
-[К строке в таблице](#index-listnomenclaturepayinouttypesv1)
+[Back to the operation table](#index-listnomenclaturepayinouttypesv1)
 
 `POST /api/nomenclature/v1/pay-in-out-type/list`
 
-Получает список данные ресурса `pay-in-out-type` в группе «Nomenclature.Directories».
+Lists the `pay-in-out-type` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclaturePayInOutTypesV1(ctx context.Context, request NomenclatureV1PayInOutTypeListRequest, timeoutSeconds *int) (*PayInOutTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturepayinouttypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1PayInOutTypeListRequest`](../../models.gen.go#L2517).
+Pass a [`NomenclatureV1PayInOutTypeListRequest`](../../models.gen.go#L2517) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequest).
+The JSON model is [`PayInOutTypeListRequest`](models-pay.md#payinouttypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesPayInOutTypeFilter`](models-internal-entities-pay-in-out-type.md#internal-entities-pay-in-out-type-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesPayInOutTypeFilter`](models-internal-entities-pay-in-out-type.md#internal-entities-pay-in-out-type-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1108,9 +1108,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1PayInOutTypeListRequest
@@ -1121,35 +1121,35 @@ result, err := conn.ListNomenclaturePayInOutTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturepayinouttypesv1-http-200) | Список в `items` | [`PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [`*PayInOutTypeListResponse`](../../api.gen.go#L10695) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturepayinouttypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturepayinouttypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturepayinouttypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturepayinouttypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturepayinouttypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturepayinouttypesv1-http-200) | List in `items` | [`PayInOutTypeListResponse`](models-pay.md#payinouttypelistresponse) | [`*PayInOutTypeListResponse`](../../api.gen.go#L10695) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturepayinouttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturepayinouttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturepayinouttypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturepayinouttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturepayinouttypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclaturePayInOutTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PayInOutType`](models-pay.md#payinouttype) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PayInOutType`](models-pay.md#payinouttype) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1166,37 +1166,37 @@ if err != nil {
 
 ## ListNomenclaturePlaceTypesV1
 
-[К строке в таблице](#index-listnomenclatureplacetypesv1)
+[Back to the operation table](#index-listnomenclatureplacetypesv1)
 
 `POST /api/nomenclature/v1/place-type/list`
 
-Получает список данные ресурса `place-type` в группе «Nomenclature.Directories».
+Lists the `place-type` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) (*PlaceTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureplacetypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1PlaceTypeListRequest`](../../models.gen.go#L2520).
+Pass a [`NomenclatureV1PlaceTypeListRequest`](../../models.gen.go#L2520) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PlaceTypeListRequest`](models-place.md#placetypelistrequest).
+The JSON model is [`PlaceTypeListRequest`](models-place.md#placetypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesPlaceTypeFilter`](models-internal-entities-place-type.md#internal-entities-place-type-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesPlaceTypeFilter`](models-internal-entities-place-type.md#internal-entities-place-type-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1204,9 +1204,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1PlaceTypeListRequest
@@ -1217,35 +1217,35 @@ result, err := conn.ListNomenclaturePlaceTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureplacetypesv1-http-200) | Список в `items` | [`PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [`*PlaceTypeListResponse`](../../api.gen.go#L10842) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureplacetypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureplacetypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureplacetypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureplacetypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureplacetypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureplacetypesv1-http-200) | List in `items` | [`PlaceTypeListResponse`](models-place.md#placetypelistresponse) | [`*PlaceTypeListResponse`](../../api.gen.go#L10842) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureplacetypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureplacetypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureplacetypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureplacetypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureplacetypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclaturePlaceTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PlaceType`](models-place.md#placetype) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PlaceType`](models-place.md#placetype) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1262,37 +1262,37 @@ if err != nil {
 
 ## ListNomenclatureProducersV1
 
-[К строке в таблице](#index-listnomenclatureproducersv1)
+[Back to the operation table](#index-listnomenclatureproducersv1)
 
 `POST /api/nomenclature/v1/producer/list`
 
-Получает список данные ресурса `producer` в группе «Nomenclature.Directories».
+Lists the `producer` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) (*ProducerListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproducersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProducerListRequest`](../../models.gen.go#L2523).
+Pass a [`NomenclatureV1ProducerListRequest`](../../models.gen.go#L2523) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProducerListRequest`](models-producer.md#producerlistrequest).
+The JSON model is [`ProducerListRequest`](models-producer.md#producerlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProducerFilter`](models-internal-entities-producer.md#internal-entities-producer-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesProducerFilter`](models-internal-entities-producer.md#internal-entities-producer-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1300,9 +1300,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProducerListRequest
@@ -1313,35 +1313,35 @@ result, err := conn.ListNomenclatureProducersV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproducersv1-http-200) | Список в `items` | [`ProducerListResponse`](models-producer.md#producerlistresponse) | [`*ProducerListResponse`](../../api.gen.go#L11142) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproducersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproducersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproducersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproducersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproducersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproducersv1-http-200) | List in `items` | [`ProducerListResponse`](models-producer.md#producerlistresponse) | [`*ProducerListResponse`](../../api.gen.go#L11142) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproducersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproducersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproducersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproducersv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproducersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProducersV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`Producer`](models-producer.md#producer) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`Producer`](models-producer.md#producer) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1358,37 +1358,37 @@ if err != nil {
 
 ## ListNomenclatureProductSizesV1
 
-[К строке в таблице](#index-listnomenclatureproductsizesv1)
+[Back to the operation table](#index-listnomenclatureproductsizesv1)
 
 `POST /api/nomenclature/v1/product-size/list`
 
-Получает список данные ресурса `product-size` в группе «Nomenclature.Directories».
+Lists the `product-size` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureProductSizesV1(ctx context.Context, request NomenclatureV1ProductSizeListRequest, timeoutSeconds *int) (*ProductSizeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproductsizesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductSizeListRequest`](../../models.gen.go#L2553).
+Pass a [`NomenclatureV1ProductSizeListRequest`](../../models.gen.go#L2553) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductSizeListRequest`](models-product.md#productsizelistrequest).
+The JSON model is [`ProductSizeListRequest`](models-product.md#productsizelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesProductSizeFilter`](models-internal-entities-product-size.md#internal-entities-product-size-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1396,9 +1396,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductSizeListRequest
@@ -1409,35 +1409,35 @@ result, err := conn.ListNomenclatureProductSizesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductsizesv1-http-200) | Список в `items` | [`ProductSizeListResponse`](models-product.md#productsizelistresponse) | [`*ProductSizeListResponse`](../../api.gen.go#L11259) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsizesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsizesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsizesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsizesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsizesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproductsizesv1-http-200) | List in `items` | [`ProductSizeListResponse`](models-product.md#productsizelistresponse) | [`*ProductSizeListResponse`](../../api.gen.go#L11259) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsizesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsizesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsizesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsizesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsizesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProductSizesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ProductSize`](models-product.md#productsize) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ProductSize`](models-product.md#productsize) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1454,37 +1454,37 @@ if err != nil {
 
 ## ListNomenclatureProductTagsV1
 
-[К строке в таблице](#index-listnomenclatureproducttagsv1)
+[Back to the operation table](#index-listnomenclatureproducttagsv1)
 
 `POST /api/nomenclature/v1/product-tag/list`
 
-Получает список данные ресурса `product-tag` в группе «Nomenclature.Directories».
+Lists the `product-tag` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureProductTagsV1(ctx context.Context, request NomenclatureV1ProductTagListRequest, timeoutSeconds *int) (*ProductTagListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproducttagsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductTagListRequest`](../../models.gen.go#L2556).
+Pass a [`NomenclatureV1ProductTagListRequest`](../../models.gen.go#L2556) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ProductTagListRequest`](models-product.md#producttaglistrequest).
+The JSON model is [`ProductTagListRequest`](models-product.md#producttaglistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesProductTagFilter`](models-internal-entities-product-tag.md#internal-entities-product-tag-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesProductTagFilter`](models-internal-entities-product-tag.md#internal-entities-product-tag-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1492,9 +1492,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductTagListRequest
@@ -1505,35 +1505,35 @@ result, err := conn.ListNomenclatureProductTagsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproducttagsv1-http-200) | Список в `items` | [`ProductTagListResponse`](models-product.md#producttaglistresponse) | [`*ProductTagListResponse`](../../api.gen.go#L11349) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproducttagsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproducttagsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproducttagsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproducttagsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproducttagsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproducttagsv1-http-200) | List in `items` | [`ProductTagListResponse`](models-product.md#producttaglistresponse) | [`*ProductTagListResponse`](../../api.gen.go#L11349) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproducttagsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproducttagsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproducttagsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproducttagsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproducttagsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProductTagsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ProductTag`](models-product.md#producttag) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ProductTag`](models-product.md#producttag) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1550,37 +1550,37 @@ if err != nil {
 
 ## ListNomenclatureScheduleTypesV1
 
-[К строке в таблице](#index-listnomenclaturescheduletypesv1)
+[Back to the operation table](#index-listnomenclaturescheduletypesv1)
 
 `POST /api/nomenclature/v1/schedule-type/list`
 
-Получает список данные ресурса `schedule-type` в группе «Nomenclature.Directories».
+Lists the `schedule-type` resource in Nomenclature.Directories.
 
 ```go
 ListNomenclatureScheduleTypesV1(ctx context.Context, request NomenclatureV1ScheduleTypeListRequest, timeoutSeconds *int) (*ScheduleTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturescheduletypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ScheduleTypeListRequest`](../../models.gen.go#L2565).
+Pass a [`NomenclatureV1ScheduleTypeListRequest`](../../models.gen.go#L2565) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ScheduleTypeListRequest`](models-schedule.md#scheduletypelistrequest).
+The JSON model is [`ScheduleTypeListRequest`](models-schedule.md#scheduletypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EntitiesScheduleTypeFilter`](models-internal-entities-schedule-type.md#internal-entities-schedule-type-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EntitiesScheduleTypeFilter`](models-internal-entities-schedule-type.md#internal-entities-schedule-type-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1588,9 +1588,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ScheduleTypeListRequest
@@ -1601,35 +1601,35 @@ result, err := conn.ListNomenclatureScheduleTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturescheduletypesv1-http-200) | Список в `items` | [`ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [`*ScheduleTypeListResponse`](../../api.gen.go#L12463) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturescheduletypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturescheduletypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturescheduletypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturescheduletypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturescheduletypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturescheduletypesv1-http-200) | List in `items` | [`ScheduleTypeListResponse`](models-schedule.md#scheduletypelistresponse) | [`*ScheduleTypeListResponse`](../../api.gen.go#L12463) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturescheduletypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturescheduletypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturescheduletypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturescheduletypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturescheduletypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureScheduleTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ScheduleType`](models-schedule.md#scheduletype) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleType`](models-schedule.md#scheduletype) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

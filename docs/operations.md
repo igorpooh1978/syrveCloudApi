@@ -1,299 +1,299 @@
-# Операции Syrve Cloud SDK
+# Syrve Cloud SDK operations
 
-Операций: 420. Схем: 1090. Типов событий вебхуков: 8.
+420 operations, 1090 schemas, and 8 webhook event types.
 
-Откройте нужную группу. В её таблице `Request` и `Response` ведут к полям моделей, а HTTP-статус — к точному ответу выбранной операции.
+Open a group to find links to request and response models. The status links open the corresponding response details.
 
-[Вложенные модели](reference/models.md) · [Как обработать ошибку](errors.md)
+[Nested models](reference/models.md) · [Handling errors](errors.md)
 
 ## Addresses
 
-[Операции группы Addresses](reference/addresses.md#таблица-операций)
+[Browse Addresses operations](reference/addresses.md#operation-table)
 
 ## Authorization
 
-[Операции группы Authorization](reference/authorization.md#таблица-операций)
+[Browse Authorization operations](reference/authorization.md#operation-table)
 
 ## Banquets/reserves
 
-[Операции группы Banquets/reserves](reference/banquets-reserves.md#таблица-операций)
+[Browse Banquets/reserves operations](reference/banquets-reserves.md#operation-table)
 
 ## Couriers
 
-[Операции группы Couriers](reference/couriers.md#таблица-операций)
+[Browse Couriers operations](reference/couriers.md#operation-table)
 
 ## Customer categories
 
-[Операции группы Customer categories](reference/customer-categories.md#таблица-операций)
+[Browse Customer categories operations](reference/customer-categories.md#operation-table)
 
 ## Customers
 
-[Операции группы Customers](reference/customers.md#таблица-операций)
+[Browse Customers operations](reference/customers.md#operation-table)
 
 ## Deliveries: Create and update
 
-[Операции группы Deliveries: Create and update](reference/deliveries-create-and-update.md#таблица-операций)
+[Browse Deliveries: Create and update operations](reference/deliveries-create-and-update.md#operation-table)
 
 ## Deliveries: Retrieve
 
-[Операции группы Deliveries: Retrieve](reference/deliveries-retrieve.md#таблица-операций)
+[Browse Deliveries: Retrieve operations](reference/deliveries-retrieve.md#operation-table)
 
 ## Delivery restrictions
 
-[Операции группы Delivery restrictions](reference/delivery-restrictions.md#таблица-операций)
+[Browse Delivery restrictions operations](reference/delivery-restrictions.md#operation-table)
 
 ## Deprecated
 
-[Операции группы Deprecated](reference/deprecated.md#таблица-операций)
+[Browse Deprecated operations](reference/deprecated.md#operation-table)
 
 ## Dictionaries
 
-[Операции группы Dictionaries](reference/dictionaries.md#таблица-операций)
+[Browse Dictionaries operations](reference/dictionaries.md#operation-table)
 
 ## Discounts and promotions
 
-[Операции группы Discounts and promotions](reference/discounts-and-promotions.md#таблица-операций)
+[Browse Discounts and promotions operations](reference/discounts-and-promotions.md#operation-table)
 
 ## Drafts
 
-[Операции группы Drafts](reference/drafts.md#таблица-операций)
+[Browse Drafts operations](reference/drafts.md#operation-table)
 
 ## Employees.Attendance
 
-[Операции группы Employees.Attendance](reference/employees-attendance.md#таблица-операций)
+[Browse Employees.Attendance operations](reference/employees-attendance.md#operation-table)
 
 ## Employees.Employees
 
-[Операции группы Employees.Employees](reference/employees-employees.md#таблица-операций)
+[Browse Employees.Employees operations](reference/employees-employees.md#operation-table)
 
 ## Employees.Positions
 
-[Операции группы Employees.Positions](reference/employees-positions.md#таблица-операций)
+[Browse Employees.Positions operations](reference/employees-positions.md#operation-table)
 
 ## Employees.Schedule
 
-[Операции группы Employees.Schedule](reference/employees-schedule.md#таблица-операций)
+[Browse Employees.Schedule operations](reference/employees-schedule.md#operation-table)
 
 ## Finance.Account
 
-[Операции группы Finance.Account](reference/finance-account.md#таблица-операций)
+[Browse Finance.Account operations](reference/finance-account.md#operation-table)
 
 ## Finance.AccountPosting
 
-[Операции группы Finance.AccountPosting](reference/finance-accountposting.md#таблица-операций)
+[Browse Finance.AccountPosting operations](reference/finance-accountposting.md#operation-table)
 
 ## Finance.AccountTransactions
 
-[Операции группы Finance.AccountTransactions](reference/finance-accounttransactions.md#таблица-операций)
+[Browse Finance.AccountTransactions operations](reference/finance-accounttransactions.md#operation-table)
 
 ## Finance.AccountType
 
-[Операции группы Finance.AccountType](reference/finance-accounttype.md#таблица-операций)
+[Browse Finance.AccountType operations](reference/finance-accounttype.md#operation-table)
 
 ## Finance.BalanceSheet
 
-[Операции группы Finance.BalanceSheet](reference/finance-balancesheet.md#таблица-операций)
+[Browse Finance.BalanceSheet operations](reference/finance-balancesheet.md#operation-table)
 
 ## Finance.CashFlowCategory
 
-[Операции группы Finance.CashFlowCategory](reference/finance-cashflowcategory.md#таблица-операций)
+[Browse Finance.CashFlowCategory operations](reference/finance-cashflowcategory.md#operation-table)
 
 ## Finance.ChartOfAccounts
 
-[Операции группы Finance.ChartOfAccounts](reference/finance-chartofaccounts.md#таблица-операций)
+[Browse Finance.ChartOfAccounts operations](reference/finance-chartofaccounts.md#operation-table)
 
 ## Finance.Directories
 
-[Операции группы Finance.Directories](reference/finance-directories.md#таблица-операций)
+[Browse Finance.Directories operations](reference/finance-directories.md#operation-table)
 
 ## Finance.DocumentTransactions
 
-[Операции группы Finance.DocumentTransactions](reference/finance-documenttransactions.md#таблица-операций)
+[Browse Finance.DocumentTransactions operations](reference/finance-documenttransactions.md#operation-table)
 
 ## Finance.IncomingService
 
-[Операции группы Finance.IncomingService](reference/finance-incomingservice.md#таблица-операций)
+[Browse Finance.IncomingService operations](reference/finance-incomingservice.md#operation-table)
 
 ## Finance.OutgoingService
 
-[Операции группы Finance.OutgoingService](reference/finance-outgoingservice.md#таблица-операций)
+[Browse Finance.OutgoingService operations](reference/finance-outgoingservice.md#operation-table)
 
 ## Inventory.Catalogs
 
-[Операции группы Inventory.Catalogs](reference/inventory-catalogs.md#таблица-операций)
+[Browse Inventory.Catalogs operations](reference/inventory-catalogs.md#operation-table)
 
 ## Inventory.CostPrices
 
-[Операции группы Inventory.CostPrices](reference/inventory-costprices.md#таблица-операций)
+[Browse Inventory.CostPrices operations](reference/inventory-costprices.md#operation-table)
 
 ## Inventory.Counteragents
 
-[Операции группы Inventory.Counteragents](reference/inventory-counteragents.md#таблица-операций)
+[Browse Inventory.Counteragents operations](reference/inventory-counteragents.md#operation-table)
 
 ## Inventory.DisassembleDocument
 
-[Операции группы Inventory.DisassembleDocument](reference/inventory-disassembledocument.md#таблица-операций)
+[Browse Inventory.DisassembleDocument operations](reference/inventory-disassembledocument.md#operation-table)
 
 ## Inventory.IncomingInventory
 
-[Операции группы Inventory.IncomingInventory](reference/inventory-incominginventory.md#таблица-операций)
+[Browse Inventory.IncomingInventory operations](reference/inventory-incominginventory.md#operation-table)
 
 ## Inventory.IncomingInvoices
 
-[Операции группы Inventory.IncomingInvoices](reference/inventory-incominginvoices.md#таблица-операций)
+[Browse Inventory.IncomingInvoices operations](reference/inventory-incominginvoices.md#operation-table)
 
 ## Inventory.IncomingReturnedInvoice
 
-[Операции группы Inventory.IncomingReturnedInvoice](reference/inventory-incomingreturnedinvoice.md#таблица-операций)
+[Browse Inventory.IncomingReturnedInvoice operations](reference/inventory-incomingreturnedinvoice.md#operation-table)
 
 ## Inventory.IndependentPriceList
 
-[Операции группы Inventory.IndependentPriceList](reference/inventory-independentpricelist.md#таблица-операций)
+[Browse Inventory.IndependentPriceList operations](reference/inventory-independentpricelist.md#operation-table)
 
 ## Inventory.InternalTransfer
 
-[Операции группы Inventory.InternalTransfer](reference/inventory-internaltransfer.md#таблица-операций)
+[Browse Inventory.InternalTransfer operations](reference/inventory-internaltransfer.md#operation-table)
 
 ## Inventory.Organizations
 
-[Операции группы Inventory.Organizations](reference/inventory-organizations.md#таблица-операций)
+[Browse Inventory.Organizations operations](reference/inventory-organizations.md#operation-table)
 
 ## Inventory.OutgoingInvoices
 
-[Операции группы Inventory.OutgoingInvoices](reference/inventory-outgoinginvoices.md#таблица-операций)
+[Browse Inventory.OutgoingInvoices operations](reference/inventory-outgoinginvoices.md#operation-table)
 
 ## Inventory.ProductionDocument
 
-[Операции группы Inventory.ProductionDocument](reference/inventory-productiondocument.md#таблица-операций)
+[Browse Inventory.ProductionDocument operations](reference/inventory-productiondocument.md#operation-table)
 
 ## Inventory.ReturnedInvoice
 
-[Операции группы Inventory.ReturnedInvoice](reference/inventory-returnedinvoice.md#таблица-операций)
+[Browse Inventory.ReturnedInvoice operations](reference/inventory-returnedinvoice.md#operation-table)
 
 ## Inventory.SalesDocument
 
-[Операции группы Inventory.SalesDocument](reference/inventory-salesdocument.md#таблица-операций)
+[Browse Inventory.SalesDocument operations](reference/inventory-salesdocument.md#operation-table)
 
 ## Inventory.StockBalance
 
-[Операции группы Inventory.StockBalance](reference/inventory-stockbalance.md#таблица-операций)
+[Browse Inventory.StockBalance operations](reference/inventory-stockbalance.md#operation-table)
 
 ## Inventory.StockOperations
 
-[Операции группы Inventory.StockOperations](reference/inventory-stockoperations.md#таблица-операций)
+[Browse Inventory.StockOperations operations](reference/inventory-stockoperations.md#operation-table)
 
 ## Inventory.Storages
 
-[Операции группы Inventory.Storages](reference/inventory-storages.md#таблица-операций)
+[Browse Inventory.Storages operations](reference/inventory-storages.md#operation-table)
 
 ## Inventory.SubstitutionRecords
 
-[Операции группы Inventory.SubstitutionRecords](reference/inventory-substitutionrecords.md#таблица-операций)
+[Browse Inventory.SubstitutionRecords operations](reference/inventory-substitutionrecords.md#operation-table)
 
 ## Inventory.TransformationDocument
 
-[Операции группы Inventory.TransformationDocument](reference/inventory-transformationdocument.md#таблица-операций)
+[Browse Inventory.TransformationDocument operations](reference/inventory-transformationdocument.md#operation-table)
 
 ## Inventory.WriteoffDocument
 
-[Операции группы Inventory.WriteoffDocument](reference/inventory-writeoffdocument.md#таблица-операций)
+[Browse Inventory.WriteoffDocument operations](reference/inventory-writeoffdocument.md#operation-table)
 
 ## Licenses
 
-[Операции группы Licenses](reference/licenses.md#таблица-операций)
+[Browse Licenses operations](reference/licenses.md#operation-table)
 
 ## Marketing sources
 
-[Операции группы Marketing sources](reference/marketing-sources.md#таблица-операций)
+[Browse Marketing sources operations](reference/marketing-sources.md#operation-table)
 
 ## Menu
 
-[Операции группы Menu](reference/menu.md#таблица-операций)
+[Browse Menu operations](reference/menu.md#operation-table)
 
 ## Messages
 
-[Операции группы Messages](reference/messages.md#таблица-операций)
+[Browse Messages operations](reference/messages.md#operation-table)
 
 ## Nomenclature.AssemblyChart
 
-[Операции группы Nomenclature.AssemblyChart](reference/nomenclature-assemblychart.md#таблица-операций)
+[Browse Nomenclature.AssemblyChart operations](reference/nomenclature-assemblychart.md#operation-table)
 
 ## Nomenclature.Directories
 
-[Операции группы Nomenclature.Directories](reference/nomenclature-directories.md#таблица-операций)
+[Browse Nomenclature.Directories operations](reference/nomenclature-directories.md#operation-table)
 
 ## Nomenclature.NomenclatureCategory
 
-[Операции группы Nomenclature.NomenclatureCategory](reference/nomenclature-nomenclaturecategory.md#таблица-операций)
+[Browse Nomenclature.NomenclatureCategory operations](reference/nomenclature-nomenclaturecategory.md#operation-table)
 
 ## Nomenclature.NomenclatureGroup
 
-[Операции группы Nomenclature.NomenclatureGroup](reference/nomenclature-nomenclaturegroup.md#таблица-операций)
+[Browse Nomenclature.NomenclatureGroup operations](reference/nomenclature-nomenclaturegroup.md#operation-table)
 
 ## Nomenclature.NomenclatureProduct
 
-[Операции группы Nomenclature.NomenclatureProduct](reference/nomenclature-nomenclatureproduct.md#таблица-операций)
+[Browse Nomenclature.NomenclatureProduct operations](reference/nomenclature-nomenclatureproduct.md#operation-table)
 
 ## Nomenclature.NomenclatureProductScale
 
-[Операции группы Nomenclature.NomenclatureProductScale](reference/nomenclature-nomenclatureproductscale.md#таблица-операций)
+[Browse Nomenclature.NomenclatureProductScale operations](reference/nomenclature-nomenclatureproductscale.md#operation-table)
 
 ## Notifications
 
-[Операции группы Notifications](reference/notifications.md#таблица-операций)
+[Browse Notifications operations](reference/notifications.md#operation-table)
 
 ## Operations
 
-[Операции группы Operations](reference/operations.md#таблица-операций)
+[Browse Operations operations](reference/operations.md#operation-table)
 
 ## Orders
 
-[Операции группы Orders](reference/orders.md#таблица-операций)
+[Browse Orders operations](reference/orders.md#operation-table)
 
 ## Organizations
 
-[Операции группы Organizations](reference/organizations.md#таблица-операций)
+[Browse Organizations operations](reference/organizations.md#operation-table)
 
 ## Platform.Events
 
-[Операции группы Platform.Events](reference/platform-events.md#таблица-операций)
+[Browse Platform.Events operations](reference/platform-events.md#operation-table)
 
 ## Pricing.PriceList
 
-[Операции группы Pricing.PriceList](reference/pricing-pricelist.md#таблица-операций)
+[Browse Pricing.PriceList operations](reference/pricing-pricelist.md#operation-table)
 
 ## PublicApiPurchasing.Order
 
-[Операции группы PublicApiPurchasing.Order](reference/publicapipurchasing-order.md#таблица-операций)
+[Browse PublicApiPurchasing.Order operations](reference/publicapipurchasing-order.md#operation-table)
 
 ## PublicApiPurchasing.Workflow
 
-[Операции группы PublicApiPurchasing.Workflow](reference/publicapipurchasing-workflow.md#таблица-операций)
+[Browse PublicApiPurchasing.Workflow operations](reference/publicapipurchasing-workflow.md#operation-table)
 
 ## Report
 
-[Операции группы Report](reference/report.md#таблица-операций)
+[Browse Report operations](reference/report.md#operation-table)
 
 ## Reporting.IncomePlan
 
-[Операции группы Reporting.IncomePlan](reference/reporting-incomeplan.md#таблица-операций)
+[Browse Reporting.IncomePlan operations](reference/reporting-incomeplan.md#operation-table)
 
 ## Reporting.Olap
 
-[Операции группы Reporting.Olap](reference/reporting-olap.md#таблица-операций)
+[Browse Reporting.Olap operations](reference/reporting-olap.md#operation-table)
 
 ## Terminal groups
 
-[Операции группы Terminal groups](reference/terminal-groups.md#таблица-операций)
+[Browse Terminal groups operations](reference/terminal-groups.md#operation-table)
 
 ## Terminals.CashRegisters
 
-[Операции группы Terminals.CashRegisters](reference/terminals-cashregisters.md#таблица-операций)
+[Browse Terminals.CashRegisters operations](reference/terminals-cashregisters.md#operation-table)
 
 ## Terminals.Terminals
 
-[Операции группы Terminals.Terminals](reference/terminals-terminals.md#таблица-операций)
+[Browse Terminals.Terminals operations](reference/terminals-terminals.md#operation-table)
 
 ## Webhooks
 
-[Операции группы Webhooks](reference/webhooks.md#таблица-операций)
+[Browse Webhooks operations](reference/webhooks.md#operation-table)

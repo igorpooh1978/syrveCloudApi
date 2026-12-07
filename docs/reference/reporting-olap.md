@@ -2,48 +2,48 @@
 
 # Reporting.Olap
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getreportingolapcolumnsv1"></a> `POST /api/reporting/v1/olap/columns/get` | [`GetReportingOLAPColumnsV1`](#getreportingolapcolumnsv1) | [`ReportingV1OlapColumnsGetRequest`](models-get.md#getolapcolumnsrequest) | [`*[]OlapColumn`](models-olap.md#olapcolumn) | [200](#getreportingolapcolumnsv1-http-200) — Массив элементов `OlapColumn` | [400](#getreportingolapcolumnsv1-http-400), [401](#getreportingolapcolumnsv1-http-401), [403](#getreportingolapcolumnsv1-http-403), [429](#getreportingolapcolumnsv1-http-429), [500](#getreportingolapcolumnsv1-http-500), [502](#getreportingolapcolumnsv1-http-502), [504](#getreportingolapcolumnsv1-http-504) |
-| <a name="index-getreportingolapv1"></a> `POST /api/reporting/v1/olap/get` | [`GetReportingOLAPV1`](#getreportingolapv1) | [`ReportingV1OlapGetRequest`](models-get.md#getolapreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolapv1-http-200) — Поля `data`, `summary` | [400](#getreportingolapv1-http-400), [401](#getreportingolapv1-http-401), [403](#getreportingolapv1-http-403), [429](#getreportingolapv1-http-429), [500](#getreportingolapv1-http-500), [502](#getreportingolapv1-http-502), [504](#getreportingolapv1-http-504) |
-| <a name="index-getreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/get` | [`GetReportingOLAPPresetsV1`](#getreportingolappresetsv1) | [`ReportingV1OlapPresetsGetRequest`](models-olap.md#olappresetreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolappresetsv1-http-200) — Поля `data`, `summary` | [400](#getreportingolappresetsv1-http-400), [401](#getreportingolappresetsv1-http-401), [403](#getreportingolappresetsv1-http-403), [404](#getreportingolappresetsv1-http-404), [429](#getreportingolappresetsv1-http-429), [500](#getreportingolappresetsv1-http-500), [502](#getreportingolappresetsv1-http-502), [504](#getreportingolappresetsv1-http-504) |
-| <a name="index-listreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/list` | [`ListReportingOLAPPresetsV1`](#listreportingolappresetsv1) | [`ReportingV1OlapPresetsListRequest`](models-olap.md#olappresetslistrequest) | [`*[]OlapPreset`](models-olap.md#olappreset) | [200](#listreportingolappresetsv1-http-200) — Массив элементов `OlapPreset` | [400](#listreportingolappresetsv1-http-400), [401](#listreportingolappresetsv1-http-401), [403](#listreportingolappresetsv1-http-403), [429](#listreportingolappresetsv1-http-429), [500](#listreportingolappresetsv1-http-500), [502](#listreportingolappresetsv1-http-502), [504](#listreportingolappresetsv1-http-504) |
+| <a name="index-getreportingolapcolumnsv1"></a> `POST /api/reporting/v1/olap/columns/get` | [`GetReportingOLAPColumnsV1`](#getreportingolapcolumnsv1) | [`ReportingV1OlapColumnsGetRequest`](models-get.md#getolapcolumnsrequest) | [`*[]OlapColumn`](models-olap.md#olapcolumn) | [200](#getreportingolapcolumnsv1-http-200) — Array of `OlapColumn` items | [400](#getreportingolapcolumnsv1-http-400), [401](#getreportingolapcolumnsv1-http-401), [403](#getreportingolapcolumnsv1-http-403), [429](#getreportingolapcolumnsv1-http-429), [500](#getreportingolapcolumnsv1-http-500), [502](#getreportingolapcolumnsv1-http-502), [504](#getreportingolapcolumnsv1-http-504) |
+| <a name="index-getreportingolapv1"></a> `POST /api/reporting/v1/olap/get` | [`GetReportingOLAPV1`](#getreportingolapv1) | [`ReportingV1OlapGetRequest`](models-get.md#getolapreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolapv1-http-200) — Fields `data`, `summary` | [400](#getreportingolapv1-http-400), [401](#getreportingolapv1-http-401), [403](#getreportingolapv1-http-403), [429](#getreportingolapv1-http-429), [500](#getreportingolapv1-http-500), [502](#getreportingolapv1-http-502), [504](#getreportingolapv1-http-504) |
+| <a name="index-getreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/get` | [`GetReportingOLAPPresetsV1`](#getreportingolappresetsv1) | [`ReportingV1OlapPresetsGetRequest`](models-olap.md#olappresetreportrequest) | [`*GetOlapReportResponse`](models-get.md#getolapreportresponse) | [200](#getreportingolappresetsv1-http-200) — Fields `data`, `summary` | [400](#getreportingolappresetsv1-http-400), [401](#getreportingolappresetsv1-http-401), [403](#getreportingolappresetsv1-http-403), [404](#getreportingolappresetsv1-http-404), [429](#getreportingolappresetsv1-http-429), [500](#getreportingolappresetsv1-http-500), [502](#getreportingolappresetsv1-http-502), [504](#getreportingolappresetsv1-http-504) |
+| <a name="index-listreportingolappresetsv1"></a> `POST /api/reporting/v1/olap/presets/list` | [`ListReportingOLAPPresetsV1`](#listreportingolappresetsv1) | [`ReportingV1OlapPresetsListRequest`](models-olap.md#olappresetslistrequest) | [`*[]OlapPreset`](models-olap.md#olappreset) | [200](#listreportingolappresetsv1-http-200) — Array of `OlapPreset` items | [400](#listreportingolappresetsv1-http-400), [401](#listreportingolappresetsv1-http-401), [403](#listreportingolappresetsv1-http-403), [429](#listreportingolappresetsv1-http-429), [500](#listreportingolappresetsv1-http-500), [502](#listreportingolappresetsv1-http-502), [504](#listreportingolappresetsv1-http-504) |
 
 ## GetReportingOLAPColumnsV1
 
-[К строке в таблице](#index-getreportingolapcolumnsv1)
+[Back to the operation table](#index-getreportingolapcolumnsv1)
 
 `POST /api/reporting/v1/olap/columns/get`
 
-Читает данные ресурса `columns` в группе «Reporting.Olap».
+Reads the `columns` resource in Reporting.Olap.
 
 ```go
 GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGetRequest, timeoutSeconds *int) (*[]OlapColumn, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getreportingolapcolumnsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`ReportingV1OlapColumnsGetRequest`](../../models.gen.go#L2727).
+Pass a [`ReportingV1OlapColumnsGetRequest`](../../models.gen.go#L2727) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetOlapColumnsRequest`](models-get.md#getolapcolumnsrequest).
+The JSON model is [`GetOlapColumnsRequest`](models-get.md#getolapcolumnsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `reportType` | Вид — отчёт. | `string` | обязательное | — |
+| `reportType` | Type of report. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -51,9 +51,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.ReportingV1OlapColumnsGetRequest
@@ -64,30 +64,30 @@ result, err := conn.GetReportingOLAPColumnsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getreportingolapcolumnsv1-http-200) | Массив элементов `OlapColumn` | массив [`OlapColumn`](models-olap.md#olapcolumn) | `*[]OlapColumn` |
-| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapcolumnsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapcolumnsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapcolumnsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapcolumnsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapcolumnsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapcolumnsv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapcolumnsv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getreportingolapcolumnsv1-http-200) | Array of `OlapColumn` items | array of [`OlapColumn`](models-olap.md#olapcolumn) | `*[]OlapColumn` |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapcolumnsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapcolumnsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapcolumnsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapcolumnsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapcolumnsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapcolumnsv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapcolumnsv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetReportingOLAPColumnsV1 HTTP 200
 
-Массив элементов `OlapColumn`.
+Array of `OlapColumn` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -99,40 +99,40 @@ if err != nil {
 
 ## GetReportingOLAPV1
 
-[К строке в таблице](#index-getreportingolapv1)
+[Back to the operation table](#index-getreportingolapv1)
 
 `POST /api/reporting/v1/olap/get`
 
-Строит OLAP-отчёт. Тело запроса задаёт тип отчёта, группировки, показатели и фильтры.
+Builds an OLAP report. The body selects the report type, groups, measures, and filters.
 
 ```go
 GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getreportingolapv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`ReportingV1OlapGetRequest`](../../models.gen.go#L2730).
+Pass a [`ReportingV1OlapGetRequest`](../../models.gen.go#L2730) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetOlapReportRequest`](models-get.md#getolapreportrequest).
+The JSON model is [`GetOlapReportRequest`](models-get.md#getolapreportrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `aggregateFields` | Подробности приведены в описании схемы OpenAPI. | массив `string` | обязательное | — |
-| `buildSummary` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`OlapFilterDoc`](models-olap.md#olapfilterdoc) | обязательное | — |
-| `groupByColFields` | Список — группа / `by` / `col` / `fields`. | массив `string` | необязательное | — |
-| `groupByRowFields` | Список — группа / `by` / `row` / `fields`. | массив `string` | необязательное | — |
-| `reportType` | Вид — отчёт. | `string` | обязательное | — |
+| `aggregateFields` | See the OpenAPI schema description for details. | array of `string` | required | — |
+| `buildSummary` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `filters` | Conditions that select records. | array of [`OlapFilterDoc`](models-olap.md#olapfilterdoc) | required | — |
+| `groupByColFields` | List of group / `by` / `col` / `fields`. | array of `string` | optional | — |
+| `groupByRowFields` | List of group / `by` / `row` / `fields`. | array of `string` | optional | — |
+| `reportType` | Type of report. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -149,9 +149,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.ReportingV1OlapGetRequest
@@ -162,35 +162,35 @@ result, err := conn.GetReportingOLAPV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getreportingolapv1-http-200) | Поля `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getreportingolapv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolapv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolapv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolapv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolapv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetReportingOLAPV1 HTTP 200
 
-Поля `data`, `summary`.
+Fields `data`, `summary`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `data` | Список — данные. | массив `object` | необязательное | — |
-| `summary` | Подробности приведены в описании схемы OpenAPI. | массив произвольный JSON | необязательное | — |
+| `data` | List of data. | array of `object` | optional | — |
+| `summary` | See the OpenAPI schema description for details. | array of arbitrary JSON | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -198,37 +198,37 @@ if err != nil {
 
 ## GetReportingOLAPPresetsV1
 
-[К строке в таблице](#index-getreportingolappresetsv1)
+[Back to the operation table](#index-getreportingolappresetsv1)
 
 `POST /api/reporting/v1/olap/presets/get`
 
-Читает данные ресурса `presets` в группе «Reporting.Olap».
+Reads the `presets` resource in Reporting.Olap.
 
 ```go
 GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGetRequest, timeoutSeconds *int) (*GetOlapReportResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getreportingolappresetsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`ReportingV1OlapPresetsGetRequest`](../../models.gen.go#L2733).
+Pass a [`ReportingV1OlapPresetsGetRequest`](../../models.gen.go#L2733) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OlapPresetReportRequest`](models-olap.md#olappresetreportrequest).
+The JSON model is [`OlapPresetReportRequest`](models-olap.md#olappresetreportrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | обязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `presetId` | Идентификатор — настройка отчёта. | `string` | обязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | required | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `presetId` | ID of preset. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -238,9 +238,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.ReportingV1OlapPresetsGetRequest
@@ -251,36 +251,36 @@ result, err := conn.GetReportingOLAPPresetsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getreportingolappresetsv1-http-200) | Поля `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolappresetsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolappresetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolappresetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getreportingolappresetsv1-http-404"></a> Не найдена сущность «настройка отчёта». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolappresetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolappresetsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolappresetsv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolappresetsv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getreportingolappresetsv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getreportingolappresetsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolappresetsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getreportingolappresetsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getreportingolappresetsv1-http-404"></a> Resource not found (report preset). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getreportingolappresetsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getreportingolappresetsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getreportingolappresetsv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getreportingolappresetsv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetReportingOLAPPresetsV1 HTTP 200
 
-Поля `data`, `summary`.
+Fields `data`, `summary`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `data` | Список — данные. | массив `object` | необязательное | — |
-| `summary` | Подробности приведены в описании схемы OpenAPI. | массив произвольный JSON | необязательное | — |
+| `data` | List of data. | array of `object` | optional | — |
+| `summary` | See the OpenAPI schema description for details. | array of arbitrary JSON | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -288,41 +288,41 @@ if err != nil {
 
 ## ListReportingOLAPPresetsV1
 
-[К строке в таблице](#index-listreportingolappresetsv1)
+[Back to the operation table](#index-listreportingolappresetsv1)
 
 `POST /api/reporting/v1/olap/presets/list`
 
-Получает список данные ресурса `presets` в группе «Reporting.Olap».
+Lists the `presets` resource in Reporting.Olap.
 
 ```go
 ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsListRequest, timeoutSeconds *int) (*[]OlapPreset, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listreportingolappresetsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`ReportingV1OlapPresetsListRequest`](../../models.gen.go#L2736).
+Pass a [`ReportingV1OlapPresetsListRequest`](../../models.gen.go#L2736) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OlapPresetsListRequest`](models-olap.md#olappresetslistrequest).
+The JSON model is [`OlapPresetsListRequest`](models-olap.md#olappresetslistrequest).
 
-OpenAPI не перечисляет отдельные поля для этого тела. Допустимая структура указана в модели JSON.
+OpenAPI does not list individual fields for this body. See the JSON model for its structure.
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.ReportingV1OlapPresetsListRequest
@@ -333,30 +333,30 @@ result, err := conn.ListReportingOLAPPresetsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listreportingolappresetsv1-http-200) | Массив элементов `OlapPreset` | массив [`OlapPreset`](models-olap.md#olappreset) | `*[]OlapPreset` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listreportingolappresetsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listreportingolappresetsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listreportingolappresetsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listreportingolappresetsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listreportingolappresetsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listreportingolappresetsv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="listreportingolappresetsv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listreportingolappresetsv1-http-200) | Array of `OlapPreset` items | array of [`OlapPreset`](models-olap.md#olappreset) | `*[]OlapPreset` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listreportingolappresetsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listreportingolappresetsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listreportingolappresetsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listreportingolappresetsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listreportingolappresetsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listreportingolappresetsv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listreportingolappresetsv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListReportingOLAPPresetsV1 HTTP 200
 
-Массив элементов `OlapPreset`.
+Array of `OlapPreset` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [

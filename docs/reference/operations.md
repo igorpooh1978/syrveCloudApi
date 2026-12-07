@@ -2,46 +2,46 @@
 
 # Operations
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getcommandstatusv1"></a> `POST /api/1/commands/status` | [`GetCommandStatusV1`](#getcommandstatusv1) | [`*V1CommandsStatusRequest`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusrequest) | [`*ContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [200](#getcommandstatusv1-http-200) — Состояние команды в `state` | [400](#getcommandstatusv1-http-400), [401](#getcommandstatusv1-http-401), [408](#getcommandstatusv1-http-408), [410](#getcommandstatusv1-http-410), [500](#getcommandstatusv1-http-500) |
+| <a name="index-getcommandstatusv1"></a> `POST /api/1/commands/status` | [`GetCommandStatusV1`](#getcommandstatusv1) | [`*V1CommandsStatusRequest`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusrequest) | [`*ContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [200](#getcommandstatusv1-http-200) — Command state in `state` | [400](#getcommandstatusv1-http-400), [401](#getcommandstatusv1-http-401), [408](#getcommandstatusv1-http-408), [410](#getcommandstatusv1-http-410), [500](#getcommandstatusv1-http-500) |
 
 ## GetCommandStatusV1
 
-[К строке в таблице](#index-getcommandstatusv1)
+[Back to the operation table](#index-getcommandstatusv1)
 
 `POST /api/1/commands/status`
 
-Проверяет результат обработки команды по correlationId, полученному при её отправке.
+Checks the outcome of an earlier command using its correlation ID.
 
 ```go
 GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusRequest, timeoutSeconds *int) (*ContractsCommandsGetCommandStatusResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getcommandstatusv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1CommandsStatusRequest`](../../models.gen.go#L2826).
+Pass a [`*V1CommandsStatusRequest`](../../models.gen.go#L2826) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsCommandsGetCommandStatusRequest`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusrequest).
+The JSON model is [`ContractsCommandsGetCommandStatusRequest`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Возьмите значение из ответа на команду, статус которой проверяете. См. [CreateDeliveryV1](deliveries-create-and-update.md#createdeliveryv1), [CreateOrderV1](orders.md#createorderv1). | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Организация, в которой была отправлена проверяемая команда. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Use the correlation ID returned by the command whose status you need. See [CreateDeliveryV1](deliveries-create-and-update.md#createdeliveryv1), [CreateOrderV1](orders.md#createorderv1). | `string` (`uuid`) | required | — |
+| `organizationId` | Organization that received the command. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusRequest, timeou
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1CommandsStatusRequest
@@ -63,32 +63,32 @@ result, err := conn.GetCommandStatusV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getcommandstatusv1-http-200) | Состояние команды в `state` | [`ContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [`*ContractsCommandsGetCommandStatusResponse`](../../models.gen.go#L132) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getcommandstatusv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getcommandstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getcommandstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [410 Gone](../errors.md#http-410) | <a name="getcommandstatusv1-http-410"></a> Команда с переданным correlationId отсутствует или срок хранения её статуса истёк. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getcommandstatusv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getcommandstatusv1-http-200) | Command state in `state` | [`ContractsCommandsGetCommandStatusResponse`](models-commands.md#iikotransport-publicapi-contracts-commands-getcommandstatusresponse) | [`*ContractsCommandsGetCommandStatusResponse`](../../models.gen.go#L132) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getcommandstatusv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getcommandstatusv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getcommandstatusv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [410 Gone](../errors.md#http-410) | <a name="getcommandstatusv1-http-410"></a> The command ID is unknown or its status is no longer retained. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getcommandstatusv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetCommandStatusV1 HTTP 200
 
-Состояние команды в `state`.
+Command state in `state`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `state` | Состояние обработки команды. InProgress означает, что обработка продолжается. Success и Error означают завершение. | `string` | обязательное | — |
+| `state` | Command processing state. InProgress means it is still running. Success and Error are terminal states. | `string` | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

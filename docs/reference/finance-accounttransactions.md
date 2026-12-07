@@ -2,48 +2,48 @@
 
 # Finance.AccountTransactions
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccounttransactionsv1"></a> `POST /api/finance/v1/account_transactions/list` | [`ListFinanceAccountTransactionsV1`](#listfinanceaccounttransactionsv1) | [`FinanceV1AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest) | [`*AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [200](#listfinanceaccounttransactionsv1-http-200) — Поля `items`, `startBalance`, `sumTotal` | — |
+| <a name="index-listfinanceaccounttransactionsv1"></a> `POST /api/finance/v1/account_transactions/list` | [`ListFinanceAccountTransactionsV1`](#listfinanceaccounttransactionsv1) | [`FinanceV1AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest) | [`*AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [200](#listfinanceaccounttransactionsv1-http-200) — Fields `items`, `startBalance`, `sumTotal` | — |
 
 ## ListFinanceAccountTransactionsV1
 
-[К строке в таблице](#index-listfinanceaccounttransactionsv1)
+[Back to the operation table](#index-listfinanceaccounttransactionsv1)
 
 `POST /api/finance/v1/account_transactions/list`
 
-Получает список данные ресурса `account_transactions` в группе «Finance.AccountTransactions».
+Lists the `account_transactions` resource in Finance.AccountTransactions.
 
 ```go
 ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTransactionsListRequest, timeoutSeconds *int) (*AccountTransactionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceaccounttransactionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1599).
+Pass a [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1599) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest).
+The JSON model is [`AccountTransactionsListRequest`](models-account.md#accounttransactionslistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountId` | Идентификатор — счёт. | `string` | обязательное | — |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `accountId` | ID of account. | `string` | required | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -54,9 +54,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountTransactionsListRequest
@@ -67,29 +67,29 @@ result, err := conn.ListFinanceAccountTransactionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Поля `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2284) |
+| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Fields `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2284) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceAccountTransactionsV1 HTTP 200
 
-Поля `items`, `startBalance`, `sumTotal`.
+Fields `items`, `startBalance`, `sumTotal`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TransactionItem`](models-transaction.md#transactionitem) | необязательное | — |
-| `startBalance` | Данные — начало / остаток или баланс. | `number` | необязательное | — |
-| `sumTotal` | Данные — сумма / итоговое значение. | `number` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TransactionItem`](models-transaction.md#transactionitem) | optional | — |
+| `startBalance` | Data for start / balance. | `number` | optional | — |
+| `sumTotal` | Data for sum / total. | `number` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

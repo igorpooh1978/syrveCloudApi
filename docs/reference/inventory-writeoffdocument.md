@@ -2,59 +2,59 @@
 
 # Inventory.WriteoffDocument
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/cancel` | [`CancelInventoryWriteoffDocumentV1`](#cancelinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#cancelinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventorywriteoffdocumentv1-http-400), [401](#cancelinventorywriteoffdocumentv1-http-401), [405](#cancelinventorywriteoffdocumentv1-http-405), [429](#cancelinventorywriteoffdocumentv1-http-429), [500](#cancelinventorywriteoffdocumentv1-http-500) |
-| <a name="index-createinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV1`](#createinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv1-http-400), [401](#createinventorywriteoffdocumentv1-http-401), [405](#createinventorywriteoffdocumentv1-http-405), [429](#createinventorywriteoffdocumentv1-http-429), [500](#createinventorywriteoffdocumentv1-http-500), [502](#createinventorywriteoffdocumentv1-http-502) |
-| <a name="index-getinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/get` | [`GetInventoryWriteoffDocumentV1`](#getinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [200](#getinventorywriteoffdocumentv1-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv1-http-400), [401](#getinventorywriteoffdocumentv1-http-401), [403](#getinventorywriteoffdocumentv1-http-403), [404](#getinventorywriteoffdocumentv1-http-404), [405](#getinventorywriteoffdocumentv1-http-405), [429](#getinventorywriteoffdocumentv1-http-429), [500](#getinventorywriteoffdocumentv1-http-500), [502](#getinventorywriteoffdocumentv1-http-502) |
-| <a name="index-listinventorywriteoffdocumentsv1"></a> `POST /api/inventory/v1/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV1`](#listinventorywriteoffdocumentsv1) · deprecated | [`InventoryV1WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | [200](#listinventorywriteoffdocumentsv1-http-200) — Массив элементов `WriteoffDocumentListItem` | [400](#listinventorywriteoffdocumentsv1-http-400), [401](#listinventorywriteoffdocumentsv1-http-401), [405](#listinventorywriteoffdocumentsv1-http-405), [429](#listinventorywriteoffdocumentsv1-http-429), [500](#listinventorywriteoffdocumentsv1-http-500) |
-| <a name="index-postinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/post` | [`PostInventoryWriteoffDocumentV1`](#postinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentPostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#postinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorywriteoffdocumentv1-http-400), [401](#postinventorywriteoffdocumentv1-http-401), [405](#postinventorywriteoffdocumentv1-http-405), [429](#postinventorywriteoffdocumentv1-http-429), [500](#postinventorywriteoffdocumentv1-http-500) |
-| <a name="index-unpostinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/unpost` | [`UnpostInventoryWriteoffDocumentV1`](#unpostinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#unpostinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorywriteoffdocumentv1-http-400), [401](#unpostinventorywriteoffdocumentv1-http-401), [405](#unpostinventorywriteoffdocumentv1-http-405), [429](#unpostinventorywriteoffdocumentv1-http-429), [500](#unpostinventorywriteoffdocumentv1-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
-| <a name="index-createinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV2`](#createinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv2-http-400), [401](#createinventorywriteoffdocumentv2-http-401), [429](#createinventorywriteoffdocumentv2-http-429), [500](#createinventorywriteoffdocumentv2-http-500) |
-| <a name="index-deleteinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/delete` | [`DeleteInventoryWriteoffDocumentV2`](#deleteinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#deleteinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorywriteoffdocumentv2-http-400), [401](#deleteinventorywriteoffdocumentv2-http-401), [405](#deleteinventorywriteoffdocumentv2-http-405), [429](#deleteinventorywriteoffdocumentv2-http-429), [500](#deleteinventorywriteoffdocumentv2-http-500) |
-| <a name="index-getinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/get` | [`GetInventoryWriteoffDocumentV2`](#getinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [200](#getinventorywriteoffdocumentv2-http-200) — Поля `comment`, `conception`, `date` и ещё 12 | [400](#getinventorywriteoffdocumentv2-http-400), [401](#getinventorywriteoffdocumentv2-http-401), [404](#getinventorywriteoffdocumentv2-http-404), [429](#getinventorywriteoffdocumentv2-http-429), [500](#getinventorywriteoffdocumentv2-http-500) |
-| <a name="index-listinventorywriteoffdocumentsv2"></a> `POST /api/inventory/v2/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV2`](#listinventorywriteoffdocumentsv2) | [`InventoryV2WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | [200](#listinventorywriteoffdocumentsv2-http-200) — Массив элементов `WriteoffDocumentListItemV2` | [400](#listinventorywriteoffdocumentsv2-http-400), [429](#listinventorywriteoffdocumentsv2-http-429), [500](#listinventorywriteoffdocumentsv2-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
+| <a name="index-cancelinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/cancel` | [`CancelInventoryWriteoffDocumentV1`](#cancelinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCancelRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#cancelinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelinventorywriteoffdocumentv1-http-400), [401](#cancelinventorywriteoffdocumentv1-http-401), [405](#cancelinventorywriteoffdocumentv1-http-405), [429](#cancelinventorywriteoffdocumentv1-http-429), [500](#cancelinventorywriteoffdocumentv1-http-500) |
+| <a name="index-createinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV1`](#createinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv1-http-400), [401](#createinventorywriteoffdocumentv1-http-401), [405](#createinventorywriteoffdocumentv1-http-405), [429](#createinventorywriteoffdocumentv1-http-429), [500](#createinventorywriteoffdocumentv1-http-500), [502](#createinventorywriteoffdocumentv1-http-502) |
+| <a name="index-getinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/get` | [`GetInventoryWriteoffDocumentV1`](#getinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [200](#getinventorywriteoffdocumentv1-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventorywriteoffdocumentv1-http-400), [401](#getinventorywriteoffdocumentv1-http-401), [403](#getinventorywriteoffdocumentv1-http-403), [404](#getinventorywriteoffdocumentv1-http-404), [405](#getinventorywriteoffdocumentv1-http-405), [429](#getinventorywriteoffdocumentv1-http-429), [500](#getinventorywriteoffdocumentv1-http-500), [502](#getinventorywriteoffdocumentv1-http-502) |
+| <a name="index-listinventorywriteoffdocumentsv1"></a> `POST /api/inventory/v1/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV1`](#listinventorywriteoffdocumentsv1) · deprecated | [`InventoryV1WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | [200](#listinventorywriteoffdocumentsv1-http-200) — Array of `WriteoffDocumentListItem` items | [400](#listinventorywriteoffdocumentsv1-http-400), [401](#listinventorywriteoffdocumentsv1-http-401), [405](#listinventorywriteoffdocumentsv1-http-405), [429](#listinventorywriteoffdocumentsv1-http-429), [500](#listinventorywriteoffdocumentsv1-http-500) |
+| <a name="index-postinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/post` | [`PostInventoryWriteoffDocumentV1`](#postinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentPostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#postinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorywriteoffdocumentv1-http-400), [401](#postinventorywriteoffdocumentv1-http-401), [405](#postinventorywriteoffdocumentv1-http-405), [429](#postinventorywriteoffdocumentv1-http-429), [500](#postinventorywriteoffdocumentv1-http-500) |
+| <a name="index-unpostinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/unpost` | [`UnpostInventoryWriteoffDocumentV1`](#unpostinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#unpostinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorywriteoffdocumentv1-http-400), [401](#unpostinventorywriteoffdocumentv1-http-401), [405](#unpostinventorywriteoffdocumentv1-http-405), [429](#unpostinventorywriteoffdocumentv1-http-429), [500](#unpostinventorywriteoffdocumentv1-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
+| <a name="index-createinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV2`](#createinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv2-http-400), [401](#createinventorywriteoffdocumentv2-http-401), [429](#createinventorywriteoffdocumentv2-http-429), [500](#createinventorywriteoffdocumentv2-http-500) |
+| <a name="index-deleteinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/delete` | [`DeleteInventoryWriteoffDocumentV2`](#deleteinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#deleteinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventorywriteoffdocumentv2-http-400), [401](#deleteinventorywriteoffdocumentv2-http-401), [405](#deleteinventorywriteoffdocumentv2-http-405), [429](#deleteinventorywriteoffdocumentv2-http-429), [500](#deleteinventorywriteoffdocumentv2-http-500) |
+| <a name="index-getinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/get` | [`GetInventoryWriteoffDocumentV2`](#getinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [200](#getinventorywriteoffdocumentv2-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventorywriteoffdocumentv2-http-400), [401](#getinventorywriteoffdocumentv2-http-401), [404](#getinventorywriteoffdocumentv2-http-404), [429](#getinventorywriteoffdocumentv2-http-429), [500](#getinventorywriteoffdocumentv2-http-500) |
+| <a name="index-listinventorywriteoffdocumentsv2"></a> `POST /api/inventory/v2/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV2`](#listinventorywriteoffdocumentsv2) | [`InventoryV2WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | [200](#listinventorywriteoffdocumentsv2-http-200) — Array of `WriteoffDocumentListItemV2` items | [400](#listinventorywriteoffdocumentsv2-http-400), [429](#listinventorywriteoffdocumentsv2-http-429), [500](#listinventorywriteoffdocumentsv2-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
 
 ## CancelInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-cancelinventorywriteoffdocumentv1)
+[Back to the operation table](#index-cancelinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/cancel`
 
-Отменяет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Cancels the `writeoff_document` resource in Inventory.WriteoffDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCancelRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentCancelRequest`](../../models.gen.go#L2289).
+Pass a [`InventoryV1WriteoffDocumentCancelRequest`](../../models.gen.go#L2289) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -63,9 +63,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentCancelRequest
@@ -76,34 +76,34 @@ result, err := conn.CancelInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorywriteoffdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorywriteoffdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelInventoryWriteoffDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -113,47 +113,47 @@ if err != nil {
 
 ## CreateInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-createinventorywriteoffdocumentv1)
+[Back to the operation table](#index-createinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/create`
 
-Создаёт данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Creates the `writeoff_document` resource in Inventory.WriteoffDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentCreateRequest`](../../models.gen.go#L2292).
+Pass a [`InventoryV1WriteoffDocumentCreateRequest`](../../models.gen.go#L2292) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequest).
+The JSON model is [`WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -171,9 +171,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentCreateRequest
@@ -184,35 +184,35 @@ result, err := conn.CreateInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorywriteoffdocumentv1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorywriteoffdocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorywriteoffdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorywriteoffdocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryWriteoffDocumentV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -222,38 +222,38 @@ if err != nil {
 
 ## GetInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-getinventorywriteoffdocumentv1)
+[Back to the operation table](#index-getinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/get`
 
-Читает данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Reads the `writeoff_document` resource in Inventory.WriteoffDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentGetRequest`](../../models.gen.go#L2295).
+Pass a [`InventoryV1WriteoffDocumentGetRequest`](../../models.gen.go#L2295) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -262,9 +262,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentGetRequest
@@ -275,50 +275,50 @@ result, err := conn.GetInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorywriteoffdocumentv1-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [`*WriteoffDocumentGetResponse`](../../api.gen.go#L14035) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getinventorywriteoffdocumentv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorywriteoffdocumentv1-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventorywriteoffdocumentv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorywriteoffdocumentv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [`*WriteoffDocumentGetResponse`](../../api.gen.go#L14035) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventorywriteoffdocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorywriteoffdocumentv1-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventorywriteoffdocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryWriteoffDocumentV1 HTTP 200
 
-Поля `comment`, `conception`, `date` и ещё 12.
+Fields `comment`, `conception`, `date` and 12 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentGetItem`](models-writeoff.md#writeoffdocumentgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentGetItem`](models-writeoff.md#writeoffdocumentgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storeFrom` | Source storage location. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -330,42 +330,42 @@ if err != nil {
 
 ## ListInventoryWriteoffDocumentsV1
 
-[К строке в таблице](#index-listinventorywriteoffdocumentsv1)
+[Back to the operation table](#index-listinventorywriteoffdocumentsv1)
 
 `POST /api/inventory/v1/writeoff_document/list`
 
-Получает список данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Lists the `writeoff_document` resource in Inventory.WriteoffDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorywriteoffdocumentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentListRequest`](../../models.gen.go#L2298).
+Pass a [`InventoryV1WriteoffDocumentListRequest`](../../models.gen.go#L2298) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -375,9 +375,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentListRequest
@@ -388,28 +388,28 @@ result, err := conn.ListInventoryWriteoffDocumentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorywriteoffdocumentsv1-http-200) | Массив элементов `WriteoffDocumentListItem` | массив [`WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | `*[]WriteoffDocumentListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorywriteoffdocumentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorywriteoffdocumentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorywriteoffdocumentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorywriteoffdocumentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorywriteoffdocumentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorywriteoffdocumentsv1-http-200) | Array of `WriteoffDocumentListItem` items | array of [`WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | `*[]WriteoffDocumentListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorywriteoffdocumentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorywriteoffdocumentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorywriteoffdocumentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorywriteoffdocumentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorywriteoffdocumentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryWriteoffDocumentsV1 HTTP 200
 
-Массив элементов `WriteoffDocumentListItem`.
+Array of `WriteoffDocumentListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -423,36 +423,36 @@ if err != nil {
 
 ## PostInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-postinventorywriteoffdocumentv1)
+[Back to the operation table](#index-postinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/post`
 
-Проводит данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Posts the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentPostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentPostRequest`](../../models.gen.go#L2301).
+Pass a [`InventoryV1WriteoffDocumentPostRequest`](../../models.gen.go#L2301) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -461,9 +461,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentPostRequest
@@ -474,34 +474,34 @@ result, err := conn.PostInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorywriteoffdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventorywriteoffdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventoryWriteoffDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -511,36 +511,36 @@ if err != nil {
 
 ## UnpostInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-unpostinventorywriteoffdocumentv1)
+[Back to the operation table](#index-unpostinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/unpost`
 
-Отменяет проведение данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Reverses posting for the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUnpostRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentUnpostRequest`](../../models.gen.go#L2304).
+Pass a [`InventoryV1WriteoffDocumentUnpostRequest`](../../models.gen.go#L2304) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -549,9 +549,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentUnpostRequest
@@ -562,34 +562,34 @@ result, err := conn.UnpostInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorywriteoffdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorywriteoffdocumentv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventoryWriteoffDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -599,47 +599,47 @@ if err != nil {
 
 ## UpdateInventoryWriteoffDocumentV1
 
-[К строке в таблице](#index-updateinventorywriteoffdocumentv1)
+[Back to the operation table](#index-updateinventorywriteoffdocumentv1)
 
 `POST /api/inventory/v1/writeoff_document/update`
 
-Обновляет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Updates the `writeoff_document` resource in Inventory.WriteoffDocument.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorywriteoffdocumentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1WriteoffDocumentUpdateRequest`](../../models.gen.go#L2307).
+Pass a [`InventoryV1WriteoffDocumentUpdateRequest`](../../models.gen.go#L2307) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest).
+The JSON model is [`WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storeFrom` | Склад-источник перемещения. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storeFrom` | Source storage location. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -659,9 +659,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1WriteoffDocumentUpdateRequest
@@ -672,34 +672,34 @@ result, err := conn.UpdateInventoryWriteoffDocumentV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorywriteoffdocumentv1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorywriteoffdocumentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryWriteoffDocumentV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -709,45 +709,45 @@ if err != nil {
 
 ## CreateInventoryWriteoffDocumentV2
 
-[К строке в таблице](#index-createinventorywriteoffdocumentv2)
+[Back to the operation table](#index-createinventorywriteoffdocumentv2)
 
 `POST /api/inventory/v2/writeoff_document/create`
 
-Создаёт данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Creates the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentCreateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorywriteoffdocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentCreateRequest`](../../models.gen.go#L2406).
+Pass a [`InventoryV2WriteoffDocumentCreateRequest`](../../models.gen.go#L2406) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WriteoffDocumentCreateRequestV2`](models-writeoff.md#writeoffdocumentcreaterequestv2).
+The JSON model is [`WriteoffDocumentCreateRequestV2`](models-writeoff.md#writeoffdocumentcreaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -765,9 +765,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2WriteoffDocumentCreateRequest
@@ -778,33 +778,33 @@ result, err := conn.CreateInventoryWriteoffDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorywriteoffdocumentv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorywriteoffdocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorywriteoffdocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorywriteoffdocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryWriteoffDocumentV2 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -814,36 +814,36 @@ if err != nil {
 
 ## DeleteInventoryWriteoffDocumentV2
 
-[К строке в таблице](#index-deleteinventorywriteoffdocumentv2)
+[Back to the operation table](#index-deleteinventorywriteoffdocumentv2)
 
 `POST /api/inventory/v2/writeoff_document/delete`
 
-Удаляет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Deletes the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentDeleteRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventorywriteoffdocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentDeleteRequest`](../../models.gen.go#L2409).
+Pass a [`InventoryV2WriteoffDocumentDeleteRequest`](../../models.gen.go#L2409) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -852,9 +852,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2WriteoffDocumentDeleteRequest
@@ -865,34 +865,34 @@ result, err := conn.DeleteInventoryWriteoffDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorywriteoffdocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorywriteoffdocumentv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorywriteoffdocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorywriteoffdocumentv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorywriteoffdocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorywriteoffdocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorywriteoffdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorywriteoffdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryWriteoffDocumentV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -902,36 +902,36 @@ if err != nil {
 
 ## GetInventoryWriteoffDocumentV2
 
-[К строке в таблице](#index-getinventorywriteoffdocumentv2)
+[Back to the operation table](#index-getinventorywriteoffdocumentv2)
 
 `POST /api/inventory/v2/writeoff_document/get`
 
-Читает данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Reads the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentGetRequest, timeoutSeconds *int) (*WriteoffDocumentGetResponseV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorywriteoffdocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentGetRequest`](../../models.gen.go#L2412).
+Pass a [`InventoryV2WriteoffDocumentGetRequest`](../../models.gen.go#L2412) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -940,9 +940,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2WriteoffDocumentGetRequest
@@ -953,47 +953,47 @@ result, err := conn.GetInventoryWriteoffDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorywriteoffdocumentv2-http-200) | Поля `comment`, `conception`, `date` и ещё 12 | [`WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [`*WriteoffDocumentGetResponseV2`](../../api.gen.go#L14086) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorywriteoffdocumentv2-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorywriteoffdocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorywriteoffdocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorywriteoffdocumentv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [`*WriteoffDocumentGetResponseV2`](../../api.gen.go#L14086) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorywriteoffdocumentv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryWriteoffDocumentV2 HTTP 200
 
-Поля `comment`, `conception`, `date` и ещё 12.
+Fields `comment`, `conception`, `date` and 12 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentGetItem`](models-writeoff.md#writeoffdocumentgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentGetItem`](models-writeoff.md#writeoffdocumentgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storageFrom` | Storage location stock moves from. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1005,40 +1005,40 @@ if err != nil {
 
 ## ListInventoryWriteoffDocumentsV2
 
-[К строке в таблице](#index-listinventorywriteoffdocumentsv2)
+[Back to the operation table](#index-listinventorywriteoffdocumentsv2)
 
 `POST /api/inventory/v2/writeoff_document/list`
 
-Получает список данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Lists the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2WriteoffDocumentListRequest, timeoutSeconds *int) (*[]WriteoffDocumentListItemV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorywriteoffdocumentsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentListRequest`](../../models.gen.go#L2415).
+Pass a [`InventoryV2WriteoffDocumentListRequest`](../../models.gen.go#L2415) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1048,9 +1048,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2WriteoffDocumentListRequest
@@ -1061,26 +1061,26 @@ result, err := conn.ListInventoryWriteoffDocumentsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorywriteoffdocumentsv2-http-200) | Массив элементов `WriteoffDocumentListItemV2` | массив [`WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | `*[]WriteoffDocumentListItemV2` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorywriteoffdocumentsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorywriteoffdocumentsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorywriteoffdocumentsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorywriteoffdocumentsv2-http-200) | Array of `WriteoffDocumentListItemV2` items | array of [`WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | `*[]WriteoffDocumentListItemV2` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorywriteoffdocumentsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorywriteoffdocumentsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorywriteoffdocumentsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryWriteoffDocumentsV2 HTTP 200
 
-Массив элементов `WriteoffDocumentListItemV2`.
+Array of `WriteoffDocumentListItemV2` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -1094,45 +1094,45 @@ if err != nil {
 
 ## UpdateInventoryWriteoffDocumentV2
 
-[К строке в таблице](#index-updateinventorywriteoffdocumentv2)
+[Back to the operation table](#index-updateinventorywriteoffdocumentv2)
 
 `POST /api/inventory/v2/writeoff_document/update`
 
-Обновляет данные ресурса `writeoff_document` в группе «Inventory.WriteoffDocument».
+Updates the `writeoff_document` resource in Inventory.WriteoffDocument.
 
 ```go
 UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentUpdateRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorywriteoffdocumentv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2WriteoffDocumentUpdateRequest`](../../models.gen.go#L2418).
+Pass a [`InventoryV2WriteoffDocumentUpdateRequest`](../../models.gen.go#L2418) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`WriteoffDocumentUpdateRequestV2`](models-writeoff.md#writeoffdocumentupdaterequestv2).
+The JSON model is [`WriteoffDocumentUpdateRequestV2`](models-writeoff.md#writeoffdocumentupdaterequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`WriteoffDocumentCreateItem`](models-writeoff.md#writeoffdocumentcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1152,9 +1152,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2WriteoffDocumentUpdateRequest
@@ -1165,33 +1165,33 @@ result, err := conn.UpdateInventoryWriteoffDocumentV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorywriteoffdocumentv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryWriteoffDocumentV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

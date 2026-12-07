@@ -1,39 +1,39 @@
-# Обновление SDK
+# Maintaining the SDK
 
-Официальный источник — [OpenAPI JSON Syrve Cloud](https://api-eu.syrve.live/api-docs/docs). Справочник, параметры авторизации и статус документации смотрите на [портале разработчика Syrve](https://api-eu.syrve.live/docs).
+The [Syrve Cloud EU OpenAPI document](https://api-eu.syrve.live/api-docs/docs) is the upstream contract. Use the [Syrve API reference](https://api-eu.syrve.live/docs) to review it by operation.
 
-| Файл | Назначение |
+| File | Purpose |
 | --- | --- |
-| `client.go`, `errors.go`, `logging.go`, `organizations.go` | Подключение, HTTP, кэш токенов, разбор ошибок, события SDK, сокращённые методы организаций |
-| `api.gen.go` | Транспортные HTTP-операции, DTO запросов и ответов, модели вебхуков |
-| `methods.gen.go`, `models.gen.go` | Методы `Connection` и короткие Go-имена запросов и моделей |
-| `docs/operations.md`, `docs/reference/`, `docs/contract.json` | Индекс, справочник каждого метода и отпечатки контракта |
-| `tools/openapi.py`, `tools/reference.py`, `tools/type_names.py`, `tools/semantics.py`, `tools/codegen.yaml` | Генерация Go-методов, описаний полей, примеров и условий ответов |
-| `test/contract` | Проверки HTTP на локальном TLS-сервере |
+| `client.go`, `errors.go`, `logging.go`, `organizations.go` | HTTP sessions, tokens, API errors, log events, and organization helpers |
+| `api.gen.go` | Generated wire client, request and response types, and webhook models |
+| `methods.gen.go`, `models.gen.go` | Typed Connection methods and short names for generated types |
+| `docs/operations.md`, `docs/reference/`, `docs/contract.json` | Operation index, model and operation reference, and contract fingerprints |
+| `tools/openapi.py`, `tools/reference.py`, `tools/semantics.py`, `tools/type_names.py`, `tools/codegen.yaml` | Generation, English field notes and error conditions, naming, and reference output |
+| `test/contract` | Route, authentication, error, and documentation checks |
 
-## Сверка и генерация
+## Comparing and generating
 
-```bash
+~~~bash
 python tools/openapi.py check
 python tools/openapi.py generate
 go vet ./...
 go test -race -shuffle=on ./...
-```
+~~~
 
-`check` читает актуальную схему и показывает добавления (`+`), изменения (`~`), новые отметки `deprecated` (`!`) и удаления (`-`) операций, моделей и вебхуков. Операция с `deprecated` остаётся в SDK, пока присутствует в контракте. Коды завершения — 0 при совпадении, 1 при изменениях, 2 при ошибке чтения или обработки. `generate` обновляет Go-код, индекс, справочник и отпечатки. Имена методов `Connection` привязаны к HTTP-путям в контракте. При обновлении проверяйте, что прежние методы сохранили свои имена и сигнатуры. Для генерации из конкретной сохранённой спецификации обе команды принимают `--spec /path/to/openapi.json`.
+`check` reports additions (+), changes (~), newly deprecated operations (!), and removals (-). It exits 0 for an unchanged contract, 1 for drift, or 2 for a fetch or processing error. Use `--spec /path/to/openapi.json` with either command to use a saved snapshot. `generate` updates the Go files, fingerprints, and English reference together.
 
-Публичный OpenAPI меняется у Syrve. Отпечатки учитывают структуру, параметры, типы, статусы и другие свойства контракта. Редакционный текст и примеры не меняют отпечатки формального контракта. При обновлении справочника проверяйте пояснения полей и причин ошибок по актуальной OpenAPI. В [руководстве по ошибкам](errors.md) описано поведение SDK, в таблицах каждой операции — статусы и условия Syrve. Зафиксированная версия генератора преобразует несколько нестандартных обозначений типов Syrve в эквиваленты OpenAPI. Заголовок Authorization устанавливается в HTTP-сессии.
+Review required and nullable fields, success and error schemas, operation tags, and supported auth headers. Make the same changes to examples and cross-links. Keep deprecated operations while they remain in OpenAPI. The SDK session supplies the Authorization header for protected operations.
 
-Проверяйте изменения схем, особенно обязательность полей, `nullable`, новые статусы, удаление операций и смену тегов. Обновляйте примеры и публичную документацию в том же PR, что и сгенерированный код. [Как сверять методы с OpenAPI](https://api-eu.syrve.live/docs)
+## Daily check
 
-## Ежедневная сверка
+The Codex schedule compares the Syrve Cloud EU contract daily. Before changing files, fetch the remote default branch and check relevant issues, pull requests, and task branches. Record the active issue, owner, branch, environment, and baseline SHA. Keep all generated code, reference, examples, and release notes in one pull request per issue.
 
-Планировщик Codex проверяет OpenAPI Syrve EU ежедневно. Сначала сверяет актуальную ветку `main`, активные задачи и PR. При расхождении связывает изменения с одной задачей и одним PR, обновляет Go-код, справочник, примеры и заметки к выпуску. Отсутствие изменений не требует правок. При ошибке загрузки сообщает о сбое, сохраняя прежний контракт.
+An unchanged contract requires no edits. A fetch or processing error requires a report and leaves the previous contract in place. Verify the final SHA, run checks, and follow the repository merge policy.
 
-## Имена в SDK
+## Naming
 
-В методах и документации используйте `V1CitiesRequest` и `ContractsAddressCity`. Генератор записывает короткие имена в `models.gen.go` как Go-алиасы, поэтому вызовы со старыми именами продолжают компилироваться. При конфликте имён сохраняйте ранее опубликованное имя и подбирайте различимое имя для нового типа. Сохраняйте якоря страниц, основанные на исходных именах OpenAPI.
+Use short public names such as `V1CitiesRequest` and `ContractsAddressCity`. Preserve the API version and domain where they distinguish the type. The generator preserves existing public aliases and model anchors.
 
-## Заметки к сборке
+## Release notes
 
-Перед выпуском добавьте версию в [CHANGELOG.md](../CHANGELOG.md). Укажите добавления, изменения, устаревшие и удалённые элементы отдельно. Если раздел пуст, поставьте `- —`. Проверьте раздел версии командой `python tools/release_notes.py v0.1.0`, подставив нужный тег. Сборка по тегу выводит этот текст в GitHub Actions. Используйте тот же текст при публикации GitHub Release.
+Add the next version to the [changelog](../CHANGELOG.md) with Added, Changed, Deprecated, and Removed sections. Use `- None.` when a section is empty. Validate the text with `python tools/release_notes.py v0.1.0` using the intended tag. GitHub Actions displays the validated text for tagged builds. Use the same text in the GitHub release.

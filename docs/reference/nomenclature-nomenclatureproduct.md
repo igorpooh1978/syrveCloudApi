@@ -2,147 +2,147 @@
 
 # Nomenclature.NomenclatureProduct
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/create` | [`CreateNomenclatureProductV1`](#createnomenclatureproductv1) · deprecated | [`NomenclatureV1ProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest) | [`*NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [201](#createnomenclatureproductv1-http-201) — Объект создан, поля `message`, `productArticle`, `productId` | [400](#createnomenclatureproductv1-http-400), [401](#createnomenclatureproductv1-http-401), [403](#createnomenclatureproductv1-http-403), [429](#createnomenclatureproductv1-http-429), [500](#createnomenclatureproductv1-http-500), [502](#createnomenclatureproductv1-http-502) |
-| <a name="index-deletenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/delete` | [`DeleteNomenclatureProductV1`](#deletenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest) | [`*NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [200](#deletenomenclatureproductv1-http-200) — Поля `message` | [400](#deletenomenclatureproductv1-http-400), [401](#deletenomenclatureproductv1-http-401), [403](#deletenomenclatureproductv1-http-403), [429](#deletenomenclatureproductv1-http-429), [500](#deletenomenclatureproductv1-http-500), [502](#deletenomenclatureproductv1-http-502) |
-| <a name="index-listnomenclatureproductsv1"></a> `POST /api/nomenclature/v1/product/list` | [`ListNomenclatureProductsV1`](#listnomenclatureproductsv1) · deprecated | [`NomenclatureV1ProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest) | [`*NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [200](#listnomenclatureproductsv1-http-200) — Список в `items` | [400](#listnomenclatureproductsv1-http-400), [401](#listnomenclatureproductsv1-http-401), [403](#listnomenclatureproductsv1-http-403), [429](#listnomenclatureproductsv1-http-429), [500](#listnomenclatureproductsv1-http-500) |
-| <a name="index-restorenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/restore` | [`RestoreNomenclatureProductV1`](#restorenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductRestoreRequest`](models-nomenclature.md#nomenclatureproductundeleterequest) | [`*NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [200](#restorenomenclatureproductv1-http-200) — Поля `message` | [400](#restorenomenclatureproductv1-http-400), [401](#restorenomenclatureproductv1-http-401), [403](#restorenomenclatureproductv1-http-403), [429](#restorenomenclatureproductv1-http-429), [500](#restorenomenclatureproductv1-http-500), [502](#restorenomenclatureproductv1-http-502) |
-| <a name="index-updatenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/update` | [`UpdateNomenclatureProductV1`](#updatenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest) | [`*NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [200](#updatenomenclatureproductv1-http-200) — Поля `message`, `productArticle`, `productId` | [400](#updatenomenclatureproductv1-http-400), [401](#updatenomenclatureproductv1-http-401), [403](#updatenomenclatureproductv1-http-403), [429](#updatenomenclatureproductv1-http-429), [500](#updatenomenclatureproductv1-http-500), [502](#updatenomenclatureproductv1-http-502) |
-| <a name="index-updatenomenclatureproductbarcodesv1"></a> `POST /api/nomenclature/v1/product/update_barcodes` | [`UpdateNomenclatureProductBarcodesV1`](#updatenomenclatureproductbarcodesv1) · deprecated | [`NomenclatureV1ProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest) | [`*NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [200](#updatenomenclatureproductbarcodesv1-http-200) — Поля `message`, `productId` | [400](#updatenomenclatureproductbarcodesv1-http-400), [401](#updatenomenclatureproductbarcodesv1-http-401), [403](#updatenomenclatureproductbarcodesv1-http-403), [404](#updatenomenclatureproductbarcodesv1-http-404), [405](#updatenomenclatureproductbarcodesv1-http-405), [409](#updatenomenclatureproductbarcodesv1-http-409), [429](#updatenomenclatureproductbarcodesv1-http-429), [500](#updatenomenclatureproductbarcodesv1-http-500), [502](#updatenomenclatureproductbarcodesv1-http-502) |
-| <a name="index-createnomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/create` | [`CreateNomenclatureProductV2`](#createnomenclatureproductv2) | [`NomenclatureV2ProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest) | [`*NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [201](#createnomenclatureproductv2-http-201) — Объект создан, поля `message`, `productArticle`, `productId` | [400](#createnomenclatureproductv2-http-400), [401](#createnomenclatureproductv2-http-401), [403](#createnomenclatureproductv2-http-403), [429](#createnomenclatureproductv2-http-429), [500](#createnomenclatureproductv2-http-500), [502](#createnomenclatureproductv2-http-502) |
-| <a name="index-deletenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/delete` | [`DeleteNomenclatureProductV2`](#deletenomenclatureproductv2) | [`NomenclatureV2ProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest) | [`*NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [200](#deletenomenclatureproductv2-http-200) — Поля `message` | [400](#deletenomenclatureproductv2-http-400), [401](#deletenomenclatureproductv2-http-401), [403](#deletenomenclatureproductv2-http-403), [429](#deletenomenclatureproductv2-http-429), [500](#deletenomenclatureproductv2-http-500), [502](#deletenomenclatureproductv2-http-502) |
-| <a name="index-listnomenclatureproductsv2"></a> `POST /api/nomenclature/v2/product/list` | [`ListNomenclatureProductsV2`](#listnomenclatureproductsv2) | [`NomenclatureV2ProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest) | [`*NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [200](#listnomenclatureproductsv2-http-200) — Список в `items` | [400](#listnomenclatureproductsv2-http-400), [401](#listnomenclatureproductsv2-http-401), [403](#listnomenclatureproductsv2-http-403), [429](#listnomenclatureproductsv2-http-429), [500](#listnomenclatureproductsv2-http-500) |
-| <a name="index-restorenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/restore` | [`RestoreNomenclatureProductV2`](#restorenomenclatureproductv2) | [`NomenclatureV2ProductRestoreRequest`](models-nomenclature.md#nomenclatureproductundeleterequest) | [`*NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [200](#restorenomenclatureproductv2-http-200) — Поля `message` | [400](#restorenomenclatureproductv2-http-400), [401](#restorenomenclatureproductv2-http-401), [403](#restorenomenclatureproductv2-http-403), [429](#restorenomenclatureproductv2-http-429), [500](#restorenomenclatureproductv2-http-500), [502](#restorenomenclatureproductv2-http-502) |
-| <a name="index-updatenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/update` | [`UpdateNomenclatureProductV2`](#updatenomenclatureproductv2) | [`NomenclatureV2ProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest) | [`*NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [200](#updatenomenclatureproductv2-http-200) — Поля `message`, `productArticle`, `productId` | [400](#updatenomenclatureproductv2-http-400), [401](#updatenomenclatureproductv2-http-401), [403](#updatenomenclatureproductv2-http-403), [429](#updatenomenclatureproductv2-http-429), [500](#updatenomenclatureproductv2-http-500), [502](#updatenomenclatureproductv2-http-502) |
-| <a name="index-updatenomenclatureproductbarcodesv2"></a> `POST /api/nomenclature/v2/product/update_barcodes` | [`UpdateNomenclatureProductBarcodesV2`](#updatenomenclatureproductbarcodesv2) | [`NomenclatureV2ProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest) | [`*NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [200](#updatenomenclatureproductbarcodesv2-http-200) — Поля `message`, `productId` | [400](#updatenomenclatureproductbarcodesv2-http-400), [401](#updatenomenclatureproductbarcodesv2-http-401), [403](#updatenomenclatureproductbarcodesv2-http-403), [404](#updatenomenclatureproductbarcodesv2-http-404), [405](#updatenomenclatureproductbarcodesv2-http-405), [409](#updatenomenclatureproductbarcodesv2-http-409), [429](#updatenomenclatureproductbarcodesv2-http-429), [500](#updatenomenclatureproductbarcodesv2-http-500), [502](#updatenomenclatureproductbarcodesv2-http-502) |
+| <a name="index-createnomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/create` | [`CreateNomenclatureProductV1`](#createnomenclatureproductv1) · deprecated | [`NomenclatureV1ProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest) | [`*NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [201](#createnomenclatureproductv1-http-201) — Resource created with fields `message`, `productArticle`, `productId` | [400](#createnomenclatureproductv1-http-400), [401](#createnomenclatureproductv1-http-401), [403](#createnomenclatureproductv1-http-403), [429](#createnomenclatureproductv1-http-429), [500](#createnomenclatureproductv1-http-500), [502](#createnomenclatureproductv1-http-502) |
+| <a name="index-deletenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/delete` | [`DeleteNomenclatureProductV1`](#deletenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest) | [`*NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [200](#deletenomenclatureproductv1-http-200) — Fields `message` | [400](#deletenomenclatureproductv1-http-400), [401](#deletenomenclatureproductv1-http-401), [403](#deletenomenclatureproductv1-http-403), [429](#deletenomenclatureproductv1-http-429), [500](#deletenomenclatureproductv1-http-500), [502](#deletenomenclatureproductv1-http-502) |
+| <a name="index-listnomenclatureproductsv1"></a> `POST /api/nomenclature/v1/product/list` | [`ListNomenclatureProductsV1`](#listnomenclatureproductsv1) · deprecated | [`NomenclatureV1ProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest) | [`*NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [200](#listnomenclatureproductsv1-http-200) — List in `items` | [400](#listnomenclatureproductsv1-http-400), [401](#listnomenclatureproductsv1-http-401), [403](#listnomenclatureproductsv1-http-403), [429](#listnomenclatureproductsv1-http-429), [500](#listnomenclatureproductsv1-http-500) |
+| <a name="index-restorenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/restore` | [`RestoreNomenclatureProductV1`](#restorenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductRestoreRequest`](models-nomenclature.md#nomenclatureproductundeleterequest) | [`*NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [200](#restorenomenclatureproductv1-http-200) — Fields `message` | [400](#restorenomenclatureproductv1-http-400), [401](#restorenomenclatureproductv1-http-401), [403](#restorenomenclatureproductv1-http-403), [429](#restorenomenclatureproductv1-http-429), [500](#restorenomenclatureproductv1-http-500), [502](#restorenomenclatureproductv1-http-502) |
+| <a name="index-updatenomenclatureproductv1"></a> `POST /api/nomenclature/v1/product/update` | [`UpdateNomenclatureProductV1`](#updatenomenclatureproductv1) · deprecated | [`NomenclatureV1ProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest) | [`*NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [200](#updatenomenclatureproductv1-http-200) — Fields `message`, `productArticle`, `productId` | [400](#updatenomenclatureproductv1-http-400), [401](#updatenomenclatureproductv1-http-401), [403](#updatenomenclatureproductv1-http-403), [429](#updatenomenclatureproductv1-http-429), [500](#updatenomenclatureproductv1-http-500), [502](#updatenomenclatureproductv1-http-502) |
+| <a name="index-updatenomenclatureproductbarcodesv1"></a> `POST /api/nomenclature/v1/product/update_barcodes` | [`UpdateNomenclatureProductBarcodesV1`](#updatenomenclatureproductbarcodesv1) · deprecated | [`NomenclatureV1ProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest) | [`*NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [200](#updatenomenclatureproductbarcodesv1-http-200) — Fields `message`, `productId` | [400](#updatenomenclatureproductbarcodesv1-http-400), [401](#updatenomenclatureproductbarcodesv1-http-401), [403](#updatenomenclatureproductbarcodesv1-http-403), [404](#updatenomenclatureproductbarcodesv1-http-404), [405](#updatenomenclatureproductbarcodesv1-http-405), [409](#updatenomenclatureproductbarcodesv1-http-409), [429](#updatenomenclatureproductbarcodesv1-http-429), [500](#updatenomenclatureproductbarcodesv1-http-500), [502](#updatenomenclatureproductbarcodesv1-http-502) |
+| <a name="index-createnomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/create` | [`CreateNomenclatureProductV2`](#createnomenclatureproductv2) | [`NomenclatureV2ProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest) | [`*NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [201](#createnomenclatureproductv2-http-201) — Resource created with fields `message`, `productArticle`, `productId` | [400](#createnomenclatureproductv2-http-400), [401](#createnomenclatureproductv2-http-401), [403](#createnomenclatureproductv2-http-403), [429](#createnomenclatureproductv2-http-429), [500](#createnomenclatureproductv2-http-500), [502](#createnomenclatureproductv2-http-502) |
+| <a name="index-deletenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/delete` | [`DeleteNomenclatureProductV2`](#deletenomenclatureproductv2) | [`NomenclatureV2ProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest) | [`*NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [200](#deletenomenclatureproductv2-http-200) — Fields `message` | [400](#deletenomenclatureproductv2-http-400), [401](#deletenomenclatureproductv2-http-401), [403](#deletenomenclatureproductv2-http-403), [429](#deletenomenclatureproductv2-http-429), [500](#deletenomenclatureproductv2-http-500), [502](#deletenomenclatureproductv2-http-502) |
+| <a name="index-listnomenclatureproductsv2"></a> `POST /api/nomenclature/v2/product/list` | [`ListNomenclatureProductsV2`](#listnomenclatureproductsv2) | [`NomenclatureV2ProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest) | [`*NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [200](#listnomenclatureproductsv2-http-200) — List in `items` | [400](#listnomenclatureproductsv2-http-400), [401](#listnomenclatureproductsv2-http-401), [403](#listnomenclatureproductsv2-http-403), [429](#listnomenclatureproductsv2-http-429), [500](#listnomenclatureproductsv2-http-500) |
+| <a name="index-restorenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/restore` | [`RestoreNomenclatureProductV2`](#restorenomenclatureproductv2) | [`NomenclatureV2ProductRestoreRequest`](models-nomenclature.md#nomenclatureproductundeleterequest) | [`*NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [200](#restorenomenclatureproductv2-http-200) — Fields `message` | [400](#restorenomenclatureproductv2-http-400), [401](#restorenomenclatureproductv2-http-401), [403](#restorenomenclatureproductv2-http-403), [429](#restorenomenclatureproductv2-http-429), [500](#restorenomenclatureproductv2-http-500), [502](#restorenomenclatureproductv2-http-502) |
+| <a name="index-updatenomenclatureproductv2"></a> `POST /api/nomenclature/v2/product/update` | [`UpdateNomenclatureProductV2`](#updatenomenclatureproductv2) | [`NomenclatureV2ProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest) | [`*NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [200](#updatenomenclatureproductv2-http-200) — Fields `message`, `productArticle`, `productId` | [400](#updatenomenclatureproductv2-http-400), [401](#updatenomenclatureproductv2-http-401), [403](#updatenomenclatureproductv2-http-403), [429](#updatenomenclatureproductv2-http-429), [500](#updatenomenclatureproductv2-http-500), [502](#updatenomenclatureproductv2-http-502) |
+| <a name="index-updatenomenclatureproductbarcodesv2"></a> `POST /api/nomenclature/v2/product/update_barcodes` | [`UpdateNomenclatureProductBarcodesV2`](#updatenomenclatureproductbarcodesv2) | [`NomenclatureV2ProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest) | [`*NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [200](#updatenomenclatureproductbarcodesv2-http-200) — Fields `message`, `productId` | [400](#updatenomenclatureproductbarcodesv2-http-400), [401](#updatenomenclatureproductbarcodesv2-http-401), [403](#updatenomenclatureproductbarcodesv2-http-403), [404](#updatenomenclatureproductbarcodesv2-http-404), [405](#updatenomenclatureproductbarcodesv2-http-405), [409](#updatenomenclatureproductbarcodesv2-http-409), [429](#updatenomenclatureproductbarcodesv2-http-429), [500](#updatenomenclatureproductbarcodesv2-http-500), [502](#updatenomenclatureproductbarcodesv2-http-502) |
 
 ## CreateNomenclatureProductV1
 
-[К строке в таблице](#index-createnomenclatureproductv1)
+[Back to the operation table](#index-createnomenclatureproductv1)
 
 `POST /api/nomenclature/v1/product/create`
 
-Создаёт данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Creates the `product` resource in Nomenclature.NomenclatureProduct.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductCreateRequest, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureproductv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductCreateRequest`](../../models.gen.go#L2526).
+Pass a [`NomenclatureV1ProductCreateRequest`](../../models.gen.go#L2526) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
+The JSON model is [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
-| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
-| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
-| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
-| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
-| `code` | Код для быстрого поиска товара на кассе. Syrve задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе создания. | `string` | обязательное | — |
-| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
-| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
-| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
-| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
-| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
-| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
-| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
-| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
-| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `fullName` | Название — `full`. | `string` | необязательное | — |
-| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
-| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
-| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
-| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
-| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
-| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
-| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
-| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
-| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
-| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
-| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
-| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
-| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
-| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
-| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
-| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
-| `transferType` | Вид — перемещение. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
-| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
-| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
-| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
-| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `alcoholClass` | Data for alcohol / `class`. | `string` | optional | — |
+| `allergenGroupIds` | IDs of allergen / group. See [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | array of `string` (`uuid`) | optional | — |
+| `amountIndependentOfParentAmount` | Whether component quantity is independent of the main item's quantity. | `boolean` | optional | — |
+| `amountUnitId` | ID of the product's unit of measure. See [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | required | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | optional | — |
+| `canBuyFromCashdesk` | Whether the item can be sold at the POS. | `boolean` | optional | — |
+| `canChangeAmountCookedDish` | Allows change / amount / `cooked` / dish. | `boolean` | optional | — |
+| `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
+| `cookWithMainDish` | Flag for `cook` / `with` / `main` / dish. | `boolean` | optional | — |
+| `cookingTimeNormal` | Data for `cooking` / time / `normal`. | `integer` | optional | — |
+| `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
+| `cookingType` | Type of `cooking`. | `string` | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
+| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `defaultSalePrice` | Default selling price of the product. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `descriptionEnglish` | Data for description / `english`. | `string` | optional | — |
+| `disabledProductSizeIds` | IDs of `disabled` / product / size. | array of `string` (`uuid`) | optional | — |
+| `egaisAlcCode` | Code for `egaisalc`. | `string` | optional | — |
+| `estimatedPurchasePrice` | Price of `estimatedpurchase`. | `number` | optional | — |
+| `excludedSectionIds` | IDs of excluded / section. | array of `string` (`uuid`) | optional | — |
+| `expirationDate` | Date for expiration. | `integer` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `fullName` | Name of `full`. | `string` | optional | — |
+| `fullNameEnglish` | Data for `full` / name / `english`. | `string` | optional | — |
+| `gtin` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `hotLossPercent` | Percentage for `hot` / loss. | `number` | optional | — |
+| `images` | See the OpenAPI schema description for details. | array of [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | optional | — |
+| `invoiceSupplierId` | ID of invoice / supplier. | `string` (`uuid`) | optional | — |
+| `isCalculateUnitWeight` | Indicates `calculate` / unit / weight. | `boolean` | optional | — |
+| `isDishOfDay` | Indicates dish / `of` / day. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `isFlyerProgram` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isNotInStoreMovement` | Indicates `not` / `in` / store / `movement`. | `boolean` | optional | — |
+| `isNutritionValueAutoCalculated` | Indicates nutrition / value / `auto` / `calculated`. | `boolean` | optional | — |
+| `isPercentageOfAlcoholApplicable` | Indicates `percentage` / `of` / alcohol / `applicable`. | `boolean` | optional | — |
+| `isTimePayProduct` | Indicates time / `pay` / product. | `boolean` | optional | — |
+| `itemCategoryId` | ID of item / category. | `string` (`uuid`) | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumTimePayProductDurationMinutes` | Data for minimum / time / `pay` / product / duration / `minutes`. | `integer` | optional | — |
+| `modifierSchemaId` | ID of modifier / `schema`. | `string` (`uuid`) | optional | — |
+| `modifierSchemaRedefinitions` | List of modifier / `schema` / `redefinitions`. | array of [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | optional | — |
+| `modifiers` | Modifiers associated with the item or group. | array of [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `nameEnglish` | Data for name / `english`. | `string` | optional | — |
+| `nameKitchen` | Data for name / kitchen. | `string` | optional | — |
+| `nutritionValues` | List of nutrition / `values`. | array of [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | optional | — |
+| `outerEconomicActivityNomenclatureCode` | Code for `outereconomicactivitynomenclature`. | `string` | optional | — |
+| `parentGroupId` | ID of parent / group. | `string` (`uuid`) | optional | — |
+| `percentageOfAlcohol` | Data for `percentage` / `of` / alcohol. | `number` | optional | — |
+| `placeTypeId` | ID of `place` / type. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `prechequePrintable` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `printOnAdd` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `producerIds` | IDs of `producer`. | array of `string` (`uuid`) | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productScaleId` | ID of product / `scale`. | `string` (`uuid`) | optional | — |
+| `productSizeFactors` | Data for product / size / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | optional | — |
+| `productTagIds` | IDs of product / tag. | array of `string` (`uuid`) | optional | — |
+| `productTypeForCooking` | Data for product / type / `for` / `cooking`. | `string` | optional | — |
+| `rateSchedule` | Data for `rate` / schedule. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | optional | — |
+| `relativeRateSchedule` | Flag for `relative` / `rate` / schedule. | `boolean` | optional | — |
+| `sourceNature` | Data for source / `nature`. | `string` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `timePayProductDurationStepMinutes` | Data for time / `pay` / product / duration / `step` / `minutes`. | `integer` | optional | — |
+| `transferType` | Type of transfer. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
+| `unitCapacity` | Data for unit / `capacity`. | `number` | optional | — |
+| `unitWeight` | Data for unit / weight. | `number` | optional | — |
+| `useBalanceForInventory` | Uses balance / `for` / `inventory`. | `boolean` | optional | — |
+| `useBalanceForSell` | Uses balance / `for` / `sell`. | `boolean` | optional | — |
+| `useDefaultCookingTime` | Uses default / `cooking` / time. | `boolean` | optional | — |
+| `useRangeForInvoices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `uzFiscalCode` | Code for `uz` / fiscal. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -153,9 +153,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductCreateRequest
@@ -166,35 +166,35 @@ result, err := conn.CreateNomenclatureProductV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureproductv1-http-201) | Объект создан, поля `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclatureproductv1-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureProductV1 HTTP 201
 
-Объект создан, поля `message`, `productArticle`, `productId`.
+Resource created with fields `message`, `productArticle`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Сообщение Syrve об успешном создании карточки. | `string` | необязательное | — |
-| `productArticle` | Артикул созданного товара. | `string` | необязательное | — |
-| `productId` | Идентификатор созданной карточки. Используйте его при чтении или обновлении товара. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's confirmation that the product was created. | `string` | optional | — |
+| `productArticle` | Product reference assigned to the new product. | `string` | optional | — |
+| `productId` | ID of the new product. Use it to retrieve or update the record. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -205,37 +205,37 @@ if err != nil {
 
 ## DeleteNomenclatureProductV1
 
-[К строке в таблице](#index-deletenomenclatureproductv1)
+[Back to the operation table](#index-deletenomenclatureproductv1)
 
 `POST /api/nomenclature/v1/product/delete`
 
-Удаляет данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Deletes the `product` resource in Nomenclature.NomenclatureProduct.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 DeleteNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductDeleteRequest, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureproductv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductDeleteRequest`](../../models.gen.go#L2529).
+Pass a [`NomenclatureV1ProductDeleteRequest`](../../models.gen.go#L2529) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
+The JSON model is [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -245,9 +245,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductDeleteRequest
@@ -258,33 +258,33 @@ result, err := conn.DeleteNomenclatureProductV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureproductv1-http-200) | Поля `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureProductV1 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -294,39 +294,39 @@ if err != nil {
 
 ## ListNomenclatureProductsV1
 
-[К строке в таблице](#index-listnomenclatureproductsv1)
+[Back to the operation table](#index-listnomenclatureproductsv1)
 
 `POST /api/nomenclature/v1/product/list`
 
-Получает список данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Lists the `product` resource in Nomenclature.NomenclatureProduct.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListNomenclatureProductsV1(ctx context.Context, request NomenclatureV1ProductListRequest, timeoutSeconds *int) (*NomenclatureProductListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproductsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductListRequest`](../../models.gen.go#L2532).
+Pass a [`NomenclatureV1ProductListRequest`](../../models.gen.go#L2532) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
+The JSON model is [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Catalog filters. A record must satisfy every supplied condition. | array of [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -334,9 +334,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductListRequest
@@ -347,35 +347,35 @@ result, err := conn.ListNomenclatureProductsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductsv1-http-200) | Список в `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproductsv1-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProductsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Карточки товаров на текущей странице. | массив [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Product records returned for this page. | array of [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -392,37 +392,37 @@ if err != nil {
 
 ## RestoreNomenclatureProductV1
 
-[К строке в таблице](#index-restorenomenclatureproductv1)
+[Back to the operation table](#index-restorenomenclatureproductv1)
 
 `POST /api/nomenclature/v1/product/restore`
 
-Восстанавливает данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Restores the `product` resource in Nomenclature.NomenclatureProduct.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 RestoreNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductRestoreRequest, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorenomenclatureproductv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductRestoreRequest`](../../models.gen.go#L2535).
+Pass a [`NomenclatureV1ProductRestoreRequest`](../../models.gen.go#L2535) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
+The JSON model is [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -432,9 +432,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductRestoreRequest
@@ -445,33 +445,33 @@ result, err := conn.RestoreNomenclatureProductV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclatureproductv1-http-200) | Поля `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclatureproductv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclatureproductv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclatureproductv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclatureproductv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclatureproductv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclatureproductv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreNomenclatureProductV1 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -481,126 +481,126 @@ if err != nil {
 
 ## UpdateNomenclatureProductV1
 
-[К строке в таблице](#index-updatenomenclatureproductv1)
+[Back to the operation table](#index-updatenomenclatureproductv1)
 
 `POST /api/nomenclature/v1/product/update`
 
-Обновляет данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Updates the `product` resource in Nomenclature.NomenclatureProduct.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductUpdateRequest, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureproductv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductUpdateRequest`](../../models.gen.go#L2562).
+Pass a [`NomenclatureV1ProductUpdateRequest`](../../models.gen.go#L2562) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
+The JSON model is [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
-| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
-| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
-| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
-| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
-| `code` | Код для быстрого поиска товара на кассе. Syrve задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе обновления. | `string` | обязательное | — |
-| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
-| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
-| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
-| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
-| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
-| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
-| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
-| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
-| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `fullName` | Название — `full`. | `string` | необязательное | — |
-| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
-| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
-| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
-| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
-| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
-| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
-| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
-| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
-| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
-| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
-| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
-| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
-| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
-| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
-| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
-| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
-| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
-| `transferType` | Вид — перемещение. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
-| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
-| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
-| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
-| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `alcoholClass` | Data for alcohol / `class`. | `string` | optional | — |
+| `allergenGroupIds` | IDs of allergen / group. See [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | array of `string` (`uuid`) | optional | — |
+| `amountIndependentOfParentAmount` | Whether component quantity is independent of the main item's quantity. | `boolean` | optional | — |
+| `amountUnitId` | ID of the product's unit of measure. See [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | required | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | optional | — |
+| `canBuyFromCashdesk` | Whether the item can be sold at the POS. | `boolean` | optional | — |
+| `canChangeAmountCookedDish` | Allows change / amount / `cooked` / dish. | `boolean` | optional | — |
+| `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
+| `cookWithMainDish` | Flag for `cook` / `with` / `main` / dish. | `boolean` | optional | — |
+| `cookingTimeNormal` | Data for `cooking` / time / `normal`. | `integer` | optional | — |
+| `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
+| `cookingType` | Type of `cooking`. | `string` | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
+| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `defaultSalePrice` | Default selling price of the product. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `descriptionEnglish` | Data for description / `english`. | `string` | optional | — |
+| `disabledProductSizeIds` | IDs of `disabled` / product / size. | array of `string` (`uuid`) | optional | — |
+| `egaisAlcCode` | Code for `egaisalc`. | `string` | optional | — |
+| `estimatedPurchasePrice` | Price of `estimatedpurchase`. | `number` | optional | — |
+| `excludedSectionIds` | IDs of excluded / section. | array of `string` (`uuid`) | optional | — |
+| `expirationDate` | Date for expiration. | `integer` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `fullName` | Name of `full`. | `string` | optional | — |
+| `fullNameEnglish` | Data for `full` / name / `english`. | `string` | optional | — |
+| `gtin` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `hotLossPercent` | Percentage for `hot` / loss. | `number` | optional | — |
+| `images` | See the OpenAPI schema description for details. | array of [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | optional | — |
+| `invoiceSupplierId` | ID of invoice / supplier. | `string` (`uuid`) | optional | — |
+| `isCalculateUnitWeight` | Indicates `calculate` / unit / weight. | `boolean` | optional | — |
+| `isDishOfDay` | Indicates dish / `of` / day. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `isFlyerProgram` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isNotInStoreMovement` | Indicates `not` / `in` / store / `movement`. | `boolean` | optional | — |
+| `isNutritionValueAutoCalculated` | Indicates nutrition / value / `auto` / `calculated`. | `boolean` | optional | — |
+| `isPercentageOfAlcoholApplicable` | Indicates `percentage` / `of` / alcohol / `applicable`. | `boolean` | optional | — |
+| `isTimePayProduct` | Indicates time / `pay` / product. | `boolean` | optional | — |
+| `itemCategoryId` | ID of item / category. | `string` (`uuid`) | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumTimePayProductDurationMinutes` | Data for minimum / time / `pay` / product / duration / `minutes`. | `integer` | optional | — |
+| `modifierSchemaId` | ID of modifier / `schema`. | `string` (`uuid`) | optional | — |
+| `modifierSchemaRedefinitions` | List of modifier / `schema` / `redefinitions`. | array of [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | optional | — |
+| `modifiers` | Modifiers associated with the item or group. | array of [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `nameEnglish` | Data for name / `english`. | `string` | optional | — |
+| `nameKitchen` | Data for name / kitchen. | `string` | optional | — |
+| `nutritionValues` | List of nutrition / `values`. | array of [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | optional | — |
+| `outerEconomicActivityNomenclatureCode` | Code for `outereconomicactivitynomenclature`. | `string` | optional | — |
+| `parentGroupId` | ID of parent / group. | `string` (`uuid`) | optional | — |
+| `percentageOfAlcohol` | Data for `percentage` / `of` / alcohol. | `number` | optional | — |
+| `placeTypeId` | ID of `place` / type. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `prechequePrintable` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `printOnAdd` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `producerIds` | IDs of `producer`. | array of `string` (`uuid`) | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | required | — |
+| `productScaleId` | ID of product / `scale`. | `string` (`uuid`) | optional | — |
+| `productSizeFactors` | Data for product / size / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | optional | — |
+| `productTagIds` | IDs of product / tag. | array of `string` (`uuid`) | optional | — |
+| `productTypeForCooking` | Data for product / type / `for` / `cooking`. | `string` | optional | — |
+| `rateSchedule` | Data for `rate` / schedule. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | optional | — |
+| `relativeRateSchedule` | Flag for `relative` / `rate` / schedule. | `boolean` | optional | — |
+| `sourceNature` | Data for source / `nature`. | `string` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `timePayProductDurationStepMinutes` | Data for time / `pay` / product / duration / `step` / `minutes`. | `integer` | optional | — |
+| `transferType` | Type of transfer. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
+| `unitCapacity` | Data for unit / `capacity`. | `number` | optional | — |
+| `unitWeight` | Data for unit / weight. | `number` | optional | — |
+| `useBalanceForInventory` | Uses balance / `for` / `inventory`. | `boolean` | optional | — |
+| `useBalanceForSell` | Uses balance / `for` / `sell`. | `boolean` | optional | — |
+| `useDefaultCookingTime` | Uses default / `cooking` / time. | `boolean` | optional | — |
+| `useRangeForInvoices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `uzFiscalCode` | Code for `uz` / fiscal. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -612,9 +612,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductUpdateRequest
@@ -625,35 +625,35 @@ result, err := conn.UpdateNomenclatureProductV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductv1-http-200) | Поля `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureproductv1-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureProductV1 HTTP 200
 
-Поля `message`, `productArticle`, `productId`.
+Fields `message`, `productArticle`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -664,38 +664,38 @@ if err != nil {
 
 ## UpdateNomenclatureProductBarcodesV1
 
-[К строке в таблице](#index-updatenomenclatureproductbarcodesv1)
+[Back to the operation table](#index-updatenomenclatureproductbarcodesv1)
 
 `POST /api/nomenclature/v1/product/update_barcodes`
 
-Обновляет данные ресурса `product` в группе «Nomenclature.NomenclatureProduct». Поля операции `update_barcodes` указаны ниже.
+Updates the `product` resource in Nomenclature.NomenclatureProduct. See the fields for `update_barcodes` below.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateNomenclatureProductBarcodesV1(ctx context.Context, request NomenclatureV1ProductUpdateBarcodesRequest, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureproductbarcodesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1ProductUpdateBarcodesRequest`](../../models.gen.go#L2559).
+Pass a [`NomenclatureV1ProductUpdateBarcodesRequest`](../../models.gen.go#L2559) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
+The JSON model is [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | обязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | required | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -709,9 +709,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1ProductUpdateBarcodesRequest
@@ -722,37 +722,37 @@ result, err := conn.UpdateNomenclatureProductBarcodesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductbarcodesv1-http-200) | Поля `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductbarcodesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatenomenclatureproductbarcodesv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updatenomenclatureproductbarcodesv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductbarcodesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductbarcodesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductbarcodesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureproductbarcodesv1-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductbarcodesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatenomenclatureproductbarcodesv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updatenomenclatureproductbarcodesv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductbarcodesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductbarcodesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductbarcodesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureProductBarcodesV1 HTTP 200
 
-Поля `message`, `productId`.
+Fields `message`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -763,124 +763,124 @@ if err != nil {
 
 ## CreateNomenclatureProductV2
 
-[К строке в таблице](#index-createnomenclatureproductv2)
+[Back to the operation table](#index-createnomenclatureproductv2)
 
 `POST /api/nomenclature/v2/product/create`
 
-Создаёт карточку товара из переданных реквизитов и возвращает идентификатор созданной карточки.
+Creates a catalog product and returns its ID.
 
 ```go
 CreateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductCreateRequest, timeoutSeconds *int) (*NomenclatureProductCreateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureproductv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductCreateRequest`](../../models.gen.go#L2607).
+Pass a [`NomenclatureV2ProductCreateRequest`](../../models.gen.go#L2607) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
+The JSON model is [`NomenclatureProductCreateRequest`](models-nomenclature.md#nomenclatureproductcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
-| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
-| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
-| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
-| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
-| `code` | Код для быстрого поиска товара на кассе. Syrve задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе создания. | `string` | обязательное | — |
-| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
-| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
-| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
-| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
-| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
-| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
-| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
-| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
-| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `fullName` | Название — `full`. | `string` | необязательное | — |
-| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
-| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
-| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
-| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
-| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
-| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
-| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
-| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
-| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
-| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
-| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
-| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
-| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
-| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
-| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
-| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
-| `transferType` | Вид — перемещение. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
-| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
-| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
-| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
-| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `alcoholClass` | Data for alcohol / `class`. | `string` | optional | — |
+| `allergenGroupIds` | IDs of allergen / group. See [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | array of `string` (`uuid`) | optional | — |
+| `amountIndependentOfParentAmount` | Whether component quantity is independent of the main item's quantity. | `boolean` | optional | — |
+| `amountUnitId` | ID of the product's unit of measure. See [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | required | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | optional | — |
+| `canBuyFromCashdesk` | Whether the item can be sold at the POS. | `boolean` | optional | — |
+| `canChangeAmountCookedDish` | Allows change / amount / `cooked` / dish. | `boolean` | optional | — |
+| `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
+| `cookWithMainDish` | Flag for `cook` / `with` / `main` / dish. | `boolean` | optional | — |
+| `cookingTimeNormal` | Data for `cooking` / time / `normal`. | `integer` | optional | — |
+| `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
+| `cookingType` | Type of `cooking`. | `string` | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
+| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `defaultSalePrice` | Default selling price of the product. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `descriptionEnglish` | Data for description / `english`. | `string` | optional | — |
+| `disabledProductSizeIds` | IDs of `disabled` / product / size. | array of `string` (`uuid`) | optional | — |
+| `egaisAlcCode` | Code for `egaisalc`. | `string` | optional | — |
+| `estimatedPurchasePrice` | Price of `estimatedpurchase`. | `number` | optional | — |
+| `excludedSectionIds` | IDs of excluded / section. | array of `string` (`uuid`) | optional | — |
+| `expirationDate` | Date for expiration. | `integer` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `fullName` | Name of `full`. | `string` | optional | — |
+| `fullNameEnglish` | Data for `full` / name / `english`. | `string` | optional | — |
+| `gtin` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `hotLossPercent` | Percentage for `hot` / loss. | `number` | optional | — |
+| `images` | See the OpenAPI schema description for details. | array of [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | optional | — |
+| `invoiceSupplierId` | ID of invoice / supplier. | `string` (`uuid`) | optional | — |
+| `isCalculateUnitWeight` | Indicates `calculate` / unit / weight. | `boolean` | optional | — |
+| `isDishOfDay` | Indicates dish / `of` / day. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `isFlyerProgram` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isNotInStoreMovement` | Indicates `not` / `in` / store / `movement`. | `boolean` | optional | — |
+| `isNutritionValueAutoCalculated` | Indicates nutrition / value / `auto` / `calculated`. | `boolean` | optional | — |
+| `isPercentageOfAlcoholApplicable` | Indicates `percentage` / `of` / alcohol / `applicable`. | `boolean` | optional | — |
+| `isTimePayProduct` | Indicates time / `pay` / product. | `boolean` | optional | — |
+| `itemCategoryId` | ID of item / category. | `string` (`uuid`) | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumTimePayProductDurationMinutes` | Data for minimum / time / `pay` / product / duration / `minutes`. | `integer` | optional | — |
+| `modifierSchemaId` | ID of modifier / `schema`. | `string` (`uuid`) | optional | — |
+| `modifierSchemaRedefinitions` | List of modifier / `schema` / `redefinitions`. | array of [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | optional | — |
+| `modifiers` | Modifiers associated with the item or group. | array of [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `nameEnglish` | Data for name / `english`. | `string` | optional | — |
+| `nameKitchen` | Data for name / kitchen. | `string` | optional | — |
+| `nutritionValues` | List of nutrition / `values`. | array of [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | optional | — |
+| `outerEconomicActivityNomenclatureCode` | Code for `outereconomicactivitynomenclature`. | `string` | optional | — |
+| `parentGroupId` | ID of parent / group. | `string` (`uuid`) | optional | — |
+| `percentageOfAlcohol` | Data for `percentage` / `of` / alcohol. | `number` | optional | — |
+| `placeTypeId` | ID of `place` / type. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `prechequePrintable` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `printOnAdd` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `producerIds` | IDs of `producer`. | array of `string` (`uuid`) | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productScaleId` | ID of product / `scale`. | `string` (`uuid`) | optional | — |
+| `productSizeFactors` | Data for product / size / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | optional | — |
+| `productTagIds` | IDs of product / tag. | array of `string` (`uuid`) | optional | — |
+| `productTypeForCooking` | Data for product / type / `for` / `cooking`. | `string` | optional | — |
+| `rateSchedule` | Data for `rate` / schedule. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | optional | — |
+| `relativeRateSchedule` | Flag for `relative` / `rate` / schedule. | `boolean` | optional | — |
+| `sourceNature` | Data for source / `nature`. | `string` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `timePayProductDurationStepMinutes` | Data for time / `pay` / product / duration / `step` / `minutes`. | `integer` | optional | — |
+| `transferType` | Type of transfer. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
+| `unitCapacity` | Data for unit / `capacity`. | `number` | optional | — |
+| `unitWeight` | Data for unit / weight. | `number` | optional | — |
+| `useBalanceForInventory` | Uses balance / `for` / `inventory`. | `boolean` | optional | — |
+| `useBalanceForSell` | Uses balance / `for` / `sell`. | `boolean` | optional | — |
+| `useDefaultCookingTime` | Uses default / `cooking` / time. | `boolean` | optional | — |
+| `useRangeForInvoices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `uzFiscalCode` | Code for `uz` / fiscal. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -891,9 +891,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductCreateRequest
@@ -904,35 +904,35 @@ result, err := conn.CreateNomenclatureProductV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureproductv2-http-201) | Объект создан, поля `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclatureproductv2-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureproductv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureproductv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureproductv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureProductV2 HTTP 201
 
-Объект создан, поля `message`, `productArticle`, `productId`.
+Resource created with fields `message`, `productArticle`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Сообщение Syrve об успешном создании карточки. | `string` | необязательное | — |
-| `productArticle` | Артикул созданного товара. | `string` | необязательное | — |
-| `productId` | Идентификатор созданной карточки. Используйте его при чтении или обновлении товара. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's confirmation that the product was created. | `string` | optional | — |
+| `productArticle` | Product reference assigned to the new product. | `string` | optional | — |
+| `productId` | ID of the new product. Use it to retrieve or update the record. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -943,35 +943,35 @@ if err != nil {
 
 ## DeleteNomenclatureProductV2
 
-[К строке в таблице](#index-deletenomenclatureproductv2)
+[Back to the operation table](#index-deletenomenclatureproductv2)
 
 `POST /api/nomenclature/v2/product/delete`
 
-Удаляет данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Deletes the `product` resource in Nomenclature.NomenclatureProduct.
 
 ```go
 DeleteNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductDeleteRequest, timeoutSeconds *int) (*NomenclatureProductDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureproductv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductDeleteRequest`](../../models.gen.go#L2610).
+Pass a [`NomenclatureV2ProductDeleteRequest`](../../models.gen.go#L2610) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
+The JSON model is [`NomenclatureProductDeleteRequest`](models-nomenclature.md#nomenclatureproductdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -981,9 +981,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductDeleteRequest
@@ -994,33 +994,33 @@ result, err := conn.DeleteNomenclatureProductV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureproductv2-http-200) | Поля `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureproductv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureproductv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureproductv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureProductV2 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1030,37 +1030,37 @@ if err != nil {
 
 ## ListNomenclatureProductsV2
 
-[К строке в таблице](#index-listnomenclatureproductsv2)
+[Back to the operation table](#index-listnomenclatureproductsv2)
 
 `POST /api/nomenclature/v2/product/list`
 
-Читает карточки номенклатуры по фильтрам и страницам. Полученные идентификаторы используются в запросах к конкретным товарам.
+Lists catalog products using filters and pagination. Use the returned IDs to address individual products.
 
 ```go
 ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductListRequest, timeoutSeconds *int) (*NomenclatureProductListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureproductsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductListRequest`](../../models.gen.go#L2613).
+Pass a [`NomenclatureV2ProductListRequest`](../../models.gen.go#L2613) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
+The JSON model is [`NomenclatureProductListRequest`](models-nomenclature.md#nomenclatureproductlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Фильтры по полям номенклатуры. Запись должна удовлетворять всем переданным условиям одновременно. | массив [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Catalog filters. A record must satisfy every supplied condition. | array of [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1068,9 +1068,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductListRequest
@@ -1081,35 +1081,35 @@ result, err := conn.ListNomenclatureProductsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductsv2-http-200) | Список в `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureproductsv2-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureproductsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureproductsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureProductsV2 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Карточки товаров на текущей странице. | массив [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Product records returned for this page. | array of [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | optional | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1126,35 +1126,35 @@ if err != nil {
 
 ## RestoreNomenclatureProductV2
 
-[К строке в таблице](#index-restorenomenclatureproductv2)
+[Back to the operation table](#index-restorenomenclatureproductv2)
 
 `POST /api/nomenclature/v2/product/restore`
 
-Восстанавливает данные ресурса `product` в группе «Nomenclature.NomenclatureProduct».
+Restores the `product` resource in Nomenclature.NomenclatureProduct.
 
 ```go
 RestoreNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductRestoreRequest, timeoutSeconds *int) (*NomenclatureProductUndeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorenomenclatureproductv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductRestoreRequest`](../../models.gen.go#L2616).
+Pass a [`NomenclatureV2ProductRestoreRequest`](../../models.gen.go#L2616) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
+The JSON model is [`NomenclatureProductUndeleteRequest`](models-nomenclature.md#nomenclatureproductundeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | обязательное | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1164,9 +1164,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductRestoreRequest
@@ -1177,33 +1177,33 @@ result, err := conn.RestoreNomenclatureProductV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclatureproductv2-http-200) | Поля `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclatureproductv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclatureproductv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclatureproductv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclatureproductv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclatureproductv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclatureproductv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreNomenclatureProductV2 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1213,124 +1213,124 @@ if err != nil {
 
 ## UpdateNomenclatureProductV2
 
-[К строке в таблице](#index-updatenomenclatureproductv2)
+[Back to the operation table](#index-updatenomenclatureproductv2)
 
 `POST /api/nomenclature/v2/product/update`
 
-Обновляет карточку по productId. Передайте обязательные реквизиты карточки вместе с нужными изменениями.
+Updates a catalog product by productId. Send required product fields along with the changes.
 
 ```go
 UpdateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductUpdateRequest, timeoutSeconds *int) (*NomenclatureProductUpdateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureproductv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductUpdateRequest`](../../models.gen.go#L2622).
+Pass a [`NomenclatureV2ProductUpdateRequest`](../../models.gen.go#L2622) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
+The JSON model is [`NomenclatureProductUpdateRequest`](models-nomenclature.md#nomenclatureproductupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `alcoholClass` | Данные — алкоголь / `class`. | `string` | необязательное | — |
-| `allergenGroupIds` | Список идентификаторов — аллерген / группа. См. [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | массив `string` (`uuid`) | необязательное | — |
-| `amountIndependentOfParentAmount` | Количество компонента рассчитывается независимо от количества основного блюда. | `boolean` | необязательное | — |
-| `amountUnitId` | Идентификатор единицы измерения товара. См. [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | обязательное | — |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | необязательное | — |
-| `canBuyFromCashdesk` | Разрешает продажу позиции через кассу. | `boolean` | необязательное | — |
-| `canChangeAmountCookedDish` | Указывает, доступно ли действие — изменение / количество / `cooked` / блюдо. | `boolean` | необязательное | — |
-| `canSetOpenPrice` | Разрешает вручную указать цену при продаже. | `boolean` | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `chequePrintable` | Определяет, печатать ли позицию в чеке. | `boolean` | необязательное | — |
-| `code` | Код для быстрого поиска товара на кассе. Syrve задаёт диапазон длины от 0 до 8 цифр и требует поле в запросе обновления. | `string` | обязательное | — |
-| `coldLossPercent` | Доля в процентах — `cold` / потери. | `number` | необязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `containers` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | необязательное | — |
-| `cookWithMainDish` | Признак — `cook` / `with` / `main` / блюдо. | `boolean` | необязательное | — |
-| `cookingTimeNormal` | Данные — `cooking` / время / `normal`. | `integer` | необязательное | — |
-| `cookingTimePeak` | Данные — `cooking` / время / `peak`. | `integer` | необязательное | — |
-| `cookingType` | Вид — `cooking`. | `string` | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | необязательное | — |
-| `defaultContainerId` | Идентификатор — значение по умолчанию / фасовка или тара. | `string` (`uuid`) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultIncludedInMenu` | Признак — значение по умолчанию / `included` / `in` / меню. | `boolean` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultSalePrice` | Цена продажи по умолчанию для товара. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `descriptionEnglish` | Данные — описание / `english`. | `string` | необязательное | — |
-| `disabledProductSizeIds` | Список идентификаторов — `disabled` / товар / размер. | массив `string` (`uuid`) | необязательное | — |
-| `egaisAlcCode` | Код — `egaisalc`. | `string` | необязательное | — |
-| `estimatedPurchasePrice` | Цена — `estimatedpurchase`. | `number` | необязательное | — |
-| `excludedSectionIds` | Список идентификаторов — исключение / секция. | массив `string` (`uuid`) | необязательное | — |
-| `expirationDate` | Дата — срок действия. | `integer` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `fullName` | Название — `full`. | `string` | необязательное | — |
-| `fullNameEnglish` | Данные — `full` / название / `english`. | `string` | необязательное | — |
-| `gtin` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `hotLossPercent` | Доля в процентах — `hot` / потери. | `number` | необязательное | — |
-| `images` | Подробности приведены в описании схемы OpenAPI. | массив [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | необязательное | — |
-| `invoiceSupplierId` | Идентификатор — накладная / поставщик. | `string` (`uuid`) | необязательное | — |
-| `isCalculateUnitWeight` | Признак — `calculate` / единица измерения / вес. | `boolean` | необязательное | — |
-| `isDishOfDay` | Признак — блюдо / `of` / день. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `isFlyerProgram` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isNotInStoreMovement` | Признак — `not` / `in` / склад / `movement`. | `boolean` | необязательное | — |
-| `isNutritionValueAutoCalculated` | Признак — пищевая ценность / значение / `auto` / `calculated`. | `boolean` | необязательное | — |
-| `isPercentageOfAlcoholApplicable` | Признак — `percentage` / `of` / алкоголь / `applicable`. | `boolean` | необязательное | — |
-| `isTimePayProduct` | Признак — время / `pay` / товар. | `boolean` | необязательное | — |
-| `itemCategoryId` | Идентификатор — позиция / категория. | `string` (`uuid`) | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | необязательное | — |
-| `minimumTimePayProductDurationMinutes` | Данные — нижняя граница / время / `pay` / товар / длительность / `minutes`. | `integer` | необязательное | — |
-| `modifierSchemaId` | Идентификатор — модификатор / `schema`. | `string` (`uuid`) | необязательное | — |
-| `modifierSchemaRedefinitions` | Список — модификатор / `schema` / `redefinitions`. | массив [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | необязательное | — |
-| `modifiers` | Модификаторы позиции и их параметры. | массив [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `nameEnglish` | Данные — название / `english`. | `string` | необязательное | — |
-| `nameKitchen` | Данные — название / кухня. | `string` | необязательное | — |
-| `nutritionValues` | Список — пищевая ценность / `values`. | массив [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | необязательное | — |
-| `outerEconomicActivityNomenclatureCode` | Код — `outereconomicactivitynomenclature`. | `string` | необязательное | — |
-| `parentGroupId` | Идентификатор — родительская запись / группа. | `string` (`uuid`) | необязательное | — |
-| `percentageOfAlcohol` | Данные — `percentage` / `of` / алкоголь. | `number` | необязательное | — |
-| `placeTypeId` | Идентификатор — `place` / вид. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `prechequePrintable` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `printOnAdd` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `producerIds` | Список идентификаторов — `producer`. | массив `string` (`uuid`) | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
-| `productScaleId` | Идентификатор — товар / `scale`. | `string` (`uuid`) | необязательное | — |
-| `productSizeFactors` | Данные — товар / размер / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | необязательное | — |
-| `productTagIds` | Список идентификаторов — товар / тег. | массив `string` (`uuid`) | необязательное | — |
-| `productTypeForCooking` | Данные — товар / вид / `for` / `cooking`. | `string` | необязательное | — |
-| `rateSchedule` | Данные — `rate` / график. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | необязательное | — |
-| `relativeRateSchedule` | Признак — `relative` / `rate` / график. | `boolean` | необязательное | — |
-| `sourceNature` | Данные — источник / `nature`. | `string` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `timePayProductDurationStepMinutes` | Данные — время / `pay` / товар / длительность / `step` / `minutes`. | `integer` | необязательное | — |
-| `transferType` | Вид — перемещение. | `string` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
-| `unitCapacity` | Данные — единица измерения / `capacity`. | `number` | необязательное | — |
-| `unitWeight` | Данные — единица измерения / вес. | `number` | необязательное | — |
-| `useBalanceForInventory` | Включает использование — остаток или баланс / `for` / `inventory`. | `boolean` | необязательное | — |
-| `useBalanceForSell` | Включает использование — остаток или баланс / `for` / `sell`. | `boolean` | необязательное | — |
-| `useDefaultCookingTime` | Включает использование — значение по умолчанию / `cooking` / время. | `boolean` | необязательное | — |
-| `useRangeForInvoices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `uzFiscalCode` | Код — `uz` / фискальные данные. | `string` | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `alcoholClass` | Data for alcohol / `class`. | `string` | optional | — |
+| `allergenGroupIds` | IDs of allergen / group. See [ListNomenclatureAllergenGroupsV1](nomenclature-directories.md#listnomenclatureallergengroupsv1). | array of `string` (`uuid`) | optional | — |
+| `amountIndependentOfParentAmount` | Whether component quantity is independent of the main item's quantity. | `boolean` | optional | — |
+| `amountUnitId` | ID of the product's unit of measure. See [ListNomenclatureAmountUnitsV1](nomenclature-directories.md#listnomenclatureamountunitsv1). | `string` (`uuid`) | required | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | optional | — |
+| `canBuyFromCashdesk` | Whether the item can be sold at the POS. | `boolean` | optional | — |
+| `canChangeAmountCookedDish` | Allows change / amount / `cooked` / dish. | `boolean` | optional | — |
+| `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
+| `cookWithMainDish` | Flag for `cook` / `with` / `main` / dish. | `boolean` | optional | — |
+| `cookingTimeNormal` | Data for `cooking` / time / `normal`. | `integer` | optional | — |
+| `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
+| `cookingType` | Type of `cooking`. | `string` | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
+| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `defaultSalePrice` | Default selling price of the product. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `descriptionEnglish` | Data for description / `english`. | `string` | optional | — |
+| `disabledProductSizeIds` | IDs of `disabled` / product / size. | array of `string` (`uuid`) | optional | — |
+| `egaisAlcCode` | Code for `egaisalc`. | `string` | optional | — |
+| `estimatedPurchasePrice` | Price of `estimatedpurchase`. | `number` | optional | — |
+| `excludedSectionIds` | IDs of excluded / section. | array of `string` (`uuid`) | optional | — |
+| `expirationDate` | Date for expiration. | `integer` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `fullName` | Name of `full`. | `string` | optional | — |
+| `fullNameEnglish` | Data for `full` / name / `english`. | `string` | optional | — |
+| `gtin` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `hotLossPercent` | Percentage for `hot` / loss. | `number` | optional | — |
+| `images` | See the OpenAPI schema description for details. | array of [`NomenclatureProductImage`](models-nomenclature.md#nomenclatureproductimage) | optional | — |
+| `invoiceSupplierId` | ID of invoice / supplier. | `string` (`uuid`) | optional | — |
+| `isCalculateUnitWeight` | Indicates `calculate` / unit / weight. | `boolean` | optional | — |
+| `isDishOfDay` | Indicates dish / `of` / day. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `isFlyerProgram` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isNotInStoreMovement` | Indicates `not` / `in` / store / `movement`. | `boolean` | optional | — |
+| `isNutritionValueAutoCalculated` | Indicates nutrition / value / `auto` / `calculated`. | `boolean` | optional | — |
+| `isPercentageOfAlcoholApplicable` | Indicates `percentage` / `of` / alcohol / `applicable`. | `boolean` | optional | — |
+| `isTimePayProduct` | Indicates time / `pay` / product. | `boolean` | optional | — |
+| `itemCategoryId` | ID of item / category. | `string` (`uuid`) | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureProductMarkupSetting`](models-nomenclature.md#nomenclatureproductmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureProductStoreBalanceLevel`](models-nomenclature.md#nomenclatureproductstorebalancelevel) | optional | — |
+| `minimumTimePayProductDurationMinutes` | Data for minimum / time / `pay` / product / duration / `minutes`. | `integer` | optional | — |
+| `modifierSchemaId` | ID of modifier / `schema`. | `string` (`uuid`) | optional | — |
+| `modifierSchemaRedefinitions` | List of modifier / `schema` / `redefinitions`. | array of [`NomenclatureProductModifierSchemaRedefinition`](models-nomenclature.md#nomenclatureproductmodifierschemaredefinition) | optional | — |
+| `modifiers` | Modifiers associated with the item or group. | array of [`NomenclatureProductModifier`](models-nomenclature.md#nomenclatureproductmodifier) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `nameEnglish` | Data for name / `english`. | `string` | optional | — |
+| `nameKitchen` | Data for name / kitchen. | `string` | optional | — |
+| `nutritionValues` | List of nutrition / `values`. | array of [`NomenclatureProductNutritionValue`](models-nomenclature.md#nomenclatureproductnutritionvalue) | optional | — |
+| `outerEconomicActivityNomenclatureCode` | Code for `outereconomicactivitynomenclature`. | `string` | optional | — |
+| `parentGroupId` | ID of parent / group. | `string` (`uuid`) | optional | — |
+| `percentageOfAlcohol` | Data for `percentage` / `of` / alcohol. | `number` | optional | — |
+| `placeTypeId` | ID of `place` / type. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `prechequePrintable` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `printOnAdd` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `producerIds` | IDs of `producer`. | array of `string` (`uuid`) | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | required | — |
+| `productScaleId` | ID of product / `scale`. | `string` (`uuid`) | optional | — |
+| `productSizeFactors` | Data for product / size / `factors`. | `allOf` ([`NomenclatureProductSizeFactors`](models-nomenclature.md#nomenclatureproductsizefactors)) | optional | — |
+| `productTagIds` | IDs of product / tag. | array of `string` (`uuid`) | optional | — |
+| `productTypeForCooking` | Data for product / type / `for` / `cooking`. | `string` | optional | — |
+| `rateSchedule` | Data for `rate` / schedule. | `allOf` ([`NomenclatureProductRateSchedule`](models-nomenclature.md#nomenclatureproductrateschedule)) | optional | — |
+| `relativeRateSchedule` | Flag for `relative` / `rate` / schedule. | `boolean` | optional | — |
+| `sourceNature` | Data for source / `nature`. | `string` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `timePayProductDurationStepMinutes` | Data for time / `pay` / product / duration / `step` / `minutes`. | `integer` | optional | — |
+| `transferType` | Type of transfer. | `string` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
+| `unitCapacity` | Data for unit / `capacity`. | `number` | optional | — |
+| `unitWeight` | Data for unit / weight. | `number` | optional | — |
+| `useBalanceForInventory` | Uses balance / `for` / `inventory`. | `boolean` | optional | — |
+| `useBalanceForSell` | Uses balance / `for` / `sell`. | `boolean` | optional | — |
+| `useDefaultCookingTime` | Uses default / `cooking` / time. | `boolean` | optional | — |
+| `useRangeForInvoices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `uzFiscalCode` | Code for `uz` / fiscal. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1342,9 +1342,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductUpdateRequest
@@ -1355,35 +1355,35 @@ result, err := conn.UpdateNomenclatureProductV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductv2-http-200) | Поля `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureproductv2-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureProductV2 HTTP 200
 
-Поля `message`, `productArticle`, `productId`.
+Fields `message`, `productArticle`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
-| `productArticle` | Артикул товара для сопоставления и поиска. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+| `productArticle` | Product reference used for lookup and matching. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1394,36 +1394,36 @@ if err != nil {
 
 ## UpdateNomenclatureProductBarcodesV2
 
-[К строке в таблице](#index-updatenomenclatureproductbarcodesv2)
+[Back to the operation table](#index-updatenomenclatureproductbarcodesv2)
 
 `POST /api/nomenclature/v2/product/update_barcodes`
 
-Обновляет данные ресурса `product` в группе «Nomenclature.NomenclatureProduct». Поля операции `update_barcodes` указаны ниже.
+Updates the `product` resource in Nomenclature.NomenclatureProduct. See the fields for `update_barcodes` below.
 
 ```go
 UpdateNomenclatureProductBarcodesV2(ctx context.Context, request NomenclatureV2ProductUpdateBarcodesRequest, timeoutSeconds *int) (*NomenclatureProductUpdateBarcodesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureproductbarcodesv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2ProductUpdateBarcodesRequest`](../../models.gen.go#L2619).
+Pass a [`NomenclatureV2ProductUpdateBarcodesRequest`](../../models.gen.go#L2619) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
+The JSON model is [`NomenclatureProductUpdateBarcodesRequest`](models-nomenclature.md#nomenclatureproductupdatebarcodesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `barcodes` | Штрихкоды, закреплённые за товаром. | массив [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | обязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | обязательное | — |
+| `barcodes` | Barcodes assigned to the product. | array of [`NomenclatureProductBarcode`](models-nomenclature.md#nomenclatureproductbarcode) | required | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1437,9 +1437,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2ProductUpdateBarcodesRequest
@@ -1450,37 +1450,37 @@ result, err := conn.UpdateNomenclatureProductBarcodesV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductbarcodesv2-http-200) | Поля `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductbarcodesv2-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatenomenclatureproductbarcodesv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updatenomenclatureproductbarcodesv2-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductbarcodesv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductbarcodesv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductbarcodesv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureproductbarcodesv2-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatenomenclatureproductbarcodesv2-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updatenomenclatureproductbarcodesv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updatenomenclatureproductbarcodesv2-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureproductbarcodesv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureproductbarcodesv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureproductbarcodesv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureProductBarcodesV2 HTTP 200
 
-Поля `message`, `productId`.
+Fields `message`, `productId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -2,49 +2,49 @@
 
 # Terminals.CashRegisters
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listterminalscashregistersv1"></a> `POST /api/terminals/v1/cash-registers/list` | [`ListTerminalsCashRegistersV1`](#listterminalscashregistersv1) | [`TerminalsV1CashRegistersListRequest`](models-cash.md#cashregisterlistrequest) | [`*CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [200](#listterminalscashregistersv1-http-200) — Список в `items` | [400](#listterminalscashregistersv1-http-400), [401](#listterminalscashregistersv1-http-401), [403](#listterminalscashregistersv1-http-403), [429](#listterminalscashregistersv1-http-429), [500](#listterminalscashregistersv1-http-500), [502](#listterminalscashregistersv1-http-502) |
+| <a name="index-listterminalscashregistersv1"></a> `POST /api/terminals/v1/cash-registers/list` | [`ListTerminalsCashRegistersV1`](#listterminalscashregistersv1) | [`TerminalsV1CashRegistersListRequest`](models-cash.md#cashregisterlistrequest) | [`*CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [200](#listterminalscashregistersv1-http-200) — List in `items` | [400](#listterminalscashregistersv1-http-400), [401](#listterminalscashregistersv1-http-401), [403](#listterminalscashregistersv1-http-403), [429](#listterminalscashregistersv1-http-429), [500](#listterminalscashregistersv1-http-500), [502](#listterminalscashregistersv1-http-502) |
 
 ## ListTerminalsCashRegistersV1
 
-[К строке в таблице](#index-listterminalscashregistersv1)
+[Back to the operation table](#index-listterminalscashregistersv1)
 
 `POST /api/terminals/v1/cash-registers/list`
 
-Получает список данные ресурса `cash-registers` в группе «Terminals.CashRegisters».
+Lists the `cash-registers` resource in Terminals.CashRegisters.
 
 ```go
 ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegistersListRequest, timeoutSeconds *int) (*CashRegisterListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listterminalscashregistersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`TerminalsV1CashRegistersListRequest`](../../models.gen.go#L2772).
+Pass a [`TerminalsV1CashRegistersListRequest`](../../models.gen.go#L2772) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CashRegisterListRequest`](models-cash.md#cashregisterlistrequest).
+The JSON model is [`CashRegisterListRequest`](models-cash.md#cashregisterlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `search` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `terminalGroupIds` | Идентификаторы групп терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` | необязательное | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `search` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `terminalGroupIds` | IDs of the POS terminal groups. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -53,9 +53,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.TerminalsV1CashRegistersListRequest
@@ -66,36 +66,36 @@ result, err := conn.ListTerminalsCashRegistersV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listterminalscashregistersv1-http-200) | Список в `items` | [`CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [`*CashRegisterListResponse`](../../api.gen.go#L3046) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listterminalscashregistersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listterminalscashregistersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listterminalscashregistersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listterminalscashregistersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listterminalscashregistersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listterminalscashregistersv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listterminalscashregistersv1-http-200) | List in `items` | [`CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [`*CashRegisterListResponse`](../../api.gen.go#L3046) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listterminalscashregistersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listterminalscashregistersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listterminalscashregistersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listterminalscashregistersv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listterminalscashregistersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listterminalscashregistersv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListTerminalsCashRegistersV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CashRegisterListItem`](models-cash.md#cashregisterlistitem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`CashRegisterListItem`](models-cash.md#cashregisterlistitem) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

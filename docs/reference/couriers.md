@@ -2,54 +2,54 @@
 
 # Couriers
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getemployeescouriersv1"></a> `POST /api/1/employees/couriers` | [`GetEmployeesCouriersV1`](#getemployeescouriersv1) | [`*V1EmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [200](#getemployeescouriersv1-http-200) — Список в `employees` | [400](#getemployeescouriersv1-http-400), [401](#getemployeescouriersv1-http-401), [408](#getemployeescouriersv1-http-408), [500](#getemployeescouriersv1-http-500) |
-| <a name="index-getemployeescouriersactivelocationv1"></a> `POST /api/1/employees/couriers/active_location` | [`GetEmployeesCouriersActiveLocationV1`](#getemployeescouriersactivelocationv1) | [`*V1EmployeesCouriersActiveLocationRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationv1-http-200) — Список в `activeCourierLocations` | [400](#getemployeescouriersactivelocationv1-http-400), [401](#getemployeescouriersactivelocationv1-http-401), [408](#getemployeescouriersactivelocationv1-http-408), [500](#getemployeescouriersactivelocationv1-http-500) |
-| <a name="index-getemployeescouriersactivelocationbyterminalv1"></a> `POST /api/1/employees/couriers/active_location/by_terminal` | [`GetEmployeesCouriersActiveLocationByTerminalV1`](#getemployeescouriersactivelocationbyterminalv1) | [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest) | [`*ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationbyterminalv1-http-200) — Список в `activeCourierLocations` | [400](#getemployeescouriersactivelocationbyterminalv1-http-400), [401](#getemployeescouriersactivelocationbyterminalv1-http-401), [408](#getemployeescouriersactivelocationbyterminalv1-http-408), [500](#getemployeescouriersactivelocationbyterminalv1-http-500) |
-| <a name="index-getemployeescouriersbyrolev1"></a> `POST /api/1/employees/couriers/by_role` | [`GetEmployeesCouriersByRoleV1`](#getemployeescouriersbyrolev1) | [`*V1EmployeesCouriersByRoleRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [200](#getemployeescouriersbyrolev1-http-200) — Список в `employeesWithCheckRoles` | [400](#getemployeescouriersbyrolev1-http-400), [401](#getemployeescouriersbyrolev1-http-401), [408](#getemployeescouriersbyrolev1-http-408), [500](#getemployeescouriersbyrolev1-http-500) |
-| <a name="index-getemployeescourierslocationsbytimeoffsetv1"></a> `POST /api/1/employees/couriers/locations/by_time_offset` | [`GetEmployeesCouriersLocationsByTimeOffsetV1`](#getemployeescourierslocationsbytimeoffsetv1) | [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [200](#getemployeescourierslocationsbytimeoffsetv1-http-200) — Список в `courierLocations` | [400](#getemployeescourierslocationsbytimeoffsetv1-http-400), [401](#getemployeescourierslocationsbytimeoffsetv1-http-401), [408](#getemployeescourierslocationsbytimeoffsetv1-http-408), [500](#getemployeescourierslocationsbytimeoffsetv1-http-500) |
-| <a name="index-getemployeesinfov1"></a> `POST /api/1/employees/info` | [`GetEmployeesInfoV1`](#getemployeesinfov1) | [`*V1EmployeesInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforequest) | [`*ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [200](#getemployeesinfov1-http-200) — Поля `employeeInfo` | [400](#getemployeesinfov1-http-400), [401](#getemployeesinfov1-http-401), [408](#getemployeesinfov1-http-408), [500](#getemployeesinfov1-http-500) |
-| <a name="index-getemployeesshiftclockinv1"></a> `POST /api/1/employees/shift/clockin` | [`GetEmployeesShiftClockinV1`](#getemployeesshiftclockinv1) | [`*V1EmployeesShiftClockinRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-openpersonalsessionrequest) | [`*ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockinv1-http-200) — Поля `error` | [400](#getemployeesshiftclockinv1-http-400), [401](#getemployeesshiftclockinv1-http-401), [408](#getemployeesshiftclockinv1-http-408), [500](#getemployeesshiftclockinv1-http-500) |
-| <a name="index-getemployeesshiftclockoutv1"></a> `POST /api/1/employees/shift/clockout` | [`GetEmployeesShiftClockoutV1`](#getemployeesshiftclockoutv1) | [`*V1EmployeesShiftClockoutRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-closepersonalsessionrequest) | [`*ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockoutv1-http-200) — Поля `error` | [400](#getemployeesshiftclockoutv1-http-400), [401](#getemployeesshiftclockoutv1-http-401), [408](#getemployeesshiftclockoutv1-http-408), [500](#getemployeesshiftclockoutv1-http-500) |
-| <a name="index-getemployeesshiftisopenv1"></a> `POST /api/1/employees/shift/is_open` | [`GetEmployeesShiftIsOpenV1`](#getemployeesshiftisopenv1) | [`*V1EmployeesShiftIsOpenRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [200](#getemployeesshiftisopenv1-http-200) — Поля `error`, `isSessionOpened` | [400](#getemployeesshiftisopenv1-http-400), [401](#getemployeesshiftisopenv1-http-401), [408](#getemployeesshiftisopenv1-http-408), [500](#getemployeesshiftisopenv1-http-500) |
-| <a name="index-getemployeesshiftsbycourierv1"></a> `POST /api/1/employees/shifts/by_courier` | [`GetEmployeesShiftsByCourierV1`](#getemployeesshiftsbycourierv1) | [`*V1EmployeesShiftsByCourierRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [200](#getemployeesshiftsbycourierv1-http-200) — Список в `terminalGroupIds` | [400](#getemployeesshiftsbycourierv1-http-400), [401](#getemployeesshiftsbycourierv1-http-401), [408](#getemployeesshiftsbycourierv1-http-408), [500](#getemployeesshiftsbycourierv1-http-500) |
+| <a name="index-getemployeescouriersv1"></a> `POST /api/1/employees/couriers` | [`GetEmployeesCouriersV1`](#getemployeescouriersv1) | [`*V1EmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [200](#getemployeescouriersv1-http-200) — List in `employees` | [400](#getemployeescouriersv1-http-400), [401](#getemployeescouriersv1-http-401), [408](#getemployeescouriersv1-http-408), [500](#getemployeescouriersv1-http-500) |
+| <a name="index-getemployeescouriersactivelocationv1"></a> `POST /api/1/employees/couriers/active_location` | [`GetEmployeesCouriersActiveLocationV1`](#getemployeescouriersactivelocationv1) | [`*V1EmployeesCouriersActiveLocationRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest) | [`*ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationv1-http-200) — List in `activeCourierLocations` | [400](#getemployeescouriersactivelocationv1-http-400), [401](#getemployeescouriersactivelocationv1-http-401), [408](#getemployeescouriersactivelocationv1-http-408), [500](#getemployeescouriersactivelocationv1-http-500) |
+| <a name="index-getemployeescouriersactivelocationbyterminalv1"></a> `POST /api/1/employees/couriers/active_location/by_terminal` | [`GetEmployeesCouriersActiveLocationByTerminalV1`](#getemployeescouriersactivelocationbyterminalv1) | [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest) | [`*ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [200](#getemployeescouriersactivelocationbyterminalv1-http-200) — List in `activeCourierLocations` | [400](#getemployeescouriersactivelocationbyterminalv1-http-400), [401](#getemployeescouriersactivelocationbyterminalv1-http-401), [408](#getemployeescouriersactivelocationbyterminalv1-http-408), [500](#getemployeescouriersactivelocationbyterminalv1-http-500) |
+| <a name="index-getemployeescouriersbyrolev1"></a> `POST /api/1/employees/couriers/by_role` | [`GetEmployeesCouriersByRoleV1`](#getemployeescouriersbyrolev1) | [`*V1EmployeesCouriersByRoleRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [200](#getemployeescouriersbyrolev1-http-200) — List in `employeesWithCheckRoles` | [400](#getemployeescouriersbyrolev1-http-400), [401](#getemployeescouriersbyrolev1-http-401), [408](#getemployeescouriersbyrolev1-http-408), [500](#getemployeescouriersbyrolev1-http-500) |
+| <a name="index-getemployeescourierslocationsbytimeoffsetv1"></a> `POST /api/1/employees/couriers/locations/by_time_offset` | [`GetEmployeesCouriersLocationsByTimeOffsetV1`](#getemployeescourierslocationsbytimeoffsetv1) | [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [200](#getemployeescourierslocationsbytimeoffsetv1-http-200) — List in `courierLocations` | [400](#getemployeescourierslocationsbytimeoffsetv1-http-400), [401](#getemployeescourierslocationsbytimeoffsetv1-http-401), [408](#getemployeescourierslocationsbytimeoffsetv1-http-408), [500](#getemployeescourierslocationsbytimeoffsetv1-http-500) |
+| <a name="index-getemployeesinfov1"></a> `POST /api/1/employees/info` | [`GetEmployeesInfoV1`](#getemployeesinfov1) | [`*V1EmployeesInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforequest) | [`*ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [200](#getemployeesinfov1-http-200) — Fields `employeeInfo` | [400](#getemployeesinfov1-http-400), [401](#getemployeesinfov1-http-401), [408](#getemployeesinfov1-http-408), [500](#getemployeesinfov1-http-500) |
+| <a name="index-getemployeesshiftclockinv1"></a> `POST /api/1/employees/shift/clockin` | [`GetEmployeesShiftClockinV1`](#getemployeesshiftclockinv1) | [`*V1EmployeesShiftClockinRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-openpersonalsessionrequest) | [`*ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockinv1-http-200) — Fields `error` | [400](#getemployeesshiftclockinv1-http-400), [401](#getemployeesshiftclockinv1-http-401), [408](#getemployeesshiftclockinv1-http-408), [500](#getemployeesshiftclockinv1-http-500) |
+| <a name="index-getemployeesshiftclockoutv1"></a> `POST /api/1/employees/shift/clockout` | [`GetEmployeesShiftClockoutV1`](#getemployeesshiftclockoutv1) | [`*V1EmployeesShiftClockoutRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-closepersonalsessionrequest) | [`*ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [200](#getemployeesshiftclockoutv1-http-200) — Fields `error` | [400](#getemployeesshiftclockoutv1-http-400), [401](#getemployeesshiftclockoutv1-http-401), [408](#getemployeesshiftclockoutv1-http-408), [500](#getemployeesshiftclockoutv1-http-500) |
+| <a name="index-getemployeesshiftisopenv1"></a> `POST /api/1/employees/shift/is_open` | [`GetEmployeesShiftIsOpenV1`](#getemployeesshiftisopenv1) | [`*V1EmployeesShiftIsOpenRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [200](#getemployeesshiftisopenv1-http-200) — Fields `error`, `isSessionOpened` | [400](#getemployeesshiftisopenv1-http-400), [401](#getemployeesshiftisopenv1-http-401), [408](#getemployeesshiftisopenv1-http-408), [500](#getemployeesshiftisopenv1-http-500) |
+| <a name="index-getemployeesshiftsbycourierv1"></a> `POST /api/1/employees/shifts/by_courier` | [`GetEmployeesShiftsByCourierV1`](#getemployeesshiftsbycourierv1) | [`*V1EmployeesShiftsByCourierRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [200](#getemployeesshiftsbycourierv1-http-200) — List in `terminalGroupIds` | [400](#getemployeesshiftsbycourierv1-http-400), [401](#getemployeesshiftsbycourierv1-http-401), [408](#getemployeesshiftsbycourierv1-http-408), [500](#getemployeesshiftsbycourierv1-http-500) |
 
 ## GetEmployeesCouriersV1
 
-[К строке в таблице](#index-getemployeescouriersv1)
+[Back to the operation table](#index-getemployeescouriersv1)
 
 `POST /api/1/employees/couriers`
 
-Получает данные для `employees/couriers` в группе «Couriers».
+Reads `employees/couriers` data in Couriers.
 
 ```go
 GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeescouriersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesCouriersRequest`](../../models.gen.go#L2958).
+Pass a [`*V1EmployeesCouriersRequest`](../../models.gen.go#L2958) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest).
+The JSON model is [`ContractsEmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -59,9 +59,9 @@ GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersRequest,
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesCouriersRequest
@@ -72,32 +72,32 @@ result, err := conn.GetEmployeesCouriersV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersv1-http-200) | Список в `employees` | [`ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [`*ContractsEmployeesEmployeesResponse`](../../models.gen.go#L750) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeescouriersv1-http-200) | List in `employees` | [`ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [`*ContractsEmployeesEmployeesResponse`](../../models.gen.go#L750) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesCouriersV1 HTTP 200
 
-Список в `employees`.
+List in `employees`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employees` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `employees` | See the OpenAPI schema description for details. | array of [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -117,35 +117,35 @@ if err != nil {
 
 ## GetEmployeesCouriersActiveLocationV1
 
-[К строке в таблице](#index-getemployeescouriersactivelocationv1)
+[Back to the operation table](#index-getemployeescouriersactivelocationv1)
 
 `POST /api/1/employees/couriers/active_location`
 
-Получает данные для `couriers/active_location` в группе «Couriers».
+Reads `couriers/active_location` data in Couriers.
 
 ```go
 GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationRequest, timeoutSeconds *int) (*ContractsEmployeesActiveCourierLocationsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeescouriersactivelocationv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L2949).
+Pass a [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L2949) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest).
+The JSON model is [`ContractsEmployeesCouriersRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -155,9 +155,9 @@ GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCo
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesCouriersActiveLocationRequest
@@ -168,32 +168,32 @@ result, err := conn.GetEmployeesCouriersActiveLocationV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersactivelocationv1-http-200) | Список в `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeescouriersactivelocationv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesCouriersActiveLocationV1 HTTP 200
 
-Список в `activeCourierLocations`.
+List in `activeCourierLocations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | Список — активность / курьер / `locations`. | массив [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -211,36 +211,36 @@ if err != nil {
 
 ## GetEmployeesCouriersActiveLocationByTerminalV1
 
-[К строке в таблице](#index-getemployeescouriersactivelocationbyterminalv1)
+[Back to the operation table](#index-getemployeescouriersactivelocationbyterminalv1)
 
 `POST /api/1/employees/couriers/active_location/by_terminal`
 
-Получает данные для `active_location/by_terminal` в группе «Couriers».
+Reads `active_location/by_terminal` data in Couriers.
 
 ```go
 GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1EmployeesCouriersActiveLocationByTerminalRequest, timeoutSeconds *int) (*ContractsEmployeesActiveCourierLocationsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeescouriersactivelocationbyterminalv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L2946).
+Pass a [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L2946) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest).
+The JSON model is [`ContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -249,9 +249,9 @@ GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1E
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesCouriersActiveLocationByTerminalRequest
@@ -262,32 +262,32 @@ result, err := conn.GetEmployeesCouriersActiveLocationByTerminalV1(ctx, &request
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersactivelocationbyterminalv1-http-200) | Список в `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationbyterminalv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationbyterminalv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationbyterminalv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationbyterminalv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeescouriersactivelocationbyterminalv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationbyterminalv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationbyterminalv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationbyterminalv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersactivelocationbyterminalv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesCouriersActiveLocationByTerminalV1 HTTP 200
 
-Список в `activeCourierLocations`.
+List in `activeCourierLocations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | Список — активность / курьер / `locations`. | массив [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -305,36 +305,36 @@ if err != nil {
 
 ## GetEmployeesCouriersByRoleV1
 
-[К строке в таблице](#index-getemployeescouriersbyrolev1)
+[Back to the operation table](#index-getemployeescouriersbyrolev1)
 
 `POST /api/1/employees/couriers/by_role`
 
-Получает данные для `couriers/by_role` в группе «Couriers».
+Reads `couriers/by_role` data in Couriers.
 
 ```go
 GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersByRoleRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeesWithRoleSignResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeescouriersbyrolev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L2952).
+Pass a [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L2952) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesCouriersAndCheckRoleRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest).
+The JSON model is [`ContractsEmployeesCouriersAndCheckRoleRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
-| `rolesToCheck` | Список — `roles` / конечная граница или получатель / чек. | массив `string` | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
+| `rolesToCheck` | List of `roles` / to / check. | array of `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -347,9 +347,9 @@ GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersBy
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesCouriersByRoleRequest
@@ -360,32 +360,32 @@ result, err := conn.GetEmployeesCouriersByRoleV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersbyrolev1-http-200) | Список в `employeesWithCheckRoles` | [`ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L753) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersbyrolev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersbyrolev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersbyrolev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersbyrolev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeescouriersbyrolev1-http-200) | List in `employeesWithCheckRoles` | [`ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L753) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersbyrolev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersbyrolev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersbyrolev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescouriersbyrolev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesCouriersByRoleV1 HTTP 200
 
-Список в `employeesWithCheckRoles`.
+List in `employeesWithCheckRoles`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employeesWithCheckRoles` | Список — `employees` / `with` / чек / `roles`. | массив [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `employeesWithCheckRoles` | List of `employees` / `with` / check / `roles`. | array of [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -405,36 +405,36 @@ if err != nil {
 
 ## GetEmployeesCouriersLocationsByTimeOffsetV1
 
-[К строке в таблице](#index-getemployeescourierslocationsbytimeoffsetv1)
+[Back to the operation table](#index-getemployeescourierslocationsbytimeoffsetv1)
 
 `POST /api/1/employees/couriers/locations/by_time_offset`
 
-Получает данные для `locations/by_time_offset` в группе «Couriers».
+Reads `locations/by_time_offset` data in Couriers.
 
 ```go
 GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1EmployeesCouriersLocationsByTimeOffsetRequest, timeoutSeconds *int) (*ContractsEmployeesCourierLocationsByTimeOffsetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeescourierslocationsbytimeoffsetv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L2955).
+Pass a [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L2955) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesCourierLocationsByTimeOffsetRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest).
+The JSON model is [`ContractsEmployeesCourierLocationsByTimeOffsetRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `offsetInSeconds` | Данные — смещение / `in` / `seconds`. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `offsetInSeconds` | Data for offset / `in` / `seconds`. | `integer` (`int32`) | optional, nullable | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -444,9 +444,9 @@ GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1Empl
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesCouriersLocationsByTimeOffsetRequest
@@ -457,32 +457,32 @@ result, err := conn.GetEmployeesCouriersLocationsByTimeOffsetV1(ctx, &request, n
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescourierslocationsbytimeoffsetv1-http-200) | Список в `courierLocations` | [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L717) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeescourierslocationsbytimeoffsetv1-http-200) | List in `courierLocations` | [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L717) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesCouriersLocationsByTimeOffsetV1 HTTP 200
 
-Список в `courierLocations`.
+List in `courierLocations`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `courierLocations` | Список — курьер / `locations`. | массив [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `courierLocations` | List of courier / `locations`. | array of [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -509,36 +509,36 @@ if err != nil {
 
 ## GetEmployeesInfoV1
 
-[К строке в таблице](#index-getemployeesinfov1)
+[Back to the operation table](#index-getemployeesinfov1)
 
 `POST /api/1/employees/info`
 
-Получает данные для `employees/info` в группе «Couriers».
+Reads `employees/info` data in Couriers.
 
 ```go
 GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoRequest, timeoutSeconds *int) (*ContractsEmployeesEmployeeInfoResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesinfov1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesInfoRequest`](../../models.gen.go#L2961).
+Pass a [`*V1EmployeesInfoRequest`](../../models.gen.go#L2961) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesEmployeeInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforequest).
+The JSON model is [`ContractsEmployeesEmployeeInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -547,9 +547,9 @@ GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoRequest, timeout
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesInfoRequest
@@ -560,32 +560,32 @@ result, err := conn.GetEmployeesInfoV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesinfov1-http-200) | Поля `employeeInfo` | [`ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [`*ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L738) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesinfov1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesinfov1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesinfov1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesinfov1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesinfov1-http-200) | Fields `employeeInfo` | [`ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [`*ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L738) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesinfov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesinfov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesinfov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesinfov1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesInfoV1 HTTP 200
 
-Поля `employeeInfo`.
+Fields `employeeInfo`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `employeeInfo` | Сведения — сотрудник. | `allOf` ([`ContractsEmployeesEmployeeInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinfo)) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `employeeInfo` | Details for employee. | `allOf` ([`ContractsEmployeesEmployeeInfo`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinfo)) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -598,38 +598,38 @@ if err != nil {
 
 ## GetEmployeesShiftClockinV1
 
-[К строке в таблице](#index-getemployeesshiftclockinv1)
+[Back to the operation table](#index-getemployeesshiftclockinv1)
 
 `POST /api/1/employees/shift/clockin`
 
-Получает данные для `shift/clockin` в группе «Couriers».
+Reads `shift/clockin` data in Couriers.
 
 ```go
 GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockinRequest, timeoutSeconds *int) (*ContractsEmployeesChangePersonalSessionResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesshiftclockinv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L2964).
+Pass a [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L2964) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesOpenPersonalSessionRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-openpersonalsessionrequest).
+The JSON model is [`ContractsEmployeesOpenPersonalSessionRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-openpersonalsessionrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `roleId` | ID of role. | `string` (`uuid`) | optional, nullable | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -639,9 +639,9 @@ GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockin
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesShiftClockinRequest
@@ -652,32 +652,32 @@ result, err := conn.GetEmployeesShiftClockinV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftclockinv1-http-200) | Поля `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockinv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockinv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockinv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockinv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesshiftclockinv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockinv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockinv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockinv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockinv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesShiftClockinV1 HTTP 200
 
-Поля `error`.
+Fields `error`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `error` | Error code or a nested object describing the error. | `string` | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -687,37 +687,37 @@ if err != nil {
 
 ## GetEmployeesShiftClockoutV1
 
-[К строке в таблице](#index-getemployeesshiftclockoutv1)
+[Back to the operation table](#index-getemployeesshiftclockoutv1)
 
 `POST /api/1/employees/shift/clockout`
 
-Получает данные для `shift/clockout` в группе «Couriers».
+Reads `shift/clockout` data in Couriers.
 
 ```go
 GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClockoutRequest, timeoutSeconds *int) (*ContractsEmployeesChangePersonalSessionResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesshiftclockoutv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L2967).
+Pass a [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L2967) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesClosePersonalSessionRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-closepersonalsessionrequest).
+The JSON model is [`ContractsEmployeesClosePersonalSessionRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-closepersonalsessionrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -727,9 +727,9 @@ GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClocko
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesShiftClockoutRequest
@@ -740,32 +740,32 @@ result, err := conn.GetEmployeesShiftClockoutV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftclockoutv1-http-200) | Поля `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockoutv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockoutv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockoutv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockoutv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesshiftclockoutv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockoutv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockoutv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockoutv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftclockoutv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesShiftClockoutV1 HTTP 200
 
-Поля `error`.
+Fields `error`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `error` | Error code or a nested object describing the error. | `string` | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -775,37 +775,37 @@ if err != nil {
 
 ## GetEmployeesShiftIsOpenV1
 
-[К строке в таблице](#index-getemployeesshiftisopenv1)
+[Back to the operation table](#index-getemployeesshiftisopenv1)
 
 `POST /api/1/employees/shift/is_open`
 
-Получает данные для `shift/is_open` в группе «Couriers».
+Reads `shift/is_open` data in Couriers.
 
 ```go
 GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenRequest, timeoutSeconds *int) (*ContractsEmployeesGetPersonalSessionInfoResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesshiftisopenv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L2970).
+Pass a [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L2970) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesGetPersonalSessionInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest).
+The JSON model is [`ContractsEmployeesGetPersonalSessionInfoRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -815,9 +815,9 @@ GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenRe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesShiftIsOpenRequest
@@ -828,33 +828,33 @@ result, err := conn.GetEmployeesShiftIsOpenV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftisopenv1-http-200) | Поля `error`, `isSessionOpened` | [`ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L759) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftisopenv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftisopenv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftisopenv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftisopenv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesshiftisopenv1-http-200) | Fields `error`, `isSessionOpened` | [`ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L759) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftisopenv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftisopenv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftisopenv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftisopenv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesShiftIsOpenV1 HTTP 200
 
-Поля `error`, `isSessionOpened`.
+Fields `error`, `isSessionOpened`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное, допускает `null` | — |
-| `isSessionOpened` | Признак — сессия / `opened`. | `boolean` | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `error` | Error code or a nested object describing the error. | `string` | optional, nullable | — |
+| `isSessionOpened` | Indicates session / `opened`. | `boolean` | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -864,35 +864,35 @@ if err != nil {
 
 ## GetEmployeesShiftsByCourierV1
 
-[К строке в таблице](#index-getemployeesshiftsbycourierv1)
+[Back to the operation table](#index-getemployeesshiftsbycourierv1)
 
 `POST /api/1/employees/shifts/by_courier`
 
-Получает данные для `shifts/by_courier` в группе «Couriers».
+Reads `shifts/by_courier` data in Couriers.
 
 ```go
 GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByCourierRequest, timeoutSeconds *int) (*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesshiftsbycourierv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L2973).
+Pass a [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L2973) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest).
+The JSON model is [`ContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -900,9 +900,9 @@ GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByC
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1EmployeesShiftsByCourierRequest
@@ -913,31 +913,31 @@ result, err := conn.GetEmployeesShiftsByCourierV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftsbycourierv1-http-200) | Список в `terminalGroupIds` | [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L765) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftsbycourierv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftsbycourierv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftsbycourierv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftsbycourierv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesshiftsbycourierv1-http-200) | List in `terminalGroupIds` | [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L765) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftsbycourierv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftsbycourierv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftsbycourierv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesshiftsbycourierv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesShiftsByCourierV1 HTTP 200
 
-Список в `terminalGroupIds`.
+List in `terminalGroupIds`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `terminalGroupIds` | Идентификаторы групп терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | обязательное | — |
+| `terminalGroupIds` | IDs of the POS terminal groups. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | array of `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -1,18 +1,18 @@
-# TokenStore в Redis и Memcached
+# TokenStore with Redis and Memcached
 
-## Подключение и обновление
+## Restore and refresh a token
 
-1. Создайте `Connection` через `Connect` с `Config.TokenStore`. SDK вызовет `Load` с ключом клиента. После перезапуска можно использовать сохранённый токен, если его значение заполнено и до `ExpiresAt` больше пяти минут.
-2. Если ключа в кэше нет или токен пора обновить, SDK получит токен по `AppID`, `ClientSecret` и `APIKey`. Затем вызовет `Save`. Эти учётные данные нужны и при запуске с заполненным кэшем.
-3. Если типизированный API-запрос вернул `401`, SDK получит новый токен, сохранит его по тому же ключу и один раз повторит запрос с новым Bearer-токеном. Если обновление, запись в кэш или повтор завершились ошибкой, вызов вернёт её. Повторный `401` возвращается как [`APIError`](errors.md#http-401).
+1. Call `Connect` with `Config.TokenStore`. The SDK calls `Load` for that customer's scope. A saved token can survive a process restart and is reused when its value is nonempty and more than five minutes remain before `ExpiresAt`.
+2. On a cache miss or near expiry, the SDK exchanges `AppID`, `ClientSecret`, and `APIKey` for a new token and calls `Save`. Supply these credentials even with a populated cache.
+3. On HTTP 401 from a typed API request, the SDK fetches a new token, saves it under the same key, and retries the request once. The request returns any error from refresh, cache storage, or the retry. A second 401 is an [`APIError`](errors.md#http-401).
 
-Один кэш можно использовать для всех клиентов. В ключ входят адрес API, `AppID` и хеш клиентского `APIKey` из `TokenScope`. Значение содержит `Token.Value` и `Token.ExpiresAt`. TTL ограничивает срок хранения записи в кэше, а `ExpiresAt` позволяет SDK решать, пора ли обновлять токен. SDK координирует параллельное обновление токена в рамках одного `Connection`.
+One cache can serve multiple customers. The key incorporates every field in `TokenScope`, including the API origin, application ID, and API key digest. Store both `Token.Value` and `Token.ExpiresAt`. The TTL limits retention, and the expiry timestamp lets the SDK decide when to refresh. Refreshes are coordinated within one `Connection`.
 
-Используйте закрытый кэш приложения. Храните токен как секрет. Промах `Load` возвращает `Token{}, nil`. Ошибки сети, записи и декодирования возвращайте вызывающему коду. [Контракт подключения](client.md#ключи-и-токены-клиентов) · [Обработка ошибок](errors.md)
+Keep cached tokens private. Return `Token{}, nil` on a miss, and propagate transport, storage, and decoding errors. [Connection guide](client.md#customer-api-keys-and-tokens) · [Error handling](errors.md)
 
-## Общий ключ
+## Shared cache key
 
-Сохраните код как `tokencache/key.go` в своём приложении. Выберите один из адаптеров ниже и положите его в тот же пакет.
+Save this file as `tokencache/key.go` in the application. Put the adapter you use in the same package.
 
 ~~~go
 package tokencache
@@ -32,7 +32,7 @@ func key(scope syrvecloud.TokenScope) string {
 
 ## Redis
 
-Добавьте клиент `go get github.com/redis/go-redis/v9` в модуль приложения. Сохраните пример как `tokencache/redis.go`. Redis возвращает `redis.Nil` при отсутствии ключа. `Set` записывает значение и TTL одной командой. [Ошибки go-redis](https://redis.io/docs/latest/develop/clients/go/error-handling/)
+Run `go get github.com/redis/go-redis/v9` in the application module. Save the adapter as `tokencache/redis.go`. Redis returns `redis.Nil` on a cache miss. `Set` stores the value and TTL in the same command. [go-redis error handling](https://redis.io/docs/latest/develop/clients/go/error-handling/)
 
 ~~~go
 package tokencache
@@ -80,7 +80,7 @@ func (s RedisStore) Save(ctx context.Context, scope syrvecloud.TokenScope, token
 }
 ~~~
 
-Передайте уже настроенный `*redis.Client` приложения. Для учёта дедлайна контекста при вводе-выводе включите `redis.Options.ContextTimeoutEnabled`. [Настройка таймаутов go-redis](https://redis.io/docs/latest/develop/clients/go/error-handling/#context-deadline-errors)
+Use the configured `*redis.Client` from the application. Enable `redis.Options.ContextTimeoutEnabled` if you want command context deadlines applied to socket I/O. [go-redis context deadlines](https://redis.io/docs/latest/develop/clients/go/error-handling/#context-deadline-errors)
 
 ~~~go
 store := tokencache.RedisStore{Client: redisClient}
@@ -88,7 +88,7 @@ store := tokencache.RedisStore{Client: redisClient}
 
 ## Memcached
 
-Добавьте клиент `go get github.com/bradfitz/gomemcache/memcache` в модуль приложения. Сохраните пример как `tokencache/memcached.go`. Memcached возвращает `memcache.ErrCacheMiss` при отсутствии ключа. TTL задаётся целыми секундами. Значение `0` отключает истечение, поэтому пример пропускает запись при остатке меньше секунды. [Пакет memcache](https://pkg.go.dev/github.com/bradfitz/gomemcache/memcache) · [Правила TTL Memcached](https://docs.memcached.org/protocols/basic/)
+Run `go get github.com/bradfitz/gomemcache/memcache` in the application module. Save the adapter as `tokencache/memcached.go`. The client returns `memcache.ErrCacheMiss` on a miss. Memcached uses whole seconds for TTL and treats zero as no expiration. The adapter skips a write when less than one second remains. [Go memcache package](https://pkg.go.dev/github.com/bradfitz/gomemcache/memcache) · [Memcached expiration](https://docs.memcached.org/protocols/basic/)
 
 ~~~go
 package tokencache
@@ -147,7 +147,7 @@ func (s MemcachedStore) Save(ctx context.Context, scope syrvecloud.TokenScope, t
 }
 ~~~
 
-`Get` и `Set` в этом клиенте не принимают `context.Context`. Адаптер проверяет отмену перед вызовом. Для сетевых операций задайте `memcache.Client.Timeout` при создании клиента.
+The client's `Get` and `Set` methods do not take a context. The adapter checks for cancellation before each call. Configure `memcache.Client.Timeout` to bound network I/O.
 
 ~~~go
 memcachedClient := memcache.New(os.Getenv("MEMCACHED_ADDR"))
@@ -155,9 +155,9 @@ memcachedClient.Timeout = 2 * time.Second
 store := tokencache.MemcachedStore{Client: memcachedClient}
 ~~~
 
-## Вызов SDK
+## Call the SDK
 
-Передайте выбранный `store` в функцию ниже. Вызывайте её при запуске для каждого клиента с его `apiKey`. Используйте тот же объект `Connection` для следующих запросов этого клиента.
+Pass the selected `store` into this function for each customer's API key at application startup. Reuse the resulting `Connection` for that customer's subsequent requests.
 
 ~~~go
 func connectCustomer(
@@ -185,4 +185,4 @@ if err != nil {
 }
 ~~~
 
-`GetOrganizations` автоматически использует сохранённый или обновлённый токен. Поля `orgs` и возможные HTTP-ответы описаны в [справочнике GetOrganizations](reference/organizations.md#getorganizations).
+`GetOrganizations` uses the restored or refreshed token automatically. See [the operation reference](reference/organizations.md#getorganizations) for the returned fields and HTTP responses.

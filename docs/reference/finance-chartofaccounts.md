@@ -2,54 +2,54 @@
 
 # Finance.ChartOfAccounts
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinancechartofaccountsv1"></a> `POST /api/finance/v1/chart-of-accounts/list` | [`ListFinanceChartOfAccountsV1`](#listfinancechartofaccountsv1) | [`FinanceV1ChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [200](#listfinancechartofaccountsv1-http-200) — Список в `accounts` | [400](#listfinancechartofaccountsv1-http-400), [401](#listfinancechartofaccountsv1-http-401), [403](#listfinancechartofaccountsv1-http-403), [429](#listfinancechartofaccountsv1-http-429), [500](#listfinancechartofaccountsv1-http-500), [502](#listfinancechartofaccountsv1-http-502) |
+| <a name="index-listfinancechartofaccountsv1"></a> `POST /api/finance/v1/chart-of-accounts/list` | [`ListFinanceChartOfAccountsV1`](#listfinancechartofaccountsv1) | [`FinanceV1ChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [200](#listfinancechartofaccountsv1-http-200) — List in `accounts` | [400](#listfinancechartofaccountsv1-http-400), [401](#listfinancechartofaccountsv1-http-401), [403](#listfinancechartofaccountsv1-http-403), [429](#listfinancechartofaccountsv1-http-429), [500](#listfinancechartofaccountsv1-http-500), [502](#listfinancechartofaccountsv1-http-502) |
 
 ## ListFinanceChartOfAccountsV1
 
-[К строке в таблице](#index-listfinancechartofaccountsv1)
+[Back to the operation table](#index-listfinancechartofaccountsv1)
 
 `POST /api/finance/v1/chart-of-accounts/list`
 
-Получает список данные ресурса `chart-of-accounts` в группе «Finance.ChartOfAccounts».
+Lists the `chart-of-accounts` resource in Finance.ChartOfAccounts.
 
 ```go
 ListFinanceChartOfAccountsV1(ctx context.Context, request FinanceV1ChartOfAccountsListRequest, timeoutSeconds *int) (*FinanceChartofaccountsChartOfAccountsListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinancechartofaccountsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1ChartOfAccountsListRequest`](../../models.gen.go#L1629).
+Pass a [`FinanceV1ChartOfAccountsListRequest`](../../models.gen.go#L1629) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceChartofaccountsChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest).
+The JSON model is [`FinanceChartofaccountsChartOfAccountsListRequest`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountType` | Вид — счёт. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `accountType` | Type of account. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1ChartOfAccountsListRequest
@@ -60,33 +60,33 @@ result, err := conn.ListFinanceChartOfAccountsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancechartofaccountsv1-http-200) | Список в `accounts` | [`FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1578) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinancechartofaccountsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancechartofaccountsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinancechartofaccountsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancechartofaccountsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancechartofaccountsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancechartofaccountsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinancechartofaccountsv1-http-200) | List in `accounts` | [`FinanceChartofaccountsChartOfAccountsListResponse`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccountslistresponse) | [`*FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1578) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancechartofaccountsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancechartofaccountsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancechartofaccountsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancechartofaccountsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancechartofaccountsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinancechartofaccountsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceChartOfAccountsV1 HTTP 200
 
-Список в `accounts`.
+List in `accounts`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | необязательное | — |
+| `accounts` | See the OpenAPI schema description for details. | array of [`FinanceChartofaccountsChartOfAccount`](models-internal-finance-chartofaccounts.md#internal-finance-chartofaccounts-chartofaccount) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

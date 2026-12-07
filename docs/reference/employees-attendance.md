@@ -2,52 +2,52 @@
 
 # Employees.Attendance
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listemployeesattendancetypesv1"></a> `POST /api/employees/v1/attendance-type/list` | [`ListEmployeesAttendanceTypesV1`](#listemployeesattendancetypesv1) | [`EmployeesV1AttendanceTypeListRequest`](models-attendance.md#attendancetypelistrequest) | [`*AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [200](#listemployeesattendancetypesv1-http-200) — Список в `items` | [400](#listemployeesattendancetypesv1-http-400), [401](#listemployeesattendancetypesv1-http-401), [403](#listemployeesattendancetypesv1-http-403), [404](#listemployeesattendancetypesv1-http-404), [429](#listemployeesattendancetypesv1-http-429), [500](#listemployeesattendancetypesv1-http-500), [502](#listemployeesattendancetypesv1-http-502) |
-| <a name="index-listemployeesattendanceavailabilitiesv1"></a> `POST /api/employees/v1/attendance/availability/list` | [`ListEmployeesAttendanceAvailabilitiesV1`](#listemployeesattendanceavailabilitiesv1) | [`EmployeesV1AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest) | [`*AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [200](#listemployeesattendanceavailabilitiesv1-http-200) — Список в `items` | [400](#listemployeesattendanceavailabilitiesv1-http-400), [401](#listemployeesattendanceavailabilitiesv1-http-401), [403](#listemployeesattendanceavailabilitiesv1-http-403), [404](#listemployeesattendanceavailabilitiesv1-http-404), [429](#listemployeesattendanceavailabilitiesv1-http-429), [500](#listemployeesattendanceavailabilitiesv1-http-500), [502](#listemployeesattendanceavailabilitiesv1-http-502) |
-| <a name="index-createemployeesattendancev1"></a> `POST /api/employees/v1/attendance/create` | [`CreateEmployeesAttendanceV1`](#createemployeesattendancev1) | [`EmployeesV1AttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest) | [`*AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [201](#createemployeesattendancev1-http-201) — Объект создан, поля `attendance` | [400](#createemployeesattendancev1-http-400), [401](#createemployeesattendancev1-http-401), [403](#createemployeesattendancev1-http-403), [404](#createemployeesattendancev1-http-404), [409](#createemployeesattendancev1-http-409), [422](#createemployeesattendancev1-http-422), [429](#createemployeesattendancev1-http-429), [500](#createemployeesattendancev1-http-500), [502](#createemployeesattendancev1-http-502) |
-| <a name="index-deleteemployeesattendancev1"></a> `POST /api/employees/v1/attendance/delete` | [`DeleteEmployeesAttendanceV1`](#deleteemployeesattendancev1) | [`EmployeesV1AttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest) | [`*AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [200](#deleteemployeesattendancev1-http-200) — Поля `id` | [400](#deleteemployeesattendancev1-http-400), [401](#deleteemployeesattendancev1-http-401), [403](#deleteemployeesattendancev1-http-403), [404](#deleteemployeesattendancev1-http-404), [409](#deleteemployeesattendancev1-http-409), [422](#deleteemployeesattendancev1-http-422), [429](#deleteemployeesattendancev1-http-429), [500](#deleteemployeesattendancev1-http-500), [502](#deleteemployeesattendancev1-http-502) |
-| <a name="index-listemployeesattendancesv1"></a> `POST /api/employees/v1/attendance/list` | [`ListEmployeesAttendancesV1`](#listemployeesattendancesv1) | [`EmployeesV1AttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest) | [`*AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [200](#listemployeesattendancesv1-http-200) — Список в `items` | [400](#listemployeesattendancesv1-http-400), [401](#listemployeesattendancesv1-http-401), [403](#listemployeesattendancesv1-http-403), [404](#listemployeesattendancesv1-http-404), [429](#listemployeesattendancesv1-http-429), [500](#listemployeesattendancesv1-http-500), [502](#listemployeesattendancesv1-http-502) |
-| <a name="index-updateemployeesattendancev1"></a> `POST /api/employees/v1/attendance/update` | [`UpdateEmployeesAttendanceV1`](#updateemployeesattendancev1) | [`EmployeesV1AttendanceUpdateRequest`](models-attendance.md#attendanceupdaterequest) | [`*AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [200](#updateemployeesattendancev1-http-200) — Поля `attendance` | [400](#updateemployeesattendancev1-http-400), [401](#updateemployeesattendancev1-http-401), [403](#updateemployeesattendancev1-http-403), [404](#updateemployeesattendancev1-http-404), [409](#updateemployeesattendancev1-http-409), [422](#updateemployeesattendancev1-http-422), [429](#updateemployeesattendancev1-http-429), [500](#updateemployeesattendancev1-http-500), [502](#updateemployeesattendancev1-http-502) |
+| <a name="index-listemployeesattendancetypesv1"></a> `POST /api/employees/v1/attendance-type/list` | [`ListEmployeesAttendanceTypesV1`](#listemployeesattendancetypesv1) | [`EmployeesV1AttendanceTypeListRequest`](models-attendance.md#attendancetypelistrequest) | [`*AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [200](#listemployeesattendancetypesv1-http-200) — List in `items` | [400](#listemployeesattendancetypesv1-http-400), [401](#listemployeesattendancetypesv1-http-401), [403](#listemployeesattendancetypesv1-http-403), [404](#listemployeesattendancetypesv1-http-404), [429](#listemployeesattendancetypesv1-http-429), [500](#listemployeesattendancetypesv1-http-500), [502](#listemployeesattendancetypesv1-http-502) |
+| <a name="index-listemployeesattendanceavailabilitiesv1"></a> `POST /api/employees/v1/attendance/availability/list` | [`ListEmployeesAttendanceAvailabilitiesV1`](#listemployeesattendanceavailabilitiesv1) | [`EmployeesV1AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest) | [`*AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [200](#listemployeesattendanceavailabilitiesv1-http-200) — List in `items` | [400](#listemployeesattendanceavailabilitiesv1-http-400), [401](#listemployeesattendanceavailabilitiesv1-http-401), [403](#listemployeesattendanceavailabilitiesv1-http-403), [404](#listemployeesattendanceavailabilitiesv1-http-404), [429](#listemployeesattendanceavailabilitiesv1-http-429), [500](#listemployeesattendanceavailabilitiesv1-http-500), [502](#listemployeesattendanceavailabilitiesv1-http-502) |
+| <a name="index-createemployeesattendancev1"></a> `POST /api/employees/v1/attendance/create` | [`CreateEmployeesAttendanceV1`](#createemployeesattendancev1) | [`EmployeesV1AttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest) | [`*AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [201](#createemployeesattendancev1-http-201) — Resource created with fields `attendance` | [400](#createemployeesattendancev1-http-400), [401](#createemployeesattendancev1-http-401), [403](#createemployeesattendancev1-http-403), [404](#createemployeesattendancev1-http-404), [409](#createemployeesattendancev1-http-409), [422](#createemployeesattendancev1-http-422), [429](#createemployeesattendancev1-http-429), [500](#createemployeesattendancev1-http-500), [502](#createemployeesattendancev1-http-502) |
+| <a name="index-deleteemployeesattendancev1"></a> `POST /api/employees/v1/attendance/delete` | [`DeleteEmployeesAttendanceV1`](#deleteemployeesattendancev1) | [`EmployeesV1AttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest) | [`*AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [200](#deleteemployeesattendancev1-http-200) — Fields `id` | [400](#deleteemployeesattendancev1-http-400), [401](#deleteemployeesattendancev1-http-401), [403](#deleteemployeesattendancev1-http-403), [404](#deleteemployeesattendancev1-http-404), [409](#deleteemployeesattendancev1-http-409), [422](#deleteemployeesattendancev1-http-422), [429](#deleteemployeesattendancev1-http-429), [500](#deleteemployeesattendancev1-http-500), [502](#deleteemployeesattendancev1-http-502) |
+| <a name="index-listemployeesattendancesv1"></a> `POST /api/employees/v1/attendance/list` | [`ListEmployeesAttendancesV1`](#listemployeesattendancesv1) | [`EmployeesV1AttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest) | [`*AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [200](#listemployeesattendancesv1-http-200) — List in `items` | [400](#listemployeesattendancesv1-http-400), [401](#listemployeesattendancesv1-http-401), [403](#listemployeesattendancesv1-http-403), [404](#listemployeesattendancesv1-http-404), [429](#listemployeesattendancesv1-http-429), [500](#listemployeesattendancesv1-http-500), [502](#listemployeesattendancesv1-http-502) |
+| <a name="index-updateemployeesattendancev1"></a> `POST /api/employees/v1/attendance/update` | [`UpdateEmployeesAttendanceV1`](#updateemployeesattendancev1) | [`EmployeesV1AttendanceUpdateRequest`](models-attendance.md#attendanceupdaterequest) | [`*AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [200](#updateemployeesattendancev1-http-200) — Fields `attendance` | [400](#updateemployeesattendancev1-http-400), [401](#updateemployeesattendancev1-http-401), [403](#updateemployeesattendancev1-http-403), [404](#updateemployeesattendancev1-http-404), [409](#updateemployeesattendancev1-http-409), [422](#updateemployeesattendancev1-http-422), [429](#updateemployeesattendancev1-http-429), [500](#updateemployeesattendancev1-http-500), [502](#updateemployeesattendancev1-http-502) |
 
 ## ListEmployeesAttendanceTypesV1
 
-[К строке в таблице](#index-listemployeesattendancetypesv1)
+[Back to the operation table](#index-listemployeesattendancetypesv1)
 
 `POST /api/employees/v1/attendance-type/list`
 
-Получает список данные ресурса `attendance-type` в группе «Employees.Attendance».
+Lists the `attendance-type` resource in Employees.Attendance.
 
 ```go
 ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListRequest, timeoutSeconds *int) (*AttendanceAttendanceTypeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesattendancetypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceTypeListRequest`](../../models.gen.go#L1395).
+Pass a [`EmployeesV1AttendanceTypeListRequest`](../../models.gen.go#L1395) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceTypeListRequest`](models-attendance.md#attendancetypelistrequest).
+The JSON model is [`AttendanceTypeListRequest`](models-attendance.md#attendancetypelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -55,9 +55,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceTypeListRequest
@@ -68,37 +68,37 @@ result, err := conn.ListEmployeesAttendanceTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendancetypesv1-http-200) | Список в `items` | [`AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [`*AttendanceAttendanceTypeListResponse`](../../models.gen.go#L42) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancetypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancetypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancetypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendancetypesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendancetypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendancetypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendancetypesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesattendancetypesv1-http-200) | List in `items` | [`AttendanceAttendanceTypeListResponse`](models-internal-attendance.md#internal-attendance-attendancetypelistresponse) | [`*AttendanceAttendanceTypeListResponse`](../../models.gen.go#L42) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancetypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancetypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancetypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendancetypesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendancetypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendancetypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendancetypesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesAttendanceTypesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -115,40 +115,40 @@ if err != nil {
 
 ## ListEmployeesAttendanceAvailabilitiesV1
 
-[К строке в таблице](#index-listemployeesattendanceavailabilitiesv1)
+[Back to the operation table](#index-listemployeesattendanceavailabilitiesv1)
 
 `POST /api/employees/v1/attendance/availability/list`
 
-Получает список данные ресурса `availability` в группе «Employees.Attendance».
+Lists the `availability` resource in Employees.Attendance.
 
 ```go
 ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1AttendanceAvailabilityListRequest, timeoutSeconds *int) (*AttendanceAvailabilityListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesattendanceavailabilitiesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceAvailabilityListRequest`](../../models.gen.go#L1383).
+Pass a [`EmployeesV1AttendanceAvailabilityListRequest`](../../models.gen.go#L1383) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest).
+The JSON model is [`AttendanceAvailabilityListRequest`](models-internal-attendance.md#internal-attendance-availabilitylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date-time`) | обязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date-time`) | обязательное | — |
-| `departmentIds` | Список идентификаторов — подразделение. | массив `string` (`uuid`) | необязательное | — |
-| `employeeIds` | Список идентификаторов — сотрудник. | массив `string` (`uuid`) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `roleIds` | Список идентификаторов — роль. | массив `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date-time`) | required | — |
+| `dateTo` | End of the requested date range. | `string` (`date-time`) | required | — |
+| `departmentIds` | IDs of department. | array of `string` (`uuid`) | optional | — |
+| `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `roleIds` | IDs of role. | array of `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -158,9 +158,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceAvailabilityListRequest
@@ -171,35 +171,35 @@ result, err := conn.ListEmployeesAttendanceAvailabilitiesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendanceavailabilitiesv1-http-200) | Список в `items` | [`AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [`*AttendanceAvailabilityListResponse`](../../models.gen.go#L54) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendanceavailabilitiesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendanceavailabilitiesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendanceavailabilitiesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendanceavailabilitiesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendanceavailabilitiesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendanceavailabilitiesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendanceavailabilitiesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesattendanceavailabilitiesv1-http-200) | List in `items` | [`AttendanceAvailabilityListResponse`](models-internal-attendance.md#internal-attendance-availabilitylistresponse) | [`*AttendanceAvailabilityListResponse`](../../models.gen.go#L54) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendanceavailabilitiesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendanceavailabilitiesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendanceavailabilitiesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendanceavailabilitiesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendanceavailabilitiesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendanceavailabilitiesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendanceavailabilitiesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesAttendanceAvailabilitiesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAvailabilityItem`](models-internal-attendance.md#internal-attendance-availabilityitem) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -212,44 +212,44 @@ if err != nil {
 
 ## CreateEmployeesAttendanceV1
 
-[К строке в таблице](#index-createemployeesattendancev1)
+[Back to the operation table](#index-createemployeesattendancev1)
 
 `POST /api/employees/v1/attendance/create`
 
-Создаёт данные ресурса `attendance` в группе «Employees.Attendance».
+Creates the `attendance` resource in Employees.Attendance.
 
 ```go
 CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCreateRequest, timeoutSeconds *int) (*AttendanceAttendanceCreateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createemployeesattendancev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceCreateRequest`](../../models.gen.go#L1386).
+Pass a [`EmployeesV1AttendanceCreateRequest`](../../models.gen.go#L1386) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceAttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest).
+The JSON model is [`AttendanceAttendanceCreateRequest`](models-internal-attendance.md#internal-attendance-attendancecreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `attendanceTypeId` | Идентификатор — `attendance` / вид. | `string` (`uuid`) | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `endAt` | Дата и время окончания периода или фактического события. | `string` | обязательное | — |
-| `isConfirmedManually` | Признак — подтверждение / `manually`. | `boolean` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `personalEndAt` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `personalStartAt` | Данные — `personal` / начало / `at`. | `string` | необязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | обязательное | — |
-| `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
+| `attendanceTypeId` | ID of `attendance` / type. | `string` (`uuid`) | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `endAt` | When the interval ends. | `string` | required | — |
+| `isConfirmedManually` | Indicates confirmed / `manually`. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `personalEndAt` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `personalStartAt` | Data for `personal` / start / `at`. | `string` | optional | — |
+| `roleId` | ID of role. | `string` (`uuid`) | required | — |
+| `startAt` | Data for start / `at`. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -261,9 +261,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceCreateRequest
@@ -274,36 +274,36 @@ result, err := conn.CreateEmployeesAttendanceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createemployeesattendancev1-http-201) | Объект создан, поля `attendance` | [`AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [`*AttendanceAttendanceCreateResponse`](../../models.gen.go#L21) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesattendancev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createemployeesattendancev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createemployeesattendancev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesattendancev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesattendancev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesattendancev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesattendancev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createemployeesattendancev1-http-201) | Resource created with fields `attendance` | [`AttendanceAttendanceCreateResponse`](models-internal-attendance.md#internal-attendance-attendancecreateresponse) | [`*AttendanceAttendanceCreateResponse`](../../models.gen.go#L21) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesattendancev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesattendancev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesattendancev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createemployeesattendancev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createemployeesattendancev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesattendancev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesattendancev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesattendancev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesattendancev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateEmployeesAttendanceV1 HTTP 201
 
-Объект создан, поля `attendance`.
+Resource created with fields `attendance`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | See the OpenAPI schema description for details. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -311,36 +311,36 @@ if err != nil {
 
 ## DeleteEmployeesAttendanceV1
 
-[К строке в таблице](#index-deleteemployeesattendancev1)
+[Back to the operation table](#index-deleteemployeesattendancev1)
 
 `POST /api/employees/v1/attendance/delete`
 
-Удаляет данные ресурса `attendance` в группе «Employees.Attendance».
+Deletes the `attendance` resource in Employees.Attendance.
 
 ```go
 DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDeleteRequest, timeoutSeconds *int) (*AttendanceAttendanceDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteemployeesattendancev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceDeleteRequest`](../../models.gen.go#L1389).
+Pass a [`EmployeesV1AttendanceDeleteRequest`](../../models.gen.go#L1389) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceAttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest).
+The JSON model is [`AttendanceAttendanceDeleteRequest`](models-internal-attendance.md#internal-attendance-attendancedeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -349,9 +349,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceDeleteRequest
@@ -362,36 +362,36 @@ result, err := conn.DeleteEmployeesAttendanceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteemployeesattendancev1-http-200) | Поля `id` | [`AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [`*AttendanceAttendanceDeleteResponse`](../../models.gen.go#L27) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesattendancev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deleteemployeesattendancev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="deleteemployeesattendancev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="deleteemployeesattendancev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteemployeesattendancev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteemployeesattendancev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteemployeesattendancev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteemployeesattendancev1-http-200) | Fields `id` | [`AttendanceAttendanceDeleteResponse`](models-internal-attendance.md#internal-attendance-attendancedeleteresponse) | [`*AttendanceAttendanceDeleteResponse`](../../models.gen.go#L27) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesattendancev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesattendancev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesattendancev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteemployeesattendancev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="deleteemployeesattendancev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deleteemployeesattendancev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteemployeesattendancev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteemployeesattendancev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteemployeesattendancev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteEmployeesAttendanceV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -401,43 +401,43 @@ if err != nil {
 
 ## ListEmployeesAttendancesV1
 
-[К строке в таблице](#index-listemployeesattendancesv1)
+[Back to the operation table](#index-listemployeesattendancesv1)
 
 `POST /api/employees/v1/attendance/list`
 
-Получает список данные ресурса `attendance` в группе «Employees.Attendance».
+Lists the `attendance` resource in Employees.Attendance.
 
 ```go
 ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceListRequest, timeoutSeconds *int) (*AttendanceAttendanceListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesattendancesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceListRequest`](../../models.gen.go#L1392).
+Pass a [`EmployeesV1AttendanceListRequest`](../../models.gen.go#L1392) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceAttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest).
+The JSON model is [`AttendanceAttendanceListRequest`](models-internal-attendance.md#internal-attendance-attendancelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `attendanceTypeIds` | Список идентификаторов — `attendance` / вид. | массив `string` (`uuid`) | необязательное | — |
-| `employeeIds` | Список идентификаторов — сотрудник. | массив `string` (`uuid`) | необязательное | — |
-| `endAt` | Дата и время окончания периода или фактического события. | `string` | обязательное | — |
-| `isClosed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `shouldIncludePaymentDetails` | Определяет, применять ли — `include` / оплата / `details`. | `boolean` | необязательное | — |
-| `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
+| `attendanceTypeIds` | IDs of `attendance` / type. | array of `string` (`uuid`) | optional | — |
+| `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
+| `endAt` | When the interval ends. | `string` | required | — |
+| `isClosed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `shouldIncludePaymentDetails` | Controls `include` / payment / `details`. | `boolean` | optional | — |
+| `startAt` | Data for start / `at`. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -448,9 +448,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceListRequest
@@ -461,37 +461,37 @@ result, err := conn.ListEmployeesAttendancesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesattendancesv1-http-200) | Список в `items` | [`AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [`*AttendanceAttendanceListResponse`](../../models.gen.go#L33) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendancesv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendancesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendancesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendancesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesattendancesv1-http-200) | List in `items` | [`AttendanceAttendanceListResponse`](models-internal-attendance.md#internal-attendance-attendancelistresponse) | [`*AttendanceAttendanceListResponse`](../../models.gen.go#L33) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesattendancesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesattendancesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesattendancesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listemployeesattendancesv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesattendancesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesattendancesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesattendancesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesAttendancesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -507,45 +507,45 @@ if err != nil {
 
 ## UpdateEmployeesAttendanceV1
 
-[К строке в таблице](#index-updateemployeesattendancev1)
+[Back to the operation table](#index-updateemployeesattendancev1)
 
 `POST /api/employees/v1/attendance/update`
 
-Обновляет данные ресурса `attendance` в группе «Employees.Attendance».
+Updates the `attendance` resource in Employees.Attendance.
 
 ```go
 UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUpdateRequest, timeoutSeconds *int) (*AttendanceAttendanceUpdateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateemployeesattendancev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1AttendanceUpdateRequest`](../../models.gen.go#L1398).
+Pass a [`EmployeesV1AttendanceUpdateRequest`](../../models.gen.go#L1398) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AttendanceUpdateRequest`](models-attendance.md#attendanceupdaterequest).
+The JSON model is [`AttendanceUpdateRequest`](models-attendance.md#attendanceupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `attendanceTypeId` | Идентификатор — `attendance` / вид. | `string` (`uuid`) | обязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `endAt` | Дата и время окончания периода или фактического события. | `string` | обязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `isConfirmedManually` | Признак — подтверждение / `manually`. | `boolean` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `personalEndAt` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `personalStartAt` | Данные — `personal` / начало / `at`. | `string` | необязательное | — |
-| `roleId` | Идентификатор — роль. | `string` (`uuid`) | обязательное | — |
-| `startAt` | Данные — начало / `at`. | `string` | обязательное | — |
+| `attendanceTypeId` | ID of `attendance` / type. | `string` (`uuid`) | required | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `endAt` | When the interval ends. | `string` | required | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
+| `isConfirmedManually` | Indicates confirmed / `manually`. | `boolean` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `personalEndAt` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `personalStartAt` | Data for `personal` / start / `at`. | `string` | optional | — |
+| `roleId` | ID of role. | `string` (`uuid`) | required | — |
+| `startAt` | Data for start / `at`. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -560,9 +560,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1AttendanceUpdateRequest
@@ -573,36 +573,36 @@ result, err := conn.UpdateEmployeesAttendanceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesattendancev1-http-200) | Поля `attendance` | [`AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [`*AttendanceAttendanceUpdateResponse`](../../models.gen.go#L45) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesattendancev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesattendancev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesattendancev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesattendancev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesattendancev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesattendancev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesattendancev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesattendancev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesattendancev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateemployeesattendancev1-http-200) | Fields `attendance` | [`AttendanceAttendanceUpdateResponse`](models-internal-attendance.md#internal-attendance-attendanceupdateresponse) | [`*AttendanceAttendanceUpdateResponse`](../../models.gen.go#L45) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesattendancev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesattendancev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesattendancev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesattendancev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesattendancev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesattendancev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesattendancev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesattendancev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesattendancev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateEmployeesAttendanceV1 HTTP 200
 
-Поля `attendance`.
+Fields `attendance`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `attendance` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | необязательное | — |
+| `attendance` | See the OpenAPI schema description for details. | `allOf` ([`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse)) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

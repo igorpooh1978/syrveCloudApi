@@ -2,79 +2,79 @@
 
 # Nomenclature.NomenclatureGroup
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/create` | [`CreateNomenclatureGroupV1`](#createnomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv1-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv1-http-400), [401](#createnomenclaturegroupv1-http-401), [403](#createnomenclaturegroupv1-http-403), [429](#createnomenclaturegroupv1-http-429), [500](#createnomenclaturegroupv1-http-500), [502](#createnomenclaturegroupv1-http-502) |
-| <a name="index-deletenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/delete` | [`DeleteNomenclatureGroupV1`](#deletenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv1-http-200) — Поля `message` | [400](#deletenomenclaturegroupv1-http-400), [401](#deletenomenclaturegroupv1-http-401), [403](#deletenomenclaturegroupv1-http-403), [429](#deletenomenclaturegroupv1-http-429), [500](#deletenomenclaturegroupv1-http-500), [502](#deletenomenclaturegroupv1-http-502) |
-| <a name="index-listnomenclaturegroupsv1"></a> `POST /api/nomenclature/v1/group/list` | [`ListNomenclatureGroupsV1`](#listnomenclaturegroupsv1) · deprecated | [`NomenclatureV1GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv1-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv1-http-400), [401](#listnomenclaturegroupsv1-http-401), [403](#listnomenclaturegroupsv1-http-403), [429](#listnomenclaturegroupsv1-http-429), [500](#listnomenclaturegroupsv1-http-500) |
-| <a name="index-restorenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/restore` | [`RestoreNomenclatureGroupV1`](#restorenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv1-http-200) — Поля `message` | [400](#restorenomenclaturegroupv1-http-400), [401](#restorenomenclaturegroupv1-http-401), [403](#restorenomenclaturegroupv1-http-403), [429](#restorenomenclaturegroupv1-http-429), [500](#restorenomenclaturegroupv1-http-500), [502](#restorenomenclaturegroupv1-http-502) |
-| <a name="index-updatenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/update` | [`UpdateNomenclatureGroupV1`](#updatenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv1-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv1-http-400), [401](#updatenomenclaturegroupv1-http-401), [403](#updatenomenclaturegroupv1-http-403), [429](#updatenomenclaturegroupv1-http-429), [500](#updatenomenclaturegroupv1-http-500), [502](#updatenomenclaturegroupv1-http-502) |
-| <a name="index-createnomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/create` | [`CreateNomenclatureGroupV2`](#createnomenclaturegroupv2) | [`NomenclatureV2GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv2-http-201) — Объект создан, поля `groupId`, `message` | [400](#createnomenclaturegroupv2-http-400), [401](#createnomenclaturegroupv2-http-401), [403](#createnomenclaturegroupv2-http-403), [429](#createnomenclaturegroupv2-http-429), [500](#createnomenclaturegroupv2-http-500), [502](#createnomenclaturegroupv2-http-502) |
-| <a name="index-deletenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/delete` | [`DeleteNomenclatureGroupV2`](#deletenomenclaturegroupv2) | [`NomenclatureV2GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv2-http-200) — Поля `message` | [400](#deletenomenclaturegroupv2-http-400), [401](#deletenomenclaturegroupv2-http-401), [403](#deletenomenclaturegroupv2-http-403), [429](#deletenomenclaturegroupv2-http-429), [500](#deletenomenclaturegroupv2-http-500), [502](#deletenomenclaturegroupv2-http-502) |
-| <a name="index-listnomenclaturegroupsv2"></a> `POST /api/nomenclature/v2/group/list` | [`ListNomenclatureGroupsV2`](#listnomenclaturegroupsv2) | [`NomenclatureV2GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv2-http-200) — Список в `groups` | [400](#listnomenclaturegroupsv2-http-400), [401](#listnomenclaturegroupsv2-http-401), [403](#listnomenclaturegroupsv2-http-403), [429](#listnomenclaturegroupsv2-http-429), [500](#listnomenclaturegroupsv2-http-500) |
-| <a name="index-restorenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/restore` | [`RestoreNomenclatureGroupV2`](#restorenomenclaturegroupv2) | [`NomenclatureV2GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv2-http-200) — Поля `message` | [400](#restorenomenclaturegroupv2-http-400), [401](#restorenomenclaturegroupv2-http-401), [403](#restorenomenclaturegroupv2-http-403), [429](#restorenomenclaturegroupv2-http-429), [500](#restorenomenclaturegroupv2-http-500), [502](#restorenomenclaturegroupv2-http-502) |
-| <a name="index-updatenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/update` | [`UpdateNomenclatureGroupV2`](#updatenomenclaturegroupv2) | [`NomenclatureV2GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv2-http-200) — Поля `groupId`, `message` | [400](#updatenomenclaturegroupv2-http-400), [401](#updatenomenclaturegroupv2-http-401), [403](#updatenomenclaturegroupv2-http-403), [429](#updatenomenclaturegroupv2-http-429), [500](#updatenomenclaturegroupv2-http-500), [502](#updatenomenclaturegroupv2-http-502) |
+| <a name="index-createnomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/create` | [`CreateNomenclatureGroupV1`](#createnomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv1-http-201) — Resource created with fields `groupId`, `message` | [400](#createnomenclaturegroupv1-http-400), [401](#createnomenclaturegroupv1-http-401), [403](#createnomenclaturegroupv1-http-403), [429](#createnomenclaturegroupv1-http-429), [500](#createnomenclaturegroupv1-http-500), [502](#createnomenclaturegroupv1-http-502) |
+| <a name="index-deletenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/delete` | [`DeleteNomenclatureGroupV1`](#deletenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv1-http-200) — Fields `message` | [400](#deletenomenclaturegroupv1-http-400), [401](#deletenomenclaturegroupv1-http-401), [403](#deletenomenclaturegroupv1-http-403), [429](#deletenomenclaturegroupv1-http-429), [500](#deletenomenclaturegroupv1-http-500), [502](#deletenomenclaturegroupv1-http-502) |
+| <a name="index-listnomenclaturegroupsv1"></a> `POST /api/nomenclature/v1/group/list` | [`ListNomenclatureGroupsV1`](#listnomenclaturegroupsv1) · deprecated | [`NomenclatureV1GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv1-http-200) — List in `groups` | [400](#listnomenclaturegroupsv1-http-400), [401](#listnomenclaturegroupsv1-http-401), [403](#listnomenclaturegroupsv1-http-403), [429](#listnomenclaturegroupsv1-http-429), [500](#listnomenclaturegroupsv1-http-500) |
+| <a name="index-restorenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/restore` | [`RestoreNomenclatureGroupV1`](#restorenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv1-http-200) — Fields `message` | [400](#restorenomenclaturegroupv1-http-400), [401](#restorenomenclaturegroupv1-http-401), [403](#restorenomenclaturegroupv1-http-403), [429](#restorenomenclaturegroupv1-http-429), [500](#restorenomenclaturegroupv1-http-500), [502](#restorenomenclaturegroupv1-http-502) |
+| <a name="index-updatenomenclaturegroupv1"></a> `POST /api/nomenclature/v1/group/update` | [`UpdateNomenclatureGroupV1`](#updatenomenclaturegroupv1) · deprecated | [`NomenclatureV1GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv1-http-200) — Fields `groupId`, `message` | [400](#updatenomenclaturegroupv1-http-400), [401](#updatenomenclaturegroupv1-http-401), [403](#updatenomenclaturegroupv1-http-403), [429](#updatenomenclaturegroupv1-http-429), [500](#updatenomenclaturegroupv1-http-500), [502](#updatenomenclaturegroupv1-http-502) |
+| <a name="index-createnomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/create` | [`CreateNomenclatureGroupV2`](#createnomenclaturegroupv2) | [`NomenclatureV2GroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest) | [`*NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [201](#createnomenclaturegroupv2-http-201) — Resource created with fields `groupId`, `message` | [400](#createnomenclaturegroupv2-http-400), [401](#createnomenclaturegroupv2-http-401), [403](#createnomenclaturegroupv2-http-403), [429](#createnomenclaturegroupv2-http-429), [500](#createnomenclaturegroupv2-http-500), [502](#createnomenclaturegroupv2-http-502) |
+| <a name="index-deletenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/delete` | [`DeleteNomenclatureGroupV2`](#deletenomenclaturegroupv2) | [`NomenclatureV2GroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest) | [`*NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [200](#deletenomenclaturegroupv2-http-200) — Fields `message` | [400](#deletenomenclaturegroupv2-http-400), [401](#deletenomenclaturegroupv2-http-401), [403](#deletenomenclaturegroupv2-http-403), [429](#deletenomenclaturegroupv2-http-429), [500](#deletenomenclaturegroupv2-http-500), [502](#deletenomenclaturegroupv2-http-502) |
+| <a name="index-listnomenclaturegroupsv2"></a> `POST /api/nomenclature/v2/group/list` | [`ListNomenclatureGroupsV2`](#listnomenclaturegroupsv2) | [`NomenclatureV2GroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest) | [`*NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [200](#listnomenclaturegroupsv2-http-200) — List in `groups` | [400](#listnomenclaturegroupsv2-http-400), [401](#listnomenclaturegroupsv2-http-401), [403](#listnomenclaturegroupsv2-http-403), [429](#listnomenclaturegroupsv2-http-429), [500](#listnomenclaturegroupsv2-http-500) |
+| <a name="index-restorenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/restore` | [`RestoreNomenclatureGroupV2`](#restorenomenclaturegroupv2) | [`NomenclatureV2GroupRestoreRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest) | [`*NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [200](#restorenomenclaturegroupv2-http-200) — Fields `message` | [400](#restorenomenclaturegroupv2-http-400), [401](#restorenomenclaturegroupv2-http-401), [403](#restorenomenclaturegroupv2-http-403), [429](#restorenomenclaturegroupv2-http-429), [500](#restorenomenclaturegroupv2-http-500), [502](#restorenomenclaturegroupv2-http-502) |
+| <a name="index-updatenomenclaturegroupv2"></a> `POST /api/nomenclature/v2/group/update` | [`UpdateNomenclatureGroupV2`](#updatenomenclaturegroupv2) | [`NomenclatureV2GroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest) | [`*NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [200](#updatenomenclaturegroupv2-http-200) — Fields `groupId`, `message` | [400](#updatenomenclaturegroupv2-http-400), [401](#updatenomenclaturegroupv2-http-401), [403](#updatenomenclaturegroupv2-http-403), [429](#updatenomenclaturegroupv2-http-429), [500](#updatenomenclaturegroupv2-http-500), [502](#updatenomenclaturegroupv2-http-502) |
 
 ## CreateNomenclatureGroupV1
 
-[К строке в таблице](#index-createnomenclaturegroupv1)
+[Back to the operation table](#index-createnomenclaturegroupv1)
 
 `POST /api/nomenclature/v1/group/create`
 
-Создаёт данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Creates the `group` resource in Nomenclature.NomenclatureGroup.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclaturegroupv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1GroupCreateRequest`](../../models.gen.go#L2487).
+Pass a [`NomenclatureV1GroupCreateRequest`](../../models.gen.go#L2487) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
+The JSON model is [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `groupArticle` | Data for group / article. | `string` | optional | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `includeInReport` | Includes `in` / report. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `visibilityFilter` | Data for `visibility` / filter. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -83,9 +83,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1GroupCreateRequest
@@ -96,34 +96,34 @@ result, err := conn.CreateNomenclatureGroupV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturegroupv1-http-201) | Объект создан, поля `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturegroupv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturegroupv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturegroupv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclaturegroupv1-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturegroupv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturegroupv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturegroupv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureGroupV1 HTTP 201
 
-Объект создан, поля `groupId`, `message`.
+Resource created with fields `groupId`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -133,37 +133,37 @@ if err != nil {
 
 ## DeleteNomenclatureGroupV1
 
-[К строке в таблице](#index-deletenomenclaturegroupv1)
+[Back to the operation table](#index-deletenomenclaturegroupv1)
 
 `POST /api/nomenclature/v1/group/delete`
 
-Удаляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Deletes the `group` resource in Nomenclature.NomenclatureGroup.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclaturegroupv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1GroupDeleteRequest`](../../models.gen.go#L2490).
+Pass a [`NomenclatureV1GroupDeleteRequest`](../../models.gen.go#L2490) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
+The JSON model is [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
+| `groupIds` | IDs of group. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -173,9 +173,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1GroupDeleteRequest
@@ -186,33 +186,33 @@ result, err := conn.DeleteNomenclatureGroupV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturegroupv1-http-200) | Поля `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturegroupv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturegroupv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturegroupv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturegroupv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturegroupv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturegroupv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureGroupV1 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -222,39 +222,39 @@ if err != nil {
 
 ## ListNomenclatureGroupsV1
 
-[К строке в таблице](#index-listnomenclaturegroupsv1)
+[Back to the operation table](#index-listnomenclaturegroupsv1)
 
 `POST /api/nomenclature/v1/group/list`
 
-Получает список данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Lists the `group` resource in Nomenclature.NomenclatureGroup.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturegroupsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1GroupListRequest`](../../models.gen.go#L2493).
+Pass a [`NomenclatureV1GroupListRequest`](../../models.gen.go#L2493) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
+The JSON model is [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
+| `filters` | Conditions that select records. | array of [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | required | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | required | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -266,9 +266,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1GroupListRequest
@@ -279,32 +279,32 @@ result, err := conn.ListNomenclatureGroupsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturegroupsv1-http-200) | Список в `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturegroupsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturegroupsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturegroupsv1-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturegroupsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturegroupsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureGroupsV1 HTTP 200
 
-Список в `groups`.
+List in `groups`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groups` | Группы, входящие в результат или конфигурацию. | массив [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | необязательное | — |
+| `groups` | Groups linked to or returned by the operation. | array of [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -312,38 +312,38 @@ if err != nil {
 
 ## RestoreNomenclatureGroupV1
 
-[К строке в таблице](#index-restorenomenclaturegroupv1)
+[Back to the operation table](#index-restorenomenclaturegroupv1)
 
 `POST /api/nomenclature/v1/group/restore`
 
-Восстанавливает данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Restores the `group` resource in Nomenclature.NomenclatureGroup.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorenomenclaturegroupv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1GroupRestoreRequest`](../../models.gen.go#L2496).
+Pass a [`NomenclatureV1GroupRestoreRequest`](../../models.gen.go#L2496) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
+The JSON model is [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
-| `recursively` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `groupIds` | IDs of group. | array of `string` (`uuid`) | required | — |
+| `recursively` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -353,9 +353,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1GroupRestoreRequest
@@ -366,33 +366,33 @@ result, err := conn.RestoreNomenclatureGroupV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturegroupv1-http-200) | Поля `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturegroupv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturegroupv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturegroupv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturegroupv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturegroupv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturegroupv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreNomenclatureGroupV1 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -402,59 +402,59 @@ if err != nil {
 
 ## UpdateNomenclatureGroupV1
 
-[К строке в таблице](#index-updatenomenclaturegroupv1)
+[Back to the operation table](#index-updatenomenclaturegroupv1)
 
 `POST /api/nomenclature/v1/group/update`
 
-Обновляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Updates the `group` resource in Nomenclature.NomenclatureGroup.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclaturegroupv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1GroupUpdateRequest`](../../models.gen.go#L2499).
+Pass a [`NomenclatureV1GroupUpdateRequest`](../../models.gen.go#L2499) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
+The JSON model is [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | обязательное | — |
-| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `groupArticle` | Data for group / article. | `string` | optional | — |
+| `groupId` | ID of group. | `string` (`uuid`) | required | — |
+| `includeInReport` | Includes `in` / report. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` (`uuid`) | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `visibilityFilter` | Data for `visibility` / filter. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -464,9 +464,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1GroupUpdateRequest
@@ -477,34 +477,34 @@ result, err := conn.UpdateNomenclatureGroupV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturegroupv1-http-200) | Поля `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturegroupv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturegroupv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturegroupv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclaturegroupv1-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturegroupv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturegroupv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturegroupv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureGroupV1 HTTP 200
 
-Поля `groupId`, `message`.
+Fields `groupId`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -514,58 +514,58 @@ if err != nil {
 
 ## CreateNomenclatureGroupV2
 
-[К строке в таблице](#index-createnomenclaturegroupv2)
+[Back to the operation table](#index-createnomenclaturegroupv2)
 
 `POST /api/nomenclature/v2/group/create`
 
-Создаёт данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Creates the `group` resource in Nomenclature.NomenclatureGroup.
 
 ```go
 CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreateRequest, timeoutSeconds *int) (*NomenclatureGroupCreateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclaturegroupv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2GroupCreateRequest`](../../models.gen.go#L2592).
+Pass a [`NomenclatureV2GroupCreateRequest`](../../models.gen.go#L2592) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
+The JSON model is [`NomenclatureGroupCreateRequest`](models-nomenclature.md#nomenclaturegroupcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
-| `position` | Данные — позиция или должность. | `integer` | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `groupArticle` | Data for group / article. | `string` | optional | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `includeInReport` | Includes `in` / report. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` (`uuid`) | optional | — |
+| `position` | Data for position. | `integer` | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `visibilityFilter` | Data for `visibility` / filter. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -574,9 +574,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2GroupCreateRequest
@@ -587,34 +587,34 @@ result, err := conn.CreateNomenclatureGroupV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturegroupv2-http-201) | Объект создан, поля `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturegroupv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturegroupv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturegroupv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclaturegroupv2-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturegroupv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturegroupv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturegroupv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureGroupV2 HTTP 201
 
-Объект создан, поля `groupId`, `message`.
+Resource created with fields `groupId`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -624,35 +624,35 @@ if err != nil {
 
 ## DeleteNomenclatureGroupV2
 
-[К строке в таблице](#index-deletenomenclaturegroupv2)
+[Back to the operation table](#index-deletenomenclaturegroupv2)
 
 `POST /api/nomenclature/v2/group/delete`
 
-Удаляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Deletes the `group` resource in Nomenclature.NomenclatureGroup.
 
 ```go
 DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDeleteRequest, timeoutSeconds *int) (*NomenclatureGroupDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclaturegroupv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2GroupDeleteRequest`](../../models.gen.go#L2595).
+Pass a [`NomenclatureV2GroupDeleteRequest`](../../models.gen.go#L2595) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
+The JSON model is [`NomenclatureGroupDeleteRequest`](models-nomenclature.md#nomenclaturegroupdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
+| `groupIds` | IDs of group. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -662,9 +662,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2GroupDeleteRequest
@@ -675,33 +675,33 @@ result, err := conn.DeleteNomenclatureGroupV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturegroupv2-http-200) | Поля `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturegroupv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturegroupv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturegroupv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturegroupv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturegroupv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturegroupv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureGroupV2 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -711,37 +711,37 @@ if err != nil {
 
 ## ListNomenclatureGroupsV2
 
-[К строке в таблице](#index-listnomenclaturegroupsv2)
+[Back to the operation table](#index-listnomenclaturegroupsv2)
 
 `POST /api/nomenclature/v2/group/list`
 
-Получает список данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Lists the `group` resource in Nomenclature.NomenclatureGroup.
 
 ```go
 ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListRequest, timeoutSeconds *int) (*NomenclatureGroupListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturegroupsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2GroupListRequest`](../../models.gen.go#L2598).
+Pass a [`NomenclatureV2GroupListRequest`](../../models.gen.go#L2598) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
+The JSON model is [`NomenclatureGroupListRequest`](models-nomenclature.md#nomenclaturegrouplistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. Допустимые значения от 1 до 1000. | `integer` | обязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
+| `filters` | Conditions that select records. | array of [`NomenclatureGroupV2Filter`](models-internal-document-nomenclature-group-v2.md#internal-document-nomenclature-group-v2-filter) | required | — |
+| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | required | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -753,9 +753,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2GroupListRequest
@@ -766,32 +766,32 @@ result, err := conn.ListNomenclatureGroupsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturegroupsv2-http-200) | Список в `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturegroupsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturegroupsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturegroupsv2-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturegroupsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturegroupsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureGroupsV2 HTTP 200
 
-Список в `groups`.
+List in `groups`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groups` | Группы, входящие в результат или конфигурацию. | массив [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | необязательное | — |
+| `groups` | Groups linked to or returned by the operation. | array of [`NomenclatureGroupResponse`](models-nomenclature.md#nomenclaturegroupresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -799,36 +799,36 @@ if err != nil {
 
 ## RestoreNomenclatureGroupV2
 
-[К строке в таблице](#index-restorenomenclaturegroupv2)
+[Back to the operation table](#index-restorenomenclaturegroupv2)
 
 `POST /api/nomenclature/v2/group/restore`
 
-Восстанавливает данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Restores the `group` resource in Nomenclature.NomenclatureGroup.
 
 ```go
 RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupRestoreRequest, timeoutSeconds *int) (*NomenclatureGroupUndeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorenomenclaturegroupv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2GroupRestoreRequest`](../../models.gen.go#L2601).
+Pass a [`NomenclatureV2GroupRestoreRequest`](../../models.gen.go#L2601) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
+The JSON model is [`NomenclatureGroupUndeleteRequest`](models-nomenclature.md#nomenclaturegroupundeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupIds` | Список идентификаторов — группа. | массив `string` (`uuid`) | обязательное | — |
-| `recursively` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `groupIds` | IDs of group. | array of `string` (`uuid`) | required | — |
+| `recursively` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -838,9 +838,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2GroupRestoreRequest
@@ -851,33 +851,33 @@ result, err := conn.RestoreNomenclatureGroupV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturegroupv2-http-200) | Поля `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturegroupv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturegroupv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturegroupv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturegroupv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturegroupv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturegroupv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreNomenclatureGroupV2 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -887,57 +887,57 @@ if err != nil {
 
 ## UpdateNomenclatureGroupV2
 
-[К строке в таблице](#index-updatenomenclaturegroupv2)
+[Back to the operation table](#index-updatenomenclaturegroupv2)
 
 `POST /api/nomenclature/v2/group/update`
 
-Обновляет данные ресурса `group` в группе «Nomenclature.NomenclatureGroup».
+Updates the `group` resource in Nomenclature.NomenclatureGroup.
 
 ```go
 UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdateRequest, timeoutSeconds *int) (*NomenclatureGroupUpdateResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclaturegroupv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2GroupUpdateRequest`](../../models.gen.go#L2604).
+Pass a [`NomenclatureV2GroupUpdateRequest`](../../models.gen.go#L2604) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
+The JSON model is [`NomenclatureGroupUpdateRequest`](models-nomenclature.md#nomenclaturegroupupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingCategoryId` | Идентификатор категории бухгалтерского учёта. | `string` (`uuid`) | необязательное | — |
-| `categoryId` | Идентификатор — категория. | `string` (`uuid`) | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `color` | Цвет записи или элемента интерфейса в формате соответствующей модели. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `customCategories` | Пользовательские категории товара. Пустой список или null обозначают отсутствие назначенных категорий. | массив [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | необязательное | — |
-| `defaultCourse` | Данные — значение по умолчанию / очерёдность подачи. | `integer` | необязательное | — |
-| `defaultMaximumStoreBalanceLevel` | Данные — значение по умолчанию / верхняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `defaultMinimumStoreBalanceLevel` | Данные — значение по умолчанию / нижняя граница / склад / остаток или баланс / `level`. | `number` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `fontColor` | Цвет текста на кнопке позиции в кассовом интерфейсе. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | необязательное | — |
-| `frontImageId` | Идентификатор — `front` / изображение. | `string` (`uuid`) | необязательное | — |
-| `groupArticle` | Данные — группа / артикул. | `string` | необязательное | — |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | обязательное | — |
-| `includeInReport` | Включает в выборку — `in` / отчёт. | `boolean` | необязательное | — |
-| `isFixedPrice` | Признак — `fixed` / цена. | `boolean` | необязательное | — |
-| `markupSettings` | Список — `markup` / настройки. | массив [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | необязательное | — |
-| `maximumStoreBalanceLevels` | Список — верхняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `minimumStoreBalanceLevels` | Список — нижняя граница / склад / остаток или баланс / `levels`. | массив [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` (`uuid`) | необязательное | — |
-| `priceMarkupPercent` | Доля в процентах — цена / `markup`. | `number` | необязательное | — |
-| `taxCategoryId` | Идентификатор — налог / категория. | `string` (`uuid`) | необязательное | — |
-| `visibilityFilter` | Данные — `visibility` / фильтр. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | необязательное | — |
+| `accountingCategoryId` | ID of the accounting category. | `string` (`uuid`) | optional | — |
+| `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `color` | Color associated with the record. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureGroupCustomCategory`](models-nomenclature.md#nomenclaturegroupcustomcategory) | optional | — |
+| `defaultCourse` | Data for default / course. | `integer` | optional | — |
+| `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
+| `defaultMinimumStoreBalanceLevel` | Data for default / minimum / store / balance / `level`. | `number` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `fontColor` | Text color for the visual presentation. | `allOf` ([`NomenclatureGroupRGBColor`](models-nomenclature.md#nomenclaturegrouprgbcolor)) | optional | — |
+| `frontImageId` | ID of `front` / image. | `string` (`uuid`) | optional | — |
+| `groupArticle` | Data for group / article. | `string` | optional | — |
+| `groupId` | ID of group. | `string` (`uuid`) | required | — |
+| `includeInReport` | Includes `in` / report. | `boolean` | optional | — |
+| `isFixedPrice` | Indicates `fixed` / price. | `boolean` | optional | — |
+| `markupSettings` | List of `markup` / settings. | array of [`NomenclatureGroupMarkupSetting`](models-nomenclature.md#nomenclaturegroupmarkupsetting) | optional | — |
+| `maximumStoreBalanceLevels` | List of maximum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `minimumStoreBalanceLevels` | List of minimum / store / balance / `levels`. | array of [`NomenclatureGroupStoreBalanceLevel`](models-nomenclature.md#nomenclaturegroupstorebalancelevel) | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` (`uuid`) | optional | — |
+| `priceMarkupPercent` | Percentage for price / `markup`. | `number` | optional | — |
+| `taxCategoryId` | ID of tax / category. | `string` (`uuid`) | optional | — |
+| `visibilityFilter` | Data for `visibility` / filter. | `allOf` ([`NomenclatureGroupOrganizationFilter`](models-nomenclature.md#nomenclaturegrouporganizationfilter)) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -947,9 +947,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2GroupUpdateRequest
@@ -960,34 +960,34 @@ result, err := conn.UpdateNomenclatureGroupV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturegroupv2-http-200) | Поля `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturegroupv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturegroupv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturegroupv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclaturegroupv2-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturegroupv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturegroupv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturegroupv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureGroupV2 HTTP 200
 
-Поля `groupId`, `message`.
+Fields `groupId`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `groupId` | Идентификатор — группа. | `string` (`uuid`) | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `groupId` | ID of group. | `string` (`uuid`) | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

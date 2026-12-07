@@ -2,87 +2,87 @@
 
 # Inventory.Counteragents
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/create` | [`CreateInventoryCounteragentsV1`](#createinventorycounteragentsv1) | [`InventoryV1CounteragentsCreateRequest`](models-create.md#createcounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [201](#createinventorycounteragentsv1-http-201) — Объект создан, поля `counteragentId` | [400](#createinventorycounteragentsv1-http-400), [401](#createinventorycounteragentsv1-http-401), [403](#createinventorycounteragentsv1-http-403), [405](#createinventorycounteragentsv1-http-405), [409](#createinventorycounteragentsv1-http-409), [429](#createinventorycounteragentsv1-http-429), [500](#createinventorycounteragentsv1-http-500), [502](#createinventorycounteragentsv1-http-502) |
-| <a name="index-getinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/get` | [`GetInventoryCounteragentsV1`](#getinventorycounteragentsv1) | [`InventoryV1CounteragentsGetRequest`](models-get.md#getcounteragentrequest) | [`*Counteragent`](models-counteragent.md#counteragent) | [200](#getinventorycounteragentsv1-http-200) — Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [400](#getinventorycounteragentsv1-http-400), [401](#getinventorycounteragentsv1-http-401), [403](#getinventorycounteragentsv1-http-403), [404](#getinventorycounteragentsv1-http-404), [405](#getinventorycounteragentsv1-http-405), [429](#getinventorycounteragentsv1-http-429), [500](#getinventorycounteragentsv1-http-500) |
-| <a name="index-listinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/list` | [`ListInventoryCounteragentsV1`](#listinventorycounteragentsv1) | [`InventoryV1CounteragentsListRequest`](models-get.md#getcounteragentsrequest) | [`*GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [200](#listinventorycounteragentsv1-http-200) — Список в `counteragents` | [400](#listinventorycounteragentsv1-http-400), [401](#listinventorycounteragentsv1-http-401), [403](#listinventorycounteragentsv1-http-403), [405](#listinventorycounteragentsv1-http-405), [429](#listinventorycounteragentsv1-http-429), [500](#listinventorycounteragentsv1-http-500) |
-| <a name="index-createinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/create` | [`CreateInventoryCounteragentsPricelistV1`](#createinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistCreateRequest`](models-supplier.md#supplierpricelistcreaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#createinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventorycounteragentspricelistv1-http-400), [401](#createinventorycounteragentspricelistv1-http-401), [403](#createinventorycounteragentspricelistv1-http-403), [404](#createinventorycounteragentspricelistv1-http-404), [405](#createinventorycounteragentspricelistv1-http-405), [429](#createinventorycounteragentspricelistv1-http-429), [500](#createinventorycounteragentspricelistv1-http-500), [502](#createinventorycounteragentspricelistv1-http-502), [504](#createinventorycounteragentspricelistv1-http-504) |
-| <a name="index-deleteinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/delete` | [`DeleteInventoryCounteragentsPricelistV1`](#deleteinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest) | [`*SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [200](#deleteinventorycounteragentspricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventorycounteragentspricelistv1-http-400), [401](#deleteinventorycounteragentspricelistv1-http-401), [403](#deleteinventorycounteragentspricelistv1-http-403), [404](#deleteinventorycounteragentspricelistv1-http-404), [405](#deleteinventorycounteragentspricelistv1-http-405), [429](#deleteinventorycounteragentspricelistv1-http-429), [500](#deleteinventorycounteragentspricelistv1-http-500), [502](#deleteinventorycounteragentspricelistv1-http-502), [504](#deleteinventorycounteragentspricelistv1-http-504) |
-| <a name="index-listinventorycounteragentspricelistsv1"></a> `POST /api/inventory/v1/counteragents/pricelist/list` | [`ListInventoryCounteragentsPricelistsV1`](#listinventorycounteragentspricelistsv1) | [`InventoryV1CounteragentsPricelistListRequest`](models-get.md#getpricelistrequest) | [`*GetPriceListResponse`](models-get.md#getpricelistresponse) | [200](#listinventorycounteragentspricelistsv1-http-200) — Список в `items` | [400](#listinventorycounteragentspricelistsv1-http-400), [401](#listinventorycounteragentspricelistsv1-http-401), [403](#listinventorycounteragentspricelistsv1-http-403), [404](#listinventorycounteragentspricelistsv1-http-404), [405](#listinventorycounteragentspricelistsv1-http-405), [429](#listinventorycounteragentspricelistsv1-http-429), [500](#listinventorycounteragentspricelistsv1-http-500) |
-| <a name="index-updateinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/update` | [`UpdateInventoryCounteragentsPricelistV1`](#updateinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#updateinventorycounteragentspricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventorycounteragentspricelistv1-http-400), [401](#updateinventorycounteragentspricelistv1-http-401), [403](#updateinventorycounteragentspricelistv1-http-403), [404](#updateinventorycounteragentspricelistv1-http-404), [405](#updateinventorycounteragentspricelistv1-http-405), [429](#updateinventorycounteragentspricelistv1-http-429), [500](#updateinventorycounteragentspricelistv1-http-500), [502](#updateinventorycounteragentspricelistv1-http-502), [504](#updateinventorycounteragentspricelistv1-http-504) |
-| <a name="index-updateinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/update` | [`UpdateInventoryCounteragentsV1`](#updateinventorycounteragentsv1) | [`InventoryV1CounteragentsUpdateRequest`](models-update.md#updatecounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [200](#updateinventorycounteragentsv1-http-200) — Поля `counteragentId` | [400](#updateinventorycounteragentsv1-http-400), [401](#updateinventorycounteragentsv1-http-401), [403](#updateinventorycounteragentsv1-http-403), [404](#updateinventorycounteragentsv1-http-404), [405](#updateinventorycounteragentsv1-http-405), [409](#updateinventorycounteragentsv1-http-409), [429](#updateinventorycounteragentsv1-http-429), [500](#updateinventorycounteragentsv1-http-500), [502](#updateinventorycounteragentsv1-http-502) |
+| <a name="index-createinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/create` | [`CreateInventoryCounteragentsV1`](#createinventorycounteragentsv1) | [`InventoryV1CounteragentsCreateRequest`](models-create.md#createcounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [201](#createinventorycounteragentsv1-http-201) — Resource created with fields `counteragentId` | [400](#createinventorycounteragentsv1-http-400), [401](#createinventorycounteragentsv1-http-401), [403](#createinventorycounteragentsv1-http-403), [405](#createinventorycounteragentsv1-http-405), [409](#createinventorycounteragentsv1-http-409), [429](#createinventorycounteragentsv1-http-429), [500](#createinventorycounteragentsv1-http-500), [502](#createinventorycounteragentsv1-http-502) |
+| <a name="index-getinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/get` | [`GetInventoryCounteragentsV1`](#getinventorycounteragentsv1) | [`InventoryV1CounteragentsGetRequest`](models-get.md#getcounteragentrequest) | [`*Counteragent`](models-counteragent.md#counteragent) | [200](#getinventorycounteragentsv1-http-200) — Fields `cardNumber`, `cellPhone`, `client` and 14 more | [400](#getinventorycounteragentsv1-http-400), [401](#getinventorycounteragentsv1-http-401), [403](#getinventorycounteragentsv1-http-403), [404](#getinventorycounteragentsv1-http-404), [405](#getinventorycounteragentsv1-http-405), [429](#getinventorycounteragentsv1-http-429), [500](#getinventorycounteragentsv1-http-500) |
+| <a name="index-listinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/list` | [`ListInventoryCounteragentsV1`](#listinventorycounteragentsv1) | [`InventoryV1CounteragentsListRequest`](models-get.md#getcounteragentsrequest) | [`*GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [200](#listinventorycounteragentsv1-http-200) — List in `counteragents` | [400](#listinventorycounteragentsv1-http-400), [401](#listinventorycounteragentsv1-http-401), [403](#listinventorycounteragentsv1-http-403), [405](#listinventorycounteragentsv1-http-405), [429](#listinventorycounteragentsv1-http-429), [500](#listinventorycounteragentsv1-http-500) |
+| <a name="index-createinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/create` | [`CreateInventoryCounteragentsPricelistV1`](#createinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistCreateRequest`](models-supplier.md#supplierpricelistcreaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#createinventorycounteragentspricelistv1-http-200) — Fields `messages`, `priceListId` | [400](#createinventorycounteragentspricelistv1-http-400), [401](#createinventorycounteragentspricelistv1-http-401), [403](#createinventorycounteragentspricelistv1-http-403), [404](#createinventorycounteragentspricelistv1-http-404), [405](#createinventorycounteragentspricelistv1-http-405), [429](#createinventorycounteragentspricelistv1-http-429), [500](#createinventorycounteragentspricelistv1-http-500), [502](#createinventorycounteragentspricelistv1-http-502), [504](#createinventorycounteragentspricelistv1-http-504) |
+| <a name="index-deleteinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/delete` | [`DeleteInventoryCounteragentsPricelistV1`](#deleteinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest) | [`*SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [200](#deleteinventorycounteragentspricelistv1-http-200) — Fields `priceListId` | [400](#deleteinventorycounteragentspricelistv1-http-400), [401](#deleteinventorycounteragentspricelistv1-http-401), [403](#deleteinventorycounteragentspricelistv1-http-403), [404](#deleteinventorycounteragentspricelistv1-http-404), [405](#deleteinventorycounteragentspricelistv1-http-405), [429](#deleteinventorycounteragentspricelistv1-http-429), [500](#deleteinventorycounteragentspricelistv1-http-500), [502](#deleteinventorycounteragentspricelistv1-http-502), [504](#deleteinventorycounteragentspricelistv1-http-504) |
+| <a name="index-listinventorycounteragentspricelistsv1"></a> `POST /api/inventory/v1/counteragents/pricelist/list` | [`ListInventoryCounteragentsPricelistsV1`](#listinventorycounteragentspricelistsv1) | [`InventoryV1CounteragentsPricelistListRequest`](models-get.md#getpricelistrequest) | [`*GetPriceListResponse`](models-get.md#getpricelistresponse) | [200](#listinventorycounteragentspricelistsv1-http-200) — List in `items` | [400](#listinventorycounteragentspricelistsv1-http-400), [401](#listinventorycounteragentspricelistsv1-http-401), [403](#listinventorycounteragentspricelistsv1-http-403), [404](#listinventorycounteragentspricelistsv1-http-404), [405](#listinventorycounteragentspricelistsv1-http-405), [429](#listinventorycounteragentspricelistsv1-http-429), [500](#listinventorycounteragentspricelistsv1-http-500) |
+| <a name="index-updateinventorycounteragentspricelistv1"></a> `POST /api/inventory/v1/counteragents/pricelist/update` | [`UpdateInventoryCounteragentsPricelistV1`](#updateinventorycounteragentspricelistv1) | [`InventoryV1CounteragentsPricelistUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest) | [`*SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [200](#updateinventorycounteragentspricelistv1-http-200) — Fields `messages`, `priceListId` | [400](#updateinventorycounteragentspricelistv1-http-400), [401](#updateinventorycounteragentspricelistv1-http-401), [403](#updateinventorycounteragentspricelistv1-http-403), [404](#updateinventorycounteragentspricelistv1-http-404), [405](#updateinventorycounteragentspricelistv1-http-405), [429](#updateinventorycounteragentspricelistv1-http-429), [500](#updateinventorycounteragentspricelistv1-http-500), [502](#updateinventorycounteragentspricelistv1-http-502), [504](#updateinventorycounteragentspricelistv1-http-504) |
+| <a name="index-updateinventorycounteragentsv1"></a> `POST /api/inventory/v1/counteragents/update` | [`UpdateInventoryCounteragentsV1`](#updateinventorycounteragentsv1) | [`InventoryV1CounteragentsUpdateRequest`](models-update.md#updatecounteragentrequest) | [`*SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [200](#updateinventorycounteragentsv1-http-200) — Fields `counteragentId` | [400](#updateinventorycounteragentsv1-http-400), [401](#updateinventorycounteragentsv1-http-401), [403](#updateinventorycounteragentsv1-http-403), [404](#updateinventorycounteragentsv1-http-404), [405](#updateinventorycounteragentsv1-http-405), [409](#updateinventorycounteragentsv1-http-409), [429](#updateinventorycounteragentsv1-http-429), [500](#updateinventorycounteragentsv1-http-500), [502](#updateinventorycounteragentsv1-http-502) |
 
 ## CreateInventoryCounteragentsV1
 
-[К строке в таблице](#index-createinventorycounteragentsv1)
+[Back to the operation table](#index-createinventorycounteragentsv1)
 
 `POST /api/inventory/v1/counteragents/create`
 
-Создаёт данные ресурса `counteragents` в группе «Inventory.Counteragents».
+Creates the `counteragents` resource in Inventory.Counteragents.
 
 ```go
 CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorycounteragentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsCreateRequest`](../../models.gen.go#L2004).
+Pass a [`InventoryV1CounteragentsCreateRequest`](../../models.gen.go#L2004) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CreateCounteragentRequest`](models-create.md#createcounteragentrequest).
+The JSON model is [`CreateCounteragentRequest`](models-create.md#createcounteragentrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `actualAddress` | Данные — `actual` / адрес. | `string` | необязательное | — |
-| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `string` | необязательное | — |
-| `bank` | Данные — банк. | `string` | необязательное | — |
-| `bankCity` | Данные — банк / город. | `string` | необязательное | — |
-| `bik` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
-| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `company` | Данные — компания. | `string` | необязательное | — |
-| `correspondentAccount` | Данные — `correspondent` / счёт. | `string` | необязательное | — |
-| `departmentCodes` | Список — подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `gln` | Глобальный номер местоположения контрагента. Null обозначает, что номер не задан. | `string` | необязательное | — |
-| `iban` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `inn` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `kpp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `legalAddress` | Данные — `legal` / адрес. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `okdp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `okpo` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `preferredDepartmentCode` | Код — `preferred` / подразделение. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | необязательное | — |
-| `registrationNumber` | Номер — `registration`. | `string` | необязательное | — |
-| `responsibleForDepartmentCodes` | Список — `responsible` / `for` / подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
-| `settlementAccount` | Данные — `settlement` / счёт. | `string` | необязательное | — |
-| `snils` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
-| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
-| `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+| `actualAddress` | Data for `actual` / address. | `string` | optional | — |
+| `address` | Address of the record. The linked model defines its components. | `string` | optional | — |
+| `bank` | Data for bank. | `string` | optional | — |
+| `bankCity` | Data for bank / city. | `string` | optional | — |
+| `bik` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `cellPhone` | Data for `cell` / phone. | `string` | optional | — |
+| `client` | Flag for client. | `boolean` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `company` | Data for company. | `string` | optional | — |
+| `correspondentAccount` | Data for `correspondent` / account. | `string` | optional | — |
+| `departmentCodes` | List of department / `codes`. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | array of `string` (`uuid`) | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `employee` | Flag for employee. | `boolean` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `gln` | Global Location Number for the party or location. | `string` | optional | — |
+| `iban` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `inn` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `kpp` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `legalAddress` | Data for `legal` / address. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `note` | Data for note. | `string` | optional | — |
+| `okdp` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `okpo` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `preferredDepartmentCode` | Code for `preferred` / department. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | optional | — |
+| `registrationNumber` | Number for `registration`. | `string` | optional | — |
+| `responsibleForDepartmentCodes` | List of `responsible` / `for` / department / `codes`. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | array of `string` (`uuid`) | optional | — |
+| `settlementAccount` | Data for `settlement` / account. | `string` | optional | — |
+| `snils` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `supplier` | Flag for supplier. | `boolean` | optional | — |
+| `supplierType` | Type of supplier. | `string` | optional | — |
+| `swiftBic` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `taxpayerIdNumber` | Number for `taxpayerid`. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -92,9 +92,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsCreateRequest
@@ -105,35 +105,35 @@ result, err := conn.CreateInventoryCounteragentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorycounteragentsv1-http-201) | Объект создан, поля `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createinventorycounteragentsv1-http-409"></a> Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorycounteragentsv1-http-201) | Resource created with fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createinventorycounteragentsv1-http-409"></a> A counterparty with matching unique fields already exists. Check the code, GLN, tax ID, and name. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryCounteragentsV1 HTTP 201
 
-Объект создан, поля `counteragentId`.
+Resource created with fields `counteragentId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. См. [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | необязательное | — |
+| `counteragentId` | ID of counterparty. See [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -141,36 +141,36 @@ if err != nil {
 
 ## GetInventoryCounteragentsV1
 
-[К строке в таблице](#index-getinventorycounteragentsv1)
+[Back to the operation table](#index-getinventorycounteragentsv1)
 
 `POST /api/inventory/v1/counteragents/get`
 
-Читает данные ресурса `counteragents` в группе «Inventory.Counteragents».
+Reads the `counteragents` resource in Inventory.Counteragents.
 
 ```go
 GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsGetRequest, timeoutSeconds *int) (*Counteragent, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorycounteragentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsGetRequest`](../../models.gen.go#L2007).
+Pass a [`InventoryV1CounteragentsGetRequest`](../../models.gen.go#L2007) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetCounteragentRequest`](models-get.md#getcounteragentrequest).
+The JSON model is [`GetCounteragentRequest`](models-get.md#getcounteragentrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. См. [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `counteragentId` | ID of counterparty. See [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -179,9 +179,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsGetRequest
@@ -192,51 +192,51 @@ result, err := conn.GetInventoryCounteragentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorycounteragentsv1-http-200) | Поля `cardNumber`, `cellPhone`, `client` и ещё 14 | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3431) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorycounteragentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventorycounteragentsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorycounteragentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorycounteragentsv1-http-200) | Fields `cardNumber`, `cellPhone`, `client` and 14 more | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3431) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventorycounteragentsv1-http-404"></a> Resource not found (counterparty). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorycounteragentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorycounteragentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorycounteragentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryCounteragentsV1 HTTP 200
 
-Поля `cardNumber`, `cellPhone`, `client` и ещё 14.
+Fields `cardNumber`, `cellPhone`, `client` and 14 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
-| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `company` | Данные — компания. | `string` | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
-| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
-| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `cellPhone` | Data for `cell` / phone. | `string` | optional | — |
+| `client` | Flag for client. | `boolean` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `company` | Data for company. | `string` | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `employee` | Flag for employee. | `boolean` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `supplier` | Flag for supplier. | `boolean` | optional | — |
+| `supplierType` | Type of supplier. | `string` | optional | — |
+| `taxpayerIdNumber` | Number for `taxpayerid`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -247,39 +247,39 @@ if err != nil {
 
 ## ListInventoryCounteragentsV1
 
-[К строке в таблице](#index-listinventorycounteragentsv1)
+[Back to the operation table](#index-listinventorycounteragentsv1)
 
 `POST /api/inventory/v1/counteragents/list`
 
-Получает список данные ресурса `counteragents` в группе «Inventory.Counteragents».
+Lists the `counteragents` resource in Inventory.Counteragents.
 
 ```go
 ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsListRequest, timeoutSeconds *int) (*GetCounteragentsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorycounteragentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsListRequest`](../../models.gen.go#L2010).
+Pass a [`InventoryV1CounteragentsListRequest`](../../models.gen.go#L2010) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetCounteragentsRequest`](models-get.md#getcounteragentsrequest).
+The JSON model is [`GetCounteragentsRequest`](models-get.md#getcounteragentsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | массив `string` | необязательное | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -287,9 +287,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsListRequest
@@ -300,34 +300,34 @@ result, err := conn.ListInventoryCounteragentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorycounteragentsv1-http-200) | Список в `counteragents` | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5448) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorycounteragentsv1-http-200) | List in `counteragents` | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5448) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryCounteragentsV1 HTTP 200
 
-Список в `counteragents`.
+List in `counteragents`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragents` | Подробности приведены в описании схемы OpenAPI. | массив [`Counteragent`](models-counteragent.md#counteragent) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `counteragents` | See the OpenAPI schema description for details. | array of [`Counteragent`](models-counteragent.md#counteragent) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -337,41 +337,41 @@ if err != nil {
 
 ## CreateInventoryCounteragentsPricelistV1
 
-[К строке в таблице](#index-createinventorycounteragentspricelistv1)
+[Back to the operation table](#index-createinventorycounteragentspricelistv1)
 
 `POST /api/inventory/v1/counteragents/pricelist/create`
 
-Создаёт данные ресурса `pricelist` в группе «Inventory.Counteragents».
+Creates the `pricelist` resource in Inventory.Counteragents.
 
 ```go
 CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistCreateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorycounteragentspricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistCreateRequest`](../../models.gen.go#L2013).
+Pass a [`InventoryV1CounteragentsPricelistCreateRequest`](../../models.gen.go#L2013) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SupplierPriceListCreateRequest`](models-supplier.md#supplierpricelistcreaterequest).
+The JSON model is [`SupplierPriceListCreateRequest`](models-supplier.md#supplierpricelistcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. | `string` (`uuid`) | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
-| `deleteWithSameDate` | Дата — `deletewithsame`. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `counteragentId` | ID of counterparty. | `string` (`uuid`) | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | optional | — |
+| `deleteWithSameDate` | Date for `deletewithsame`. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `saveWithErrors` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -379,9 +379,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsPricelistCreateRequest
@@ -392,37 +392,37 @@ result, err := conn.CreateInventoryCounteragentsPricelistV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createinventorycounteragentspricelistv1-http-200) | Поля `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentspricelistv1-http-400"></a> Syrve отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="createinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createinventorycounteragentspricelistv1-http-404"></a> Resource not found (counterparty). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorycounteragentspricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorycounteragentspricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorycounteragentspricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventorycounteragentspricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="createinventorycounteragentspricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryCounteragentsPricelistV1 HTTP 200
 
-Поля `messages`, `priceListId`.
+Fields `messages`, `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `messages` | See the OpenAPI schema description for details. | array of `string` | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -430,36 +430,36 @@ if err != nil {
 
 ## DeleteInventoryCounteragentsPricelistV1
 
-[К строке в таблице](#index-deleteinventorycounteragentspricelistv1)
+[Back to the operation table](#index-deleteinventorycounteragentspricelistv1)
 
 `POST /api/inventory/v1/counteragents/pricelist/delete`
 
-Удаляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
+Deletes the `pricelist` resource in Inventory.Counteragents.
 
 ```go
 DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistDeleteRequest, timeoutSeconds *int) (*SupplierPriceListDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventorycounteragentspricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistDeleteRequest`](../../models.gen.go#L2016).
+Pass a [`InventoryV1CounteragentsPricelistDeleteRequest`](../../models.gen.go#L2016) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SupplierPriceListDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest).
+The JSON model is [`SupplierPriceListDeleteRequest`](models-supplier.md#supplierpricelistdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -467,9 +467,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsPricelistDeleteRequest
@@ -480,36 +480,36 @@ result, err := conn.DeleteInventoryCounteragentsPricelistV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorycounteragentspricelistv1-http-200) | Поля `priceListId` | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13243) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorycounteragentspricelistv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deleteinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deleteinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="deleteinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventorycounteragentspricelistv1-http-200) | Fields `priceListId` | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13243) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteinventorycounteragentspricelistv1-http-404"></a> Resource not found (price list). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorycounteragentspricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorycounteragentspricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorycounteragentspricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteinventorycounteragentspricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="deleteinventorycounteragentspricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryCounteragentsPricelistV1 HTTP 200
 
-Поля `priceListId`.
+Fields `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -517,35 +517,35 @@ if err != nil {
 
 ## ListInventoryCounteragentsPricelistsV1
 
-[К строке в таблице](#index-listinventorycounteragentspricelistsv1)
+[Back to the operation table](#index-listinventorycounteragentspricelistsv1)
 
 `POST /api/inventory/v1/counteragents/pricelist/list`
 
-Получает список данные ресурса `pricelist` в группе «Inventory.Counteragents».
+Lists the `pricelist` resource in Inventory.Counteragents.
 
 ```go
 ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1CounteragentsPricelistListRequest, timeoutSeconds *int) (*GetPriceListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorycounteragentspricelistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistListRequest`](../../models.gen.go#L2019).
+Pass a [`InventoryV1CounteragentsPricelistListRequest`](../../models.gen.go#L2019) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetPriceListRequest`](models-get.md#getpricelistrequest).
+The JSON model is [`GetPriceListRequest`](models-get.md#getpricelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. | `string` | обязательное | — |
+| `counteragentId` | ID of counterparty. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -553,9 +553,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsPricelistListRequest
@@ -566,34 +566,34 @@ result, err := conn.ListInventoryCounteragentsPricelistsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorycounteragentspricelistsv1-http-200) | Список в `items` | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5526) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentspricelistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentspricelistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentspricelistsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listinventorycounteragentspricelistsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentspricelistsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentspricelistsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentspricelistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorycounteragentspricelistsv1-http-200) | List in `items` | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5526) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentspricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentspricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentspricelistsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listinventorycounteragentspricelistsv1-http-404"></a> Resource not found (counterparty). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycounteragentspricelistsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycounteragentspricelistsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycounteragentspricelistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryCounteragentsPricelistsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceListItem`](models-price.md#pricelistitem) | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PriceListItem`](models-price.md#pricelistitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -605,41 +605,41 @@ if err != nil {
 
 ## UpdateInventoryCounteragentsPricelistV1
 
-[К строке в таблице](#index-updateinventorycounteragentspricelistv1)
+[Back to the operation table](#index-updateinventorycounteragentspricelistv1)
 
 `POST /api/inventory/v1/counteragents/pricelist/update`
 
-Обновляет данные ресурса `pricelist` в группе «Inventory.Counteragents».
+Updates the `pricelist` resource in Inventory.Counteragents.
 
 ```go
 UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1CounteragentsPricelistUpdateRequest, timeoutSeconds *int) (*SupplierPriceListSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorycounteragentspricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsPricelistUpdateRequest`](../../models.gen.go#L2022).
+Pass a [`InventoryV1CounteragentsPricelistUpdateRequest`](../../models.gen.go#L2022) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SupplierPriceListUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest).
+The JSON model is [`SupplierPriceListUpdateRequest`](models-supplier.md#supplierpricelistupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. | `string` (`uuid`) | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `counteragentId` | ID of counterparty. | `string` (`uuid`) | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SupplierPriceListItemRequest`](models-supplier.md#supplierpricelistitemrequest) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
+| `saveWithErrors` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -647,9 +647,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsPricelistUpdateRequest
@@ -660,37 +660,37 @@ result, err := conn.UpdateInventoryCounteragentsPricelistV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorycounteragentspricelistv1-http-200) | Поля `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentspricelistv1-http-400"></a> Syrve отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentspricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentspricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentspricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentspricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentspricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentspricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentspricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="updateinventorycounteragentspricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentspricelistv1-http-404"></a> Resource not found (price list). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentspricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentspricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentspricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentspricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="updateinventorycounteragentspricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryCounteragentsPricelistV1 HTTP 200
 
-Поля `messages`, `priceListId`.
+Fields `messages`, `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `messages` | See the OpenAPI schema description for details. | array of `string` | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -698,71 +698,71 @@ if err != nil {
 
 ## UpdateInventoryCounteragentsV1
 
-[К строке в таблице](#index-updateinventorycounteragentsv1)
+[Back to the operation table](#index-updateinventorycounteragentsv1)
 
 `POST /api/inventory/v1/counteragents/update`
 
-Обновляет данные ресурса `counteragents` в группе «Inventory.Counteragents».
+Updates the `counteragents` resource in Inventory.Counteragents.
 
 ```go
 UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsUpdateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorycounteragentsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CounteragentsUpdateRequest`](../../models.gen.go#L2025).
+Pass a [`InventoryV1CounteragentsUpdateRequest`](../../models.gen.go#L2025) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`UpdateCounteragentRequest`](models-update.md#updatecounteragentrequest).
+The JSON model is [`UpdateCounteragentRequest`](models-update.md#updatecounteragentrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `actualAddress` | Данные — `actual` / адрес. | `string` | необязательное | — |
-| `address` | Адрес объекта. Состав адреса зависит от связанной модели. | `string` | необязательное | — |
-| `bank` | Данные — банк. | `string` | необязательное | — |
-| `bankCity` | Данные — банк / город. | `string` | необязательное | — |
-| `bik` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `cellPhone` | Данные — `cell` / телефон. | `string` | необязательное | — |
-| `client` | Признак — клиент интеграции. | `boolean` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `company` | Данные — компания. | `string` | необязательное | — |
-| `correspondentAccount` | Данные — `correspondent` / счёт. | `string` | необязательное | — |
-| `counteragentId` | Идентификатор — контрагент. См. [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | обязательное | — |
-| `departmentCodes` | Список — подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `employee` | Признак — сотрудник. | `boolean` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `gln` | Глобальный номер местоположения контрагента. Null обозначает, что номер не задан. | `string` | необязательное | — |
-| `iban` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `inn` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `kpp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `legalAddress` | Данные — `legal` / адрес. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `okdp` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `okpo` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `preferredDepartmentCode` | Код — `preferred` / подразделение. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | необязательное | — |
-| `registrationNumber` | Номер — `registration`. | `string` | необязательное | — |
-| `responsibleForDepartmentCodes` | Список — `responsible` / `for` / подразделение / `codes`. См. [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | массив `string` (`uuid`) | необязательное | — |
-| `settlementAccount` | Данные — `settlement` / счёт. | `string` | необязательное | — |
-| `snils` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `supplier` | Признак — поставщик. | `boolean` | необязательное | — |
-| `supplierType` | Вид — поставщик. | `string` | необязательное | — |
-| `swiftBic` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `taxpayerIdNumber` | Номер — `taxpayerid`. | `string` | необязательное | — |
+| `actualAddress` | Data for `actual` / address. | `string` | optional | — |
+| `address` | Address of the record. The linked model defines its components. | `string` | optional | — |
+| `bank` | Data for bank. | `string` | optional | — |
+| `bankCity` | Data for bank / city. | `string` | optional | — |
+| `bik` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `cellPhone` | Data for `cell` / phone. | `string` | optional | — |
+| `client` | Flag for client. | `boolean` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `company` | Data for company. | `string` | optional | — |
+| `correspondentAccount` | Data for `correspondent` / account. | `string` | optional | — |
+| `counteragentId` | ID of counterparty. See [ListInventoryCounteragentsV1](inventory-counteragents.md#listinventorycounteragentsv1). | `string` (`uuid`) | required | — |
+| `departmentCodes` | List of department / `codes`. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | array of `string` (`uuid`) | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `employee` | Flag for employee. | `boolean` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `gln` | Global Location Number for the party or location. | `string` | optional | — |
+| `iban` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `inn` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `kpp` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `legalAddress` | Data for `legal` / address. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `note` | Data for note. | `string` | optional | — |
+| `okdp` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `okpo` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `preferredDepartmentCode` | Code for `preferred` / department. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | `string` (`uuid`) | optional | — |
+| `registrationNumber` | Number for `registration`. | `string` | optional | — |
+| `responsibleForDepartmentCodes` | List of `responsible` / `for` / department / `codes`. See [GetInventoryOrganizationsTreeV1](inventory-organizations.md#getinventoryorganizationstreev1). | array of `string` (`uuid`) | optional | — |
+| `settlementAccount` | Data for `settlement` / account. | `string` | optional | — |
+| `snils` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `supplier` | Flag for supplier. | `boolean` | optional | — |
+| `supplierType` | Type of supplier. | `string` | optional | — |
+| `swiftBic` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `taxpayerIdNumber` | Number for `taxpayerid`. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -773,9 +773,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CounteragentsUpdateRequest
@@ -786,36 +786,36 @@ result, err := conn.UpdateInventoryCounteragentsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorycounteragentsv1-http-200) | Поля `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentsv1-http-404"></a> Не найдена сущность «контрагент». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updateinventorycounteragentsv1-http-409"></a> Контрагент с совпадающими уникальными реквизитами уже существует. Проверьте код, GLN, ИНН и имя. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorycounteragentsv1-http-200) | Fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateinventorycounteragentsv1-http-404"></a> Resource not found (counterparty). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorycounteragentsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorycounteragentsv1-http-409"></a> A counterparty with matching unique fields already exists. Check the code, GLN, tax ID, and name. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorycounteragentsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorycounteragentsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorycounteragentsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryCounteragentsV1 HTTP 200
 
-Поля `counteragentId`.
+Fields `counteragentId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `counteragentId` | Идентификатор — контрагент. См. [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | необязательное | — |
+| `counteragentId` | ID of counterparty. See [GetInventoryCounteragentsV1](inventory-counteragents.md#getinventorycounteragentsv1). | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

@@ -2,50 +2,50 @@
 
 # Platform.Events
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listplatformeventsv1"></a> `POST /api/platform/v1/events/list` | [`ListPlatformEventsV1`](#listplatformeventsv1) | [`PlatformV1EventsListRequest`](models-event.md#eventlistrequest) | [`*EventListResponse`](models-event.md#eventlistresponse) | [200](#listplatformeventsv1-http-200) — Список в `items` | [400](#listplatformeventsv1-http-400), [401](#listplatformeventsv1-http-401), [403](#listplatformeventsv1-http-403), [429](#listplatformeventsv1-http-429), [500](#listplatformeventsv1-http-500), [502](#listplatformeventsv1-http-502) |
-| <a name="index-listplatformeventsmetadatasv1"></a> `POST /api/platform/v1/events/metadata/list` | [`ListPlatformEventsMetadatasV1`](#listplatformeventsmetadatasv1) | [`PlatformV1EventsMetadataListRequest`](models-event.md#eventmetadatalistrequest) | [`*EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [200](#listplatformeventsmetadatasv1-http-200) — Список в `eventGroups` | [400](#listplatformeventsmetadatasv1-http-400), [401](#listplatformeventsmetadatasv1-http-401), [403](#listplatformeventsmetadatasv1-http-403), [429](#listplatformeventsmetadatasv1-http-429), [500](#listplatformeventsmetadatasv1-http-500), [502](#listplatformeventsmetadatasv1-http-502) |
+| <a name="index-listplatformeventsv1"></a> `POST /api/platform/v1/events/list` | [`ListPlatformEventsV1`](#listplatformeventsv1) | [`PlatformV1EventsListRequest`](models-event.md#eventlistrequest) | [`*EventListResponse`](models-event.md#eventlistresponse) | [200](#listplatformeventsv1-http-200) — List in `items` | [400](#listplatformeventsv1-http-400), [401](#listplatformeventsv1-http-401), [403](#listplatformeventsv1-http-403), [429](#listplatformeventsv1-http-429), [500](#listplatformeventsv1-http-500), [502](#listplatformeventsv1-http-502) |
+| <a name="index-listplatformeventsmetadatasv1"></a> `POST /api/platform/v1/events/metadata/list` | [`ListPlatformEventsMetadatasV1`](#listplatformeventsmetadatasv1) | [`PlatformV1EventsMetadataListRequest`](models-event.md#eventmetadatalistrequest) | [`*EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [200](#listplatformeventsmetadatasv1-http-200) — List in `eventGroups` | [400](#listplatformeventsmetadatasv1-http-400), [401](#listplatformeventsmetadatasv1-http-401), [403](#listplatformeventsmetadatasv1-http-403), [429](#listplatformeventsmetadatasv1-http-429), [500](#listplatformeventsmetadatasv1-http-500), [502](#listplatformeventsmetadatasv1-http-502) |
 
 ## ListPlatformEventsV1
 
-[К строке в таблице](#index-listplatformeventsv1)
+[Back to the operation table](#index-listplatformeventsv1)
 
 `POST /api/platform/v1/events/list`
 
-Получает список данные ресурса `events` в группе «Platform.Events».
+Lists the `events` resource in Platform.Events.
 
 ```go
 ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListRequest, timeoutSeconds *int) (*EventListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listplatformeventsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PlatformV1EventsListRequest`](../../models.gen.go#L2679).
+Pass a [`PlatformV1EventsListRequest`](../../models.gen.go#L2679) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EventListRequest`](models-event.md#eventlistrequest).
+The JSON model is [`EventListRequest`](models-event.md#eventlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `eventTypes` | Список — событие / `types`. | массив `string` | необязательное | — |
-| `fromRevision` | Ревизия — начальная граница или источник. | `integer` | необязательное | `minimum=0` |
-| `fromTime` | Время — начальная граница или источник. | `string` (`date-time`) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `toTime` | Время — конечная граница или получатель. | `string` (`date-time`) | необязательное | — |
+| `eventTypes` | List of event / `types`. | array of `string` | optional | — |
+| `fromRevision` | Revision of from. | `integer` | optional | `minimum=0` |
+| `fromTime` | Time for from. | `string` (`date-time`) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `toTime` | Time for to. | `string` (`date-time`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -53,9 +53,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PlatformV1EventsListRequest
@@ -66,35 +66,35 @@ result, err := conn.ListPlatformEventsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listplatformeventsv1-http-200) | Список в `items` | [`EventListResponse`](models-event.md#eventlistresponse) | [`*EventListResponse`](../../api.gen.go#L4514) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listplatformeventsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listplatformeventsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listplatformeventsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listplatformeventsv1-http-200) | List in `items` | [`EventListResponse`](models-event.md#eventlistresponse) | [`*EventListResponse`](../../api.gen.go#L4514) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listplatformeventsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listplatformeventsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listplatformeventsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListPlatformEventsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`EventListItem`](models-event.md#eventlistitem) | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`EventListItem`](models-event.md#eventlistitem) | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -109,41 +109,41 @@ if err != nil {
 
 ## ListPlatformEventsMetadatasV1
 
-[К строке в таблице](#index-listplatformeventsmetadatasv1)
+[Back to the operation table](#index-listplatformeventsmetadatasv1)
 
 `POST /api/platform/v1/events/metadata/list`
 
-Получает список данные ресурса `metadata` в группе «Platform.Events».
+Lists the `metadata` resource in Platform.Events.
 
 ```go
 ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetadataListRequest, timeoutSeconds *int) (*EventMetadataListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listplatformeventsmetadatasv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PlatformV1EventsMetadataListRequest`](../../models.gen.go#L2682).
+Pass a [`PlatformV1EventsMetadataListRequest`](../../models.gen.go#L2682) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EventMetadataListRequest`](models-event.md#eventmetadatalistrequest).
+The JSON model is [`EventMetadataListRequest`](models-event.md#eventmetadatalistrequest).
 
-OpenAPI не перечисляет отдельные поля для этого тела. Допустимая структура указана в модели JSON.
+OpenAPI does not list individual fields for this body. See the JSON model for its structure.
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PlatformV1EventsMetadataListRequest
@@ -154,34 +154,34 @@ result, err := conn.ListPlatformEventsMetadatasV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listplatformeventsmetadatasv1-http-200) | Список в `eventGroups` | [`EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [`*EventMetadataListResponse`](../../api.gen.go#L4529) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsmetadatasv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsmetadatasv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsmetadatasv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listplatformeventsmetadatasv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listplatformeventsmetadatasv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listplatformeventsmetadatasv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listplatformeventsmetadatasv1-http-200) | List in `eventGroups` | [`EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [`*EventMetadataListResponse`](../../api.gen.go#L4529) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsmetadatasv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsmetadatasv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsmetadatasv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listplatformeventsmetadatasv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listplatformeventsmetadatasv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listplatformeventsmetadatasv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListPlatformEventsMetadatasV1 HTTP 200
 
-Список в `eventGroups`.
+List in `eventGroups`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `eventGroups` | Список — событие / `groups`. | массив [`EventGroup`](models-event.md#eventgroup) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `eventGroups` | List of event / `groups`. | array of [`EventGroup`](models-event.md#eventgroup) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -2,57 +2,57 @@
 
 # Nomenclature.NomenclatureCategory
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/create` | [`CreateNomenclatureCategoryV1`](#createnomenclaturecategoryv1) | [`NomenclatureV1CategoryCreateRequest`](models-nomenclature.md#nomenclaturecategorycreaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [201](#createnomenclaturecategoryv1-http-201) — Объект создан, поля `id` | [400](#createnomenclaturecategoryv1-http-400), [401](#createnomenclaturecategoryv1-http-401), [403](#createnomenclaturecategoryv1-http-403), [429](#createnomenclaturecategoryv1-http-429), [500](#createnomenclaturecategoryv1-http-500), [502](#createnomenclaturecategoryv1-http-502) |
-| <a name="index-deletenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/delete` | [`DeleteNomenclatureCategoryV1`](#deletenomenclaturecategoryv1) | [`NomenclatureV1CategoryDeleteRequest`](models-nomenclature.md#nomenclaturecategorydeleterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#deletenomenclaturecategoryv1-http-200) — Поля `id` | [400](#deletenomenclaturecategoryv1-http-400), [401](#deletenomenclaturecategoryv1-http-401), [403](#deletenomenclaturecategoryv1-http-403), [429](#deletenomenclaturecategoryv1-http-429), [500](#deletenomenclaturecategoryv1-http-500), [502](#deletenomenclaturecategoryv1-http-502) |
-| <a name="index-listnomenclaturecategoriesv1"></a> `POST /api/nomenclature/v1/category/list` | [`ListNomenclatureCategoriesV1`](#listnomenclaturecategoriesv1) | [`NomenclatureV1CategoryListRequest`](models-nomenclature.md#nomenclaturecategorylistrequest) | [`*NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [200](#listnomenclaturecategoriesv1-http-200) — Список в `items` | [400](#listnomenclaturecategoriesv1-http-400), [401](#listnomenclaturecategoriesv1-http-401), [403](#listnomenclaturecategoriesv1-http-403), [429](#listnomenclaturecategoriesv1-http-429), [500](#listnomenclaturecategoriesv1-http-500), [502](#listnomenclaturecategoriesv1-http-502) |
-| <a name="index-restorenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/restore` | [`RestoreNomenclatureCategoryV1`](#restorenomenclaturecategoryv1) | [`NomenclatureV1CategoryRestoreRequest`](models-nomenclature.md#nomenclaturecategoryrestorerequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#restorenomenclaturecategoryv1-http-200) — Поля `id` | [400](#restorenomenclaturecategoryv1-http-400), [401](#restorenomenclaturecategoryv1-http-401), [403](#restorenomenclaturecategoryv1-http-403), [429](#restorenomenclaturecategoryv1-http-429), [500](#restorenomenclaturecategoryv1-http-500), [502](#restorenomenclaturecategoryv1-http-502) |
-| <a name="index-updatenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/update` | [`UpdateNomenclatureCategoryV1`](#updatenomenclaturecategoryv1) | [`NomenclatureV1CategoryUpdateRequest`](models-nomenclature.md#nomenclaturecategoryupdaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#updatenomenclaturecategoryv1-http-200) — Поля `id` | [400](#updatenomenclaturecategoryv1-http-400), [401](#updatenomenclaturecategoryv1-http-401), [403](#updatenomenclaturecategoryv1-http-403), [429](#updatenomenclaturecategoryv1-http-429), [500](#updatenomenclaturecategoryv1-http-500), [502](#updatenomenclaturecategoryv1-http-502) |
+| <a name="index-createnomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/create` | [`CreateNomenclatureCategoryV1`](#createnomenclaturecategoryv1) | [`NomenclatureV1CategoryCreateRequest`](models-nomenclature.md#nomenclaturecategorycreaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [201](#createnomenclaturecategoryv1-http-201) — Resource created with fields `id` | [400](#createnomenclaturecategoryv1-http-400), [401](#createnomenclaturecategoryv1-http-401), [403](#createnomenclaturecategoryv1-http-403), [429](#createnomenclaturecategoryv1-http-429), [500](#createnomenclaturecategoryv1-http-500), [502](#createnomenclaturecategoryv1-http-502) |
+| <a name="index-deletenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/delete` | [`DeleteNomenclatureCategoryV1`](#deletenomenclaturecategoryv1) | [`NomenclatureV1CategoryDeleteRequest`](models-nomenclature.md#nomenclaturecategorydeleterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#deletenomenclaturecategoryv1-http-200) — Fields `id` | [400](#deletenomenclaturecategoryv1-http-400), [401](#deletenomenclaturecategoryv1-http-401), [403](#deletenomenclaturecategoryv1-http-403), [429](#deletenomenclaturecategoryv1-http-429), [500](#deletenomenclaturecategoryv1-http-500), [502](#deletenomenclaturecategoryv1-http-502) |
+| <a name="index-listnomenclaturecategoriesv1"></a> `POST /api/nomenclature/v1/category/list` | [`ListNomenclatureCategoriesV1`](#listnomenclaturecategoriesv1) | [`NomenclatureV1CategoryListRequest`](models-nomenclature.md#nomenclaturecategorylistrequest) | [`*NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [200](#listnomenclaturecategoriesv1-http-200) — List in `items` | [400](#listnomenclaturecategoriesv1-http-400), [401](#listnomenclaturecategoriesv1-http-401), [403](#listnomenclaturecategoriesv1-http-403), [429](#listnomenclaturecategoriesv1-http-429), [500](#listnomenclaturecategoriesv1-http-500), [502](#listnomenclaturecategoriesv1-http-502) |
+| <a name="index-restorenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/restore` | [`RestoreNomenclatureCategoryV1`](#restorenomenclaturecategoryv1) | [`NomenclatureV1CategoryRestoreRequest`](models-nomenclature.md#nomenclaturecategoryrestorerequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#restorenomenclaturecategoryv1-http-200) — Fields `id` | [400](#restorenomenclaturecategoryv1-http-400), [401](#restorenomenclaturecategoryv1-http-401), [403](#restorenomenclaturecategoryv1-http-403), [429](#restorenomenclaturecategoryv1-http-429), [500](#restorenomenclaturecategoryv1-http-500), [502](#restorenomenclaturecategoryv1-http-502) |
+| <a name="index-updatenomenclaturecategoryv1"></a> `POST /api/nomenclature/v1/category/update` | [`UpdateNomenclatureCategoryV1`](#updatenomenclaturecategoryv1) | [`NomenclatureV1CategoryUpdateRequest`](models-nomenclature.md#nomenclaturecategoryupdaterequest) | [`*NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [200](#updatenomenclaturecategoryv1-http-200) — Fields `id` | [400](#updatenomenclaturecategoryv1-http-400), [401](#updatenomenclaturecategoryv1-http-401), [403](#updatenomenclaturecategoryv1-http-403), [429](#updatenomenclaturecategoryv1-http-429), [500](#updatenomenclaturecategoryv1-http-500), [502](#updatenomenclaturecategoryv1-http-502) |
 
 ## CreateNomenclatureCategoryV1
 
-[К строке в таблице](#index-createnomenclaturecategoryv1)
+[Back to the operation table](#index-createnomenclaturecategoryv1)
 
 `POST /api/nomenclature/v1/category/create`
 
-Создаёт данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
+Creates the `category` resource in Nomenclature.NomenclatureCategory.
 
 ```go
 CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryCreateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclaturecategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CategoryCreateRequest`](../../models.gen.go#L2463).
+Pass a [`NomenclatureV1CategoryCreateRequest`](../../models.gen.go#L2463) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureCategoryCreateRequest`](models-nomenclature.md#nomenclaturecategorycreaterequest).
+The JSON model is [`NomenclatureCategoryCreateRequest`](models-nomenclature.md#nomenclaturecategorycreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CategoryCreateRequest
@@ -63,33 +63,33 @@ result, err := conn.CreateNomenclatureCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturecategoryv1-http-201) | Объект создан, поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturecategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturecategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclaturecategoryv1-http-201) | Resource created with fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclaturecategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclaturecategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclaturecategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureCategoryV1 HTTP 201
 
-Объект создан, поля `id`.
+Resource created with fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -99,43 +99,43 @@ if err != nil {
 
 ## DeleteNomenclatureCategoryV1
 
-[К строке в таблице](#index-deletenomenclaturecategoryv1)
+[Back to the operation table](#index-deletenomenclaturecategoryv1)
 
 `POST /api/nomenclature/v1/category/delete`
 
-Удаляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
+Deletes the `category` resource in Nomenclature.NomenclatureCategory.
 
 ```go
 DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryDeleteRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclaturecategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CategoryDeleteRequest`](../../models.gen.go#L2466).
+Pass a [`NomenclatureV1CategoryDeleteRequest`](../../models.gen.go#L2466) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureCategoryDeleteRequest`](models-nomenclature.md#nomenclaturecategorydeleterequest).
+The JSON model is [`NomenclatureCategoryDeleteRequest`](models-nomenclature.md#nomenclaturecategorydeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CategoryDeleteRequest
@@ -146,33 +146,33 @@ result, err := conn.DeleteNomenclatureCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturecategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturecategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclaturecategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclaturecategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclaturecategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureCategoryV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -182,38 +182,38 @@ if err != nil {
 
 ## ListNomenclatureCategoriesV1
 
-[К строке в таблице](#index-listnomenclaturecategoriesv1)
+[Back to the operation table](#index-listnomenclaturecategoriesv1)
 
 `POST /api/nomenclature/v1/category/list`
 
-Получает список данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
+Lists the `category` resource in Nomenclature.NomenclatureCategory.
 
 ```go
 ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1CategoryListRequest, timeoutSeconds *int) (*NomenclatureCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclaturecategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CategoryListRequest`](../../models.gen.go#L2469).
+Pass a [`NomenclatureV1CategoryListRequest`](../../models.gen.go#L2469) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureCategoryListRequest`](models-nomenclature.md#nomenclaturecategorylistrequest).
+The JSON model is [`NomenclatureCategoryListRequest`](models-nomenclature.md#nomenclaturecategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` (`uuid`) | необязательное | — |
-| `includeDeleted` | Добавляет в выборку удалённые записи. | `boolean` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `ids` | See the OpenAPI schema description for details. | array of `string` (`uuid`) | optional | — |
+| `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -221,9 +221,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CategoryListRequest
@@ -234,36 +234,36 @@ result, err := conn.ListNomenclatureCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturecategoriesv1-http-200) | Список в `items` | [`NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [`*NomenclatureCategoryListResponse`](../../api.gen.go#L7971) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclaturecategoriesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclaturecategoriesv1-http-200) | List in `items` | [`NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [`*NomenclatureCategoryListResponse`](../../api.gen.go#L7971) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclaturecategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclaturecategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclaturecategoriesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureCategoriesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`NomenclatureCategoryResponse`](models-nomenclature.md#nomenclaturecategoryresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`NomenclatureCategoryResponse`](models-nomenclature.md#nomenclaturecategoryresponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -280,43 +280,43 @@ if err != nil {
 
 ## RestoreNomenclatureCategoryV1
 
-[К строке в таблице](#index-restorenomenclaturecategoryv1)
+[Back to the operation table](#index-restorenomenclaturecategoryv1)
 
 `POST /api/nomenclature/v1/category/restore`
 
-Восстанавливает данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
+Restores the `category` resource in Nomenclature.NomenclatureCategory.
 
 ```go
 RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryRestoreRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorenomenclaturecategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CategoryRestoreRequest`](../../models.gen.go#L2472).
+Pass a [`NomenclatureV1CategoryRestoreRequest`](../../models.gen.go#L2472) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureCategoryRestoreRequest`](models-nomenclature.md#nomenclaturecategoryrestorerequest).
+The JSON model is [`NomenclatureCategoryRestoreRequest`](models-nomenclature.md#nomenclaturecategoryrestorerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CategoryRestoreRequest
@@ -327,33 +327,33 @@ result, err := conn.RestoreNomenclatureCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturecategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturecategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorenomenclaturecategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorenomenclaturecategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorenomenclaturecategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreNomenclatureCategoryV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -363,44 +363,44 @@ if err != nil {
 
 ## UpdateNomenclatureCategoryV1
 
-[К строке в таблице](#index-updatenomenclaturecategoryv1)
+[Back to the operation table](#index-updatenomenclaturecategoryv1)
 
 `POST /api/nomenclature/v1/category/update`
 
-Обновляет данные ресурса `category` в группе «Nomenclature.NomenclatureCategory».
+Updates the `category` resource in Nomenclature.NomenclatureCategory.
 
 ```go
 UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1CategoryUpdateRequest, timeoutSeconds *int) (*NomenclatureCategoryWriteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclaturecategoryv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1CategoryUpdateRequest`](../../models.gen.go#L2475).
+Pass a [`NomenclatureV1CategoryUpdateRequest`](../../models.gen.go#L2475) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`NomenclatureCategoryUpdateRequest`](models-nomenclature.md#nomenclaturecategoryupdaterequest).
+The JSON model is [`NomenclatureCategoryUpdateRequest`](models-nomenclature.md#nomenclaturecategoryupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1CategoryUpdateRequest
@@ -411,33 +411,33 @@ result, err := conn.UpdateNomenclatureCategoryV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturecategoryv1-http-200) | Поля `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturecategoryv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturecategoryv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturecategoryv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturecategoryv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturecategoryv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturecategoryv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8013) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclaturecategoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclaturecategoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclaturecategoryv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureCategoryV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

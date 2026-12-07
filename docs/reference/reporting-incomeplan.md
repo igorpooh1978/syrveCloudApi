@@ -2,47 +2,47 @@
 
 # Reporting.IncomePlan
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listreportingincomeplansv1"></a> `POST /api/reporting/v1/income-plan/list` | [`ListReportingIncomePlansV1`](#listreportingincomeplansv1) | [`ReportingV1IncomePlanListRequest`](models-get.md#getincomeplanrequest) | [`*GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [200](#listreportingincomeplansv1-http-200) — Список в `items` | [400](#listreportingincomeplansv1-http-400), [401](#listreportingincomeplansv1-http-401), [403](#listreportingincomeplansv1-http-403), [429](#listreportingincomeplansv1-http-429), [500](#listreportingincomeplansv1-http-500), [502](#listreportingincomeplansv1-http-502), [504](#listreportingincomeplansv1-http-504) |
+| <a name="index-listreportingincomeplansv1"></a> `POST /api/reporting/v1/income-plan/list` | [`ListReportingIncomePlansV1`](#listreportingincomeplansv1) | [`ReportingV1IncomePlanListRequest`](models-get.md#getincomeplanrequest) | [`*GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [200](#listreportingincomeplansv1-http-200) — List in `items` | [400](#listreportingincomeplansv1-http-400), [401](#listreportingincomeplansv1-http-401), [403](#listreportingincomeplansv1-http-403), [429](#listreportingincomeplansv1-http-429), [500](#listreportingincomeplansv1-http-500), [502](#listreportingincomeplansv1-http-502), [504](#listreportingincomeplansv1-http-504) |
 
 ## ListReportingIncomePlansV1
 
-[К строке в таблице](#index-listreportingincomeplansv1)
+[Back to the operation table](#index-listreportingincomeplansv1)
 
 `POST /api/reporting/v1/income-plan/list`
 
-Получает список данные ресурса `income-plan` в группе «Reporting.IncomePlan».
+Lists the `income-plan` resource in Reporting.IncomePlan.
 
 ```go
 ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanListRequest, timeoutSeconds *int) (*GetIncomePlanResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listreportingincomeplansv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`ReportingV1IncomePlanListRequest`](../../models.gen.go#L2724).
+Pass a [`ReportingV1IncomePlanListRequest`](../../models.gen.go#L2724) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetIncomePlanRequest`](models-get.md#getincomeplanrequest).
+The JSON model is [`GetIncomePlanRequest`](models-get.md#getincomeplanrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | обязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | required | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -52,9 +52,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.ReportingV1IncomePlanListRequest
@@ -65,34 +65,34 @@ result, err := conn.ListReportingIncomePlansV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listreportingincomeplansv1-http-200) | Список в `items` | [`GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [`*GetIncomePlanResponse`](../../api.gen.go#L5469) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listreportingincomeplansv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listreportingincomeplansv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listreportingincomeplansv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listreportingincomeplansv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listreportingincomeplansv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listreportingincomeplansv1-http-502"></a> Syrve описывает этот ответ как технический сбой RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="listreportingincomeplansv1-http-504"></a> Syrve не получила ответ от RMS за отведённое время. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listreportingincomeplansv1-http-200) | List in `items` | [`GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [`*GetIncomePlanResponse`](../../api.gen.go#L5469) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listreportingincomeplansv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listreportingincomeplansv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listreportingincomeplansv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listreportingincomeplansv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listreportingincomeplansv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listreportingincomeplansv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listreportingincomeplansv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListReportingIncomePlansV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IncomePlanItem`](models-income.md#incomeplanitem) | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomePlanItem`](models-income.md#incomeplanitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

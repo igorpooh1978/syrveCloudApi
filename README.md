@@ -1,12 +1,12 @@
 # syrveCloudApi
 
-Типизированный Go SDK для Syrve Cloud API. Клиент отправляет HTTP-запросы, управляет токеном конкретного API-ключа и разбирает ошибки Syrve. Go 1.27.4.
+A Go 1.27.4 SDK for Syrve Cloud EU. It provides typed methods for all 420 operations in the published API, manages tokens per API key, and returns structured HTTP errors.
 
-```bash
+~~~bash
 go get github.com/igorpooh1978/syrveCloudApi@v0.1.0
-```
+~~~
 
-```go
+~~~go
 conn, err := syrvecloud.Connect(ctx, syrvecloud.Config{
     AppID: appID, ClientSecret: clientSecret, APIKey: customerAPIKey,
 })
@@ -17,40 +17,32 @@ orgs, err := conn.GetOrganizations(ctx, nil, nil)
 if err != nil {
     return err
 }
-```
+fmt.Println(len(orgs.Organizations))
+~~~
 
-`Connect` получает токен через `POST /api/v2/access_token`. `GetOrganizations` вызывает `POST /api/1/organizations`, добавляет `Authorization: Bearer …` и использует `Timeout: 15` по умолчанию. [Регистрация приложения](https://developers.syrve.com/portal) · [Syrve Cloud API](https://api-eu.syrve.live/docs)
+Import `github.com/igorpooh1978/syrveCloudApi` and `fmt` for this example. `Connect` authenticates through `POST /api/v2/access_token`. `GetOrganizations` sends the token in the Bearer header and uses the default Syrve timeout of 15 seconds. [Developer portal](https://developers.syrve.com/portal) · [Syrve Cloud API](https://api-eu.syrve.live/docs)
 
-Тем же подключением можно читать меню и номенклатуру, создавать заказы и запрашивать финансы. Все операции доступны как именованные методы `Connection`.
+Use the same connection for [menus](docs/reference/menu.md), [orders](docs/reference/orders.md#createorderv1), [catalog products](docs/reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2), and [finance](docs/reference/finance-account.md#listfinanceaccountsv1).
 
-```go
-products, err := conn.ListNomenclatureProductsV2(ctx,
-    syrvecloud.NomenclatureV2ProductListRequest{Limit: new(100)}, nil)
-```
+## Documentation
 
-[Номенклатура](docs/reference/nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2) · [Меню](docs/reference/menu.md) · [Заказы](docs/reference/orders.md#createorderv1) · [Финансы](docs/reference/finance-account.md#listfinanceaccountsv1)
-
-## Документация
-
-| Задача | Где смотреть |
+| Task | Reference |
 | --- | --- |
-| Подключение → организации → настройки организаций | [Цепочка HTTP-запросов и параметры](docs/client.md) · [исполняемый пример](examples/organizations/main.go) |
-| 10 клиентов с одним приложением и 10 разными ключами | [Подключения, обновление и хранение токенов](docs/client.md#ключи-и-токены-клиентов) |
-| Ошибки, таймауты и повтор после HTTP 401 | [Условия, тела ошибок и разбор APIError](docs/errors.md) |
-| Восстановление токена после перезапуска и обновление по `401` | [Примеры Redis и Memcached](docs/token-store.md) |
-| Подключение логгера приложения, уровни и безопасные поля | [Логирование SDK](docs/logging.md) |
-| Меню, заказы, номенклатура, склад, финансы и остальные API | [420 методов по группам](docs/operations.md) · [Поля вложенных моделей](docs/reference/models.md) |
-| Обновление SDK по OpenAPI и проверка изменений | [Генерация и сверка](docs/maintenance.md) |
-| Работа из Codex и других агентов | [AGENTS.md](AGENTS.md) · [навык syrve-cloud-sdk](.agents/skills/syrve-cloud-sdk/SKILL.md) |
+| Connect, list organizations, and read settings | [Connection guide](docs/client.md) · [Runnable example](examples/organizations/main.go) |
+| Use separate keys and tokens per customer | [Customer API keys and tokens](docs/client.md#customer-api-keys-and-tokens) |
+| Reuse a token across restarts and refresh after HTTP 401 | [Redis and Memcached examples](docs/token-store.md) |
+| Diagnose unsuccessful requests | [APIError and HTTP statuses](docs/errors.md) |
+| Connect application logging | [SDK logging](docs/logging.md) |
+| Find request and response models, fields, and examples | [All operations](docs/operations.md) · [Nested models](docs/reference/models.md) |
+| Check OpenAPI and regenerate the SDK | [Maintenance guide](docs/maintenance.md) |
+| Work with the SDK using a coding agent | [AGENTS.md](AGENTS.md) · [Syrve Cloud SDK skill](.agents/skills/syrve-cloud-sdk/SKILL.md) |
 
-[История версий](CHANGELOG.md)
+Use `go test ./...` to run the contract tests against a local HTTPS server. To run the organizations example against Syrve, set `SYRVE_APP_ID`, `SYRVE_CLIENT_SECRET`, and `SYRVE_API_KEY`, then run `go run ./examples/organizations`. Set `SYRVE_BASE_URL` for a different trusted API origin.
 
-## Лицензия
+## License
 
 [MIT](LICENSE)
 
-## Задачи SDK
+## SDK work
 
-[В работе](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aactive%22) · [Запланировано](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aplanned%22+sort%3Acreated-asc) · [Завершено](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted)
-
-Тесты поднимают локальный HTTPS-сервер. Для запуска примера с Syrve задайте `SYRVE_APP_ID`, `SYRVE_CLIENT_SECRET`, `SYRVE_API_KEY` и выполните `go run ./examples/organizations`. Для другого доверенного регионального адреса задайте `SYRVE_BASE_URL`.
+[Active](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aactive%22) · [Planned](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3Aplanned%22) · [Completed](https://github.com/igorpooh1978/syrveCloudApi/issues?q=is%3Aissue+is%3Aclosed+reason%3Acompleted) · [Changelog](CHANGELOG.md)

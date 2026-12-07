@@ -2,49 +2,49 @@
 
 # Authorization
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getaccesstokenv1"></a> `POST /api/1/access_token` | [`GetAccessTokenV1`](#getaccesstokenv1) · deprecated | [`*V1AccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenrequest) | [`*ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [200](#getaccesstokenv1-http-200) — Поля `token` | [400](#getaccesstokenv1-http-400), [401](#getaccesstokenv1-http-401), [408](#getaccesstokenv1-http-408), [500](#getaccesstokenv1-http-500) |
-| <a name="index-refreshaccesstoken"></a> `POST /api/v2/access_token` | [`RefreshAccessToken`](#refreshaccesstoken) | [`V2AccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2request) из `Config` | [`*ContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) · SDK [`Token`](#refreshaccesstoken) | [200](#refreshaccesstoken-http-200) — Новый токен `token` и идентификатор `correlationId` | [400](#refreshaccesstoken-http-400), [401](#refreshaccesstoken-http-401), [408](#refreshaccesstoken-http-408), [500](#refreshaccesstoken-http-500) |
+| <a name="index-getaccesstokenv1"></a> `POST /api/1/access_token` | [`GetAccessTokenV1`](#getaccesstokenv1) · deprecated | [`*V1AccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenrequest) | [`*ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [200](#getaccesstokenv1-http-200) — Fields `token` | [400](#getaccesstokenv1-http-400), [401](#getaccesstokenv1-http-401), [408](#getaccesstokenv1-http-408), [500](#getaccesstokenv1-http-500) |
+| <a name="index-refreshaccesstoken"></a> `POST /api/v2/access_token` | [`RefreshAccessToken`](#refreshaccesstoken) | [`V2AccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2request) from `Config` | [`*ContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) · SDK [`Token`](#refreshaccesstoken) | [200](#refreshaccesstoken-http-200) — New token in `token` and trace ID in `correlationId` | [400](#refreshaccesstoken-http-400), [401](#refreshaccesstoken-http-401), [408](#refreshaccesstoken-http-408), [500](#refreshaccesstoken-http-500) |
 
 ## GetAccessTokenV1
 
-[К строке в таблице](#index-getaccesstokenv1)
+[Back to the operation table](#index-getaccesstokenv1)
 
 `POST /api/1/access_token`
 
-Получает данные для `access_token` в группе «Authorization».
+Reads `access_token` data in Authorization.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetAccessTokenV1(ctx context.Context, request *V1AccessTokenRequest, timeoutSeconds *int) (*ContractsAuthGetAccessTokenResponse, error)
 ```
 
-Этому запросу нужен `apiLogin` в теле. SDK отправляет его без Bearer и не обновляет сессию по его `401`.
-Для интеграций с прежним логином используйте транспортный `NewClientWithResponses` и `V1AccessTokenWithResponse`. `Connect` использует учётные данные v2.
+Supply `apiLogin` in the body. The SDK sends this request without a Bearer token and returns its `401` without refreshing the session.
+For existing integrations using an API login, use `NewClientWithResponses` and `V1AccessTokenWithResponse`. `Connect` uses v2 credentials.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getaccesstokenv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1AccessTokenRequest`](../../models.gen.go#L2811).
+Pass a [`*V1AccessTokenRequest`](../../models.gen.go#L2811) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsAuthGetAccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenrequest).
+The JSON model is [`ContractsAuthGetAccessTokenRequest`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `apiLogin` | Логин API для устаревшего обмена v1. Для нового подключения используйте учётные данные v2. | `string` | обязательное | — |
+| `apiLogin` | API login for the deprecated v1 exchange. Use v2 credentials for new applications. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -52,9 +52,9 @@ GetAccessTokenV1(ctx context.Context, request *V1AccessTokenRequest, timeoutSeco
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1AccessTokenRequest
@@ -65,32 +65,32 @@ result, err := conn.GetAccessTokenV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getaccesstokenv1-http-200) | Поля `token` | [`ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [`*ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L108) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getaccesstokenv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getaccesstokenv1-http-401"></a> Syrve отклонила обмен v1. Проверьте логин API и доступ интеграции. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getaccesstokenv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getaccesstokenv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getaccesstokenv1-http-200) | Fields `token` | [`ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [`*ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L108) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getaccesstokenv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getaccesstokenv1-http-401"></a> Syrve rejected the v1 exchange. Check the API login and integration access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getaccesstokenv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getaccesstokenv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetAccessTokenV1 HTTP 200
 
-Поля `token`.
+Fields `token`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `token` | Сессионный ключ, выданный по логину API. Передаётся в заголовке Authorization как Bearer-токен. См. [RefreshAccessToken](authorization.md#refreshaccesstoken). | `string` | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `token` | Session key issued for the API login. Send it as a Bearer credential. See [RefreshAccessToken](authorization.md#refreshaccesstoken). | `string` | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -101,68 +101,68 @@ if err != nil {
 
 ## RefreshAccessToken
 
-[К строке в таблице](#index-refreshaccesstoken)
+[Back to the operation table](#index-refreshaccesstoken)
 
 `POST /api/v2/access_token`
 
-Обменивает учётные данные приложения и API-ключ на новый токен подключения.
+Exchanges application credentials and an API key for a new session token.
 
 ```go
 RefreshAccessToken(ctx context.Context, timeoutSeconds *int) (Token, error)
 ```
 
-Использует `AppID`, `ClientSecret` и `APIKey` из `Connect`. Заголовок Bearer для этого запроса не требуется.
-Возвращает и сохраняет новый `Token` или присоединяется к уже начатому обновлению с теми же учётными данными.
+Uses `AppID`, `ClientSecret`, and `APIKey` from `Connect`. The request does not require a Bearer token.
+Returns and saves a new `Token` or waits for a refresh already in flight for this connection.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="refreshaccesstoken-request"></a>
 
-### Тело запроса
+### Request body
 
-SDK собирает JSON из конфигурации подключения.
+The SDK builds the JSON from the connection configuration.
 
-Модель JSON — [`ContractsAuthGetAccessTokenV2Request`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2request).
+The JSON model is [`ContractsAuthGetAccessTokenV2Request`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2request).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `apiKey` | Ключ из раздела «Интеграции → API Keys» в Syrve App. Определяет доступные приложению организации. | `string` | обязательное | — |
-| `appId` | UUID приложения, зарегистрированного на портале разработчика Syrve. | `string` (`uuid`) | обязательное | — |
-| `clientSecret` | Секрет зарегистрированного приложения. Передаётся при обмене учётных данных на токен. | `string` | обязательное | — |
+| `apiKey` | Key from Integrations → API Keys in Syrve App. It determines which organizations the application can access. | `string` | required | — |
+| `appId` | UUID of the application registered in the Syrve developer portal. | `string` (`uuid`) | required | — |
+| `clientSecret` | Secret of the registered application, used in the token exchange. | `string` | required | — |
 
-### Вызов
+### Go example
 
 ```go
 result, err := conn.RefreshAccessToken(ctx, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#refreshaccesstoken-http-200) | Новый токен `token` и идентификатор `correlationId` | [`ContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) | `Token` |
-| [400 Bad Request](../errors.md#http-400) | <a name="refreshaccesstoken-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="refreshaccesstoken-http-401"></a> Syrve отклонила обмен токена. Проверьте учётные данные, ограничения ключа и состояние лицензии. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="refreshaccesstoken-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="refreshaccesstoken-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#refreshaccesstoken-http-200) | New token in `token` and trace ID in `correlationId` | [`ContractsAuthGetAccessTokenV2Response`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenv2response) | `Token` |
+| [400 Bad Request](../errors.md#http-400) | <a name="refreshaccesstoken-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="refreshaccesstoken-http-401"></a> Syrve rejected the token exchange. Check the credentials, key restrictions, and license. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="refreshaccesstoken-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="refreshaccesstoken-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `Token{}` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RefreshAccessToken HTTP 200
 
-Новый токен `token` и идентификатор `correlationId`.
+New token in `token` and trace ID in `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `token` | Сессионный JWT. SDK передаёт его в заголовке Authorization как Bearer-токен. | `string` | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `token` | Session token to send as an Authorization Bearer credential. | `string` | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

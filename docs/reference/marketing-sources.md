@@ -2,45 +2,45 @@
 
 # Marketing sources
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getmarketingsourcesv1"></a> `POST /api/1/marketing_sources` | [`GetMarketingSourcesV1`](#getmarketingsourcesv1) | [`*V1MarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [200](#getmarketingsourcesv1-http-200) — Список в `marketingSources` | [400](#getmarketingsourcesv1-http-400), [401](#getmarketingsourcesv1-http-401), [408](#getmarketingsourcesv1-http-408), [500](#getmarketingsourcesv1-http-500) |
+| <a name="index-getmarketingsourcesv1"></a> `POST /api/1/marketing_sources` | [`GetMarketingSourcesV1`](#getmarketingsourcesv1) | [`*V1MarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [200](#getmarketingsourcesv1-http-200) — List in `marketingSources` | [400](#getmarketingsourcesv1-http-400), [401](#getmarketingsourcesv1-http-401), [408](#getmarketingsourcesv1-http-408), [500](#getmarketingsourcesv1-http-500) |
 
 ## GetMarketingSourcesV1
 
-[К строке в таблице](#index-getmarketingsourcesv1)
+[Back to the operation table](#index-getmarketingsourcesv1)
 
 `POST /api/1/marketing_sources`
 
-Получает данные для `marketing_sources` в группе «Marketing sources».
+Reads `marketing_sources` data in Marketing sources.
 
 ```go
 GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, timeoutSeconds *int) (*ContractsMarketingSourcesMarketingSourcesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getmarketingsourcesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1MarketingSourcesRequest`](../../models.gen.go#L3057).
+Pass a [`*V1MarketingSourcesRequest`](../../models.gen.go#L3057) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsMarketingSourcesMarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest).
+The JSON model is [`ContractsMarketingSourcesMarketingSourcesRequest`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, t
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1MarketingSourcesRequest
@@ -63,32 +63,32 @@ result, err := conn.GetMarketingSourcesV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getmarketingsourcesv1-http-200) | Список в `marketingSources` | [`ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L819) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getmarketingsourcesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getmarketingsourcesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getmarketingsourcesv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getmarketingsourcesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getmarketingsourcesv1-http-200) | List in `marketingSources` | [`ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L819) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getmarketingsourcesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getmarketingsourcesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getmarketingsourcesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getmarketingsourcesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetMarketingSourcesV1 HTTP 200
 
-Список в `marketingSources`.
+List in `marketingSources`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `marketingSources` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `marketingSources` | See the OpenAPI schema description for details. | array of [`ContractsMarketingSourcesMarketingSource`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsource) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

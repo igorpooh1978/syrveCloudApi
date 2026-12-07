@@ -2,83 +2,83 @@
 
 # Nomenclature.AssemblyChart
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV1`](#createnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv1-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv1-http-400), [401](#createnomenclatureassemblychartv1-http-401), [403](#createnomenclatureassemblychartv1-http-403), [429](#createnomenclatureassemblychartv1-http-429), [500](#createnomenclatureassemblychartv1-http-500), [502](#createnomenclatureassemblychartv1-http-502) |
-| <a name="index-deletenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV1`](#deletenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv1-http-400), [401](#deletenomenclatureassemblychartv1-http-401), [403](#deletenomenclatureassemblychartv1-http-403), [429](#deletenomenclatureassemblychartv1-http-429), [500](#deletenomenclatureassemblychartv1-http-500), [502](#deletenomenclatureassemblychartv1-http-502) |
-| <a name="index-getnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/get` | [`GetNomenclatureAssemblyChartV1`](#getnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv1-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv1-http-400), [401](#getnomenclatureassemblychartv1-http-401), [403](#getnomenclatureassemblychartv1-http-403), [429](#getnomenclatureassemblychartv1-http-429), [500](#getnomenclatureassemblychartv1-http-500), [502](#getnomenclatureassemblychartv1-http-502) |
-| <a name="index-listnomenclatureassemblychartsv1"></a> `POST /api/nomenclature/v1/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV1`](#listnomenclatureassemblychartsv1) · deprecated | [`NomenclatureV1AssemblyChartListRequest`](models-list.md#listrequest) | [`*ListResponse`](models-list.md#listresponse) | [200](#listnomenclatureassemblychartsv1-http-200) — Поля `count`, `items` | [400](#listnomenclatureassemblychartsv1-http-400), [401](#listnomenclatureassemblychartsv1-http-401), [403](#listnomenclatureassemblychartsv1-http-403), [429](#listnomenclatureassemblychartsv1-http-429), [500](#listnomenclatureassemblychartsv1-http-500), [502](#listnomenclatureassemblychartsv1-http-502) |
-| <a name="index-updatenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV1`](#updatenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv1-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv1-http-400), [401](#updatenomenclatureassemblychartv1-http-401), [403](#updatenomenclatureassemblychartv1-http-403), [429](#updatenomenclatureassemblychartv1-http-429), [500](#updatenomenclatureassemblychartv1-http-500), [502](#updatenomenclatureassemblychartv1-http-502) |
-| <a name="index-getnomenclatureassemblychartassembledv2"></a> `POST /api/nomenclature/v2/assembly-chart/assembled` | [`GetNomenclatureAssemblyChartAssembledV2`](#getnomenclatureassemblychartassembledv2) | [`NomenclatureV2AssemblyChartAssembledRequest`](models-assembled.md#assembledrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartassembledv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartassembledv2-http-400), [401](#getnomenclatureassemblychartassembledv2-http-401), [403](#getnomenclatureassemblychartassembledv2-http-403), [429](#getnomenclatureassemblychartassembledv2-http-429), [500](#getnomenclatureassemblychartassembledv2-http-500), [502](#getnomenclatureassemblychartassembledv2-http-502) |
-| <a name="index-createnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV2`](#createnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv2-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv2-http-400), [401](#createnomenclatureassemblychartv2-http-401), [403](#createnomenclatureassemblychartv2-http-403), [429](#createnomenclatureassemblychartv2-http-429), [500](#createnomenclatureassemblychartv2-http-500), [502](#createnomenclatureassemblychartv2-http-502) |
-| <a name="index-deletenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV2`](#deletenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv2-http-400), [401](#deletenomenclatureassemblychartv2-http-401), [403](#deletenomenclatureassemblychartv2-http-403), [429](#deletenomenclatureassemblychartv2-http-429), [500](#deletenomenclatureassemblychartv2-http-500), [502](#deletenomenclatureassemblychartv2-http-502) |
-| <a name="index-getnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/get` | [`GetNomenclatureAssemblyChartV2`](#getnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv2-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv2-http-400), [401](#getnomenclatureassemblychartv2-http-401), [403](#getnomenclatureassemblychartv2-http-403), [429](#getnomenclatureassemblychartv2-http-429), [500](#getnomenclatureassemblychartv2-http-500), [502](#getnomenclatureassemblychartv2-http-502) |
-| <a name="index-listnomenclatureassemblychartsv2"></a> `POST /api/nomenclature/v2/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV2`](#listnomenclatureassemblychartsv2) | [`NomenclatureV2AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest) | [`*AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [200](#listnomenclatureassemblychartsv2-http-200) — Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv2-http-400), [401](#listnomenclatureassemblychartsv2-http-401), [403](#listnomenclatureassemblychartsv2-http-403), [429](#listnomenclatureassemblychartsv2-http-429), [500](#listnomenclatureassemblychartsv2-http-500), [502](#listnomenclatureassemblychartsv2-http-502) |
-| <a name="index-getnomenclatureassemblychartpreparedv2"></a> `POST /api/nomenclature/v2/assembly-chart/prepared` | [`GetNomenclatureAssemblyChartPreparedV2`](#getnomenclatureassemblychartpreparedv2) | [`NomenclatureV2AssemblyChartPreparedRequest`](models-prepared.md#preparedrequest) | [`*PreparedChartDto`](models-prepared.md#preparedchartdto) | [200](#getnomenclatureassemblychartpreparedv2-http-200) — Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [400](#getnomenclatureassemblychartpreparedv2-http-400), [401](#getnomenclatureassemblychartpreparedv2-http-401), [403](#getnomenclatureassemblychartpreparedv2-http-403), [429](#getnomenclatureassemblychartpreparedv2-http-429), [500](#getnomenclatureassemblychartpreparedv2-http-500), [502](#getnomenclatureassemblychartpreparedv2-http-502) |
-| <a name="index-getnomenclatureassemblycharttreev2"></a> `POST /api/nomenclature/v2/assembly-chart/tree` | [`GetNomenclatureAssemblyChartTreeV2`](#getnomenclatureassemblycharttreev2) | [`NomenclatureV2AssemblyChartTreeRequest`](models-tree.md#treerequest) | [`*ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [200](#getnomenclatureassemblycharttreev2-http-200) — Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [400](#getnomenclatureassemblycharttreev2-http-400), [401](#getnomenclatureassemblycharttreev2-http-401), [403](#getnomenclatureassemblycharttreev2-http-403), [429](#getnomenclatureassemblycharttreev2-http-429), [500](#getnomenclatureassemblycharttreev2-http-500), [502](#getnomenclatureassemblycharttreev2-http-502) |
-| <a name="index-updatenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV2`](#updatenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv2-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv2-http-400), [401](#updatenomenclatureassemblychartv2-http-401), [403](#updatenomenclatureassemblychartv2-http-403), [429](#updatenomenclatureassemblychartv2-http-429), [500](#updatenomenclatureassemblychartv2-http-500), [502](#updatenomenclatureassemblychartv2-http-502) |
-| <a name="index-createnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV3`](#createnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartCreateRequest`](models-create.md#createrequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [201](#createnomenclatureassemblychartv3-http-201) — Объект создан, поля `id` | [400](#createnomenclatureassemblychartv3-http-400), [401](#createnomenclatureassemblychartv3-http-401), [403](#createnomenclatureassemblychartv3-http-403), [429](#createnomenclatureassemblychartv3-http-429), [500](#createnomenclatureassemblychartv3-http-500), [502](#createnomenclatureassemblychartv3-http-502) |
-| <a name="index-deletenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV3`](#deletenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartDeleteRequest`](models-delete.md#deleterequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#deletenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#deletenomenclatureassemblychartv3-http-400), [401](#deletenomenclatureassemblychartv3-http-401), [403](#deletenomenclatureassemblychartv3-http-403), [429](#deletenomenclatureassemblychartv3-http-429), [500](#deletenomenclatureassemblychartv3-http-500), [502](#deletenomenclatureassemblychartv3-http-502) |
-| <a name="index-getnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/get` | [`GetNomenclatureAssemblyChartV3`](#getnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartGetRequest`](models-get.md#getrequestv3) | [`*AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [200](#getnomenclatureassemblychartv3-http-200) — Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [400](#getnomenclatureassemblychartv3-http-400), [401](#getnomenclatureassemblychartv3-http-401), [403](#getnomenclatureassemblychartv3-http-403), [429](#getnomenclatureassemblychartv3-http-429), [500](#getnomenclatureassemblychartv3-http-500), [502](#getnomenclatureassemblychartv3-http-502) |
-| <a name="index-listnomenclatureassemblychartsv3"></a> `POST /api/nomenclature/v3/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV3`](#listnomenclatureassemblychartsv3) | [`NomenclatureV3AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequestv3) | [`*AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [200](#listnomenclatureassemblychartsv3-http-200) — Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [400](#listnomenclatureassemblychartsv3-http-400), [401](#listnomenclatureassemblychartsv3-http-401), [403](#listnomenclatureassemblychartsv3-http-403), [429](#listnomenclatureassemblychartsv3-http-429), [500](#listnomenclatureassemblychartsv3-http-500), [502](#listnomenclatureassemblychartsv3-http-502) |
-| <a name="index-getnomenclatureassemblychartresolvev3"></a> `POST /api/nomenclature/v3/assembly-chart/resolve` | [`GetNomenclatureAssemblyChartResolveV3`](#getnomenclatureassemblychartresolvev3) | [`NomenclatureV3AssemblyChartResolveRequest`](models-resolve.md#resolverequestv3) | [`*ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [200](#getnomenclatureassemblychartresolvev3-http-200) — Поля `assembled`, `prepared`, `tree` и ещё 1 | [400](#getnomenclatureassemblychartresolvev3-http-400), [401](#getnomenclatureassemblychartresolvev3-http-401), [403](#getnomenclatureassemblychartresolvev3-http-403), [404](#getnomenclatureassemblychartresolvev3-http-404), [429](#getnomenclatureassemblychartresolvev3-http-429), [500](#getnomenclatureassemblychartresolvev3-http-500), [502](#getnomenclatureassemblychartresolvev3-http-502) |
-| <a name="index-updatenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV3`](#updatenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#updatenomenclatureassemblychartv3-http-200) — Поля `id` | [400](#updatenomenclatureassemblychartv3-http-400), [401](#updatenomenclatureassemblychartv3-http-401), [403](#updatenomenclatureassemblychartv3-http-403), [429](#updatenomenclatureassemblychartv3-http-429), [500](#updatenomenclatureassemblychartv3-http-500), [502](#updatenomenclatureassemblychartv3-http-502) |
+| <a name="index-createnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV1`](#createnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv1-http-201) — Resource created with fields `id` | [400](#createnomenclatureassemblychartv1-http-400), [401](#createnomenclatureassemblychartv1-http-401), [403](#createnomenclatureassemblychartv1-http-403), [429](#createnomenclatureassemblychartv1-http-429), [500](#createnomenclatureassemblychartv1-http-500), [502](#createnomenclatureassemblychartv1-http-502) |
+| <a name="index-deletenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV1`](#deletenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv1-http-200) — Fields `id` | [400](#deletenomenclatureassemblychartv1-http-400), [401](#deletenomenclatureassemblychartv1-http-401), [403](#deletenomenclatureassemblychartv1-http-403), [429](#deletenomenclatureassemblychartv1-http-429), [500](#deletenomenclatureassemblychartv1-http-500), [502](#deletenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/get` | [`GetNomenclatureAssemblyChartV1`](#getnomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv1-http-200) — Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [400](#getnomenclatureassemblychartv1-http-400), [401](#getnomenclatureassemblychartv1-http-401), [403](#getnomenclatureassemblychartv1-http-403), [429](#getnomenclatureassemblychartv1-http-429), [500](#getnomenclatureassemblychartv1-http-500), [502](#getnomenclatureassemblychartv1-http-502) |
+| <a name="index-listnomenclatureassemblychartsv1"></a> `POST /api/nomenclature/v1/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV1`](#listnomenclatureassemblychartsv1) · deprecated | [`NomenclatureV1AssemblyChartListRequest`](models-list.md#listrequest) | [`*ListResponse`](models-list.md#listresponse) | [200](#listnomenclatureassemblychartsv1-http-200) — Fields `count`, `items` | [400](#listnomenclatureassemblychartsv1-http-400), [401](#listnomenclatureassemblychartsv1-http-401), [403](#listnomenclatureassemblychartsv1-http-403), [429](#listnomenclatureassemblychartsv1-http-429), [500](#listnomenclatureassemblychartsv1-http-500), [502](#listnomenclatureassemblychartsv1-http-502) |
+| <a name="index-updatenomenclatureassemblychartv1"></a> `POST /api/nomenclature/v1/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV1`](#updatenomenclatureassemblychartv1) · deprecated | [`NomenclatureV1AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv1-http-200) — Fields `id` | [400](#updatenomenclatureassemblychartv1-http-400), [401](#updatenomenclatureassemblychartv1-http-401), [403](#updatenomenclatureassemblychartv1-http-403), [429](#updatenomenclatureassemblychartv1-http-429), [500](#updatenomenclatureassemblychartv1-http-500), [502](#updatenomenclatureassemblychartv1-http-502) |
+| <a name="index-getnomenclatureassemblychartassembledv2"></a> `POST /api/nomenclature/v2/assembly-chart/assembled` | [`GetNomenclatureAssemblyChartAssembledV2`](#getnomenclatureassemblychartassembledv2) | [`NomenclatureV2AssemblyChartAssembledRequest`](models-assembled.md#assembledrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartassembledv2-http-200) — Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [400](#getnomenclatureassemblychartassembledv2-http-400), [401](#getnomenclatureassemblychartassembledv2-http-401), [403](#getnomenclatureassemblychartassembledv2-http-403), [429](#getnomenclatureassemblychartassembledv2-http-429), [500](#getnomenclatureassemblychartassembledv2-http-500), [502](#getnomenclatureassemblychartassembledv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV2`](#createnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartCreateRequest`](models-create.md#createrequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [201](#createnomenclatureassemblychartv2-http-201) — Resource created with fields `id` | [400](#createnomenclatureassemblychartv2-http-400), [401](#createnomenclatureassemblychartv2-http-401), [403](#createnomenclatureassemblychartv2-http-403), [429](#createnomenclatureassemblychartv2-http-429), [500](#createnomenclatureassemblychartv2-http-500), [502](#createnomenclatureassemblychartv2-http-502) |
+| <a name="index-deletenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV2`](#deletenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartDeleteRequest`](models-delete.md#deleterequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#deletenomenclatureassemblychartv2-http-200) — Fields `id` | [400](#deletenomenclatureassemblychartv2-http-400), [401](#deletenomenclatureassemblychartv2-http-401), [403](#deletenomenclatureassemblychartv2-http-403), [429](#deletenomenclatureassemblychartv2-http-429), [500](#deletenomenclatureassemblychartv2-http-500), [502](#deletenomenclatureassemblychartv2-http-502) |
+| <a name="index-getnomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/get` | [`GetNomenclatureAssemblyChartV2`](#getnomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartGetRequest`](models-get.md#getrequest) | [`*AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [200](#getnomenclatureassemblychartv2-http-200) — Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [400](#getnomenclatureassemblychartv2-http-400), [401](#getnomenclatureassemblychartv2-http-401), [403](#getnomenclatureassemblychartv2-http-403), [429](#getnomenclatureassemblychartv2-http-429), [500](#getnomenclatureassemblychartv2-http-500), [502](#getnomenclatureassemblychartv2-http-502) |
+| <a name="index-listnomenclatureassemblychartsv2"></a> `POST /api/nomenclature/v2/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV2`](#listnomenclatureassemblychartsv2) | [`NomenclatureV2AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest) | [`*AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [200](#listnomenclatureassemblychartsv2-http-200) — Fields `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` and 2 more | [400](#listnomenclatureassemblychartsv2-http-400), [401](#listnomenclatureassemblychartsv2-http-401), [403](#listnomenclatureassemblychartsv2-http-403), [429](#listnomenclatureassemblychartsv2-http-429), [500](#listnomenclatureassemblychartsv2-http-500), [502](#listnomenclatureassemblychartsv2-http-502) |
+| <a name="index-getnomenclatureassemblychartpreparedv2"></a> `POST /api/nomenclature/v2/assembly-chart/prepared` | [`GetNomenclatureAssemblyChartPreparedV2`](#getnomenclatureassemblychartpreparedv2) | [`NomenclatureV2AssemblyChartPreparedRequest`](models-prepared.md#preparedrequest) | [`*PreparedChartDto`](models-prepared.md#preparedchartdto) | [200](#getnomenclatureassemblychartpreparedv2-http-200) — Fields `assembledQuantity`, `dateFrom`, `dateTo` and 5 more | [400](#getnomenclatureassemblychartpreparedv2-http-400), [401](#getnomenclatureassemblychartpreparedv2-http-401), [403](#getnomenclatureassemblychartpreparedv2-http-403), [429](#getnomenclatureassemblychartpreparedv2-http-429), [500](#getnomenclatureassemblychartpreparedv2-http-500), [502](#getnomenclatureassemblychartpreparedv2-http-502) |
+| <a name="index-getnomenclatureassemblycharttreev2"></a> `POST /api/nomenclature/v2/assembly-chart/tree` | [`GetNomenclatureAssemblyChartTreeV2`](#getnomenclatureassemblycharttreev2) | [`NomenclatureV2AssemblyChartTreeRequest`](models-tree.md#treerequest) | [`*ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [200](#getnomenclatureassemblycharttreev2-http-200) — Fields `assembledQuantity`, `hasChart`, `id` and 9 more | [400](#getnomenclatureassemblycharttreev2-http-400), [401](#getnomenclatureassemblycharttreev2-http-401), [403](#getnomenclatureassemblycharttreev2-http-403), [429](#getnomenclatureassemblycharttreev2-http-429), [500](#getnomenclatureassemblycharttreev2-http-500), [502](#getnomenclatureassemblycharttreev2-http-502) |
+| <a name="index-updatenomenclatureassemblychartv2"></a> `POST /api/nomenclature/v2/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV2`](#updatenomenclatureassemblychartv2) | [`NomenclatureV2AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest) | [`*AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [200](#updatenomenclatureassemblychartv2-http-200) — Fields `id` | [400](#updatenomenclatureassemblychartv2-http-400), [401](#updatenomenclatureassemblychartv2-http-401), [403](#updatenomenclatureassemblychartv2-http-403), [429](#updatenomenclatureassemblychartv2-http-429), [500](#updatenomenclatureassemblychartv2-http-500), [502](#updatenomenclatureassemblychartv2-http-502) |
+| <a name="index-createnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/create` | [`CreateNomenclatureAssemblyChartV3`](#createnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartCreateRequest`](models-create.md#createrequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [201](#createnomenclatureassemblychartv3-http-201) — Resource created with fields `id` | [400](#createnomenclatureassemblychartv3-http-400), [401](#createnomenclatureassemblychartv3-http-401), [403](#createnomenclatureassemblychartv3-http-403), [429](#createnomenclatureassemblychartv3-http-429), [500](#createnomenclatureassemblychartv3-http-500), [502](#createnomenclatureassemblychartv3-http-502) |
+| <a name="index-deletenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/delete` | [`DeleteNomenclatureAssemblyChartV3`](#deletenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartDeleteRequest`](models-delete.md#deleterequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#deletenomenclatureassemblychartv3-http-200) — Fields `id` | [400](#deletenomenclatureassemblychartv3-http-400), [401](#deletenomenclatureassemblychartv3-http-401), [403](#deletenomenclatureassemblychartv3-http-403), [429](#deletenomenclatureassemblychartv3-http-429), [500](#deletenomenclatureassemblychartv3-http-500), [502](#deletenomenclatureassemblychartv3-http-502) |
+| <a name="index-getnomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/get` | [`GetNomenclatureAssemblyChartV3`](#getnomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartGetRequest`](models-get.md#getrequestv3) | [`*AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [200](#getnomenclatureassemblychartv3-http-200) — Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [400](#getnomenclatureassemblychartv3-http-400), [401](#getnomenclatureassemblychartv3-http-401), [403](#getnomenclatureassemblychartv3-http-403), [429](#getnomenclatureassemblychartv3-http-429), [500](#getnomenclatureassemblychartv3-http-500), [502](#getnomenclatureassemblychartv3-http-502) |
+| <a name="index-listnomenclatureassemblychartsv3"></a> `POST /api/nomenclature/v3/assembly-chart/list` | [`ListNomenclatureAssemblyChartsV3`](#listnomenclatureassemblychartsv3) | [`NomenclatureV3AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequestv3) | [`*AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [200](#listnomenclatureassemblychartsv3-http-200) — Fields `count`, `deletedAssemblyChartIds`, `items` and 2 more | [400](#listnomenclatureassemblychartsv3-http-400), [401](#listnomenclatureassemblychartsv3-http-401), [403](#listnomenclatureassemblychartsv3-http-403), [429](#listnomenclatureassemblychartsv3-http-429), [500](#listnomenclatureassemblychartsv3-http-500), [502](#listnomenclatureassemblychartsv3-http-502) |
+| <a name="index-getnomenclatureassemblychartresolvev3"></a> `POST /api/nomenclature/v3/assembly-chart/resolve` | [`GetNomenclatureAssemblyChartResolveV3`](#getnomenclatureassemblychartresolvev3) | [`NomenclatureV3AssemblyChartResolveRequest`](models-resolve.md#resolverequestv3) | [`*ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [200](#getnomenclatureassemblychartresolvev3-http-200) — Fields `assembled`, `prepared`, `tree` and 1 more | [400](#getnomenclatureassemblychartresolvev3-http-400), [401](#getnomenclatureassemblychartresolvev3-http-401), [403](#getnomenclatureassemblychartresolvev3-http-403), [404](#getnomenclatureassemblychartresolvev3-http-404), [429](#getnomenclatureassemblychartresolvev3-http-429), [500](#getnomenclatureassemblychartresolvev3-http-500), [502](#getnomenclatureassemblychartresolvev3-http-502) |
+| <a name="index-updatenomenclatureassemblychartv3"></a> `POST /api/nomenclature/v3/assembly-chart/update` | [`UpdateNomenclatureAssemblyChartV3`](#updatenomenclatureassemblychartv3) | [`NomenclatureV3AssemblyChartUpdateRequest`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3) | [`*AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [200](#updatenomenclatureassemblychartv3-http-200) — Fields `id` | [400](#updatenomenclatureassemblychartv3-http-400), [401](#updatenomenclatureassemblychartv3-http-401), [403](#updatenomenclatureassemblychartv3-http-403), [429](#updatenomenclatureassemblychartv3-http-429), [500](#updatenomenclatureassemblychartv3-http-500), [502](#updatenomenclatureassemblychartv3-http-502) |
 
 ## CreateNomenclatureAssemblyChartV1
 
-[К строке в таблице](#index-createnomenclatureassemblychartv1)
+[Back to the operation table](#index-createnomenclatureassemblychartv1)
 
 `POST /api/nomenclature/v1/assembly-chart/create`
 
-Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Creates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureassemblychartv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartCreateRequest`](../../models.gen.go#L2448).
+Pass a [`NomenclatureV1AssemblyChartCreateRequest`](../../models.gen.go#L2448) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CreateRequest`](models-create.md#createrequest).
+The JSON model is [`CreateRequest`](models-create.md#createrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` (`uuid`) | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` (`uuid`) | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` (`uuid`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -86,9 +86,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AssemblyChartCreateRequest
@@ -99,33 +99,33 @@ result, err := conn.CreateNomenclatureAssemblyChartV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv1-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclatureassemblychartv1-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureAssemblyChartV1 HTTP 201
 
-Объект создан, поля `id`.
+Resource created with fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -135,45 +135,45 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV1
 
-[К строке в таблице](#index-deletenomenclatureassemblychartv1)
+[Back to the operation table](#index-deletenomenclatureassemblychartv1)
 
 `POST /api/nomenclature/v1/assembly-chart/delete`
 
-Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Deletes the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureassemblychartv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartDeleteRequest`](../../models.gen.go#L2451).
+Pass a [`NomenclatureV1AssemblyChartDeleteRequest`](../../models.gen.go#L2451) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DeleteRequest`](models-delete.md#deleterequest).
+The JSON model is [`DeleteRequest`](models-delete.md#deleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AssemblyChartDeleteRequest
@@ -184,33 +184,33 @@ result, err := conn.DeleteNomenclatureAssemblyChartV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv1-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureAssemblyChartV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -220,45 +220,45 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV1
 
-[К строке в таблице](#index-getnomenclatureassemblychartv1)
+[Back to the operation table](#index-getnomenclatureassemblychartv1)
 
 `POST /api/nomenclature/v1/assembly-chart/get`
 
-Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Reads the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartGetRequest`](../../models.gen.go#L2454).
+Pass a [`NomenclatureV1AssemblyChartGetRequest`](../../models.gen.go#L2454) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetRequest`](models-get.md#getrequest).
+The JSON model is [`GetRequest`](models-get.md#getrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AssemblyChartGetRequest
@@ -269,46 +269,46 @@ result, err := conn.GetNomenclatureAssemblyChartV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv1-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartv1-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartV1 HTTP 200
 
-Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11.
+Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -325,42 +325,42 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV1
 
-[К строке в таблице](#index-listnomenclatureassemblychartsv1)
+[Back to the operation table](#index-listnomenclatureassemblychartsv1)
 
 `POST /api/nomenclature/v1/assembly-chart/list`
 
-Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Lists the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1AssemblyChartListRequest, timeoutSeconds *int) (*ListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureassemblychartsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartListRequest`](../../models.gen.go#L2457).
+Pass a [`NomenclatureV1AssemblyChartListRequest`](../../models.gen.go#L2457) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -370,9 +370,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AssemblyChartListRequest
@@ -383,34 +383,34 @@ result, err := conn.ListNomenclatureAssemblyChartsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv1-http-200) | Поля `count`, `items` | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7767) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureassemblychartsv1-http-200) | Fields `count`, `items` | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7767) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAssemblyChartsV1 HTTP 200
 
-Поля `count`, `items`.
+Fields `count`, `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | необязательное | — |
+| `count` | Number of items or records. | `integer` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -428,55 +428,55 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV1
 
-[К строке в таблице](#index-updatenomenclatureassemblychartv1)
+[Back to the operation table](#index-updatenomenclatureassemblychartv1)
 
 `POST /api/nomenclature/v1/assembly-chart/update`
 
-Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Updates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureassemblychartv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV1AssemblyChartUpdateRequest`](../../models.gen.go#L2460).
+Pass a [`NomenclatureV1AssemblyChartUpdateRequest`](../../models.gen.go#L2460) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssemblyChartV1SaveRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest).
+The JSON model is [`AssemblyChartV1SaveRequest`](models-internal-document-assembly-chart-v1.md#internal-document-assembly-chart-v1-saverequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledAmount` | Данные — `assembled` / количество. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledAmount` | Data for `assembled` / amount. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -484,9 +484,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV1AssemblyChartUpdateRequest
@@ -497,33 +497,33 @@ result, err := conn.UpdateNomenclatureAssemblyChartV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv1-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureAssemblyChartV1 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -533,37 +533,37 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartAssembledV2
 
-[К строке в таблице](#index-getnomenclatureassemblychartassembledv2)
+[Back to the operation table](#index-getnomenclatureassemblychartassembledv2)
 
 `POST /api/nomenclature/v2/assembly-chart/assembled`
 
-Получает данные для `assembly-chart/assembled` в группе «Nomenclature.AssemblyChart».
+Reads `assembly-chart/assembled` data in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request NomenclatureV2AssemblyChartAssembledRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartassembledv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartAssembledRequest`](../../models.gen.go#L2568).
+Pass a [`NomenclatureV2AssemblyChartAssembledRequest`](../../models.gen.go#L2568) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssembledRequest`](models-assembled.md#assembledrequest).
+The JSON model is [`AssembledRequest`](models-assembled.md#assembledrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -571,9 +571,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartAssembledRequest
@@ -584,46 +584,46 @@ result, err := conn.GetNomenclatureAssemblyChartAssembledV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartassembledv2-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartassembledv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartassembledv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartassembledv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartassembledv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartassembledv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartassembledv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartassembledv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartassembledv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartassembledv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartassembledv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartassembledv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartassembledv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartassembledv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartAssembledV2 HTTP 200
 
-Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11.
+Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -640,53 +640,53 @@ if err != nil {
 
 ## CreateNomenclatureAssemblyChartV2
 
-[К строке в таблице](#index-createnomenclatureassemblychartv2)
+[Back to the operation table](#index-createnomenclatureassemblychartv2)
 
 `POST /api/nomenclature/v2/assembly-chart/create`
 
-Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Creates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureassemblychartv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartCreateRequest`](../../models.gen.go#L2571).
+Pass a [`NomenclatureV2AssemblyChartCreateRequest`](../../models.gen.go#L2571) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CreateRequest`](models-create.md#createrequest).
+The JSON model is [`CreateRequest`](models-create.md#createrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` (`uuid`) | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` (`uuid`) | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` (`uuid`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -694,9 +694,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartCreateRequest
@@ -707,33 +707,33 @@ result, err := conn.CreateNomenclatureAssemblyChartV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv2-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclatureassemblychartv2-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureAssemblyChartV2 HTTP 201
 
-Объект создан, поля `id`.
+Resource created with fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -743,43 +743,43 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV2
 
-[К строке в таблице](#index-deletenomenclatureassemblychartv2)
+[Back to the operation table](#index-deletenomenclatureassemblychartv2)
 
 `POST /api/nomenclature/v2/assembly-chart/delete`
 
-Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Deletes the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureassemblychartv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartDeleteRequest`](../../models.gen.go#L2574).
+Pass a [`NomenclatureV2AssemblyChartDeleteRequest`](../../models.gen.go#L2574) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DeleteRequest`](models-delete.md#deleterequest).
+The JSON model is [`DeleteRequest`](models-delete.md#deleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartDeleteRequest
@@ -790,33 +790,33 @@ result, err := conn.DeleteNomenclatureAssemblyChartV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv2-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureAssemblyChartV2 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -826,43 +826,43 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV2
 
-[К строке в таблице](#index-getnomenclatureassemblychartv2)
+[Back to the operation table](#index-getnomenclatureassemblychartv2)
 
 `POST /api/nomenclature/v2/assembly-chart/get`
 
-Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Reads the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartGetRequest`](../../models.gen.go#L2577).
+Pass a [`NomenclatureV2AssemblyChartGetRequest`](../../models.gen.go#L2577) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetRequest`](models-get.md#getrequest).
+The JSON model is [`GetRequest`](models-get.md#getrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartGetRequest
@@ -873,46 +873,46 @@ result, err := conn.GetNomenclatureAssemblyChartV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv2-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2836) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartV2 HTTP 200
 
-Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11.
+Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemResponse`](models-assembly.md#assemblychartitemresponse) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -929,48 +929,48 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV2
 
-[К строке в таблице](#index-listnomenclatureassemblychartsv2)
+[Back to the operation table](#index-listnomenclatureassemblychartsv2)
 
 `POST /api/nomenclature/v2/assembly-chart/list`
 
-Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Lists the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureassemblychartsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartListRequest`](../../models.gen.go#L2580).
+Pass a [`NomenclatureV2AssemblyChartListRequest`](../../models.gen.go#L2580) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest).
+The JSON model is [`AssemblyChartListRequest`](models-assembly.md#assemblychartlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
-| `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `includeDeletedProducts` | Includes deleted / `products`. | `boolean` | optional | — |
+| `includePreparedCharts` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `knownRevision` | Revision of `known`. | `integer` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartListRequest
@@ -981,38 +981,38 @@ result, err := conn.ListNomenclatureAssemblyChartsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv2-http-200) | Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2 | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2797) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureassemblychartsv2-http-200) | Fields `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` and 2 more | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2797) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAssemblyChartsV2 HTTP 200
 
-Поля `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` и ещё 2.
+Fields `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `deletedAssemblyChartIds` | Список идентификаторов — удаление / сборка / `chart`. | массив `string` | необязательное | — |
-| `deletedPreparedChartIds` | Список идентификаторов — удаление / `prepared` / `chart`. | массив `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | необязательное | — |
-| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
-| `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDto`](models-prepared.md#preparedchartdto) | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `deletedAssemblyChartIds` | IDs of deleted / assembly / `chart`. | array of `string` | optional | — |
+| `deletedPreparedChartIds` | IDs of deleted / `prepared` / `chart`. | array of `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | optional | — |
+| `knownRevision` | Revision of `known`. | `integer` | optional | — |
+| `preparedCharts` | See the OpenAPI schema description for details. | array of [`PreparedChartDto`](models-prepared.md#preparedchartdto) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1031,37 +1031,37 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartPreparedV2
 
-[К строке в таблице](#index-getnomenclatureassemblychartpreparedv2)
+[Back to the operation table](#index-getnomenclatureassemblychartpreparedv2)
 
 `POST /api/nomenclature/v2/assembly-chart/prepared`
 
-Получает данные для `assembly-chart/prepared` в группе «Nomenclature.AssemblyChart».
+Reads `assembly-chart/prepared` data in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request NomenclatureV2AssemblyChartPreparedRequest, timeoutSeconds *int) (*PreparedChartDto, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartpreparedv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartPreparedRequest`](../../models.gen.go#L2583).
+Pass a [`NomenclatureV2AssemblyChartPreparedRequest`](../../models.gen.go#L2583) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PreparedRequest`](models-prepared.md#preparedrequest).
+The JSON model is [`PreparedRequest`](models-prepared.md#preparedrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1069,9 +1069,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartPreparedRequest
@@ -1082,40 +1082,40 @@ result, err := conn.GetNomenclatureAssemblyChartPreparedV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartpreparedv2-http-200) | Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5 | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L10857) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartpreparedv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartpreparedv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartpreparedv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartpreparedv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartpreparedv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartpreparedv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartpreparedv2-http-200) | Fields `assembledQuantity`, `dateFrom`, `dateTo` and 5 more | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L10857) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartpreparedv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartpreparedv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartpreparedv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartpreparedv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartpreparedv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartpreparedv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartPreparedV2 HTTP 200
 
-Поля `assembledQuantity`, `dateFrom`, `dateTo` и ещё 5.
+Fields `assembledQuantity`, `dateFrom`, `dateTo` and 5 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PreparedChartItemDto`](models-prepared.md#preparedchartitemdto) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PreparedChartItemDto`](models-prepared.md#preparedchartitemdto) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1132,37 +1132,37 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartTreeV2
 
-[К строке в таблице](#index-getnomenclatureassemblycharttreev2)
+[Back to the operation table](#index-getnomenclatureassemblycharttreev2)
 
 `POST /api/nomenclature/v2/assembly-chart/tree`
 
-Получает данные для `assembly-chart/tree` в группе «Nomenclature.AssemblyChart».
+Reads `assembly-chart/tree` data in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2AssemblyChartTreeRequest, timeoutSeconds *int) (*ChartTreeNodeDto, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblycharttreev2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartTreeRequest`](../../models.gen.go#L2586).
+Pass a [`NomenclatureV2AssemblyChartTreeRequest`](../../models.gen.go#L2586) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TreeRequest`](models-tree.md#treerequest).
+The JSON model is [`TreeRequest`](models-tree.md#treerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1170,9 +1170,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartTreeRequest
@@ -1183,44 +1183,44 @@ result, err := conn.GetNomenclatureAssemblyChartTreeV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblycharttreev2-http-200) | Поля `assembledQuantity`, `hasChart`, `id` и ещё 9 | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3061) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblycharttreev2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblycharttreev2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblycharttreev2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblycharttreev2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblycharttreev2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblycharttreev2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblycharttreev2-http-200) | Fields `assembledQuantity`, `hasChart`, `id` and 9 more | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3061) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblycharttreev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblycharttreev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblycharttreev2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblycharttreev2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblycharttreev2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblycharttreev2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartTreeV2 HTTP 200
 
-Поля `assembledQuantity`, `hasChart`, `id` и ещё 9.
+Fields `assembledQuantity`, `hasChart`, `id` and 9 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `hasChart` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | необязательное | — |
-| `packageCount` | Количество — `package`. | `number` | необязательное | — |
-| `packageTypeId` | Идентификатор — `package` / вид. | `string` (`uuid`) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `quantityIn` | Данные — количество / `in`. | `number` | необязательное | — |
-| `quantityMiddle` | Данные — количество / `middle`. | `number` | необязательное | — |
-| `quantityOut` | Данные — количество / `out`. | `number` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `hasChart` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | optional | — |
+| `packageCount` | Count of `package`. | `number` | optional | — |
+| `packageTypeId` | ID of `package` / type. | `string` (`uuid`) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `quantityIn` | Data for quantity / `in`. | `number` | optional | — |
+| `quantityMiddle` | Data for quantity / `middle`. | `number` | optional | — |
+| `quantityOut` | Data for quantity / `out`. | `number` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1234,53 +1234,53 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV2
 
-[К строке в таблице](#index-updatenomenclatureassemblychartv2)
+[Back to the operation table](#index-updatenomenclatureassemblychartv2)
 
 `POST /api/nomenclature/v2/assembly-chart/update`
 
-Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Updates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureassemblychartv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV2AssemblyChartUpdateRequest`](../../models.gen.go#L2589).
+Pass a [`NomenclatureV2AssemblyChartUpdateRequest`](../../models.gen.go#L2589) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssemblyChartV2SaveRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest).
+The JSON model is [`AssemblyChartV2SaveRequest`](models-internal-document-assembly-chart-v2.md#internal-document-assembly-chart-v2-saverequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecification`](models-store.md#storespecification)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` (`uuid`) | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` (`uuid`) | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` (`uuid`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItem`](models-assembly.md#assemblychartitem) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1288,9 +1288,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV2AssemblyChartUpdateRequest
@@ -1301,33 +1301,33 @@ result, err := conn.UpdateNomenclatureAssemblyChartV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv2-http-200) | Поля `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv2-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv2-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2533) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv2-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureAssemblyChartV2 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1337,53 +1337,53 @@ if err != nil {
 
 ## CreateNomenclatureAssemblyChartV3
 
-[К строке в таблице](#index-createnomenclatureassemblychartv3)
+[Back to the operation table](#index-createnomenclatureassemblychartv3)
 
 `POST /api/nomenclature/v3/assembly-chart/create`
 
-Создаёт данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Creates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartCreateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createnomenclatureassemblychartv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartCreateRequest`](../../models.gen.go#L2625).
+Pass a [`NomenclatureV3AssemblyChartCreateRequest`](../../models.gen.go#L2625) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`CreateRequestV3`](models-create.md#createrequestv3).
+The JSON model is [`CreateRequestV3`](models-create.md#createrequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` (`uuid`) | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` (`uuid`) | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` (`uuid`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1391,9 +1391,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartCreateRequest
@@ -1404,33 +1404,33 @@ result, err := conn.CreateNomenclatureAssemblyChartV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv3-http-201) | Объект создан, поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createnomenclatureassemblychartv3-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createnomenclatureassemblychartv3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createnomenclatureassemblychartv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createnomenclatureassemblychartv3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateNomenclatureAssemblyChartV3 HTTP 201
 
-Объект создан, поля `id`.
+Resource created with fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1440,43 +1440,43 @@ if err != nil {
 
 ## DeleteNomenclatureAssemblyChartV3
 
-[К строке в таблице](#index-deletenomenclatureassemblychartv3)
+[Back to the operation table](#index-deletenomenclatureassemblychartv3)
 
 `POST /api/nomenclature/v3/assembly-chart/delete`
 
-Удаляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Deletes the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartDeleteRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletenomenclatureassemblychartv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartDeleteRequest`](../../models.gen.go#L2628).
+Pass a [`NomenclatureV3AssemblyChartDeleteRequest`](../../models.gen.go#L2628) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`DeleteRequestV3`](models-delete.md#deleterequestv3).
+The JSON model is [`DeleteRequestV3`](models-delete.md#deleterequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartDeleteRequest
@@ -1487,33 +1487,33 @@ result, err := conn.DeleteNomenclatureAssemblyChartV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv3-http-200) | Поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletenomenclatureassemblychartv3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletenomenclatureassemblychartv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletenomenclatureassemblychartv3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteNomenclatureAssemblyChartV3 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1523,43 +1523,43 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartV3
 
-[К строке в таблице](#index-getnomenclatureassemblychartv3)
+[Back to the operation table](#index-getnomenclatureassemblychartv3)
 
 `POST /api/nomenclature/v3/assembly-chart/get`
 
-Читает данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Reads the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartGetRequest, timeoutSeconds *int) (*AssemblyChartResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartGetRequest`](../../models.gen.go#L2631).
+Pass a [`NomenclatureV3AssemblyChartGetRequest`](../../models.gen.go#L2631) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetRequestV3`](models-get.md#getrequestv3).
+The JSON model is [`GetRequestV3`](models-get.md#getrequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartGetRequest
@@ -1570,46 +1570,46 @@ result, err := conn.GetNomenclatureAssemblyChartV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv3-http-200) | Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11 | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2881) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartv3-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2881) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartv3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartv3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartV3 HTTP 200
 
-Поля `appearance`, `assembledQuantity`, `dateFrom` и ещё 11.
+Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemResponseV3`](models-assembly.md#assemblychartitemresponsev3) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemResponseV3`](models-assembly.md#assemblychartitemresponsev3) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1626,42 +1626,42 @@ if err != nil {
 
 ## ListNomenclatureAssemblyChartsV3
 
-[К строке в таблице](#index-listnomenclatureassemblychartsv3)
+[Back to the operation table](#index-listnomenclatureassemblychartsv3)
 
 `POST /api/nomenclature/v3/assembly-chart/list`
 
-Получает список данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Lists the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3AssemblyChartListRequest, timeoutSeconds *int) (*AssemblyChartListResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listnomenclatureassemblychartsv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartListRequest`](../../models.gen.go#L2634).
+Pass a [`NomenclatureV3AssemblyChartListRequest`](../../models.gen.go#L2634) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssemblyChartListRequestV3`](models-assembly.md#assemblychartlistrequestv3).
+The JSON model is [`AssemblyChartListRequestV3`](models-assembly.md#assemblychartlistrequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`AssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | необязательное | — |
-| `includeDeletedProducts` | Включает в выборку — удаление / `products`. | `boolean` | необязательное | — |
-| `includePreparedCharts` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | optional | — |
+| `filters` | Conditions that select records. | array of [`AssemblyChartV3Filter`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-filter) | optional | — |
+| `includeDeletedProducts` | Includes deleted / `products`. | `boolean` | optional | — |
+| `includePreparedCharts` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `knownRevision` | Revision of `known`. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1669,9 +1669,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartListRequest
@@ -1682,37 +1682,37 @@ result, err := conn.ListNomenclatureAssemblyChartsV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv3-http-200) | Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2 | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2818) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listnomenclatureassemblychartsv3-http-200) | Fields `count`, `deletedAssemblyChartIds`, `items` and 2 more | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2818) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listnomenclatureassemblychartsv3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listnomenclatureassemblychartsv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listnomenclatureassemblychartsv3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListNomenclatureAssemblyChartsV3 HTTP 200
 
-Поля `count`, `deletedAssemblyChartIds`, `items` и ещё 2.
+Fields `count`, `deletedAssemblyChartIds`, `items` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
-| `deletedAssemblyChartIds` | Список идентификаторов — удаление / сборка / `chart`. | массив `string` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | необязательное | — |
-| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
-| `preparedCharts` | Подробности приведены в описании схемы OpenAPI. | массив [`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3) | необязательное | — |
+| `count` | Number of items or records. | `integer` | optional | — |
+| `deletedAssemblyChartIds` | IDs of deleted / assembly / `chart`. | array of `string` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | optional | — |
+| `knownRevision` | Revision of `known`. | `integer` | optional | — |
+| `preparedCharts` | See the OpenAPI schema description for details. | array of [`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -1730,38 +1730,38 @@ if err != nil {
 
 ## GetNomenclatureAssemblyChartResolveV3
 
-[К строке в таблице](#index-getnomenclatureassemblychartresolvev3)
+[Back to the operation table](#index-getnomenclatureassemblychartresolvev3)
 
 `POST /api/nomenclature/v3/assembly-chart/resolve`
 
-Получает данные для `assembly-chart/resolve` в группе «Nomenclature.AssemblyChart».
+Reads `assembly-chart/resolve` data in Nomenclature.AssemblyChart.
 
 ```go
 GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV3AssemblyChartResolveRequest, timeoutSeconds *int) (*ResolveResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getnomenclatureassemblychartresolvev3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartResolveRequest`](../../models.gen.go#L2637).
+Pass a [`NomenclatureV3AssemblyChartResolveRequest`](../../models.gen.go#L2637) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ResolveRequestV3`](models-resolve.md#resolverequestv3).
+The JSON model is [`ResolveRequestV3`](models-resolve.md#resolverequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `view` | See the OpenAPI schema description for details. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1769,9 +1769,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartResolveRequest
@@ -1782,37 +1782,37 @@ result, err := conn.GetNomenclatureAssemblyChartResolveV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartresolvev3-http-200) | Поля `assembled`, `prepared`, `tree` и ещё 1 | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L11796) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartresolvev3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartresolvev3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartresolvev3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureassemblychartresolvev3-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartresolvev3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartresolvev3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartresolvev3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getnomenclatureassemblychartresolvev3-http-200) | Fields `assembled`, `prepared`, `tree` and 1 more | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L11796) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartresolvev3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartresolvev3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartresolvev3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getnomenclatureassemblychartresolvev3-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getnomenclatureassemblychartresolvev3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getnomenclatureassemblychartresolvev3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getnomenclatureassemblychartresolvev3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetNomenclatureAssemblyChartResolveV3 HTTP 200
 
-Поля `assembled`, `prepared`, `tree` и ещё 1.
+Fields `assembled`, `prepared`, `tree` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `assembled` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3)) | необязательное | — |
-| `prepared` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3)) | необязательное | — |
-| `tree` | Подробности приведены в описании схемы OpenAPI. | `allOf` ([`ChartTreeNodeDtoV3`](models-chart.md#charttreenodedtov3)) | необязательное | — |
-| `view` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `assembled` | See the OpenAPI schema description for details. | `allOf` ([`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3)) | optional | — |
+| `prepared` | See the OpenAPI schema description for details. | `allOf` ([`PreparedChartDtoV3`](models-prepared.md#preparedchartdtov3)) | optional | — |
+| `tree` | See the OpenAPI schema description for details. | `allOf` ([`ChartTreeNodeDtoV3`](models-chart.md#charttreenodedtov3)) | optional | — |
+| `view` | See the OpenAPI schema description for details. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -1820,53 +1820,53 @@ if err != nil {
 
 ## UpdateNomenclatureAssemblyChartV3
 
-[К строке в таблице](#index-updatenomenclatureassemblychartv3)
+[Back to the operation table](#index-updatenomenclatureassemblychartv3)
 
 `POST /api/nomenclature/v3/assembly-chart/update`
 
-Обновляет данные ресурса `assembly-chart` в группе «Nomenclature.AssemblyChart».
+Updates the `assembly-chart` resource in Nomenclature.AssemblyChart.
 
 ```go
 UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3AssemblyChartUpdateRequest, timeoutSeconds *int) (*AssemblyChartCommonResponseV3, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatenomenclatureassemblychartv3-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`NomenclatureV3AssemblyChartUpdateRequest`](../../models.gen.go#L2640).
+Pass a [`NomenclatureV3AssemblyChartUpdateRequest`](../../models.gen.go#L2640) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AssemblyChartV3SaveRequestV3`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3).
+The JSON model is [`AssemblyChartV3SaveRequestV3`](models-internal-document-assembly-chart-v3.md#internal-document-assembly-chart-v3-saverequestv3).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `appearance` | Требования к внешнему виду, оформлению и подаче блюда. | `string` | необязательное | — |
-| `assembledQuantity` | Количество — `assembled`. | `number` | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` | обязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `directWriteoffStoreSpecification` | Данные — `direct` / списание / склад / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | необязательное | — |
-| `franchiseMasterId` | Идентификатор — `franchisemaster`. | `string` (`uuid`) | необязательное | — |
-| `franchiseOriginalId` | Идентификатор — `franchiseoriginal`. | `string` (`uuid`) | необязательное | — |
-| `franchiseUniqueId` | Идентификатор — `franchiseunique`. | `string` (`uuid`) | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | необязательное | — |
-| `organoleptic` | Органолептические характеристики качества готового блюда. | `string` | необязательное | — |
-| `outputComment` | Данные — `output` / комментарий. | `string` | необязательное | — |
-| `picture` | Изображение записи или его идентификатор. Формат зависит от модели. | `string` | необязательное | — |
-| `productId` | Идентификатор карточки товара в номенклатуре. См. [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | необязательное | — |
-| `productSizeAssemblyStrategy` | Данные — товар / размер / сборка / правило обработки. | `string` | необязательное | — |
-| `technologyDescription` | Данные — `technology` / описание. | `string` | необязательное | — |
-| `versionCompatibility` | Данные — версия / `compatibility`. | `string` | необязательное | — |
-| `writeoffStrategy` | Данные — списание / правило обработки. | `string` | необязательное | — |
+| `appearance` | Visual presentation settings. | `string` | optional | — |
+| `assembledQuantity` | Quantity of `assembled`. | `number` | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` | optional | — |
+| `dateTo` | End of the requested date range. | `string` | required | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `directWriteoffStoreSpecification` | Data for `direct` / write-off / store / `specification`. | `allOf` ([`StoreSpecificationV3`](models-store.md#storespecificationv3)) | optional | — |
+| `franchiseMasterId` | ID of `franchisemaster`. | `string` (`uuid`) | optional | — |
+| `franchiseOriginalId` | ID of `franchiseoriginal`. | `string` (`uuid`) | optional | — |
+| `franchiseUniqueId` | ID of `franchiseunique`. | `string` (`uuid`) | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`AssemblyChartItemV3`](models-assembly.md#assemblychartitemv3) | optional | — |
+| `organoleptic` | Sensory characteristics of the product. | `string` | optional | — |
+| `outputComment` | Data for `output` / comment. | `string` | optional | — |
+| `picture` | Image associated with the record. | `string` | optional | — |
+| `productId` | ID of the catalog product. See [ListNomenclatureProductsV2](nomenclature-nomenclatureproduct.md#listnomenclatureproductsv2). | `string` (`uuid`) | optional | — |
+| `productSizeAssemblyStrategy` | Data for product / size / assembly / strategy. | `string` | optional | — |
+| `technologyDescription` | Data for `technology` / description. | `string` | optional | — |
+| `versionCompatibility` | Data for version / `compatibility`. | `string` | optional | — |
+| `writeoffStrategy` | Data for write-off / strategy. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -1874,9 +1874,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.NomenclatureV3AssemblyChartUpdateRequest
@@ -1887,33 +1887,33 @@ result, err := conn.UpdateNomenclatureAssemblyChartV3(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv3-http-200) | Поля `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv3-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv3-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv3-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv3-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv3-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv3-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2539) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatenomenclatureassemblychartv3-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatenomenclatureassemblychartv3-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatenomenclatureassemblychartv3-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateNomenclatureAssemblyChartV3 HTTP 200
 
-Поля `id`.
+Fields `id`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` (`uuid`) | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

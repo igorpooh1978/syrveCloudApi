@@ -301,11 +301,11 @@ def wire_type(schema, positions, schema_names, model_links):
             ) + ")"
     kind = schema.get("type")
     if kind == "array":
-        return "массив " + wire_type(schema.get("items", {}), positions, schema_names, model_links)
+        return "array of " + wire_type(schema.get("items", {}), positions, schema_names, model_links)
     if kind == "object" and isinstance(schema.get("additionalProperties"), dict):
-        return "словарь значений " + wire_type(schema["additionalProperties"], positions, schema_names, model_links)
+        return "map with values of type " + wire_type(schema["additionalProperties"], positions, schema_names, model_links)
     if not kind:
-        return "произвольный JSON"
+        return "arbitrary JSON"
     return inline_code(kind) + (f" ({inline_code(schema['format'])})" if schema.get("format") else "")
 
 
@@ -314,14 +314,14 @@ def field_table(schema, schemas, positions, schema_names, model_links, operation
     required, properties = schema_properties(schema, schemas)
     if not properties:
         return []
-    lines = ["| JSON-поле | Назначение | Тип | Наличие | Ограничения |", "| --- | --- | --- | --- | --- |"]
+    lines = ["| JSON field | Description | Type | Presence | Constraints |", "| --- | --- | --- | --- | --- |"]
     for field, info in sorted(properties.items()):
-        presence = "обязательное" if field in required else "необязательное"
+        presence = "required" if field in required else "optional"
         if info.get("nullable", False):
-            presence += ", допускает `null`"
+            presence += ", nullable"
         constraints = []
         if info.get("enum"):
-            constraints.append("Значения " + ", ".join(map(inline_code, info["enum"])))
+            constraints.append("Values " + ", ".join(map(inline_code, info["enum"])))
         for key in ("default", "minLength", "maxLength", "minimum", "maximum", "minItems", "maxItems", "pattern"):
             if key in info:
                 constraints.append(inline_code(f"{key}={info[key]}"))
@@ -338,34 +338,62 @@ def type_link(name, positions, prefix="../../"):
 
 
 PURPOSES = {
-    "POST /api/v2/access_token": "Обменивает учётные данные приложения и API-ключ на новый токен подключения.",
-    "POST /api/1/organizations": "Возвращает организации, доступные текущему API-ключу. Их идентификаторы используются в запросах меню, заказов и настроек.",
-    "GET /api/1/organizations": "Возвращает сокращённый список организаций. Для новых интеграций используйте [GetOrganizations](organizations.md#getorganizations).",
-    "POST /api/1/organizations/settings": "Читает настройки выбранных организаций. Идентификаторы можно получить через [GetOrganizations](#getorganizations).",
-    "POST /api/2/menu": "Получает список внешних меню и ценовых категорий. Содержимое конкретного меню читает [GetExternalMenuByIDV2](#getexternalmenubyidv2).",
-    "POST /api/2/menu/by_id": "Читает товары и настройки конкретного внешнего меню. Идентификатор меню можно получить через [ListExternalMenusV2](#listexternalmenusv2).",
-    "POST /api/1/order/create": "Создаёт заказ в зале. Используйте полученный correlationId для [проверки статуса команды](operations.md#getcommandstatusv1).",
-    "POST /api/1/commands/status": "Проверяет результат обработки команды по correlationId, полученному при её отправке.",
-    "POST /api/1/deliveries/create": "Регистрирует заказ доставки. Результат обработки можно проверить через [GetCommandStatusV1](operations.md#getcommandstatusv1).",
-    "POST /api/1/deliveries/update_tracking_link": "Обновляет ссылку отслеживания уже созданного заказа доставки.",
-    "POST /api/nomenclature/v2/product/list": "Читает карточки номенклатуры по фильтрам и страницам. Полученные идентификаторы используются в запросах к конкретным товарам.",
-    "POST /api/nomenclature/v2/product/create": "Создаёт карточку товара из переданных реквизитов и возвращает идентификатор созданной карточки.",
-    "POST /api/nomenclature/v2/product/update": "Обновляет карточку по productId. Передайте обязательные реквизиты карточки вместе с нужными изменениями.",
-    "POST /api/finance/v1/account/list": "Читает справочник финансовых счетов для использования в финансовых операциях.",
-    "POST /api/reporting/v1/olap/get": "Строит OLAP-отчёт. Тело запроса задаёт тип отчёта, группировки, показатели и фильтры.",
+    "POST /api/v2/access_token": "Exchanges application credentials and an API key for a new session token.",
+    "POST /api/1/organizations": "Returns the organizations available to the API key. Use their IDs to request menus, orders, and settings.",
+    "GET /api/1/organizations": "Returns an abbreviated list of organizations. For new integrations use [GetOrganizations](organizations.md#getorganizations).",
+    "POST /api/1/organizations/settings": "Reads settings for selected organizations. Get their IDs from [GetOrganizations](#getorganizations).",
+    "POST /api/2/menu": "Lists external menus and price categories. Read a selected menu with [GetExternalMenuByIDV2](#getexternalmenubyidv2).",
+    "POST /api/2/menu/by_id": "Reads the items and settings of an external menu. Get the menu ID from [ListExternalMenusV2](#listexternalmenusv2).",
+    "POST /api/1/order/create": "Creates a dine-in order. Use the returned correlationId to [check the command status](operations.md#getcommandstatusv1).",
+    "POST /api/1/commands/status": "Checks the outcome of an earlier command using its correlation ID.",
+    "POST /api/1/deliveries/create": "Submits a delivery order. Check the outcome with [GetCommandStatusV1](operations.md#getcommandstatusv1).",
+    "POST /api/1/deliveries/update_tracking_link": "Updates the tracking link for an existing delivery order.",
+    "POST /api/nomenclature/v2/product/list": "Lists catalog products using filters and pagination. Use the returned IDs to address individual products.",
+    "POST /api/nomenclature/v2/product/create": "Creates a catalog product and returns its ID.",
+    "POST /api/nomenclature/v2/product/update": "Updates a catalog product by productId. Send required product fields along with the changes.",
+    "POST /api/finance/v1/account/list": "Lists accounts for finance operations.",
+    "POST /api/reporting/v1/olap/get": "Builds an OLAP report. The body selects the report type, groups, measures, and filters.",
 }
 ACTIONS = {
-    "activate": "Активирует", "add": "Добавляет", "assign": "Назначает", "awake": "Запрашивает активацию",
-    "calculate": "Рассчитывает", "cancel": "Отменяет", "change": "Изменяет", "check": "Проверяет",
-    "close": "Закрывает", "confirm": "Подтверждает", "copy": "Копирует", "create": "Создаёт",
-    "deactivate": "Деактивирует", "delete": "Удаляет", "edit": "Редактирует", "fire": "Оформляет увольнение",
-    "get": "Читает", "init": "Инициализирует", "list": "Получает список", "move": "Перемещает",
-    "open": "Открывает", "pay": "Регистрирует оплату", "post": "Проводит", "print": "Запускает печать",
-    "process": "Обрабатывает", "recalculate": "Пересчитывает", "register": "Регистрирует",
-    "remove": "Убирает", "reset": "Сбрасывает", "restore": "Восстанавливает", "select": "Выбирает",
-    "send": "Отправляет", "set": "Устанавливает", "start": "Запускает", "stop": "Останавливает",
-    "submit": "Отправляет на обработку", "unpost": "Отменяет проведение", "update": "Обновляет",
-    "validate": "Проверяет",
+    "activate": "Activates",
+    "add": "Adds",
+    "assign": "Assigns",
+    "awake": "Requests activation of",
+    "calculate": "Calculates",
+    "cancel": "Cancels",
+    "change": "Changes",
+    "check": "Checks",
+    "close": "Closes",
+    "confirm": "Confirms",
+    "copy": "Copies",
+    "create": "Creates",
+    "deactivate": "Deactivates",
+    "delete": "Deletes",
+    "edit": "Edits",
+    "fire": "Records termination for",
+    "get": "Reads",
+    "init": "Initializes",
+    "list": "Lists",
+    "move": "Moves",
+    "open": "Opens",
+    "pay": "Records payment for",
+    "post": "Posts",
+    "print": "Prints",
+    "process": "Processes",
+    "recalculate": "Recalculates",
+    "register": "Registers",
+    "remove": "Removes",
+    "reset": "Resets",
+    "restore": "Restores",
+    "select": "Selects",
+    "send": "Sends",
+    "set": "Sets",
+    "start": "Starts",
+    "stop": "Stops",
+    "submit": "Submits",
+    "unpost": "Reverses posting for",
+    "update": "Updates",
+    "validate": "Validates",
 }
 DEMO_UUID = "00000000-0000-4000-8000-000000000001"
 
@@ -380,10 +408,10 @@ def operation_purpose(op):
     tag = next(iter(op.tags), "Other")
     if len(segments) > 1 and tail[0] in ACTIONS:
         subject = segments[-2]
-        detail = f" Поля операции `{segments[-1]}` указаны ниже." if len(tail) > 1 else ""
-        return f"{ACTIONS[tail[0]]} данные ресурса `{subject}` в группе «{tag}».{detail}"
+        detail = f" See the fields for `{segments[-1]}` below." if len(tail) > 1 else ""
+        return f"{ACTIONS[tail[0]]} the `{subject}` resource in {tag}.{detail}"
     resource = "`" + "/".join(segments[-2:]) + "`"
-    return f"Получает данные для {resource} в группе «{tag}»."
+    return f"Reads {resource} data in {tag}."
 
 
 def model_example(schema, schemas, visited=frozenset(), preview_depth=0):
@@ -470,59 +498,59 @@ def request_example(schema, schemas):
 
 def operation_doc(op, schemas, positions, schema_names, model_links, operation_links):
     response_codes = op.spec["responses"]
-    lines = [f"## {op.name}", "", f"[К строке в таблице](#{index_anchor(op)})", "",
+    lines = [f"## {op.name}", "", f"[Back to the operation table](#{index_anchor(op)})", "",
              f"`{op.route}`", "", operation_purpose(op), ""]
     if op.deprecated:
-        lines.extend(["Syrve пометила операцию как устаревшую.", ""])
+        lines.extend(["Syrve has deprecated this operation.", ""])
     lines.extend(["```go", f"{op.name}({op.go_params()}) {op.go_result()}", "```", ""])
     if op.name == "RefreshAccessToken":
         lines.extend([
-            "Использует `AppID`, `ClientSecret` и `APIKey` из `Connect`. Заголовок Bearer для этого запроса не требуется.",
-            "Возвращает и сохраняет новый `Token` или присоединяется к уже начатому обновлению с теми же учётными данными.",
+            "Uses `AppID`, `ClientSecret`, and `APIKey` from `Connect`. The request does not require a Bearer token.",
+            "Returns and saves a new `Token` or waits for a refresh already in flight for this connection.",
             "",
         ])
     elif op.route == "POST /api/1/access_token":
         lines.extend([
-            "Этому запросу нужен `apiLogin` в теле. SDK отправляет его без Bearer и не обновляет сессию по его `401`.",
-            "Для интеграций с прежним логином используйте транспортный `NewClientWithResponses` и `V1AccessTokenWithResponse`."
-            " `Connect` использует учётные данные v2.",
+            "Supply `apiLogin` in the body. The SDK sends this request without a Bearer token and returns its `401` without refreshing the session.",
+            "For existing integrations using an API login, use `NewClientWithResponses` and `V1AccessTokenWithResponse`."
+            " `Connect` uses v2 credentials.",
             "",
         ])
     else:
-        lines.extend(["`Authorization: Bearer …` добавляет `Connection`.", ""])
+        lines.extend(["`Connection` sets `Authorization: Bearer …`.", ""])
     if op.uses_timeout:
-        lines.extend(["`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.", ""])
+        lines.extend(["`Timeout` is an optional header in seconds. Pass `nil` to send 15.", ""])
     body = op.spec.get("requestBody")
     if body:
         schema = source_type(body)
-        lines.extend([named_anchor(request_anchor(op)), "", "### Тело запроса", ""])
+        lines.extend([named_anchor(request_anchor(op)), "", "### Request body", ""])
         if op.request_type:
             request_type = type_link(op.request_type, positions)
-            lines.extend([f"Тип аргумента `request` — {request_type}.", ""])
+            lines.extend([f"Pass a {request_type} as `request`.", ""])
         if op.name == "RefreshAccessToken":
-            lines.extend(["SDK собирает JSON из конфигурации подключения.", ""])
+            lines.extend(["The SDK builds the JSON from the connection configuration.", ""])
         elif op.manual:
-            lines.extend(["При `nil` отправляется пустой объект `{}`.", ""])
+            lines.extend(["Pass `nil` to send an empty JSON object `{}`.", ""])
         elif body.get("required"):
-            lines.extend(["OpenAPI требует JSON-тело.", ""])
+            lines.extend(["OpenAPI requires a JSON body.", ""])
         else:
-            lines.extend(["При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.", ""])
-        lines.extend([f"Модель JSON — {wire_type(schema, positions, schema_names, model_links)}.", ""])
+            lines.extend(["Pass `nil` to omit the body. Required fields in the table apply when you send JSON.", ""])
+        lines.extend([f"The JSON model is {wire_type(schema, positions, schema_names, model_links)}.", ""])
         fields = field_table(schema, schemas, positions, schema_names, model_links, operation_links, op.route)
-        lines.extend(fields or ["OpenAPI не перечисляет отдельные поля для этого тела. Допустимая структура указана в модели JSON.", ""])
+        lines.extend(fields or ["OpenAPI does not list individual fields for this body. See the JSON model for its structure.", ""])
     elif op.name != "RefreshAccessToken":
-        lines.extend(["OpenAPI описывает вызов без тела.", ""])
+        lines.extend(["OpenAPI defines this operation without a body.", ""])
     if op.request_type:
         example = request_example(source_type(body), schemas)
-        lines.extend(["### Пример тела", "", "```json", example, "```", ""])
-    lines.extend(["### Вызов", ""])
+        lines.extend(["### Example body", "", "```json", example, "```", ""])
+    lines.extend(["### Go example", ""])
     sample_call = f"conn.{op.name}({op.call_args()})"
     if op.request_type:
         request_type = op.request_type.lstrip("*")
         request_arg = "&request" if op.request_type.startswith("*") else "request"
         sample_call = sample_call.replace("ctx, request", f"ctx, {request_arg}")
         lines.extend([
-            "`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.",
+            "Set `requestJSON` to the example JSON with values for your organization.",
             "",
             "```go",
             f"var request syrvecloud.{request_type}",
@@ -535,11 +563,11 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
     result = "err" if op.empty_result else "result, err"
     lines.extend([f"{result} := {sample_call}", "if err != nil {", "    return err", "}"])
     if not op.empty_result:
-        lines.append("// Здесь можно работать с result.")
+        lines.append("// Use result here.")
     lines.extend(["```", ""])
     lines.extend([
-        "### Ответы", "",
-        "| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |",
+        "### Responses", "",
+        "| HTTP | Condition | Syrve response body | Go result |",
         "| --- | --- | --- | --- |",
     ])
     for status, response in sorted(response_codes.items()):
@@ -549,7 +577,7 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
         except ValueError:
             label = status
         if status in op.successes:
-            result = type_link(op.response_type, positions) if op.response_type else "`nil` (вызов завершён)"
+            result = type_link(op.response_type, positions) if op.response_type else "`nil` (completed)"
         else:
             label = status_link(label, status)
             result = error_result(op)
@@ -559,18 +587,18 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
         else:
             condition = response_condition(op.route, status, response.get("description", ""))
             condition = named_anchor(http_anchor(op, status)) + " " + condition
-        sample_type = wire_type(schema, positions, schema_names, model_links) if schema else "Без JSON-модели"
+        sample_type = wire_type(schema, positions, schema_names, model_links) if schema else "No JSON model"
         lines.append(f"| {label} | {condition} | {sample_type} | {result} |")
     lines.extend([
         "",
-        "Таблица перечисляет статусы из OpenAPI для маршрута. "
-        "`Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).",
-        "[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).",
+        "The table covers statuses listed for this route in OpenAPI. "
+        "`Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).",
+        "[Handling errors and unexpected responses](../errors.md#handling-results).",
         "",
     ])
     if op.route in ASYNC_CREATES:
         name, link = operation_links["POST /api/1/commands/status"]
-        lines.extend([f"Итог бизнес-операции проверяйте через [{name}]({link}).", ""])
+        lines.extend([f"Check the command outcome with [{name}]({link}).", ""])
     for status in op.successes:
         schema = source_type(response_codes[status])
         heading = success_heading(op, status)
@@ -579,20 +607,20 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
             continue
         lines.extend(field_table(schema, schemas, positions, schema_names, model_links, operation_links, op.route))
         example = model_example(schema, schemas, preview_depth=2)
-        lines.extend(["Пример структуры JSON. Значения демонстрационные.", "",
+        lines.extend(["The following JSON uses example values.", "",
                       "```json", json.dumps(example, indent=2, ensure_ascii=False), "```", ""])
     return lines
 
 
 SUCCESS_SUMMARIES = {
-    "POST /api/1/cities": "Список городов в `cities`",
-    "POST /api/1/regions": "Список районов в `regions`",
-    "POST /api/1/streets/by_city": "Улицы выбранного города в `streets`",
-    "POST /api/1/streets/by_id": "Найденные по идентификаторам улицы в `streets`",
-    "POST /api/1/commands/status": "Состояние команды в `state`",
-    "POST /api/1/deliveries/update_tracking_link": "Ссылка отслеживания обновлена, тело отсутствует",
-    "POST /api/2/menu": "Внешние меню `externalMenus` и ценовые категории `priceCategories`",
-    "POST /api/v2/access_token": "Новый токен `token` и идентификатор `correlationId`",
+    "POST /api/1/cities": "Cities in `cities`",
+    "POST /api/1/regions": "Regions in `regions`",
+    "POST /api/1/streets/by_city": "Streets in the selected city in `streets`",
+    "POST /api/1/streets/by_id": "Matching streets in `streets`",
+    "POST /api/1/commands/status": "Command state in `state`",
+    "POST /api/1/deliveries/update_tracking_link": "Tracking link updated without a response body",
+    "POST /api/2/menu": "External menus in `externalMenus` and price categories in `priceCategories`",
+    "POST /api/v2/access_token": "New token in `token` and trace ID in `correlationId`",
 }
 RESPONSE_METADATA = {"correlationId", "limit", "offset", "totalCount", "revision"}
 
@@ -621,29 +649,29 @@ def success_summary(op, status, schema, schemas):
     if op.route in SUCCESS_SUMMARIES:
         return SUCCESS_SUMMARIES[op.route]
     if op.route in ASYNC_CREATES:
-        return "Команда принята, итог проверяется по `correlationId`"
+        return "Command accepted. Check its outcome with `correlationId`"
     if not schema:
-        return "Операция выполнена, тело отсутствует"
+        return "Operation completed without a response body"
     _, properties = schema_properties(schema, schemas)
     fields = sorted(properties.keys() - RESPONSE_METADATA) or sorted(properties)
     if fields:
         names = ", ".join(map(inline_code, fields[:3]))
         if len(fields) > 3:
-            names += f" и ещё {len(fields) - 3}"
+            names += f" and {len(fields) - 3} more"
         if len(fields) == 1 and properties[fields[0]].get("type") == "array":
-            return f"Список в `{fields[0]}`"
-        return f"Объект создан, поля {names}" if status == "201" else f"Поля {names}"
+            return f"List in `{fields[0]}`"
+        return f"Resource created with fields {names}" if status == "201" else f"Fields {names}"
     model = schema.get("$ref", "").split("/")[-1]
     definition = schemas.get(model, schema)
     if definition.get("type") == "array":
         name = op.success_fields.get(status, "").removeprefix("*[]")
-        return f"Массив элементов `{name}`" if name else "Массив JSON"
+        return f"Array of `{name}` items" if name else "JSON array"
     variants = definition.get("oneOf", []) or definition.get("anyOf", [])
     if variants:
-        return "Формат JSON зависит от варианта ответа"
+        return "JSON structure depends on the response variant"
     if definition.get("type") == "object" and not definition.get("additionalProperties"):
-        return "JSON-объект без объявленных полей"
-    return "JSON по схеме в колонке Response"
+        return "JSON object without declared fields"
+    return "JSON follows the schema in the Response column"
 
 
 def body_model_name(schema):
@@ -665,11 +693,11 @@ def index_bodies(op, link, schemas, positions, model_links):
     request = source_type(op.spec.get("requestBody", {}))
     if op.name == "RefreshAccessToken":
         body = index_model(op.wire_request_type, request, positions, model_links)
-        request_cell = f"{body} из `Config`"
+        request_cell = f"{body} from `Config`"
     elif op.request_type:
         request_cell = index_model(op.request_type, request, positions, model_links)
     else:
-        request_cell = "Без тела"
+        request_cell = "No body"
 
     responses, successes = [], []
     for status in op.successes:
@@ -677,7 +705,7 @@ def index_bodies(op, link, schemas, positions, model_links):
         name = op.success_fields.get(status, "")
         if len(op.successes) == 1 and op.name != "RefreshAccessToken":
             name = op.response_type
-        response_cell = index_model(name, schema, positions, model_links) if schema else "Без тела"
+        response_cell = index_model(name, schema, positions, model_links) if schema else "No body"
         if op.name == "RefreshAccessToken":
             response_cell += f" · SDK [`Token`]({link})"
         responses.append(response_cell)
@@ -689,16 +717,16 @@ def index_bodies(op, link, schemas, positions, model_links):
 
 
 def error_result(op):
-    link = "[`*APIError`](../errors.md#поля-apierror)"
+    link = "[`*APIError`](../errors.md#apierror-fields)"
     if op.empty_result:
         return link
     if op.name == "RefreshAccessToken":
-        return "`Token{}` и " + link
-    return "`nil` и " + link
+        return "`Token{}` and " + link
+    return "`nil` and " + link
 
 
 def status_link(label, status, prefix="../"):
-    anchor = "#http-" + status if status in STATUS_NOTES else "#когда-возникает-каждый-статус"
+    anchor = "#http-" + status if status in STATUS_NOTES else "#http-statuses"
     return f"[{label}]({prefix}errors.md{anchor})"
 
 
@@ -740,14 +768,14 @@ def generate_model_pages(schemas, positions, schema_names, operation_links, usag
         links[name] = page + ".md#" + model_anchor(name)
     if len(set(links.values())) != len(links):
         raise ValueError("duplicate model documentation link")
-    index = [GENERATED_MARKER, "", "# Модели Syrve Cloud", "",
-             "Модели используются в телах запросов, ответов и вебхуков.",
-             "Таблицы объясняют назначение полей и связывают вложенные объекты с их схемами.",
+    index = [GENERATED_MARKER, "", "# Syrve Cloud models", "",
+             "Models describe request, response, and webhook payloads.",
+             "Use the field tables to follow links to nested models.",
              "[OpenAPI JSON Syrve Cloud](https://api-eu.syrve.live/api-docs/docs)", ""]
     entries = {}
     for page, names in sorted(groups.items()):
         filename = page + ".md"
-        lines = [GENERATED_MARKER, "", "# Модели", "", "[Все модели](models.md) · [Все операции](../operations.md)", ""]
+        lines = [GENERATED_MARKER, "", "# Models", "", "[All models](models.md) · [All operations](../operations.md)", ""]
         index.append(f"- [{names[0]} …]({filename}) · {len(names)}")
         for name in names:
             schema = schemas[name]
@@ -757,11 +785,11 @@ def generate_model_pages(schemas, positions, schema_names, operation_links, usag
             if fields:
                 lines.extend(fields)
             else:
-                lines.extend([f"Тип JSON — {wire_type(schema, positions, schema_names, links)}.", ""])
+                lines.extend([f"JSON type is {wire_type(schema, positions, schema_names, links)}.", ""])
                 if schema.get("enum"):
-                    lines.extend(["Допустимые значения " + ", ".join(map(inline_code, schema["enum"])) + ".", ""])
+                    lines.extend(["Allowed values " + ", ".join(map(inline_code, schema["enum"])) + ".", ""])
             if name in usages:
-                lines.extend(["Используется в операциях", "", *(f"- {use}" for use in usages[name]), ""])
+                lines.extend(["Used by", "", *(f"- {use}" for use in usages[name]), ""])
         entries[filename] = "\n".join(lines)
     entries["models.md"] = "\n".join([*index, ""])
     return links, entries
@@ -772,15 +800,15 @@ def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
     for operation in operations:
         groups.setdefault(next(iter(operation.tags), "Other"), []).append(operation)
     index = [
-        "# Операции Syrve Cloud SDK",
+        "# Syrve Cloud SDK operations",
         "",
-        f'Операций: {len(operations)}. Схем: {len(state["schemas"])}. '
-        f'Типов событий вебхуков: {len(state["webhooks"])}.',
+        f'{len(operations)} operations, {len(state["schemas"])} schemas, and '
+        f'{len(state["webhooks"])} webhook event types.',
         "",
-        "Откройте нужную группу. В её таблице `Request` и `Response` ведут к полям моделей, "
-        "а HTTP-статус — к точному ответу выбранной операции.",
+        "Open a group to find links to request and response models. "
+        "The status links open the corresponding response details.",
         "",
-        "[Вложенные модели](reference/models.md) · [Как обработать ошибку](errors.md)",
+        "[Nested models](reference/models.md) · [Handling errors](errors.md)",
         "",
     ]
     positions, schema_names = type_index(wire_code)
@@ -799,11 +827,11 @@ def generate_reference(operations, spec, state, wire_code, alias_code, aliases):
         filename = slug + ".md"
         if filename in entries:
             raise ValueError(f"duplicate documentation filename for tag {tag}")
-        index.extend([f"## {tag}", "", f"[Операции группы {tag}](reference/{filename}#таблица-операций)", ""])
+        index.extend([f"## {tag}", "", f"[Browse {tag} operations](reference/{filename}#operation-table)", ""])
         page = [
-            GENERATED_MARKER, "", f"# {tag}", "", "[Все группы](../operations.md)", "",
-            "## Таблица операций", "",
-            "| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |",
+            GENERATED_MARKER, "", f"# {tag}", "", "[All groups](../operations.md)", "",
+            "## Operation table", "",
+            "| HTTP | Connection method | Request | Response | Success | OpenAPI errors |",
             "| --- | --- | --- | --- | --- | --- |",
         ]
         for op in rows:

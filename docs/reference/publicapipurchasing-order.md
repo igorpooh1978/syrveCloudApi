@@ -2,60 +2,60 @@
 
 # PublicApiPurchasing.Order
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/create` | [`CreatePurchasingOrdersV1`](#createpurchasingordersv1) | [`PurchasingV1OrdersCreateRequest`](models-internal-orders.md#internal-orders-createorderrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#createpurchasingordersv1-http-200) — Поля `taskId` | [400](#createpurchasingordersv1-http-400), [403](#createpurchasingordersv1-http-403), [429](#createpurchasingordersv1-http-429), [500](#createpurchasingordersv1-http-500) |
-| <a name="index-getpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/get` | [`GetPurchasingOrdersV1`](#getpurchasingordersv1) | [`PurchasingV1OrdersGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest) | [`*Order`](models-order.md#order) | [200](#getpurchasingordersv1-http-200) — Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [400](#getpurchasingordersv1-http-400), [403](#getpurchasingordersv1-http-403), [404](#getpurchasingordersv1-http-404), [429](#getpurchasingordersv1-http-429), [500](#getpurchasingordersv1-http-500) |
-| <a name="index-listpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/list` | [`ListPurchasingOrdersV1`](#listpurchasingordersv1) | [`PurchasingV1OrdersListRequest`](models-internal-orders.md#internal-orders-orderlistrequest) | [`*OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [200](#listpurchasingordersv1-http-200) — Список в `orders` | [400](#listpurchasingordersv1-http-400), [403](#listpurchasingordersv1-http-403), [429](#listpurchasingordersv1-http-429), [500](#listpurchasingordersv1-http-500) |
-| <a name="index-addpurchasingordersproductsv1"></a> `POST /api/purchasing/v1/orders/products/add` | [`AddPurchasingOrdersProductsV1`](#addpurchasingordersproductsv1) | [`PurchasingV1OrdersProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#addpurchasingordersproductsv1-http-200) — Поля `taskId` | [400](#addpurchasingordersproductsv1-http-400), [403](#addpurchasingordersproductsv1-http-403), [429](#addpurchasingordersproductsv1-http-429), [500](#addpurchasingordersproductsv1-http-500) |
-| <a name="index-selectpurchasingorderssupplierv1"></a> `POST /api/purchasing/v1/orders/supplier/select` | [`SelectPurchasingOrdersSupplierV1`](#selectpurchasingorderssupplierv1) | [`PurchasingV1OrdersSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingorderssupplierv1-http-200) — Поля `taskId` | [400](#selectpurchasingorderssupplierv1-http-400), [403](#selectpurchasingorderssupplierv1-http-403), [429](#selectpurchasingorderssupplierv1-http-429), [500](#selectpurchasingorderssupplierv1-http-500) |
-| <a name="index-getpurchasingorderstaskstatusv1"></a> `POST /api/purchasing/v1/orders/task_status` | [`GetPurchasingOrdersTaskStatusV1`](#getpurchasingorderstaskstatusv1) | [`PurchasingV1OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest) | [`*OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [200](#getpurchasingorderstaskstatusv1-http-200) — Поля `error`, `order_id`, `status` и ещё 1 | [400](#getpurchasingorderstaskstatusv1-http-400), [403](#getpurchasingorderstaskstatusv1-http-403), [429](#getpurchasingorderstaskstatusv1-http-429), [500](#getpurchasingorderstaskstatusv1-http-500) |
-| <a name="index-selectpurchasingordersunitsv1"></a> `POST /api/purchasing/v1/orders/units/select` | [`SelectPurchasingOrdersUnitsV1`](#selectpurchasingordersunitsv1) | [`PurchasingV1OrdersUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingordersunitsv1-http-200) — Поля `taskId` | [400](#selectpurchasingordersunitsv1-http-400), [403](#selectpurchasingordersunitsv1-http-403), [429](#selectpurchasingordersunitsv1-http-429), [500](#selectpurchasingordersunitsv1-http-500) |
+| <a name="index-createpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/create` | [`CreatePurchasingOrdersV1`](#createpurchasingordersv1) | [`PurchasingV1OrdersCreateRequest`](models-internal-orders.md#internal-orders-createorderrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#createpurchasingordersv1-http-200) — Fields `taskId` | [400](#createpurchasingordersv1-http-400), [403](#createpurchasingordersv1-http-403), [429](#createpurchasingordersv1-http-429), [500](#createpurchasingordersv1-http-500) |
+| <a name="index-getpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/get` | [`GetPurchasingOrdersV1`](#getpurchasingordersv1) | [`PurchasingV1OrdersGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest) | [`*Order`](models-order.md#order) | [200](#getpurchasingordersv1-http-200) — Fields `actualDeliveryDate`, `childOrderId`, `createdAt` and 24 more | [400](#getpurchasingordersv1-http-400), [403](#getpurchasingordersv1-http-403), [404](#getpurchasingordersv1-http-404), [429](#getpurchasingordersv1-http-429), [500](#getpurchasingordersv1-http-500) |
+| <a name="index-listpurchasingordersv1"></a> `POST /api/purchasing/v1/orders/list` | [`ListPurchasingOrdersV1`](#listpurchasingordersv1) | [`PurchasingV1OrdersListRequest`](models-internal-orders.md#internal-orders-orderlistrequest) | [`*OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [200](#listpurchasingordersv1-http-200) — List in `orders` | [400](#listpurchasingordersv1-http-400), [403](#listpurchasingordersv1-http-403), [429](#listpurchasingordersv1-http-429), [500](#listpurchasingordersv1-http-500) |
+| <a name="index-addpurchasingordersproductsv1"></a> `POST /api/purchasing/v1/orders/products/add` | [`AddPurchasingOrdersProductsV1`](#addpurchasingordersproductsv1) | [`PurchasingV1OrdersProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#addpurchasingordersproductsv1-http-200) — Fields `taskId` | [400](#addpurchasingordersproductsv1-http-400), [403](#addpurchasingordersproductsv1-http-403), [429](#addpurchasingordersproductsv1-http-429), [500](#addpurchasingordersproductsv1-http-500) |
+| <a name="index-selectpurchasingorderssupplierv1"></a> `POST /api/purchasing/v1/orders/supplier/select` | [`SelectPurchasingOrdersSupplierV1`](#selectpurchasingorderssupplierv1) | [`PurchasingV1OrdersSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingorderssupplierv1-http-200) — Fields `taskId` | [400](#selectpurchasingorderssupplierv1-http-400), [403](#selectpurchasingorderssupplierv1-http-403), [429](#selectpurchasingorderssupplierv1-http-429), [500](#selectpurchasingorderssupplierv1-http-500) |
+| <a name="index-getpurchasingorderstaskstatusv1"></a> `POST /api/purchasing/v1/orders/task_status` | [`GetPurchasingOrdersTaskStatusV1`](#getpurchasingorderstaskstatusv1) | [`PurchasingV1OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest) | [`*OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [200](#getpurchasingorderstaskstatusv1-http-200) — Fields `error`, `order_id`, `status` and 1 more | [400](#getpurchasingorderstaskstatusv1-http-400), [403](#getpurchasingorderstaskstatusv1-http-403), [429](#getpurchasingorderstaskstatusv1-http-429), [500](#getpurchasingorderstaskstatusv1-http-500) |
+| <a name="index-selectpurchasingordersunitsv1"></a> `POST /api/purchasing/v1/orders/units/select` | [`SelectPurchasingOrdersUnitsV1`](#selectpurchasingordersunitsv1) | [`PurchasingV1OrdersUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest) | [`*OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [200](#selectpurchasingordersunitsv1-http-200) — Fields `taskId` | [400](#selectpurchasingordersunitsv1-http-400), [403](#selectpurchasingordersunitsv1-http-403), [429](#selectpurchasingordersunitsv1-http-429), [500](#selectpurchasingordersunitsv1-http-500) |
 
 ## CreatePurchasingOrdersV1
 
-[К строке в таблице](#index-createpurchasingordersv1)
+[Back to the operation table](#index-createpurchasingordersv1)
 
 `POST /api/purchasing/v1/orders/create`
 
-Создаёт данные ресурса `orders` в группе «PublicApiPurchasing.Order».
+Creates the `orders` resource in PublicApiPurchasing.Order.
 
 ```go
 CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateRequest) (*OrdersCreateOrderResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="createpurchasingordersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersCreateRequest`](../../models.gen.go#L2691).
+Pass a [`PurchasingV1OrdersCreateRequest`](../../models.gen.go#L2691) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersCreateOrderRequest`](models-internal-orders.md#internal-orders-createorderrequest).
+The JSON model is [`OrdersCreateOrderRequest`](models-internal-orders.md#internal-orders-createorderrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `plannedDeliveryDate` | Дата — `planned` / доставка. | `string` | необязательное | — |
-| `storeId` | Идентификатор — склад. | `integer` | необязательное | — |
-| `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `plannedDeliveryDate` | Date for `planned` / delivery. | `string` | optional | — |
+| `storeId` | ID of store. | `integer` | optional | — |
+| `workflowId` | ID of `workflow`. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersCreateRequest
@@ -66,31 +66,31 @@ result, err := conn.CreatePurchasingOrdersV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createpurchasingordersv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createpurchasingordersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createpurchasingordersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createpurchasingordersv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createpurchasingordersv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createpurchasingordersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreatePurchasingOrdersV1 HTTP 200
 
-Поля `taskId`.
+Fields `taskId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+| `taskId` | ID of `task`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -98,42 +98,42 @@ if err != nil {
 
 ## GetPurchasingOrdersV1
 
-[К строке в таблице](#index-getpurchasingordersv1)
+[Back to the operation table](#index-getpurchasingordersv1)
 
 `POST /api/purchasing/v1/orders/get`
 
-Читает данные ресурса `orders` в группе «PublicApiPurchasing.Order».
+Reads the `orders` resource in PublicApiPurchasing.Order.
 
 ```go
 GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetRequest) (*Order, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="getpurchasingordersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersGetRequest`](../../models.gen.go#L2694).
+Pass a [`PurchasingV1OrdersGetRequest`](../../models.gen.go#L2694) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersOrderGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest).
+The JSON model is [`OrdersOrderGetRequest`](models-internal-orders.md#internal-orders-ordergetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
-| `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
+| `store` | Storage location associated with the record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersGetRequest
@@ -144,58 +144,58 @@ result, err := conn.GetPurchasingOrdersV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingordersv1-http-200) | Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24 | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9753) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingordersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getpurchasingordersv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingordersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getpurchasingordersv1-http-200) | Fields `actualDeliveryDate`, `childOrderId`, `createdAt` and 24 more | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9753) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getpurchasingordersv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingordersv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingordersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetPurchasingOrdersV1 HTTP 200
 
-Поля `actualDeliveryDate`, `childOrderId`, `createdAt` и ещё 24.
+Fields `actualDeliveryDate`, `childOrderId`, `createdAt` and 24 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `actualDeliveryDate` | Дата — `actual` / доставка. | `string` | необязательное | — |
-| `childOrderId` | Идентификатор — `child` / заказ. | `integer` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `createdBy` | Данные — создание / `by`. | `string` | необязательное | — |
-| `deleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `externalOrderId` | Идентификатор — внешняя система / заказ. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `integer` | необязательное | — |
-| `incomingInvoiceId` | Идентификатор — `incoming` / накладная. | `string` | необязательное | — |
-| `initialShipment` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
-| `lockStatus` | Состояние — `lock`. | `string` | необязательное | — |
-| `orderContents` | Данные — заказ / `contents`. | `allOf` ([`OrderContents`](models-order.md#ordercontents)) | необязательное | — |
-| `orderNumber` | Номер — заказ. | `string` | необязательное | — |
-| `orderStatus` | Состояние — заказ. | `string` | необязательное | — |
-| `orderType` | Вид — заказ. | `string` | необязательное | — |
-| `outgoingInvoiceId` | Идентификатор — расходный документ / накладная. | `string` | необязательное | — |
-| `parentOrderId` | Идентификатор — родительская запись / заказ. | `integer` | необязательное | — |
-| `plannedDeliveryDate` | Дата — `planned` / доставка. | `string` | необязательное | — |
-| `productionOrderId` | Идентификатор — производство / заказ. | `string` | необязательное | — |
-| `savedInIiko` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `storeConfigurationId` | Идентификатор — склад / `configuration`. | `integer` | необязательное | — |
-| `storeSupplierId` | Идентификатор — склад / поставщик. | `integer` | необязательное | — |
-| `supplierId` | Идентификатор — поставщик. | `string` | необязательное | — |
-| `updatedAt` | Данные — обновление / `at`. | `string` | необязательное | — |
-| `updatedBy` | Данные — обновление / `by`. | `string` | необязательное | — |
-| `workflowId` | Идентификатор — `workflow`. | `integer` | необязательное | — |
-| `workflowStage` | Подробности приведены в описании схемы OpenAPI. | `string` | необязательное | — |
+| `actualDeliveryDate` | Date for `actual` / delivery. | `string` | optional | — |
+| `childOrderId` | ID of `child` / order. | `integer` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `createdBy` | Data for created / `by`. | `string` | optional | — |
+| `deleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `externalOrderId` | ID of external / order. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `integer` | optional | — |
+| `incomingInvoiceId` | ID of `incoming` / invoice. | `string` | optional | — |
+| `initialShipment` | See the OpenAPI schema description for details. | `string` | optional | — |
+| `lockStatus` | Status of `lock`. | `string` | optional | — |
+| `orderContents` | Data for order / `contents`. | `allOf` ([`OrderContents`](models-order.md#ordercontents)) | optional | — |
+| `orderNumber` | Number for order. | `string` | optional | — |
+| `orderStatus` | Status of order. | `string` | optional | — |
+| `orderType` | Type of order. | `string` | optional | — |
+| `outgoingInvoiceId` | ID of outgoing / invoice. | `string` | optional | — |
+| `parentOrderId` | ID of parent / order. | `integer` | optional | — |
+| `plannedDeliveryDate` | Date for `planned` / delivery. | `string` | optional | — |
+| `productionOrderId` | ID of production / order. | `string` | optional | — |
+| `savedInIiko` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `storeConfigurationId` | ID of store / `configuration`. | `integer` | optional | — |
+| `storeSupplierId` | ID of store / supplier. | `integer` | optional | — |
+| `supplierId` | ID of supplier. | `string` | optional | — |
+| `updatedAt` | Data for updated / `at`. | `string` | optional | — |
+| `updatedBy` | Data for updated / `by`. | `string` | optional | — |
+| `workflowId` | ID of `workflow`. | `integer` | optional | — |
+| `workflowStage` | See the OpenAPI schema description for details. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -205,36 +205,36 @@ if err != nil {
 
 ## ListPurchasingOrdersV1
 
-[К строке в таблице](#index-listpurchasingordersv1)
+[Back to the operation table](#index-listpurchasingordersv1)
 
 `POST /api/purchasing/v1/orders/list`
 
-Получает список данные ресурса `orders` в группе «PublicApiPurchasing.Order».
+Lists the `orders` resource in PublicApiPurchasing.Order.
 
 ```go
 ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListRequest) (*OrdersOrderListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="listpurchasingordersv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersListRequest`](../../models.gen.go#L2697).
+Pass a [`PurchasingV1OrdersListRequest`](../../models.gen.go#L2697) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersOrderListRequest`](models-internal-orders.md#internal-orders-orderlistrequest).
+The JSON model is [`OrdersOrderListRequest`](models-internal-orders.md#internal-orders-orderlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | `allOf` ([`OrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `store` | Склад, к которому относится запись. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | `allOf` ([`OrdersOrderListFilters`](models-internal-orders.md#internal-orders-orderlistfilters)) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `store` | Storage location associated with the record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -242,9 +242,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersListRequest
@@ -255,31 +255,31 @@ result, err := conn.ListPurchasingOrdersV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingordersv1-http-200) | Список в `orders` | [`OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*OrdersOrderListResponse`](../../models.gen.go#L2658) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingordersv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listpurchasingordersv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingordersv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingordersv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listpurchasingordersv1-http-200) | List in `orders` | [`OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*OrdersOrderListResponse`](../../models.gen.go#L2658) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingordersv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingordersv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListPurchasingOrdersV1 HTTP 200
 
-Список в `orders`.
+List in `orders`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orders` | Syrve не уточняет назначение поля в OpenAPI. | массив [`ShortOrder`](models-short.md#shortorder) | необязательное | — |
+| `orders` | Syrve does not describe this field in OpenAPI. | array of [`ShortOrder`](models-short.md#shortorder) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -287,42 +287,42 @@ if err != nil {
 
 ## AddPurchasingOrdersProductsV1
 
-[К строке в таблице](#index-addpurchasingordersproductsv1)
+[Back to the operation table](#index-addpurchasingordersproductsv1)
 
 `POST /api/purchasing/v1/orders/products/add`
 
-Добавляет данные ресурса `products` в группе «PublicApiPurchasing.Order».
+Adds the `products` resource in PublicApiPurchasing.Order.
 
 ```go
 AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersProductsAddRequest) (*OrdersCreateOrderResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="addpurchasingordersproductsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersProductsAddRequest`](../../models.gen.go#L2700).
+Pass a [`PurchasingV1OrdersProductsAddRequest`](../../models.gen.go#L2700) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersOrderProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest).
+The JSON model is [`OrdersOrderProductsAddRequest`](models-internal-orders.md#internal-orders-orderproductsaddrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `integer` | необязательное | — |
-| `productIds` | Список идентификаторов — товар. | массив `string` | необязательное | — |
+| `orderId` | Syrve Cloud ID of the order. | `integer` | optional | — |
+| `productIds` | IDs of product. | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersProductsAddRequest
@@ -333,31 +333,31 @@ result, err := conn.AddPurchasingOrdersProductsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#addpurchasingordersproductsv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addpurchasingordersproductsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="addpurchasingordersproductsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="addpurchasingordersproductsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addpurchasingordersproductsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#addpurchasingordersproductsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addpurchasingordersproductsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="addpurchasingordersproductsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="addpurchasingordersproductsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addpurchasingordersproductsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### AddPurchasingOrdersProductsV1 HTTP 200
 
-Поля `taskId`.
+Fields `taskId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+| `taskId` | ID of `task`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -365,42 +365,42 @@ if err != nil {
 
 ## SelectPurchasingOrdersSupplierV1
 
-[К строке в таблице](#index-selectpurchasingorderssupplierv1)
+[Back to the operation table](#index-selectpurchasingorderssupplierv1)
 
 `POST /api/purchasing/v1/orders/supplier/select`
 
-Выбирает данные ресурса `supplier` в группе «PublicApiPurchasing.Order».
+Selects the `supplier` resource in PublicApiPurchasing.Order.
 
 ```go
 SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1OrdersSupplierSelectRequest) (*OrdersCreateOrderResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="selectpurchasingorderssupplierv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersSupplierSelectRequest`](../../models.gen.go#L2703).
+Pass a [`PurchasingV1OrdersSupplierSelectRequest`](../../models.gen.go#L2703) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersOrderSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest).
+The JSON model is [`OrdersOrderSupplierSelectRequest`](models-internal-orders.md#internal-orders-ordersupplierselectrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `integer` | необязательное | — |
-| `supplierId` | Идентификатор — поставщик. | `string` | необязательное | — |
+| `orderId` | Syrve Cloud ID of the order. | `integer` | optional | — |
+| `supplierId` | ID of supplier. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersSupplierSelectRequest
@@ -411,31 +411,31 @@ result, err := conn.SelectPurchasingOrdersSupplierV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
-| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingorderssupplierv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingorderssupplierv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingorderssupplierv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingorderssupplierv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
+| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingorderssupplierv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingorderssupplierv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingorderssupplierv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingorderssupplierv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### SelectPurchasingOrdersSupplierV1 HTTP 200
 
-Поля `taskId`.
+Fields `taskId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+| `taskId` | ID of `task`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -443,41 +443,41 @@ if err != nil {
 
 ## GetPurchasingOrdersTaskStatusV1
 
-[К строке в таблице](#index-getpurchasingorderstaskstatusv1)
+[Back to the operation table](#index-getpurchasingorderstaskstatusv1)
 
 `POST /api/purchasing/v1/orders/task_status`
 
-Получает данные для `orders/task_status` в группе «PublicApiPurchasing.Order».
+Reads `orders/task_status` data in PublicApiPurchasing.Order.
 
 ```go
 GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersTaskStatusRequest) (*OrdersTaskStatusResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="getpurchasingorderstaskstatusv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersTaskStatusRequest`](../../models.gen.go#L2706).
+Pass a [`PurchasingV1OrdersTaskStatusRequest`](../../models.gen.go#L2706) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest).
+The JSON model is [`OrdersTaskStatusRequest`](models-internal-orders.md#internal-orders-taskstatusrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
+| `task_id` | ID of `task`. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersTaskStatusRequest
@@ -488,34 +488,34 @@ result, err := conn.GetPurchasingOrdersTaskStatusV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Поля `error`, `order_id`, `status` и ещё 1 | [`OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*OrdersTaskStatusResponse`](../../models.gen.go#L2676) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingorderstaskstatusv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingorderstaskstatusv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingorderstaskstatusv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingorderstaskstatusv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Fields `error`, `order_id`, `status` and 1 more | [`OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*OrdersTaskStatusResponse`](../../models.gen.go#L2676) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingorderstaskstatusv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingorderstaskstatusv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingorderstaskstatusv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getpurchasingorderstaskstatusv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetPurchasingOrdersTaskStatusV1 HTTP 200
 
-Поля `error`, `order_id`, `status` и ещё 1.
+Fields `error`, `order_id`, `status` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `error` | Код ошибки либо вложенный объект с подробностями. | `string` | необязательное | — |
-| `order_id` | Идентификатор — заказ. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `task_id` | Идентификатор — `task`. | `string` | необязательное | — |
+| `error` | Error code or a nested object describing the error. | `string` | optional | — |
+| `order_id` | ID of order. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `task_id` | ID of `task`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -523,42 +523,42 @@ if err != nil {
 
 ## SelectPurchasingOrdersUnitsV1
 
-[К строке в таблице](#index-selectpurchasingordersunitsv1)
+[Back to the operation table](#index-selectpurchasingordersunitsv1)
 
 `POST /api/purchasing/v1/orders/units/select`
 
-Выбирает данные ресурса `units` в группе «PublicApiPurchasing.Order».
+Selects the `units` resource in PublicApiPurchasing.Order.
 
 ```go
 SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUnitsSelectRequest) (*OrdersCreateOrderResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
 <a name="selectpurchasingordersunitsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PurchasingV1OrdersUnitsSelectRequest`](../../models.gen.go#L2709).
+Pass a [`PurchasingV1OrdersUnitsSelectRequest`](../../models.gen.go#L2709) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OrdersOrderUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest).
+The JSON model is [`OrdersOrderUnitsSelectRequest`](models-internal-orders.md#internal-orders-orderunitsselectrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `integer` | необязательное | — |
-| `units` | Подробности приведены в описании схемы OpenAPI. | массив [`OrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | необязательное | — |
+| `orderId` | Syrve Cloud ID of the order. | `integer` | optional | — |
+| `units` | See the OpenAPI schema description for details. | array of [`OrdersOrderUnitsSelectUnit`](models-internal-orders.md#internal-orders-orderunitsselectunit) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PurchasingV1OrdersUnitsSelectRequest
@@ -569,31 +569,31 @@ result, err := conn.SelectPurchasingOrdersUnitsV1(ctx, request)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingordersunitsv1-http-200) | Поля `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
-| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingordersunitsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingordersunitsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingordersunitsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingordersunitsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#selectpurchasingordersunitsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2646) |
+| [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingordersunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingordersunitsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingordersunitsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="selectpurchasingordersunitsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### SelectPurchasingOrdersUnitsV1 HTTP 200
 
-Поля `taskId`.
+Fields `taskId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `taskId` | Идентификатор — `task`. | `string` | необязательное | — |
+| `taskId` | ID of `task`. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

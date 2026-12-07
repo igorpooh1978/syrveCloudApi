@@ -2,57 +2,57 @@
 
 # Finance.Account
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createfinanceaccountv1"></a> `POST /api/finance/v1/account/create` | [`CreateFinanceAccountV1`](#createfinanceaccountv1) | [`FinanceV1AccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [201](#createfinanceaccountv1-http-201) — Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#createfinanceaccountv1-http-400), [401](#createfinanceaccountv1-http-401), [403](#createfinanceaccountv1-http-403), [404](#createfinanceaccountv1-http-404), [409](#createfinanceaccountv1-http-409), [422](#createfinanceaccountv1-http-422), [429](#createfinanceaccountv1-http-429), [500](#createfinanceaccountv1-http-500), [502](#createfinanceaccountv1-http-502) |
-| <a name="index-deletefinanceaccountv1"></a> `POST /api/finance/v1/account/delete` | [`DeleteFinanceAccountV1`](#deletefinanceaccountv1) | [`FinanceV1AccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest) | [`*FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [200](#deletefinanceaccountv1-http-200) — Поля `id`, `isDeleted` | [400](#deletefinanceaccountv1-http-400), [401](#deletefinanceaccountv1-http-401), [403](#deletefinanceaccountv1-http-403), [404](#deletefinanceaccountv1-http-404), [409](#deletefinanceaccountv1-http-409), [422](#deletefinanceaccountv1-http-422), [429](#deletefinanceaccountv1-http-429), [500](#deletefinanceaccountv1-http-500), [502](#deletefinanceaccountv1-http-502) |
-| <a name="index-getfinanceaccountv1"></a> `POST /api/finance/v1/account/get` | [`GetFinanceAccountV1`](#getfinanceaccountv1) | [`FinanceV1AccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#getfinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#getfinanceaccountv1-http-400), [401](#getfinanceaccountv1-http-401), [403](#getfinanceaccountv1-http-403), [404](#getfinanceaccountv1-http-404), [429](#getfinanceaccountv1-http-429), [500](#getfinanceaccountv1-http-500), [502](#getfinanceaccountv1-http-502) |
-| <a name="index-listfinanceaccountsv1"></a> `POST /api/finance/v1/account/list` | [`ListFinanceAccountsV1`](#listfinanceaccountsv1) | [`FinanceV1AccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest) | [`*FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [200](#listfinanceaccountsv1-http-200) — Поля `accounts`, `count` | [400](#listfinanceaccountsv1-http-400), [401](#listfinanceaccountsv1-http-401), [403](#listfinanceaccountsv1-http-403), [429](#listfinanceaccountsv1-http-429), [500](#listfinanceaccountsv1-http-500), [502](#listfinanceaccountsv1-http-502) |
-| <a name="index-restorefinanceaccountv1"></a> `POST /api/finance/v1/account/restore` | [`RestoreFinanceAccountV1`](#restorefinanceaccountv1) | [`FinanceV1AccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest) | [`*FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [200](#restorefinanceaccountv1-http-200) — Поля `id`, `isDeleted`, `restoreDescendants` | [400](#restorefinanceaccountv1-http-400), [401](#restorefinanceaccountv1-http-401), [403](#restorefinanceaccountv1-http-403), [404](#restorefinanceaccountv1-http-404), [409](#restorefinanceaccountv1-http-409), [422](#restorefinanceaccountv1-http-422), [429](#restorefinanceaccountv1-http-429), [500](#restorefinanceaccountv1-http-500), [502](#restorefinanceaccountv1-http-502) |
-| <a name="index-updatefinanceaccountv1"></a> `POST /api/finance/v1/account/update` | [`UpdateFinanceAccountV1`](#updatefinanceaccountv1) | [`FinanceV1AccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#updatefinanceaccountv1-http-200) — Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [400](#updatefinanceaccountv1-http-400), [401](#updatefinanceaccountv1-http-401), [403](#updatefinanceaccountv1-http-403), [404](#updatefinanceaccountv1-http-404), [409](#updatefinanceaccountv1-http-409), [422](#updatefinanceaccountv1-http-422), [429](#updatefinanceaccountv1-http-429), [500](#updatefinanceaccountv1-http-500), [502](#updatefinanceaccountv1-http-502) |
+| <a name="index-createfinanceaccountv1"></a> `POST /api/finance/v1/account/create` | [`CreateFinanceAccountV1`](#createfinanceaccountv1) | [`FinanceV1AccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [201](#createfinanceaccountv1-http-201) — Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [400](#createfinanceaccountv1-http-400), [401](#createfinanceaccountv1-http-401), [403](#createfinanceaccountv1-http-403), [404](#createfinanceaccountv1-http-404), [409](#createfinanceaccountv1-http-409), [422](#createfinanceaccountv1-http-422), [429](#createfinanceaccountv1-http-429), [500](#createfinanceaccountv1-http-500), [502](#createfinanceaccountv1-http-502) |
+| <a name="index-deletefinanceaccountv1"></a> `POST /api/finance/v1/account/delete` | [`DeleteFinanceAccountV1`](#deletefinanceaccountv1) | [`FinanceV1AccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest) | [`*FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [200](#deletefinanceaccountv1-http-200) — Fields `id`, `isDeleted` | [400](#deletefinanceaccountv1-http-400), [401](#deletefinanceaccountv1-http-401), [403](#deletefinanceaccountv1-http-403), [404](#deletefinanceaccountv1-http-404), [409](#deletefinanceaccountv1-http-409), [422](#deletefinanceaccountv1-http-422), [429](#deletefinanceaccountv1-http-429), [500](#deletefinanceaccountv1-http-500), [502](#deletefinanceaccountv1-http-502) |
+| <a name="index-getfinanceaccountv1"></a> `POST /api/finance/v1/account/get` | [`GetFinanceAccountV1`](#getfinanceaccountv1) | [`FinanceV1AccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#getfinanceaccountv1-http-200) — Fields `code`, `createdAt`, `deletedAt` and 11 more | [400](#getfinanceaccountv1-http-400), [401](#getfinanceaccountv1-http-401), [403](#getfinanceaccountv1-http-403), [404](#getfinanceaccountv1-http-404), [429](#getfinanceaccountv1-http-429), [500](#getfinanceaccountv1-http-500), [502](#getfinanceaccountv1-http-502) |
+| <a name="index-listfinanceaccountsv1"></a> `POST /api/finance/v1/account/list` | [`ListFinanceAccountsV1`](#listfinanceaccountsv1) | [`FinanceV1AccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest) | [`*FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [200](#listfinanceaccountsv1-http-200) — Fields `accounts`, `count` | [400](#listfinanceaccountsv1-http-400), [401](#listfinanceaccountsv1-http-401), [403](#listfinanceaccountsv1-http-403), [429](#listfinanceaccountsv1-http-429), [500](#listfinanceaccountsv1-http-500), [502](#listfinanceaccountsv1-http-502) |
+| <a name="index-restorefinanceaccountv1"></a> `POST /api/finance/v1/account/restore` | [`RestoreFinanceAccountV1`](#restorefinanceaccountv1) | [`FinanceV1AccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest) | [`*FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [200](#restorefinanceaccountv1-http-200) — Fields `id`, `isDeleted`, `restoreDescendants` | [400](#restorefinanceaccountv1-http-400), [401](#restorefinanceaccountv1-http-401), [403](#restorefinanceaccountv1-http-403), [404](#restorefinanceaccountv1-http-404), [409](#restorefinanceaccountv1-http-409), [422](#restorefinanceaccountv1-http-422), [429](#restorefinanceaccountv1-http-429), [500](#restorefinanceaccountv1-http-500), [502](#restorefinanceaccountv1-http-502) |
+| <a name="index-updatefinanceaccountv1"></a> `POST /api/finance/v1/account/update` | [`UpdateFinanceAccountV1`](#updatefinanceaccountv1) | [`FinanceV1AccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest) | [`*FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [200](#updatefinanceaccountv1-http-200) — Fields `code`, `createdAt`, `deletedAt` and 11 more | [400](#updatefinanceaccountv1-http-400), [401](#updatefinanceaccountv1-http-401), [403](#updatefinanceaccountv1-http-403), [404](#updatefinanceaccountv1-http-404), [409](#updatefinanceaccountv1-http-409), [422](#updatefinanceaccountv1-http-422), [429](#updatefinanceaccountv1-http-429), [500](#updatefinanceaccountv1-http-500), [502](#updatefinanceaccountv1-http-502) |
 
 ## CreateFinanceAccountV1
 
-[К строке в таблице](#index-createfinanceaccountv1)
+[Back to the operation table](#index-createfinanceaccountv1)
 
 `POST /api/finance/v1/account/create`
 
-Создаёт данные ресурса `account` в группе «Finance.Account».
+Creates the `account` resource in Finance.Account.
 
 ```go
 CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createfinanceaccountv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1581).
+Pass a [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1581) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest).
+The JSON model is [`FinanceAccountsAccountCreateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | обязательное | — |
-| `isCustomTransactionsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | обязательное | — |
-| `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | обязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `description` | Description of the record. | `string` | required | — |
+| `isCustomTransactionsAllowed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `startBalanceDate` | Date for start / balance. | `string` | required | — |
+| `startBalanceSum` | Total for start / balance. | `number` | required | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -64,9 +64,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountCreateRequest
@@ -77,50 +77,50 @@ result, err := conn.CreateFinanceAccountV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceaccountv1-http-201) | Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createfinanceaccountv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createfinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createfinanceaccountv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createfinanceaccountv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="createfinanceaccountv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinanceaccountv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinanceaccountv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createfinanceaccountv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createfinanceaccountv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createfinanceaccountv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createfinanceaccountv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createfinanceaccountv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createfinanceaccountv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createfinanceaccountv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createfinanceaccountv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateFinanceAccountV1 HTTP 201
 
-Объект создан, поля `code`, `createdAt`, `deletedAt` и ещё 11.
+Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isCustomTransactionsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `isSystemAccount` | Признак — `system` / счёт. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | необязательное | — |
-| `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isCustomTransactionsAllowed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `isSystemAccount` | Indicates `system` / account. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `startBalanceDate` | Date for start / balance. | `string` | optional | — |
+| `startBalanceSum` | Total for start / balance. | `number` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -131,35 +131,35 @@ if err != nil {
 
 ## DeleteFinanceAccountV1
 
-[К строке в таблице](#index-deletefinanceaccountv1)
+[Back to the operation table](#index-deletefinanceaccountv1)
 
 `POST /api/finance/v1/account/delete`
 
-Удаляет данные ресурса `account` в группе «Finance.Account».
+Deletes the `account` resource in Finance.Account.
 
 ```go
 DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteRequest, timeoutSeconds *int) (*FinanceAccountsAccountDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletefinanceaccountv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1584).
+Pass a [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1584) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest).
+The JSON model is [`FinanceAccountsAccountDeleteRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -167,9 +167,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountDeleteRequest
@@ -180,37 +180,37 @@ result, err := conn.DeleteFinanceAccountV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinanceaccountv1-http-200) | Поля `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1503) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletefinanceaccountv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deletefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deletefinanceaccountv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="deletefinanceaccountv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="deletefinanceaccountv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deletefinanceaccountv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletefinanceaccountv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deletefinanceaccountv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletefinanceaccountv1-http-200) | Fields `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1503) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deletefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deletefinanceaccountv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="deletefinanceaccountv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="deletefinanceaccountv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deletefinanceaccountv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletefinanceaccountv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deletefinanceaccountv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteFinanceAccountV1 HTTP 200
 
-Поля `id`, `isDeleted`.
+Fields `id`, `isDeleted`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -220,35 +220,35 @@ if err != nil {
 
 ## GetFinanceAccountV1
 
-[К строке в таблице](#index-getfinanceaccountv1)
+[Back to the operation table](#index-getfinanceaccountv1)
 
 `POST /api/finance/v1/account/get`
 
-Читает данные ресурса `account` в группе «Finance.Account».
+Reads the `account` resource in Finance.Account.
 
 ```go
 GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getfinanceaccountv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountGetRequest`](../../models.gen.go#L1587).
+Pass a [`FinanceV1AccountGetRequest`](../../models.gen.go#L1587) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest).
+The JSON model is [`FinanceAccountsAccountGetRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountgetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -256,9 +256,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountGetRequest
@@ -269,48 +269,48 @@ result, err := conn.GetFinanceAccountV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getfinanceaccountv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getfinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getfinanceaccountv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinanceaccountv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinanceaccountv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getfinanceaccountv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getfinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getfinanceaccountv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getfinanceaccountv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getfinanceaccountv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getfinanceaccountv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetFinanceAccountV1 HTTP 200
 
-Поля `code`, `createdAt`, `deletedAt` и ещё 11.
+Fields `code`, `createdAt`, `deletedAt` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isCustomTransactionsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `isSystemAccount` | Признак — `system` / счёт. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | необязательное | — |
-| `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isCustomTransactionsAllowed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `isSystemAccount` | Indicates `system` / account. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `startBalanceDate` | Date for start / balance. | `string` | optional | — |
+| `startBalanceSum` | Total for start / balance. | `number` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -321,37 +321,37 @@ if err != nil {
 
 ## ListFinanceAccountsV1
 
-[К строке в таблице](#index-listfinanceaccountsv1)
+[Back to the operation table](#index-listfinanceaccountsv1)
 
 `POST /api/finance/v1/account/list`
 
-Читает справочник финансовых счетов для использования в финансовых операциях.
+Lists accounts for finance operations.
 
 ```go
 ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListRequest, timeoutSeconds *int) (*FinanceAccountsAccountListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceaccountsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountListRequest`](../../models.gen.go#L1590).
+Pass a [`FinanceV1AccountListRequest`](../../models.gen.go#L1590) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest).
+The JSON model is [`FinanceAccountsAccountListRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`FinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | обязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | обязательное | — |
+| `filters` | Conditions that select records. | array of [`FinanceAccountsFilter`](models-internal-finance-accounts.md#internal-finance-accounts-filter) | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | required | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -363,9 +363,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountListRequest
@@ -376,36 +376,36 @@ result, err := conn.ListFinanceAccountsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountsv1-http-200) | Поля `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1512) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccountsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccountsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinanceaccountsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinanceaccountsv1-http-200) | Fields `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1512) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccountsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccountsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinanceaccountsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceAccountsV1 HTTP 200
 
-Поля `accounts`, `count`.
+Fields `accounts`, `count`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accounts` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | необязательное | — |
-| `count` | Количество записей или элементов. В ответе списка сопоставьте его с limit и offset. | `integer` | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `accounts` | See the OpenAPI schema description for details. | array of [`FinanceAccountsAccount`](models-internal-finance-accounts.md#internal-finance-accounts-account) | optional | — |
+| `count` | Number of items or records. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -416,36 +416,36 @@ if err != nil {
 
 ## RestoreFinanceAccountV1
 
-[К строке в таблице](#index-restorefinanceaccountv1)
+[Back to the operation table](#index-restorefinanceaccountv1)
 
 `POST /api/finance/v1/account/restore`
 
-Восстанавливает данные ресурса `account` в группе «Finance.Account».
+Restores the `account` resource in Finance.Account.
 
 ```go
 RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreRequest, timeoutSeconds *int) (*FinanceAccountsAccountRestoreResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restorefinanceaccountv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1596).
+Pass a [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1596) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest).
+The JSON model is [`FinanceAccountsAccountRestoreRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestorerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `restoreDescendants` | See the OpenAPI schema description for details. | `boolean` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -454,9 +454,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountRestoreRequest
@@ -467,38 +467,38 @@ result, err := conn.RestoreFinanceAccountV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinanceaccountv1-http-200) | Поля `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1521) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restorefinanceaccountv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restorefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restorefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="restorefinanceaccountv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="restorefinanceaccountv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="restorefinanceaccountv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restorefinanceaccountv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restorefinanceaccountv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restorefinanceaccountv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restorefinanceaccountv1-http-200) | Fields `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1521) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restorefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restorefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restorefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="restorefinanceaccountv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="restorefinanceaccountv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="restorefinanceaccountv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restorefinanceaccountv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restorefinanceaccountv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restorefinanceaccountv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreFinanceAccountV1 HTTP 200
 
-Поля `id`, `isDeleted`, `restoreDescendants`.
+Fields `id`, `isDeleted`, `restoreDescendants`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `restoreDescendants` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `restoreDescendants` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -508,42 +508,42 @@ if err != nil {
 
 ## UpdateFinanceAccountV1
 
-[К строке в таблице](#index-updatefinanceaccountv1)
+[Back to the operation table](#index-updatefinanceaccountv1)
 
 `POST /api/finance/v1/account/update`
 
-Обновляет данные ресурса `account` в группе «Finance.Account».
+Updates the `account` resource in Finance.Account.
 
 ```go
 UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateRequest, timeoutSeconds *int) (*FinanceAccountsAccountResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updatefinanceaccountv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1605).
+Pass a [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1605) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountsAccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest).
+The JSON model is [`FinanceAccountsAccountUpdateRequest`](models-internal-finance-accounts.md#internal-finance-accounts-accountupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | обязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | обязательное | — |
-| `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | обязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | обязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `description` | Description of the record. | `string` | required | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `startBalanceDate` | Date for start / balance. | `string` | required | — |
+| `startBalanceSum` | Total for start / balance. | `number` | required | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -556,9 +556,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountUpdateRequest
@@ -569,50 +569,50 @@ result, err := conn.UpdateFinanceAccountV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceaccountv1-http-200) | Поля `code`, `createdAt`, `deletedAt` и ещё 11 | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceaccountv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceaccountv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updatefinanceaccountv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updatefinanceaccountv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updatefinanceaccountv1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="updatefinanceaccountv1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinanceaccountv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinanceaccountv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updatefinanceaccountv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updatefinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updatefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updatefinanceaccountv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updatefinanceaccountv1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updatefinanceaccountv1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updatefinanceaccountv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updatefinanceaccountv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updatefinanceaccountv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateFinanceAccountV1 HTTP 200
 
-Поля `code`, `createdAt`, `deletedAt` и ещё 11.
+Fields `code`, `createdAt`, `deletedAt` and 11 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `createdAt` | Дата и время создания записи. | `string` | необязательное | — |
-| `deletedAt` | Данные — удаление / `at`. | `string` | необязательное | — |
-| `description` | Текстовое описание записи. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isCustomTransactionsAllowed` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `isSystemAccount` | Признак — `system` / счёт. | `boolean` | необязательное | — |
-| `modifiedAt` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `parentId` | Идентификатор родительской записи в иерархии. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `startBalanceDate` | Дата — начало / остаток или баланс. | `string` | необязательное | — |
-| `startBalanceSum` | Денежная сумма — начало / остаток или баланс. | `number` | необязательное | — |
-| `type` | Вид записи или операции. Его значение выбирает допустимую модель либо вариант обработки. | `string` | необязательное | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `createdAt` | When the record was created. | `string` | optional | — |
+| `deletedAt` | Data for deleted / `at`. | `string` | optional | — |
+| `description` | Description of the record. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isCustomTransactionsAllowed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `isSystemAccount` | Indicates `system` / account. | `boolean` | optional | — |
+| `modifiedAt` | When the record was last modified. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `parentId` | ID of the parent record in the hierarchy. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `startBalanceDate` | Date for start / balance. | `string` | optional | — |
+| `startBalanceSum` | Total for start / balance. | `number` | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

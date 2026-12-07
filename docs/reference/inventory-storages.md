@@ -2,47 +2,47 @@
 
 # Inventory.Storages
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorystoragesv2"></a> `POST /api/inventory/v2/storages/list` | [`ListInventoryStoragesV2`](#listinventorystoragesv2) | [`InventoryV2StoragesListRequest`](models-storages.md#storageslistrequest) | [`*StorageListResponse`](models-storage.md#storagelistresponse) | [200](#listinventorystoragesv2-http-200) — Список в `stores` | [400](#listinventorystoragesv2-http-400), [401](#listinventorystoragesv2-http-401), [429](#listinventorystoragesv2-http-429), [500](#listinventorystoragesv2-http-500) |
+| <a name="index-listinventorystoragesv2"></a> `POST /api/inventory/v2/storages/list` | [`ListInventoryStoragesV2`](#listinventorystoragesv2) | [`InventoryV2StoragesListRequest`](models-storages.md#storageslistrequest) | [`*StorageListResponse`](models-storage.md#storagelistresponse) | [200](#listinventorystoragesv2-http-200) — List in `stores` | [400](#listinventorystoragesv2-http-400), [401](#listinventorystoragesv2-http-401), [429](#listinventorystoragesv2-http-429), [500](#listinventorystoragesv2-http-500) |
 
 ## ListInventoryStoragesV2
 
-[К строке в таблице](#index-listinventorystoragesv2)
+[Back to the operation table](#index-listinventorystoragesv2)
 
 `POST /api/inventory/v2/storages/list`
 
-Получает список данные ресурса `storages` в группе «Inventory.Storages».
+Lists the `storages` resource in Inventory.Storages.
 
 ```go
 ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListRequest, timeoutSeconds *int) (*StorageListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorystoragesv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2StoragesListRequest`](../../models.gen.go#L2382).
+Pass a [`InventoryV2StoragesListRequest`](../../models.gen.go#L2382) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`StoragesListRequest`](models-storages.md#storageslistrequest).
+The JSON model is [`StoragesListRequest`](models-storages.md#storageslistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`FilterCondition`](models-filter.md#filtercondition) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`FilterCondition`](models-filter.md#filtercondition) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2StoragesListRequest
@@ -63,31 +63,31 @@ result, err := conn.ListInventoryStoragesV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystoragesv2-http-200) | Список в `stores` | [`StorageListResponse`](models-storage.md#storagelistresponse) | [`*StorageListResponse`](../../api.gen.go#L12838) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorystoragesv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystoragesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystoragesv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystoragesv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorystoragesv2-http-200) | List in `stores` | [`StorageListResponse`](models-storage.md#storagelistresponse) | [`*StorageListResponse`](../../api.gen.go#L12838) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorystoragesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystoragesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystoragesv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystoragesv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryStoragesV2 HTTP 200
 
-Список в `stores`.
+List in `stores`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `stores` | Syrve не уточняет назначение поля в OpenAPI. | массив [`Storage`](models-storage.md#storage) | необязательное | — |
+| `stores` | Syrve does not describe this field in OpenAPI. | array of [`Storage`](models-storage.md#storage) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

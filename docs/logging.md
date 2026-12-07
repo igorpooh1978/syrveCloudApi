@@ -1,6 +1,6 @@
-# Логирование SDK
+# SDK logging
 
-Передайте логгер приложения в `syrvecloud.Config.Logger`. Подходит `*slog.Logger` или адаптер к своему сборщику. SDK передаёт контекст вызова, уровень, имя события и структурированные поля. Если `Logger` равен `nil`, SDK работает без вывода логов.
+Pass an application logger as `syrvecloud.Config.Logger`. Use a `*slog.Logger` or an adapter to your logging system. Each event carries a context, level, name, and structured attributes. A nil logger disables SDK logging.
 
 ```go
 var level slog.LevelVar
@@ -28,28 +28,28 @@ _, err = conn.GetOrganizations(ctx, nil, nil)
 return err
 ```
 
-Импорты для примера — `log/slog`, `os` и `github.com/igorpooh1978/syrveCloudApi`. Чтобы временно включить подробный вывод, вызовите `level.Set(syrvecloud.LevelTrace)`. `ReplaceAttr` задаёт отображаемое имя `TRACE`. Стандартный обработчик без этой настройки отображает уровень как `DEBUG-4`.
+Import `log/slog`, `os`, and `github.com/igorpooh1978/syrveCloudApi`. Call `level.Set(syrvecloud.LevelTrace)` to enable trace events. `ReplaceAttr` displays that level as `TRACE`. Without it, the standard handler displays `DEBUG-4`.
 
-## Уровни
+## Levels
 
-| Уровень | Что приходит |
+| Level | Events |
 | --- | --- |
-| `TRACE` | `syrvecloud.http.start` перед каждой HTTP-попыткой |
-| `DEBUG` | HTTP-ответ `2xx`, отмена вызова и решение повторить запрос после обновления токена |
-| `INFO` | Подключение готово или получен новый токен |
-| `WARN` | HTTP-ответ `3xx` или `4xx`, включая отклонённую авторизацию и лимит вызовов |
-| `ERROR` | HTTP-ответ `5xx`, сбой сети или таймаут HTTP-транспорта |
+| `TRACE` | `syrvecloud.http.start` before each HTTP attempt |
+| `DEBUG` | HTTP 2xx, request cancellation, or a retry after token refresh |
+| `INFO` | Connection ready or token refreshed |
+| `WARN` | HTTP 3xx or 4xx, including rejected auth and rate limits |
+| `ERROR` | HTTP 5xx, network failure, or HTTP transport timeout |
 
-## Диагностические поля
+## Diagnostic fields
 
-| Поле | Содержание |
+| Field | Meaning |
 | --- | --- |
-| `operation` | HTTP-метод и путь из официального каталога. Для изменённого пользовательским редактором пути вне каталога используется `unknown` |
-| `http_status` | Статус полученного HTTP-ответа |
-| `duration_ms` | Время попытки до получения заголовков ответа или транспортной ошибки |
-| `reason` | Причина повторной попытки. Сейчас `token_refresh` |
-| `error_kind` | Категория транспортного сбоя: `canceled`, `timeout` или `transport` |
+| `operation` | Method and path in the operation catalog. Paths outside the catalog use `unknown` |
+| `http_status` | Status of the HTTP response |
+| `duration_ms` | Time to response headers or a transport error |
+| `reason` | Retry reason, currently `token_refresh` |
+| `error_kind` | Transport category `canceled`, `timeout`, or `transport` |
 
-SDK формирует события из перечисленных полей. Учётные данные, токены, URL целиком, параметры URL, заголовки, тела запросов и ответов и произвольный текст ошибок в события SDK не попадают. Для разбора конкретного сбоя вызывающий код по-прежнему получает [`APIError`](errors.md#поля-apierror). Приложение выбирает, какие поля ошибки допустимо записывать в его собственный журнал.
+SDK events omit credentials, tokens, full URLs, URL parameters, headers, request and response bodies, and arbitrary error text. The application still receives [`APIError`](errors.md#apierror-fields) and can select which diagnostic fields to log.
 
-Собственный адаптер реализует методы `Enabled(context.Context, slog.Level) bool` и `LogAttrs(context.Context, slog.Level, string, ...slog.Attr)`. Подключение может вызывать их параллельно. [Интерфейс Logger](../logging.go) · [Документация Go log/slog](https://pkg.go.dev/log/slog)
+A custom adapter implements `Enabled(context.Context, slog.Level) bool` and `LogAttrs(context.Context, slog.Level, string, ...slog.Attr)`. Calls may be concurrent. [Logger interface](../logging.go) · [Go slog](https://pkg.go.dev/log/slog)

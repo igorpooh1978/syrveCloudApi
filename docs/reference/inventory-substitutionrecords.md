@@ -2,65 +2,65 @@
 
 # Inventory.SubstitutionRecords
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/create` | [`CreateInventorySubstitutionRecordV2`](#createinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordCreateRequest`](models-substitution.md#substitutionrecordcreaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [201](#createinventorysubstitutionrecordv2-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventorysubstitutionrecordv2-http-400), [401](#createinventorysubstitutionrecordv2-http-401), [405](#createinventorysubstitutionrecordv2-http-405), [429](#createinventorysubstitutionrecordv2-http-429), [500](#createinventorysubstitutionrecordv2-http-500) |
-| <a name="index-deleteinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/delete` | [`DeleteInventorySubstitutionRecordV2`](#deleteinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordDeleteRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#deleteinventorysubstitutionrecordv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventorysubstitutionrecordv2-http-400), [401](#deleteinventorysubstitutionrecordv2-http-401), [405](#deleteinventorysubstitutionrecordv2-http-405), [429](#deleteinventorysubstitutionrecordv2-http-429), [500](#deleteinventorysubstitutionrecordv2-http-500) |
-| <a name="index-getinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/get` | [`GetInventorySubstitutionRecordV2`](#getinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordGetRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [200](#getinventorysubstitutionrecordv2-http-200) — Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [400](#getinventorysubstitutionrecordv2-http-400), [401](#getinventorysubstitutionrecordv2-http-401), [405](#getinventorysubstitutionrecordv2-http-405), [429](#getinventorysubstitutionrecordv2-http-429), [500](#getinventorysubstitutionrecordv2-http-500) |
-| <a name="index-listinventorysubstitutionrecordsv2"></a> `POST /api/inventory/v2/substitution_record/list` | [`ListInventorySubstitutionRecordsV2`](#listinventorysubstitutionrecordsv2) | [`InventoryV2SubstitutionRecordListRequest`](models-list.md#listrequest) | [`*[]SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | [200](#listinventorysubstitutionrecordsv2-http-200) — Массив элементов `SubstitutionRecordListItem` | [400](#listinventorysubstitutionrecordsv2-http-400), [401](#listinventorysubstitutionrecordsv2-http-401), [405](#listinventorysubstitutionrecordsv2-http-405), [429](#listinventorysubstitutionrecordsv2-http-429), [500](#listinventorysubstitutionrecordsv2-http-500) |
-| <a name="index-postinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/post` | [`PostInventorySubstitutionRecordV2`](#postinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordPostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#postinventorysubstitutionrecordv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventorysubstitutionrecordv2-http-400), [401](#postinventorysubstitutionrecordv2-http-401), [405](#postinventorysubstitutionrecordv2-http-405), [429](#postinventorysubstitutionrecordv2-http-429), [500](#postinventorysubstitutionrecordv2-http-500) |
-| <a name="index-unpostinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/unpost` | [`UnpostInventorySubstitutionRecordV2`](#unpostinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordUnpostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#unpostinventorysubstitutionrecordv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventorysubstitutionrecordv2-http-400), [401](#unpostinventorysubstitutionrecordv2-http-401), [405](#unpostinventorysubstitutionrecordv2-http-405), [429](#unpostinventorysubstitutionrecordv2-http-429), [500](#unpostinventorysubstitutionrecordv2-http-500) |
-| <a name="index-updateinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/update` | [`UpdateInventorySubstitutionRecordV2`](#updateinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordUpdateRequest`](models-substitution.md#substitutionrecordupdaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#updateinventorysubstitutionrecordv2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventorysubstitutionrecordv2-http-400), [401](#updateinventorysubstitutionrecordv2-http-401), [405](#updateinventorysubstitutionrecordv2-http-405), [429](#updateinventorysubstitutionrecordv2-http-429), [500](#updateinventorysubstitutionrecordv2-http-500) |
+| <a name="index-createinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/create` | [`CreateInventorySubstitutionRecordV2`](#createinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordCreateRequest`](models-substitution.md#substitutionrecordcreaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [201](#createinventorysubstitutionrecordv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorysubstitutionrecordv2-http-400), [401](#createinventorysubstitutionrecordv2-http-401), [405](#createinventorysubstitutionrecordv2-http-405), [429](#createinventorysubstitutionrecordv2-http-429), [500](#createinventorysubstitutionrecordv2-http-500) |
+| <a name="index-deleteinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/delete` | [`DeleteInventorySubstitutionRecordV2`](#deleteinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordDeleteRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#deleteinventorysubstitutionrecordv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventorysubstitutionrecordv2-http-400), [401](#deleteinventorysubstitutionrecordv2-http-401), [405](#deleteinventorysubstitutionrecordv2-http-405), [429](#deleteinventorysubstitutionrecordv2-http-429), [500](#deleteinventorysubstitutionrecordv2-http-500) |
+| <a name="index-getinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/get` | [`GetInventorySubstitutionRecordV2`](#getinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordGetRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [200](#getinventorysubstitutionrecordv2-http-200) — Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [400](#getinventorysubstitutionrecordv2-http-400), [401](#getinventorysubstitutionrecordv2-http-401), [405](#getinventorysubstitutionrecordv2-http-405), [429](#getinventorysubstitutionrecordv2-http-429), [500](#getinventorysubstitutionrecordv2-http-500) |
+| <a name="index-listinventorysubstitutionrecordsv2"></a> `POST /api/inventory/v2/substitution_record/list` | [`ListInventorySubstitutionRecordsV2`](#listinventorysubstitutionrecordsv2) | [`InventoryV2SubstitutionRecordListRequest`](models-list.md#listrequest) | [`*[]SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | [200](#listinventorysubstitutionrecordsv2-http-200) — Array of `SubstitutionRecordListItem` items | [400](#listinventorysubstitutionrecordsv2-http-400), [401](#listinventorysubstitutionrecordsv2-http-401), [405](#listinventorysubstitutionrecordsv2-http-405), [429](#listinventorysubstitutionrecordsv2-http-429), [500](#listinventorysubstitutionrecordsv2-http-500) |
+| <a name="index-postinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/post` | [`PostInventorySubstitutionRecordV2`](#postinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordPostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#postinventorysubstitutionrecordv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorysubstitutionrecordv2-http-400), [401](#postinventorysubstitutionrecordv2-http-401), [405](#postinventorysubstitutionrecordv2-http-405), [429](#postinventorysubstitutionrecordv2-http-429), [500](#postinventorysubstitutionrecordv2-http-500) |
+| <a name="index-unpostinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/unpost` | [`UnpostInventorySubstitutionRecordV2`](#unpostinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordUnpostRequest`](models-get.md#getbyidrequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#unpostinventorysubstitutionrecordv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorysubstitutionrecordv2-http-400), [401](#unpostinventorysubstitutionrecordv2-http-401), [405](#unpostinventorysubstitutionrecordv2-http-405), [429](#unpostinventorysubstitutionrecordv2-http-429), [500](#unpostinventorysubstitutionrecordv2-http-500) |
+| <a name="index-updateinventorysubstitutionrecordv2"></a> `POST /api/inventory/v2/substitution_record/update` | [`UpdateInventorySubstitutionRecordV2`](#updateinventorysubstitutionrecordv2) | [`InventoryV2SubstitutionRecordUpdateRequest`](models-substitution.md#substitutionrecordupdaterequest) | [`*SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [200](#updateinventorysubstitutionrecordv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorysubstitutionrecordv2-http-400), [401](#updateinventorysubstitutionrecordv2-http-401), [405](#updateinventorysubstitutionrecordv2-http-405), [429](#updateinventorysubstitutionrecordv2-http-429), [500](#updateinventorysubstitutionrecordv2-http-500) |
 
 ## CreateInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-createinventorysubstitutionrecordv2)
+[Back to the operation table](#index-createinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/create`
 
-Создаёт данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Creates the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 CreateInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordCreateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordCreateRequest`](../../models.gen.go#L2385).
+Pass a [`InventoryV2SubstitutionRecordCreateRequest`](../../models.gen.go#L2385) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SubstitutionRecordCreateRequest`](models-substitution.md#substitutionrecordcreaterequest).
+The JSON model is [`SubstitutionRecordCreateRequest`](models-substitution.md#substitutionrecordcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | обязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SubstitutionRecordCreateItem`](models-substitution.md#substitutionrecordcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | required | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SubstitutionRecordCreateItem`](models-substitution.md#substitutionrecordcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -81,9 +81,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordCreateRequest
@@ -94,34 +94,34 @@ result, err := conn.CreateInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorysubstitutionrecordv2-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventorysubstitutionrecordv2-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventorysubstitutionrecordv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventorysubstitutionrecordv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventorySubstitutionRecordV2 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -131,36 +131,36 @@ if err != nil {
 
 ## DeleteInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-deleteinventorysubstitutionrecordv2)
+[Back to the operation table](#index-deleteinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/delete`
 
-Удаляет данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Deletes the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 DeleteInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordDeleteRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordDeleteRequest`](../../models.gen.go#L2388).
+Pass a [`InventoryV2SubstitutionRecordDeleteRequest`](../../models.gen.go#L2388) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -169,9 +169,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordDeleteRequest
@@ -182,34 +182,34 @@ result, err := conn.DeleteInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorysubstitutionrecordv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorysubstitutionrecordv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventorysubstitutionrecordv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorysubstitutionrecordv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventorySubstitutionRecordV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -219,36 +219,36 @@ if err != nil {
 
 ## GetInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-getinventorysubstitutionrecordv2)
+[Back to the operation table](#index-getinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/get`
 
-Читает данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Reads the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 GetInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordGetRequest, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordGetRequest`](../../models.gen.go#L2391).
+Pass a [`InventoryV2SubstitutionRecordGetRequest`](../../models.gen.go#L2391) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -257,9 +257,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordGetRequest
@@ -270,51 +270,51 @@ result, err := conn.GetInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorysubstitutionrecordv2-http-200) | Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16 | [`SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [`*SubstitutionRecordGetResponse`](../../api.gen.go#L13030) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventorysubstitutionrecordv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventorysubstitutionrecordv2-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [`*SubstitutionRecordGetResponse`](../../api.gen.go#L13030) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventorysubstitutionrecordv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventorySubstitutionRecordV2 HTTP 200
 
-Поля `amount`, `amountUnit`, `assemblyChartWriteoff` и ещё 16.
+Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | необязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | необязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SubstitutionRecordGetItem`](models-substitution.md#substitutionrecordgetitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | необязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | optional | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SubstitutionRecordGetItem`](models-substitution.md#substitutionrecordgetitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `storageFrom` | Storage location stock moves from. | `string` | optional | — |
+| `storageTo` | Storage location stock moves to. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -326,40 +326,40 @@ if err != nil {
 
 ## ListInventorySubstitutionRecordsV2
 
-[К строке в таблице](#index-listinventorysubstitutionrecordsv2)
+[Back to the operation table](#index-listinventorysubstitutionrecordsv2)
 
 `POST /api/inventory/v2/substitution_record/list`
 
-Получает список данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Lists the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 ListInventorySubstitutionRecordsV2(ctx context.Context, request InventoryV2SubstitutionRecordListRequest, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventorysubstitutionrecordsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordListRequest`](../../models.gen.go#L2394).
+Pass a [`InventoryV2SubstitutionRecordListRequest`](../../models.gen.go#L2394) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -369,9 +369,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordListRequest
@@ -382,28 +382,28 @@ result, err := conn.ListInventorySubstitutionRecordsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorysubstitutionrecordsv2-http-200) | Массив элементов `SubstitutionRecordListItem` | массив [`SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | `*[]SubstitutionRecordListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventorysubstitutionrecordsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorysubstitutionrecordsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorysubstitutionrecordsv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorysubstitutionrecordsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorysubstitutionrecordsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventorysubstitutionrecordsv2-http-200) | Array of `SubstitutionRecordListItem` items | array of [`SubstitutionRecordListItem`](models-substitution.md#substitutionrecordlistitem) | `*[]SubstitutionRecordListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorysubstitutionrecordsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorysubstitutionrecordsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorysubstitutionrecordsv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorysubstitutionrecordsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorysubstitutionrecordsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventorySubstitutionRecordsV2 HTTP 200
 
-Массив элементов `SubstitutionRecordListItem`.
+Array of `SubstitutionRecordListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -417,36 +417,36 @@ if err != nil {
 
 ## PostInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-postinventorysubstitutionrecordv2)
+[Back to the operation table](#index-postinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/post`
 
-Проводит данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Posts the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 PostInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordPostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordPostRequest`](../../models.gen.go#L2397).
+Pass a [`InventoryV2SubstitutionRecordPostRequest`](../../models.gen.go#L2397) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -455,9 +455,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordPostRequest
@@ -468,34 +468,34 @@ result, err := conn.PostInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorysubstitutionrecordv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventorysubstitutionrecordv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventorysubstitutionrecordv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventorysubstitutionrecordv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventorySubstitutionRecordV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -505,36 +505,36 @@ if err != nil {
 
 ## UnpostInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-unpostinventorysubstitutionrecordv2)
+[Back to the operation table](#index-unpostinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/unpost`
 
-Отменяет проведение данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Reverses posting for the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 UnpostInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordUnpostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordUnpostRequest`](../../models.gen.go#L2400).
+Pass a [`InventoryV2SubstitutionRecordUnpostRequest`](../../models.gen.go#L2400) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -543,9 +543,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordUnpostRequest
@@ -556,34 +556,34 @@ result, err := conn.UnpostInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorysubstitutionrecordv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorysubstitutionrecordv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventorysubstitutionrecordv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorysubstitutionrecordv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventorySubstitutionRecordV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -593,49 +593,49 @@ if err != nil {
 
 ## UpdateInventorySubstitutionRecordV2
 
-[К строке в таблице](#index-updateinventorysubstitutionrecordv2)
+[Back to the operation table](#index-updateinventorysubstitutionrecordv2)
 
 `POST /api/inventory/v2/substitution_record/update`
 
-Обновляет данные ресурса `substitution_record` в группе «Inventory.SubstitutionRecords».
+Updates the `substitution_record` resource in Inventory.SubstitutionRecords.
 
 ```go
 UpdateInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordUpdateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventorysubstitutionrecordv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2SubstitutionRecordUpdateRequest`](../../models.gen.go#L2403).
+Pass a [`InventoryV2SubstitutionRecordUpdateRequest`](../../models.gen.go#L2403) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SubstitutionRecordUpdateRequest`](models-substitution.md#substitutionrecordupdaterequest).
+The JSON model is [`SubstitutionRecordUpdateRequest`](models-substitution.md#substitutionrecordupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `amountUnit` | Единица измерения количества товара. | `string` | обязательное | — |
-| `assemblyChartWriteoff` | Признак — сборка / `chart` / списание. | `boolean` | необязательное | — |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`SubstitutionRecordCreateItem`](models-substitution.md#substitutionrecordcreateitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `product` | Товар, к которому относится позиция. | `string` | обязательное | — |
-| `storageFrom` | Склад, с которого списывается или перемещается товар. | `string` | обязательное | — |
-| `storageTo` | Склад, на который поступает товар. | `string` | обязательное | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `amountUnit` | Unit used to measure the product quantity. | `string` | required | — |
+| `assemblyChartWriteoff` | Flag for assembly / `chart` / write-off. | `boolean` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SubstitutionRecordCreateItem`](models-substitution.md#substitutionrecordcreateitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `product` | Product associated with the line item. | `string` | required | — |
+| `storageFrom` | Storage location stock moves from. | `string` | required | — |
+| `storageTo` | Storage location stock moves to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -658,9 +658,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2SubstitutionRecordUpdateRequest
@@ -671,34 +671,34 @@ result, err := conn.UpdateInventorySubstitutionRecordV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorysubstitutionrecordv2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorysubstitutionrecordv2-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorysubstitutionrecordv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorysubstitutionrecordv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorysubstitutionrecordv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorysubstitutionrecordv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventorysubstitutionrecordv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13150) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventorysubstitutionrecordv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorysubstitutionrecordv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorysubstitutionrecordv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorysubstitutionrecordv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorysubstitutionrecordv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventorySubstitutionRecordV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

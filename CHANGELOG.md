@@ -1,22 +1,22 @@
-# История версий
+# Changelog
 
 ## v0.1.0
 
-### Добавлено
+### Added
 
-- 420 типизированных методов Syrve Cloud EU, включая организации, меню, заказы, лояльность, склад и финансы.
-- Авторизация v2, обновление токена при HTTP 401, интеграция с журналированием приложения и примеры TokenStore для Redis и Memcached.
-- Справочник полей, HTTP-ответов и примеров с перекрёстными ссылками, AGENTS.md и навык SDK.
-- Лицензия MIT и ежедневная сверка OpenAPI Syrve EU.
+- 420 typed Syrve Cloud EU operations, including organizations, menus, orders, loyalty, inventory, and finance.
+- V2 authentication, refresh after HTTP 401, application logging, and Redis and Memcached TokenStore examples.
+- English operation and model references with field descriptions, JSON examples, and links between requests, responses, and errors.
+- English instructions for coding agents, an SDK skill, an MIT license, and a daily Syrve OpenAPI check.
 
-### Изменено
+### Changed
 
-- —
+- None.
 
-### Устарело
+### Deprecated
 
-- Обмен `POST /api/1/access_token` помечен как устаревший в OpenAPI Syrve. Для новых подключений используется v2.
+- Syrve has deprecated `POST /api/1/access_token`. New integrations use v2 authentication.
 
-### Удалено
+### Removed
 
-- —
+- None.

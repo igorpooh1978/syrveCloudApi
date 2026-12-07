@@ -2,63 +2,63 @@
 
 # Employees.Employees
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createemployeesemployeev1"></a> `POST /api/employees/v1/employee/create` | [`CreateEmployeesEmployeeV1`](#createemployeesemployeev1) | [`EmployeesV1EmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [201](#createemployeesemployeev1-http-201) — Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [400](#createemployeesemployeev1-http-400), [401](#createemployeesemployeev1-http-401), [403](#createemployeesemployeev1-http-403), [404](#createemployeesemployeev1-http-404), [409](#createemployeesemployeev1-http-409), [422](#createemployeesemployeev1-http-422), [429](#createemployeesemployeev1-http-429), [500](#createemployeesemployeev1-http-500), [502](#createemployeesemployeev1-http-502) |
-| <a name="index-fireemployeesemployeev1"></a> `POST /api/employees/v1/employee/fire` | [`FireEmployeesEmployeeV1`](#fireemployeesemployeev1) | [`EmployeesV1EmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest) | [`*EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [200](#fireemployeesemployeev1-http-200) — Список в `firedIds` | [400](#fireemployeesemployeev1-http-400), [401](#fireemployeesemployeev1-http-401), [403](#fireemployeesemployeev1-http-403), [404](#fireemployeesemployeev1-http-404), [429](#fireemployeesemployeev1-http-429), [500](#fireemployeesemployeev1-http-500), [502](#fireemployeesemployeev1-http-502) |
-| <a name="index-getemployeesemployeev1"></a> `POST /api/employees/v1/employee/get` | [`GetEmployeesEmployeeV1`](#getemployeesemployeev1) | [`EmployeesV1EmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#getemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#getemployeesemployeev1-http-400), [401](#getemployeesemployeev1-http-401), [403](#getemployeesemployeev1-http-403), [404](#getemployeesemployeev1-http-404), [429](#getemployeesemployeev1-http-429), [500](#getemployeesemployeev1-http-500), [502](#getemployeesemployeev1-http-502) |
-| <a name="index-listemployeesemployeesv1"></a> `POST /api/employees/v1/employee/list` | [`ListEmployeesEmployeesV1`](#listemployeesemployeesv1) | [`EmployeesV1EmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest) | [`*EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [200](#listemployeesemployeesv1-http-200) — Список в `items` | [400](#listemployeesemployeesv1-http-400), [401](#listemployeesemployeesv1-http-401), [403](#listemployeesemployeesv1-http-403), [429](#listemployeesemployeesv1-http-429), [500](#listemployeesemployeesv1-http-500), [502](#listemployeesemployeesv1-http-502) |
-| <a name="index-restoreemployeesemployeev1"></a> `POST /api/employees/v1/employee/restore` | [`RestoreEmployeesEmployeeV1`](#restoreemployeesemployeev1) | [`EmployeesV1EmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest) | [`*EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [200](#restoreemployeesemployeev1-http-200) — Список в `restoredIds` | [400](#restoreemployeesemployeev1-http-400), [401](#restoreemployeesemployeev1-http-401), [403](#restoreemployeesemployeev1-http-403), [404](#restoreemployeesemployeev1-http-404), [429](#restoreemployeesemployeev1-http-429), [500](#restoreemployeesemployeev1-http-500), [502](#restoreemployeesemployeev1-http-502) |
-| <a name="index-updateemployeesemployeev1"></a> `POST /api/employees/v1/employee/update` | [`UpdateEmployeesEmployeeV1`](#updateemployeesemployeev1) | [`EmployeesV1EmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#updateemployeesemployeev1-http-200) — Поля `cardNumber`, `code`, `email` и ещё 16 | [400](#updateemployeesemployeev1-http-400), [401](#updateemployeesemployeev1-http-401), [403](#updateemployeesemployeev1-http-403), [404](#updateemployeesemployeev1-http-404), [409](#updateemployeesemployeev1-http-409), [422](#updateemployeesemployeev1-http-422), [429](#updateemployeesemployeev1-http-429), [500](#updateemployeesemployeev1-http-500), [502](#updateemployeesemployeev1-http-502) |
+| <a name="index-createemployeesemployeev1"></a> `POST /api/employees/v1/employee/create` | [`CreateEmployeesEmployeeV1`](#createemployeesemployeev1) | [`EmployeesV1EmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [201](#createemployeesemployeev1-http-201) — Resource created with fields `cardNumber`, `code`, `email` and 16 more | [400](#createemployeesemployeev1-http-400), [401](#createemployeesemployeev1-http-401), [403](#createemployeesemployeev1-http-403), [404](#createemployeesemployeev1-http-404), [409](#createemployeesemployeev1-http-409), [422](#createemployeesemployeev1-http-422), [429](#createemployeesemployeev1-http-429), [500](#createemployeesemployeev1-http-500), [502](#createemployeesemployeev1-http-502) |
+| <a name="index-fireemployeesemployeev1"></a> `POST /api/employees/v1/employee/fire` | [`FireEmployeesEmployeeV1`](#fireemployeesemployeev1) | [`EmployeesV1EmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest) | [`*EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [200](#fireemployeesemployeev1-http-200) — List in `firedIds` | [400](#fireemployeesemployeev1-http-400), [401](#fireemployeesemployeev1-http-401), [403](#fireemployeesemployeev1-http-403), [404](#fireemployeesemployeev1-http-404), [429](#fireemployeesemployeev1-http-429), [500](#fireemployeesemployeev1-http-500), [502](#fireemployeesemployeev1-http-502) |
+| <a name="index-getemployeesemployeev1"></a> `POST /api/employees/v1/employee/get` | [`GetEmployeesEmployeeV1`](#getemployeesemployeev1) | [`EmployeesV1EmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#getemployeesemployeev1-http-200) — Fields `cardNumber`, `code`, `email` and 16 more | [400](#getemployeesemployeev1-http-400), [401](#getemployeesemployeev1-http-401), [403](#getemployeesemployeev1-http-403), [404](#getemployeesemployeev1-http-404), [429](#getemployeesemployeev1-http-429), [500](#getemployeesemployeev1-http-500), [502](#getemployeesemployeev1-http-502) |
+| <a name="index-listemployeesemployeesv1"></a> `POST /api/employees/v1/employee/list` | [`ListEmployeesEmployeesV1`](#listemployeesemployeesv1) | [`EmployeesV1EmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest) | [`*EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [200](#listemployeesemployeesv1-http-200) — List in `items` | [400](#listemployeesemployeesv1-http-400), [401](#listemployeesemployeesv1-http-401), [403](#listemployeesemployeesv1-http-403), [429](#listemployeesemployeesv1-http-429), [500](#listemployeesemployeesv1-http-500), [502](#listemployeesemployeesv1-http-502) |
+| <a name="index-restoreemployeesemployeev1"></a> `POST /api/employees/v1/employee/restore` | [`RestoreEmployeesEmployeeV1`](#restoreemployeesemployeev1) | [`EmployeesV1EmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest) | [`*EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [200](#restoreemployeesemployeev1-http-200) — List in `restoredIds` | [400](#restoreemployeesemployeev1-http-400), [401](#restoreemployeesemployeev1-http-401), [403](#restoreemployeesemployeev1-http-403), [404](#restoreemployeesemployeev1-http-404), [429](#restoreemployeesemployeev1-http-429), [500](#restoreemployeesemployeev1-http-500), [502](#restoreemployeesemployeev1-http-502) |
+| <a name="index-updateemployeesemployeev1"></a> `POST /api/employees/v1/employee/update` | [`UpdateEmployeesEmployeeV1`](#updateemployeesemployeev1) | [`EmployeesV1EmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest) | [`*EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [200](#updateemployeesemployeev1-http-200) — Fields `cardNumber`, `code`, `email` and 16 more | [400](#updateemployeesemployeev1-http-400), [401](#updateemployeesemployeev1-http-401), [403](#updateemployeesemployeev1-http-403), [404](#updateemployeesemployeev1-http-404), [409](#updateemployeesemployeev1-http-409), [422](#updateemployeesemployeev1-http-422), [429](#updateemployeesemployeev1-http-429), [500](#updateemployeesemployeev1-http-500), [502](#updateemployeesemployeev1-http-502) |
 
 ## CreateEmployeesEmployeeV1
 
-[К строке в таблице](#index-createemployeesemployeev1)
+[Back to the operation table](#index-createemployeesemployeev1)
 
 `POST /api/employees/v1/employee/create`
 
-Создаёт данные ресурса `employee` в группе «Employees.Employees».
+Creates the `employee` resource in Employees.Employees.
 
 ```go
 CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createemployeesemployeev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeCreateRequest`](../../models.gen.go#L1401).
+Pass a [`EmployeesV1EmployeeCreateRequest`](../../models.gen.go#L1401) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest).
+The JSON model is [`EmployeesEmployeeCreateRequest`](models-internal-employees.md#internal-employees-employeecreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | обязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | обязательное | — |
-| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | обязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | required | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `hireDate` | Date for `hire`. | `string` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `mainOrganizationId` | ID of `main` / organization. | `string` | required | — |
+| `mainRoleId` | ID of `main` / role. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | required | — |
+| `note` | Data for note. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `responsibleForOrganizationIds` | IDs of `responsible` / `for` / organization. | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -71,9 +71,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeCreateRequest
@@ -84,54 +84,54 @@ result, err := conn.CreateEmployeesEmployeeV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createemployeesemployeev1-http-201) | Объект создан, поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesemployeev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="createemployeesemployeev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="createemployeesemployeev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesemployeev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesemployeev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesemployeev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesemployeev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createemployeesemployeev1-http-201) | Resource created with fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="createemployeesemployeev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="createemployeesemployeev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="createemployeesemployeev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createemployeesemployeev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createemployeesemployeev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createemployeesemployeev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateEmployeesEmployeeV1 HTTP 201
 
-Объект создан, поля `cardNumber`, `code`, `email` и ещё 16.
+Resource created with fields `cardNumber`, `code`, `email` and 16 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
-| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
-| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `fireDate` | Date for `fire`. | `string` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `hireDate` | Date for `hire`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isFired` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isSystem` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `mainOrganizationId` | ID of `main` / organization. | `string` | optional | — |
+| `mainRoleId` | ID of `main` / role. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `note` | Data for note. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `responsibleForOrganizationIds` | IDs of `responsible` / `for` / organization. | array of `string` | optional | — |
+| `roleIds` | IDs of role. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -142,35 +142,35 @@ if err != nil {
 
 ## FireEmployeesEmployeeV1
 
-[К строке в таблице](#index-fireemployeesemployeev1)
+[Back to the operation table](#index-fireemployeesemployeev1)
 
 `POST /api/employees/v1/employee/fire`
 
-Оформляет увольнение данные ресурса `employee` в группе «Employees.Employees».
+Records termination for the `employee` resource in Employees.Employees.
 
 ```go
 FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireRequest, timeoutSeconds *int) (*EmployeesEmployeeFireResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="fireemployeesemployeev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeFireRequest`](../../models.gen.go#L1404).
+Pass a [`EmployeesV1EmployeeFireRequest`](../../models.gen.go#L1404) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest).
+The JSON model is [`EmployeesEmployeeFireRequest`](models-internal-employees.md#internal-employees-employeefirerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `ids` | Подробности приведены в описании схемы OpenAPI. | массив `string` | обязательное | — |
+| `ids` | See the OpenAPI schema description for details. | array of `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -180,9 +180,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeFireRequest
@@ -193,34 +193,34 @@ result, err := conn.FireEmployeesEmployeeV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#fireemployeesemployeev1-http-200) | Список в `firedIds` | [`EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*EmployeesEmployeeFireResponse`](../../models.gen.go#L1356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="fireemployeesemployeev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="fireemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="fireemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="fireemployeesemployeev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="fireemployeesemployeev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="fireemployeesemployeev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="fireemployeesemployeev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#fireemployeesemployeev1-http-200) | List in `firedIds` | [`EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*EmployeesEmployeeFireResponse`](../../models.gen.go#L1356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="fireemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="fireemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="fireemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="fireemployeesemployeev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="fireemployeesemployeev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="fireemployeesemployeev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="fireemployeesemployeev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### FireEmployeesEmployeeV1 HTTP 200
 
-Список в `firedIds`.
+List in `firedIds`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `firedIds` | Список идентификаторов — `fired`. | массив `string` | необязательное | — |
+| `firedIds` | IDs of `fired`. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -228,35 +228,35 @@ if err != nil {
 
 ## GetEmployeesEmployeeV1
 
-[К строке в таблице](#index-getemployeesemployeev1)
+[Back to the operation table](#index-getemployeesemployeev1)
 
 `POST /api/employees/v1/employee/get`
 
-Читает данные ресурса `employee` в группе «Employees.Employees».
+Reads the `employee` resource in Employees.Employees.
 
 ```go
 GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeesemployeev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeGetRequest`](../../models.gen.go#L1407).
+Pass a [`EmployeesV1EmployeeGetRequest`](../../models.gen.go#L1407) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest).
+The JSON model is [`EmployeesEmployeeGetRequest`](models-internal-employees.md#internal-employees-employeegetrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -264,9 +264,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeGetRequest
@@ -277,52 +277,52 @@ result, err := conn.GetEmployeesEmployeeV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesemployeev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getemployeesemployeev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeesemployeev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesemployeev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="getemployeesemployeev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getemployeesemployeev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeesemployeev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeesemployeev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getemployeesemployeev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesEmployeeV1 HTTP 200
 
-Поля `cardNumber`, `code`, `email` и ещё 16.
+Fields `cardNumber`, `code`, `email` and 16 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
-| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
-| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `fireDate` | Date for `fire`. | `string` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `hireDate` | Date for `hire`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isFired` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isSystem` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `mainOrganizationId` | ID of `main` / organization. | `string` | optional | — |
+| `mainRoleId` | ID of `main` / role. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `note` | Data for note. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `responsibleForOrganizationIds` | IDs of `responsible` / `for` / organization. | array of `string` | optional | — |
+| `roleIds` | IDs of role. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -333,38 +333,38 @@ if err != nil {
 
 ## ListEmployeesEmployeesV1
 
-[К строке в таблице](#index-listemployeesemployeesv1)
+[Back to the operation table](#index-listemployeesemployeesv1)
 
 `POST /api/employees/v1/employee/list`
 
-Получает список данные ресурса `employee` в группе «Employees.Employees».
+Lists the `employee` resource in Employees.Employees.
 
 ```go
 ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListRequest, timeoutSeconds *int) (*EmployeesSwaggerEmployeeListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeesemployeesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeListRequest`](../../models.gen.go#L1410).
+Pass a [`EmployeesV1EmployeeListRequest`](../../models.gen.go#L1410) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest).
+The JSON model is [`EmployeesEmployeeListRequest`](models-internal-employees.md#internal-employees-employeelistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `fields` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `filters` | Условия, по которым отбираются записи. | массив [`EmployeesFilter`](models-internal-employees.md#internal-employees-filter) | обязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `fields` | See the OpenAPI schema description for details. | array of `string` | optional | — |
+| `filters` | Conditions that select records. | array of [`EmployeesFilter`](models-internal-employees.md#internal-employees-filter) | required | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -375,9 +375,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeListRequest
@@ -388,36 +388,36 @@ result, err := conn.ListEmployeesEmployeesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesemployeesv1-http-200) | Список в `items` | [`EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1380) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesemployeesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesemployeesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesemployeesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesemployeesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesemployeesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesemployeesv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeesemployeesv1-http-200) | List in `items` | [`EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1380) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeesemployeesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesemployeesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listemployeesemployeesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeesemployeesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeesemployeesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listemployeesemployeesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesEmployeesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -434,35 +434,35 @@ if err != nil {
 
 ## RestoreEmployeesEmployeeV1
 
-[К строке в таблице](#index-restoreemployeesemployeev1)
+[Back to the operation table](#index-restoreemployeesemployeev1)
 
 `POST /api/employees/v1/employee/restore`
 
-Восстанавливает данные ресурса `employee` в группе «Employees.Employees».
+Restores the `employee` resource in Employees.Employees.
 
 ```go
 RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeRestoreRequest, timeoutSeconds *int) (*EmployeesEmployeeRestoreResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="restoreemployeesemployeev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeRestoreRequest`](../../models.gen.go#L1413).
+Pass a [`EmployeesV1EmployeeRestoreRequest`](../../models.gen.go#L1413) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest).
+The JSON model is [`EmployeesEmployeeRestoreRequest`](models-internal-employees.md#internal-employees-employeerestorerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -470,9 +470,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeRestoreRequest
@@ -483,34 +483,34 @@ result, err := conn.RestoreEmployeesEmployeeV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restoreemployeesemployeev1-http-200) | Список в `restoredIds` | [`EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1371) |
-| [400 Bad Request](../errors.md#http-400) | <a name="restoreemployeesemployeev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="restoreemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="restoreemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="restoreemployeesemployeev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreemployeesemployeev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreemployeesemployeev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="restoreemployeesemployeev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#restoreemployeesemployeev1-http-200) | List in `restoredIds` | [`EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1371) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="restoreemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="restoreemployeesemployeev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreemployeesemployeev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreemployeesemployeev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="restoreemployeesemployeev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### RestoreEmployeesEmployeeV1 HTTP 200
 
-Список в `restoredIds`.
+List in `restoredIds`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `restoredIds` | Список идентификаторов — `restored`. | массив `string` | необязательное | — |
+| `restoredIds` | IDs of `restored`. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -518,49 +518,49 @@ if err != nil {
 
 ## UpdateEmployeesEmployeeV1
 
-[К строке в таблице](#index-updateemployeesemployeev1)
+[Back to the operation table](#index-updateemployeesemployeev1)
 
 `POST /api/employees/v1/employee/update`
 
-Обновляет данные ресурса `employee` в группе «Employees.Employees».
+Updates the `employee` resource in Employees.Employees.
 
 ```go
 UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdateRequest, timeoutSeconds *int) (*EmployeesEmployeeResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateemployeesemployeev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1EmployeeUpdateRequest`](../../models.gen.go#L1416).
+Pass a [`EmployeesV1EmployeeUpdateRequest`](../../models.gen.go#L1416) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`EmployeesEmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest).
+The JSON model is [`EmployeesEmployeeUpdateRequest`](models-internal-employees.md#internal-employees-employeeupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | обязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
-| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `hireDate` | Date for `hire`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | required | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `mainOrganizationId` | ID of `main` / organization. | `string` | optional | — |
+| `mainRoleId` | ID of `main` / role. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `note` | Data for note. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `responsibleForOrganizationIds` | IDs of `responsible` / `for` / organization. | array of `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -571,9 +571,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1EmployeeUpdateRequest
@@ -584,54 +584,54 @@ result, err := conn.UpdateEmployeesEmployeeV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesemployeev1-http-200) | Поля `cardNumber`, `code`, `email` и ещё 16 | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesemployeev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesemployeev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesemployeev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesemployeev1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesemployeev1-http-409"></a> Запрос конфликтует с существующими данными или состоянием записи. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesemployeev1-http-422"></a> Syrve не может обработать переданные данные. Например, выборка может оказаться слишком большой. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesemployeev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesemployeev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesemployeev1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateemployeesemployeev1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateemployeesemployeev1-http-409"></a> The request conflicts with existing data or the current state of the resource. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [422 Unprocessable Content](../errors.md#http-422) | <a name="updateemployeesemployeev1-http-422"></a> Syrve could not process the supplied data. For example, the requested result set may be too large. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateemployeesemployeev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateemployeesemployeev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateemployeesemployeev1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateEmployeesEmployeeV1 HTTP 200
 
-Поля `cardNumber`, `code`, `email` и ещё 16.
+Fields `cardNumber`, `code`, `email` and 16 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cardNumber` | Номер — `card`. | `string` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `email` | Адрес электронной почты. | `string` | необязательное | — |
-| `fireDate` | Дата — `fire`. | `string` | необязательное | — |
-| `firstName` | Название — `first`. | `string` | необязательное | — |
-| `hireDate` | Дата — `hire`. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isFired` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `isSystem` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `lastName` | Название — `last`. | `string` | необязательное | — |
-| `mainOrganizationId` | Идентификатор — `main` / организация. | `string` | необязательное | — |
-| `mainRoleId` | Идентификатор — `main` / роль. | `string` | необязательное | — |
-| `middleName` | Отчество или среднее имя. | `string` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `note` | Данные — заметка. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное | — |
-| `responsibleForOrganizationIds` | Список идентификаторов — `responsible` / `for` / организация. | массив `string` | необязательное | — |
-| `roleIds` | Список идентификаторов — роль. | массив `string` | необязательное | — |
+| `cardNumber` | Number for `card`. | `string` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `email` | Email address associated with the record. | `string` | optional | — |
+| `fireDate` | Date for `fire`. | `string` | optional | — |
+| `firstName` | Name of `first`. | `string` | optional | — |
+| `hireDate` | Date for `hire`. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isFired` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `isSystem` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `lastName` | Name of `last`. | `string` | optional | — |
+| `mainOrganizationId` | ID of `main` / organization. | `string` | optional | — |
+| `mainRoleId` | ID of `main` / role. | `string` | optional | — |
+| `middleName` | Middle name or patronymic. | `string` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `note` | Data for note. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `phone` | Phone number associated with the record. | `string` | optional | — |
+| `responsibleForOrganizationIds` | IDs of `responsible` / `for` / organization. | array of `string` | optional | — |
+| `roleIds` | IDs of role. | array of `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -2,45 +2,45 @@
 
 # Licenses
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listlicensesv2"></a> `POST /api/licenses/v2/list` | [`ListLicensesV2`](#listlicensesv2) | [`*LicensesV2ListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest) | [`*ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [200](#listlicensesv2-http-200) — Список в `organizationLicenses` | [400](#listlicensesv2-http-400), [401](#listlicensesv2-http-401), [408](#listlicensesv2-http-408), [500](#listlicensesv2-http-500) |
+| <a name="index-listlicensesv2"></a> `POST /api/licenses/v2/list` | [`ListLicensesV2`](#listlicensesv2) | [`*LicensesV2ListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest) | [`*ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [200](#listlicensesv2-http-200) — List in `organizationLicenses` | [400](#listlicensesv2-http-400), [401](#listlicensesv2-http-401), [408](#listlicensesv2-http-408), [500](#listlicensesv2-http-500) |
 
 ## ListLicensesV2
 
-[К строке в таблице](#index-listlicensesv2)
+[Back to the operation table](#index-listlicensesv2)
 
 `POST /api/licenses/v2/list`
 
-Получает список данные ресурса `licenses` в группе «Licenses».
+Lists the `licenses` resource in Licenses.
 
 ```go
 ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSeconds *int) (*ContractsLicensingGetLicenseListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listlicensesv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*LicensesV2ListRequest`](../../models.gen.go#L2421).
+Pass a [`*LicensesV2ListRequest`](../../models.gen.go#L2421) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsLicensingGetLicenseListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest).
+The JSON model is [`ContractsLicensingGetLicenseListRequest`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -50,9 +50,9 @@ ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSecon
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.LicensesV2ListRequest
@@ -63,32 +63,32 @@ result, err := conn.ListLicensesV2(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listlicensesv2-http-200) | Список в `organizationLicenses` | [`ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L804) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listlicensesv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listlicensesv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="listlicensesv2-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listlicensesv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listlicensesv2-http-200) | List in `organizationLicenses` | [`ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L804) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listlicensesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listlicensesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="listlicensesv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listlicensesv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListLicensesV2 HTTP 200
 
-Список в `organizationLicenses`.
+List in `organizationLicenses`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `organizationLicenses` | Список — организация / `licenses`. | массив [`ContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `organizationLicenses` | List of organization / `licenses`. | array of [`ContractsLicensingOrganizationLicenseInfo`](models-licensing.md#iikotransport-publicapi-contracts-licensing-organizationlicenseinfo) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

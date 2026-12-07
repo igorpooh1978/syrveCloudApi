@@ -2,53 +2,53 @@
 
 # Pricing.PriceList
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listpricingpricelistsv1"></a> `POST /api/pricing/v1/price-list/list` | [`ListPricingPriceListsV1`](#listpricingpricelistsv1) | [`PricingV1PriceListListRequest`](models-price.md#pricelistdeltarequest) | [`*PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [200](#listpricingpricelistsv1-http-200) — Поля `deletedItemIds`, `items`, `targetDate` и ещё 1 | [400](#listpricingpricelistsv1-http-400), [401](#listpricingpricelistsv1-http-401), [403](#listpricingpricelistsv1-http-403), [405](#listpricingpricelistsv1-http-405), [429](#listpricingpricelistsv1-http-429), [500](#listpricingpricelistsv1-http-500), [502](#listpricingpricelistsv1-http-502), [504](#listpricingpricelistsv1-http-504) |
+| <a name="index-listpricingpricelistsv1"></a> `POST /api/pricing/v1/price-list/list` | [`ListPricingPriceListsV1`](#listpricingpricelistsv1) | [`PricingV1PriceListListRequest`](models-price.md#pricelistdeltarequest) | [`*PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [200](#listpricingpricelistsv1-http-200) — Fields `deletedItemIds`, `items`, `targetDate` and 1 more | [400](#listpricingpricelistsv1-http-400), [401](#listpricingpricelistsv1-http-401), [403](#listpricingpricelistsv1-http-403), [405](#listpricingpricelistsv1-http-405), [429](#listpricingpricelistsv1-http-429), [500](#listpricingpricelistsv1-http-500), [502](#listpricingpricelistsv1-http-502), [504](#listpricingpricelistsv1-http-504) |
 
 ## ListPricingPriceListsV1
 
-[К строке в таблице](#index-listpricingpricelistsv1)
+[Back to the operation table](#index-listpricingpricelistsv1)
 
 `POST /api/pricing/v1/price-list/list`
 
-Получает список данные ресурса `price-list` в группе «Pricing.PriceList».
+Lists the `price-list` resource in Pricing.PriceList.
 
 ```go
 ListPricingPriceListsV1(ctx context.Context, request PricingV1PriceListListRequest, timeoutSeconds *int) (*PriceListDeltaResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listpricingpricelistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`PricingV1PriceListListRequest`](../../models.gen.go#L2685).
+Pass a [`PricingV1PriceListListRequest`](../../models.gen.go#L2685) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PriceListDeltaRequest`](models-price.md#pricelistdeltarequest).
+The JSON model is [`PriceListDeltaRequest`](models-price.md#pricelistdeltarequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `includeNextPrices` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `knownDate` | Дата — `known`. | `string` (`date`) | необязательное | — |
-| `knownRevision` | Ревизия — `known`. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `productIds` | Список идентификаторов — товар. | массив `string` (`uuid`) | необязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `scheduleIds` | Список идентификаторов — график. | массив `string` (`uuid`) | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
+| `includeNextPrices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `knownDate` | Date for `known`. | `string` (`date`) | optional | — |
+| `knownRevision` | Revision of `known`. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | optional | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `scheduleIds` | IDs of schedule. | array of `string` (`uuid`) | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `targetDate` | Date for `target`. | `string` (`date`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -56,9 +56,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.PricingV1PriceListListRequest
@@ -69,39 +69,39 @@ result, err := conn.ListPricingPriceListsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listpricingpricelistsv1-http-200) | Поля `deletedItemIds`, `items`, `targetDate` и ещё 1 | [`PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [`*PriceListDeltaResponse`](../../api.gen.go#L11049) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listpricingpricelistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listpricingpricelistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listpricingpricelistsv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listpricingpricelistsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listpricingpricelistsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listpricingpricelistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listpricingpricelistsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="listpricingpricelistsv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listpricingpricelistsv1-http-200) | Fields `deletedItemIds`, `items`, `targetDate` and 1 more | [`PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [`*PriceListDeltaResponse`](../../api.gen.go#L11049) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listpricingpricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listpricingpricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listpricingpricelistsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listpricingpricelistsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listpricingpricelistsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listpricingpricelistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listpricingpricelistsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listpricingpricelistsv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListPricingPriceListsV1 HTTP 200
 
-Поля `deletedItemIds`, `items`, `targetDate` и ещё 1.
+Fields `deletedItemIds`, `items`, `targetDate` and 1 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `deletedItemIds` | Список идентификаторов — удаление / позиция. | массив `string` (`uuid`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceListDeltaItem`](models-price.md#pricelistdeltaitem) | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `targetDate` | Дата — `target`. | `string` (`date`) | необязательное | — |
-| `updateType` | Вид — `update`. | `string` | необязательное | Значения `FULL`, `DIFF` |
+| `deletedItemIds` | IDs of deleted / item. | array of `string` (`uuid`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PriceListDeltaItem`](models-price.md#pricelistdeltaitem) | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `targetDate` | Date for `target`. | `string` (`date`) | optional | — |
+| `updateType` | Type of `update`. | `string` | optional | Values `FULL`, `DIFF` |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -2,48 +2,48 @@
 
 # Finance.Directories
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceitemcategoriesv1"></a> `POST /api/finance/v1/item-category/list` | [`ListFinanceItemCategoriesV1`](#listfinanceitemcategoriesv1) | [`FinanceV1ItemCategoryListRequest`](models-item.md#itemcategorylistrequest) | [`*ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [200](#listfinanceitemcategoriesv1-http-200) — Список в `items` | [400](#listfinanceitemcategoriesv1-http-400), [401](#listfinanceitemcategoriesv1-http-401), [403](#listfinanceitemcategoriesv1-http-403), [429](#listfinanceitemcategoriesv1-http-429), [500](#listfinanceitemcategoriesv1-http-500) |
-| <a name="index-listfinancetaxcategoriesv1"></a> `POST /api/finance/v1/tax-category/list` | [`ListFinanceTaxCategoriesV1`](#listfinancetaxcategoriesv1) | [`FinanceV1TaxCategoryListRequest`](models-tax.md#taxcategorylistrequest) | [`*TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [200](#listfinancetaxcategoriesv1-http-200) — Список в `items` | [400](#listfinancetaxcategoriesv1-http-400), [401](#listfinancetaxcategoriesv1-http-401), [403](#listfinancetaxcategoriesv1-http-403), [429](#listfinancetaxcategoriesv1-http-429), [500](#listfinancetaxcategoriesv1-http-500) |
+| <a name="index-listfinanceitemcategoriesv1"></a> `POST /api/finance/v1/item-category/list` | [`ListFinanceItemCategoriesV1`](#listfinanceitemcategoriesv1) | [`FinanceV1ItemCategoryListRequest`](models-item.md#itemcategorylistrequest) | [`*ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [200](#listfinanceitemcategoriesv1-http-200) — List in `items` | [400](#listfinanceitemcategoriesv1-http-400), [401](#listfinanceitemcategoriesv1-http-401), [403](#listfinanceitemcategoriesv1-http-403), [429](#listfinanceitemcategoriesv1-http-429), [500](#listfinanceitemcategoriesv1-http-500) |
+| <a name="index-listfinancetaxcategoriesv1"></a> `POST /api/finance/v1/tax-category/list` | [`ListFinanceTaxCategoriesV1`](#listfinancetaxcategoriesv1) | [`FinanceV1TaxCategoryListRequest`](models-tax.md#taxcategorylistrequest) | [`*TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [200](#listfinancetaxcategoriesv1-http-200) — List in `items` | [400](#listfinancetaxcategoriesv1-http-400), [401](#listfinancetaxcategoriesv1-http-401), [403](#listfinancetaxcategoriesv1-http-403), [429](#listfinancetaxcategoriesv1-http-429), [500](#listfinancetaxcategoriesv1-http-500) |
 
 ## ListFinanceItemCategoriesV1
 
-[К строке в таблице](#index-listfinanceitemcategoriesv1)
+[Back to the operation table](#index-listfinanceitemcategoriesv1)
 
 `POST /api/finance/v1/item-category/list`
 
-Получает список данные ресурса `item-category` в группе «Finance.Directories».
+Lists the `item-category` resource in Finance.Directories.
 
 ```go
 ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryListRequest, timeoutSeconds *int) (*ItemCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceitemcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1ItemCategoryListRequest`](../../models.gen.go#L1656).
+Pass a [`FinanceV1ItemCategoryListRequest`](../../models.gen.go#L1656) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ItemCategoryListRequest`](models-item.md#itemcategorylistrequest).
+The JSON model is [`ItemCategoryListRequest`](models-item.md#itemcategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`FilterCondition`](models-filter.md#filtercondition) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`FilterCondition`](models-filter.md#filtercondition) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -51,9 +51,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1ItemCategoryListRequest
@@ -64,35 +64,35 @@ result, err := conn.ListFinanceItemCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceitemcategoriesv1-http-200) | Список в `items` | [`ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [`*ItemCategoryListResponse`](../../api.gen.go#L7545) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceitemcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceitemcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceitemcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceitemcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceitemcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinanceitemcategoriesv1-http-200) | List in `items` | [`ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [`*ItemCategoryListResponse`](../../api.gen.go#L7545) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceitemcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceitemcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceitemcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceitemcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceitemcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceItemCategoriesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`ItemCategory`](models-item.md#itemcategory) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`ItemCategory`](models-item.md#itemcategory) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -109,37 +109,37 @@ if err != nil {
 
 ## ListFinanceTaxCategoriesV1
 
-[К строке в таблице](#index-listfinancetaxcategoriesv1)
+[Back to the operation table](#index-listfinancetaxcategoriesv1)
 
 `POST /api/finance/v1/tax-category/list`
 
-Получает список данные ресурса `tax-category` в группе «Finance.Directories».
+Lists the `tax-category` resource in Finance.Directories.
 
 ```go
 ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryListRequest, timeoutSeconds *int) (*TaxCategoryListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinancetaxcategoriesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1TaxCategoryListRequest`](../../models.gen.go#L1680).
+Pass a [`FinanceV1TaxCategoryListRequest`](../../models.gen.go#L1680) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`TaxCategoryListRequest`](models-tax.md#taxcategorylistrequest).
+The JSON model is [`TaxCategoryListRequest`](models-tax.md#taxcategorylistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`FilterCondition`](models-filter.md#filtercondition) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`FilterCondition`](models-filter.md#filtercondition) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -147,9 +147,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1TaxCategoryListRequest
@@ -160,35 +160,35 @@ result, err := conn.ListFinanceTaxCategoriesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancetaxcategoriesv1-http-200) | Список в `items` | [`TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [`*TaxCategoryListResponse`](../../api.gen.go#L13345) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinancetaxcategoriesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancetaxcategoriesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinancetaxcategoriesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancetaxcategoriesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancetaxcategoriesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinancetaxcategoriesv1-http-200) | List in `items` | [`TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [`*TaxCategoryListResponse`](../../api.gen.go#L13345) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinancetaxcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinancetaxcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinancetaxcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinancetaxcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinancetaxcategoriesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceTaxCategoriesV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`TaxCategory`](models-tax.md#taxcategory) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`TaxCategory`](models-tax.md#taxcategory) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

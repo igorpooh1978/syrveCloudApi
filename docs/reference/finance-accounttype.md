@@ -2,51 +2,51 @@
 
 # Finance.AccountType
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccounttypesv1"></a> `POST /api/finance/v1/account-type/list` | [`ListFinanceAccountTypesV1`](#listfinanceaccounttypesv1) | [`FinanceV1AccountTypeListRequest`](models-account.md#accounttypelistrequest) | [`*[]AccountType`](models-account.md#accounttype) | [200](#listfinanceaccounttypesv1-http-200) — Массив элементов `AccountType` | [400](#listfinanceaccounttypesv1-http-400), [401](#listfinanceaccounttypesv1-http-401), [403](#listfinanceaccounttypesv1-http-403), [429](#listfinanceaccounttypesv1-http-429), [500](#listfinanceaccounttypesv1-http-500) |
+| <a name="index-listfinanceaccounttypesv1"></a> `POST /api/finance/v1/account-type/list` | [`ListFinanceAccountTypesV1`](#listfinanceaccounttypesv1) | [`FinanceV1AccountTypeListRequest`](models-account.md#accounttypelistrequest) | [`*[]AccountType`](models-account.md#accounttype) | [200](#listfinanceaccounttypesv1-http-200) — Array of `AccountType` items | [400](#listfinanceaccounttypesv1-http-400), [401](#listfinanceaccounttypesv1-http-401), [403](#listfinanceaccounttypesv1-http-403), [429](#listfinanceaccounttypesv1-http-429), [500](#listfinanceaccounttypesv1-http-500) |
 
 ## ListFinanceAccountTypesV1
 
-[К строке в таблице](#index-listfinanceaccounttypesv1)
+[Back to the operation table](#index-listfinanceaccounttypesv1)
 
 `POST /api/finance/v1/account-type/list`
 
-Получает список данные ресурса `account-type` в группе «Finance.AccountType».
+Lists the `account-type` resource in Finance.AccountType.
 
 ```go
 ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListRequest, timeoutSeconds *int) (*[]AccountType, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceaccounttypesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1602).
+Pass a [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1602) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`AccountTypeListRequest`](models-account.md#accounttypelistrequest).
+The JSON model is [`AccountTypeListRequest`](models-account.md#accounttypelistrequest).
 
-OpenAPI не перечисляет отдельные поля для этого тела. Допустимая структура указана в модели JSON.
+OpenAPI does not list individual fields for this body. See the JSON model for its structure.
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountTypeListRequest
@@ -57,28 +57,28 @@ result, err := conn.ListFinanceAccountTypesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccounttypesv1-http-200) | Массив элементов `AccountType` | массив [`AccountType`](models-account.md#accounttype) | `*[]AccountType` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccounttypesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccounttypesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccounttypesv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccounttypesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccounttypesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinanceaccounttypesv1-http-200) | Array of `AccountType` items | array of [`AccountType`](models-account.md#accounttype) | `*[]AccountType` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccounttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccounttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccounttypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccounttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccounttypesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceAccountTypesV1 HTTP 200
 
-Массив элементов `AccountType`.
+Array of `AccountType` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [

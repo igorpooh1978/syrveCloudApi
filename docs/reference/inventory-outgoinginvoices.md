@@ -2,57 +2,57 @@
 
 # Inventory.OutgoingInvoices
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-cancelinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/cancel` | [`CancelInventoryOutgoingInvoiceV1`](#cancelinventoryoutgoinginvoicev1) · deprecated | [`InventoryV1OutgoingInvoiceCancelRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#cancelinventoryoutgoinginvoicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#cancelinventoryoutgoinginvoicev1-http-400), [401](#cancelinventoryoutgoinginvoicev1-http-401), [405](#cancelinventoryoutgoinginvoicev1-http-405), [429](#cancelinventoryoutgoinginvoicev1-http-429), [500](#cancelinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-createinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/create` | [`CreateInventoryOutgoingInvoiceV1`](#createinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceCreateRequest`](models-outgoing.md#outgoinginvoicerequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [201](#createinventoryoutgoinginvoicev1-http-201) — Объект создан, поля `documentId`, `documentNumber`, `message` | [400](#createinventoryoutgoinginvoicev1-http-400), [401](#createinventoryoutgoinginvoicev1-http-401), [403](#createinventoryoutgoinginvoicev1-http-403), [429](#createinventoryoutgoinginvoicev1-http-429), [500](#createinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-getinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/get` | [`GetInventoryOutgoingInvoiceV1`](#getinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceGetRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoice`](models-outgoing.md#outgoinginvoice) | [200](#getinventoryoutgoinginvoicev1-http-200) — Поля `comment`, `conception`, `counteragent` и ещё 17 | [400](#getinventoryoutgoinginvoicev1-http-400), [401](#getinventoryoutgoinginvoicev1-http-401), [404](#getinventoryoutgoinginvoicev1-http-404), [429](#getinventoryoutgoinginvoicev1-http-429), [500](#getinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-listinventoryoutgoinginvoicesv1"></a> `POST /api/inventory/v1/outgoing_invoice/list` | [`ListInventoryOutgoingInvoicesV1`](#listinventoryoutgoinginvoicesv1) | [`InventoryV1OutgoingInvoiceListRequest`](models-list.md#listrequest) | [`*[]OutgoingInvoiceListItem`](models-outgoing.md#outgoinginvoicelistitem) | [200](#listinventoryoutgoinginvoicesv1-http-200) — Массив элементов `OutgoingInvoiceListItem` | [400](#listinventoryoutgoinginvoicesv1-http-400), [401](#listinventoryoutgoinginvoicesv1-http-401), [429](#listinventoryoutgoinginvoicesv1-http-429), [500](#listinventoryoutgoinginvoicesv1-http-500) |
-| <a name="index-addinventoryoutgoinginvoicemodifypaymentv1"></a> `POST /api/inventory/v1/outgoing_invoice/modify/add_payment` | [`AddInventoryOutgoingInvoiceModifyPaymentV1`](#addinventoryoutgoinginvoicemodifypaymentv1) | [`InventoryV1OutgoingInvoiceModifyAddPaymentRequest`](models-pay.md#payoutgoinginvoicerequest) | [`*AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [201](#addinventoryoutgoinginvoicemodifypaymentv1-http-201) — Объект создан, поля `accountingTransactionId`, `message`, `organizationId` | [400](#addinventoryoutgoinginvoicemodifypaymentv1-http-400), [401](#addinventoryoutgoinginvoicemodifypaymentv1-http-401), [405](#addinventoryoutgoinginvoicemodifypaymentv1-http-405), [429](#addinventoryoutgoinginvoicemodifypaymentv1-http-429), [500](#addinventoryoutgoinginvoicemodifypaymentv1-http-500) |
-| <a name="index-setinventoryoutgoinginvoicepatchpaymentdatev1"></a> `POST /api/inventory/v1/outgoing_invoice/patch/set_payment_date` | [`SetInventoryOutgoingInvoicePatchPaymentDateV1`](#setinventoryoutgoinginvoicepatchpaymentdatev1) | [`InventoryV1OutgoingInvoicePatchSetPaymentDateRequest`](models-set.md#setpaymentdateoutgoingrequest) | [`*SetPaymentDateOutgoingResponse`](models-set.md#setpaymentdateoutgoingresponse) | [200](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200) — Поля `message` | [400](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-400), [401](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-401), [405](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-405), [429](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-429), [500](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-500) |
-| <a name="index-postinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/post` | [`PostInventoryOutgoingInvoiceV1`](#postinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoicePostRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#postinventoryoutgoinginvoicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#postinventoryoutgoinginvoicev1-http-400), [401](#postinventoryoutgoinginvoicev1-http-401), [405](#postinventoryoutgoinginvoicev1-http-405), [429](#postinventoryoutgoinginvoicev1-http-429), [500](#postinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-unpostinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/unpost` | [`UnpostInventoryOutgoingInvoiceV1`](#unpostinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceUnpostRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#unpostinventoryoutgoinginvoicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#unpostinventoryoutgoinginvoicev1-http-400), [401](#unpostinventoryoutgoinginvoicev1-http-401), [405](#unpostinventoryoutgoinginvoicev1-http-405), [429](#unpostinventoryoutgoinginvoicev1-http-429), [500](#unpostinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-updateinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/update` | [`UpdateInventoryOutgoingInvoiceV1`](#updateinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceUpdateRequest`](models-outgoing.md#outgoinginvoicerequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#updateinventoryoutgoinginvoicev1-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#updateinventoryoutgoinginvoicev1-http-400), [401](#updateinventoryoutgoinginvoicev1-http-401), [403](#updateinventoryoutgoinginvoicev1-http-403), [429](#updateinventoryoutgoinginvoicev1-http-429), [500](#updateinventoryoutgoinginvoicev1-http-500) |
-| <a name="index-deleteinventoryoutgoinginvoicev2"></a> `POST /api/inventory/v2/outgoing_invoice/delete` | [`DeleteInventoryOutgoingInvoiceV2`](#deleteinventoryoutgoinginvoicev2) | [`InventoryV2OutgoingInvoiceDeleteRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#deleteinventoryoutgoinginvoicev2-http-200) — Поля `documentId`, `documentNumber`, `message` | [400](#deleteinventoryoutgoinginvoicev2-http-400), [401](#deleteinventoryoutgoinginvoicev2-http-401), [405](#deleteinventoryoutgoinginvoicev2-http-405), [429](#deleteinventoryoutgoinginvoicev2-http-429), [500](#deleteinventoryoutgoinginvoicev2-http-500) |
+| <a name="index-cancelinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/cancel` | [`CancelInventoryOutgoingInvoiceV1`](#cancelinventoryoutgoinginvoicev1) · deprecated | [`InventoryV1OutgoingInvoiceCancelRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#cancelinventoryoutgoinginvoicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#cancelinventoryoutgoinginvoicev1-http-400), [401](#cancelinventoryoutgoinginvoicev1-http-401), [405](#cancelinventoryoutgoinginvoicev1-http-405), [429](#cancelinventoryoutgoinginvoicev1-http-429), [500](#cancelinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-createinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/create` | [`CreateInventoryOutgoingInvoiceV1`](#createinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceCreateRequest`](models-outgoing.md#outgoinginvoicerequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [201](#createinventoryoutgoinginvoicev1-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventoryoutgoinginvoicev1-http-400), [401](#createinventoryoutgoinginvoicev1-http-401), [403](#createinventoryoutgoinginvoicev1-http-403), [429](#createinventoryoutgoinginvoicev1-http-429), [500](#createinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-getinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/get` | [`GetInventoryOutgoingInvoiceV1`](#getinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceGetRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoice`](models-outgoing.md#outgoinginvoice) | [200](#getinventoryoutgoinginvoicev1-http-200) — Fields `comment`, `conception`, `counteragent` and 17 more | [400](#getinventoryoutgoinginvoicev1-http-400), [401](#getinventoryoutgoinginvoicev1-http-401), [404](#getinventoryoutgoinginvoicev1-http-404), [429](#getinventoryoutgoinginvoicev1-http-429), [500](#getinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-listinventoryoutgoinginvoicesv1"></a> `POST /api/inventory/v1/outgoing_invoice/list` | [`ListInventoryOutgoingInvoicesV1`](#listinventoryoutgoinginvoicesv1) | [`InventoryV1OutgoingInvoiceListRequest`](models-list.md#listrequest) | [`*[]OutgoingInvoiceListItem`](models-outgoing.md#outgoinginvoicelistitem) | [200](#listinventoryoutgoinginvoicesv1-http-200) — Array of `OutgoingInvoiceListItem` items | [400](#listinventoryoutgoinginvoicesv1-http-400), [401](#listinventoryoutgoinginvoicesv1-http-401), [429](#listinventoryoutgoinginvoicesv1-http-429), [500](#listinventoryoutgoinginvoicesv1-http-500) |
+| <a name="index-addinventoryoutgoinginvoicemodifypaymentv1"></a> `POST /api/inventory/v1/outgoing_invoice/modify/add_payment` | [`AddInventoryOutgoingInvoiceModifyPaymentV1`](#addinventoryoutgoinginvoicemodifypaymentv1) | [`InventoryV1OutgoingInvoiceModifyAddPaymentRequest`](models-pay.md#payoutgoinginvoicerequest) | [`*AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [201](#addinventoryoutgoinginvoicemodifypaymentv1-http-201) — Resource created with fields `accountingTransactionId`, `message`, `organizationId` | [400](#addinventoryoutgoinginvoicemodifypaymentv1-http-400), [401](#addinventoryoutgoinginvoicemodifypaymentv1-http-401), [405](#addinventoryoutgoinginvoicemodifypaymentv1-http-405), [429](#addinventoryoutgoinginvoicemodifypaymentv1-http-429), [500](#addinventoryoutgoinginvoicemodifypaymentv1-http-500) |
+| <a name="index-setinventoryoutgoinginvoicepatchpaymentdatev1"></a> `POST /api/inventory/v1/outgoing_invoice/patch/set_payment_date` | [`SetInventoryOutgoingInvoicePatchPaymentDateV1`](#setinventoryoutgoinginvoicepatchpaymentdatev1) | [`InventoryV1OutgoingInvoicePatchSetPaymentDateRequest`](models-set.md#setpaymentdateoutgoingrequest) | [`*SetPaymentDateOutgoingResponse`](models-set.md#setpaymentdateoutgoingresponse) | [200](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200) — Fields `message` | [400](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-400), [401](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-401), [405](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-405), [429](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-429), [500](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-500) |
+| <a name="index-postinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/post` | [`PostInventoryOutgoingInvoiceV1`](#postinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoicePostRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#postinventoryoutgoinginvoicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventoryoutgoinginvoicev1-http-400), [401](#postinventoryoutgoinginvoicev1-http-401), [405](#postinventoryoutgoinginvoicev1-http-405), [429](#postinventoryoutgoinginvoicev1-http-429), [500](#postinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-unpostinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/unpost` | [`UnpostInventoryOutgoingInvoiceV1`](#unpostinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceUnpostRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#unpostinventoryoutgoinginvoicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventoryoutgoinginvoicev1-http-400), [401](#unpostinventoryoutgoinginvoicev1-http-401), [405](#unpostinventoryoutgoinginvoicev1-http-405), [429](#unpostinventoryoutgoinginvoicev1-http-429), [500](#unpostinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-updateinventoryoutgoinginvoicev1"></a> `POST /api/inventory/v1/outgoing_invoice/update` | [`UpdateInventoryOutgoingInvoiceV1`](#updateinventoryoutgoinginvoicev1) | [`InventoryV1OutgoingInvoiceUpdateRequest`](models-outgoing.md#outgoinginvoicerequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#updateinventoryoutgoinginvoicev1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryoutgoinginvoicev1-http-400), [401](#updateinventoryoutgoinginvoicev1-http-401), [403](#updateinventoryoutgoinginvoicev1-http-403), [429](#updateinventoryoutgoinginvoicev1-http-429), [500](#updateinventoryoutgoinginvoicev1-http-500) |
+| <a name="index-deleteinventoryoutgoinginvoicev2"></a> `POST /api/inventory/v2/outgoing_invoice/delete` | [`DeleteInventoryOutgoingInvoiceV2`](#deleteinventoryoutgoinginvoicev2) | [`InventoryV2OutgoingInvoiceDeleteRequest`](models-get.md#getbyidrequest) | [`*OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [200](#deleteinventoryoutgoinginvoicev2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventoryoutgoinginvoicev2-http-400), [401](#deleteinventoryoutgoinginvoicev2-http-401), [405](#deleteinventoryoutgoinginvoicev2-http-405), [429](#deleteinventoryoutgoinginvoicev2-http-429), [500](#deleteinventoryoutgoinginvoicev2-http-500) |
 
 ## CancelInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-cancelinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-cancelinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/cancel`
 
-Отменяет данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Cancels the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CancelInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCancelRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="cancelinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceCancelRequest`](../../models.gen.go#L2163).
+Pass a [`InventoryV1OutgoingInvoiceCancelRequest`](../../models.gen.go#L2163) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -61,9 +61,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceCancelRequest
@@ -74,34 +74,34 @@ result, err := conn.CancelInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryoutgoinginvoicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryoutgoinginvoicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryoutgoinginvoicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#cancelinventoryoutgoinginvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryoutgoinginvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryoutgoinginvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="cancelinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="cancelinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CancelInventoryOutgoingInvoiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -111,49 +111,49 @@ if err != nil {
 
 ## CreateInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-createinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-createinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/create`
 
-Создаёт данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Creates the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 CreateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceCreateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceCreateRequest`](../../models.gen.go#L2166).
+Pass a [`InventoryV1OutgoingInvoiceCreateRequest`](../../models.gen.go#L2166) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OutgoingInvoiceRequest`](models-outgoing.md#outgoinginvoicerequest).
+The JSON model is [`OutgoingInvoiceRequest`](models-outgoing.md#outgoinginvoicerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | необязательное | — |
-| `internalIncomingInvoiceId` | Идентификатор — `internal` / `incoming` / накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`OutgoingInvoiceRequestItem`](models-outgoing.md#outgoinginvoicerequestitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | required | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `defaultStore` | Storage location used by default. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | optional | — |
+| `internalIncomingInvoiceId` | ID of `internal` / `incoming` / invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`OutgoingInvoiceRequestItem`](models-outgoing.md#outgoinginvoicerequestitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -171,9 +171,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceCreateRequest
@@ -184,34 +184,34 @@ result, err := conn.CreateInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryoutgoinginvoicev1-http-201) | Объект создан, поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryoutgoinginvoicev1-http-400"></a> Данные не прошли проверку, тело отсутствует или JSON не разобран. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createinventoryoutgoinginvoicev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#createinventoryoutgoinginvoicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryoutgoinginvoicev1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventoryoutgoinginvoicev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryOutgoingInvoiceV1 HTTP 201
 
-Объект создан, поля `documentId`, `documentNumber`, `message`.
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -221,36 +221,36 @@ if err != nil {
 
 ## GetInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-getinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-getinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/get`
 
-Читает данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Reads the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 GetInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceGetRequest, timeoutSeconds *int) (*OutgoingInvoice, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceGetRequest`](../../models.gen.go#L2169).
+Pass a [`InventoryV1OutgoingInvoiceGetRequest`](../../models.gen.go#L2169) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -259,9 +259,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceGetRequest
@@ -272,52 +272,52 @@ result, err := conn.GetInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryoutgoinginvoicev1-http-200) | Поля `comment`, `conception`, `counteragent` и ещё 17 | [`OutgoingInvoice`](models-outgoing.md#outgoinginvoice) | [`*OutgoingInvoice`](../../api.gen.go#L10098) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryoutgoinginvoicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getinventoryoutgoinginvoicev1-http-404"></a> Не найдена сущность «документ». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getinventoryoutgoinginvoicev1-http-200) | Fields `comment`, `conception`, `counteragent` and 17 more | [`OutgoingInvoice`](models-outgoing.md#outgoinginvoice) | [`*OutgoingInvoice`](../../api.gen.go#L10098) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryoutgoinginvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getinventoryoutgoinginvoicev1-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetInventoryOutgoingInvoiceV1 HTTP 200
 
-Поля `comment`, `conception`, `counteragent` и ещё 17.
+Fields `comment`, `conception`, `counteragent` and 17 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | необязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | необязательное | — |
-| `dateCreated` | Дата и время создания записи. | `string` | необязательное | — |
-| `dateModified` | Дата и время последнего изменения записи. | `string` | необязательное | — |
-| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | необязательное | — |
-| `internalIncomingInvoiceId` | Идентификатор — `internal` / `incoming` / накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`OutgoingInvoiceItem`](models-outgoing.md#outgoinginvoiceitem) | необязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `paymentDate` | Дата — оплата. | `string` | необязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `string` | необязательное | — |
-| `userCreated` | Пользователь, создавший запись. | `string` | необязательное | — |
-| `userModified` | Пользователь, изменивший запись последним. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `defaultStore` | Storage location used by default. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | optional | — |
+| `internalIncomingInvoiceId` | ID of `internal` / `incoming` / invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`OutgoingInvoiceItem`](models-outgoing.md#outgoinginvoiceitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `paymentDate` | Date for payment. | `string` | optional | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -329,40 +329,40 @@ if err != nil {
 
 ## ListInventoryOutgoingInvoicesV1
 
-[К строке в таблице](#index-listinventoryoutgoinginvoicesv1)
+[Back to the operation table](#index-listinventoryoutgoinginvoicesv1)
 
 `POST /api/inventory/v1/outgoing_invoice/list`
 
-Получает список данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Lists the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 ListInventoryOutgoingInvoicesV1(ctx context.Context, request InventoryV1OutgoingInvoiceListRequest, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryoutgoinginvoicesv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceListRequest`](../../models.gen.go#L2172).
+Pass a [`InventoryV1OutgoingInvoiceListRequest`](../../models.gen.go#L2172) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListRequest`](models-list.md#listrequest).
+The JSON model is [`ListRequest`](models-list.md#listrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `from` | Данные — начальная граница или источник. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `returnFullDetails` | Признак — возврат / `full` / `details`. | `boolean` | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `storeIds` | Список идентификаторов — склад. | массив `string` (`uuid`) | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | обязательное | — |
+| `from` | Data for from. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `to` | Data for to. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -372,9 +372,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceListRequest
@@ -385,27 +385,27 @@ result, err := conn.ListInventoryOutgoingInvoicesV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryoutgoinginvoicesv1-http-200) | Массив элементов `OutgoingInvoiceListItem` | массив [`OutgoingInvoiceListItem`](models-outgoing.md#outgoinginvoicelistitem) | `*[]OutgoingInvoiceListItem` |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryoutgoinginvoicesv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryoutgoinginvoicesv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryoutgoinginvoicesv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryoutgoinginvoicesv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryoutgoinginvoicesv1-http-200) | Array of `OutgoingInvoiceListItem` items | array of [`OutgoingInvoiceListItem`](models-outgoing.md#outgoinginvoicelistitem) | `*[]OutgoingInvoiceListItem` |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryoutgoinginvoicesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryoutgoinginvoicesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryoutgoinginvoicesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryoutgoinginvoicesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryOutgoingInvoicesV1 HTTP 200
 
-Массив элементов `OutgoingInvoiceListItem`.
+Array of `OutgoingInvoiceListItem` items.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 [
@@ -419,40 +419,40 @@ if err != nil {
 
 ## AddInventoryOutgoingInvoiceModifyPaymentV1
 
-[К строке в таблице](#index-addinventoryoutgoinginvoicemodifypaymentv1)
+[Back to the operation table](#index-addinventoryoutgoinginvoicemodifypaymentv1)
 
 `POST /api/inventory/v1/outgoing_invoice/modify/add_payment`
 
-Добавляет данные ресурса `modify` в группе «Inventory.OutgoingInvoices». Поля операции `add_payment` указаны ниже.
+Adds the `modify` resource in Inventory.OutgoingInvoices. See the fields for `add_payment` below.
 
 ```go
 AddInventoryOutgoingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1OutgoingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="addinventoryoutgoinginvoicemodifypaymentv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceModifyAddPaymentRequest`](../../models.gen.go#L2175).
+Pass a [`InventoryV1OutgoingInvoiceModifyAddPaymentRequest`](../../models.gen.go#L2175) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`PayOutgoingInvoiceRequest`](models-pay.md#payoutgoinginvoicerequest).
+The JSON model is [`PayOutgoingInvoiceRequest`](models-pay.md#payoutgoinginvoicerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountId` | Идентификатор — счёт. | `string` | обязательное | — |
-| `amount` | Количество в единице измерения позиции, если поле относится к товару. Для платежа — денежная сумма. | `number` | обязательное | — |
-| `cfoItemId` | Идентификатор — `cfo` / позиция. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
+| `accountId` | ID of account. | `string` | required | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | required | — |
+| `cfoItemId` | ID of `cfo` / item. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `paymentDate` | Date for payment. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -464,9 +464,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceModifyAddPaymentRequest
@@ -477,34 +477,34 @@ result, err := conn.AddInventoryOutgoingInvoiceModifyPaymentV1(ctx, request, nil
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#addinventoryoutgoinginvoicemodifypaymentv1-http-201) | Объект создан, поля `accountingTransactionId`, `message`, `organizationId` | [`AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2359) |
-| [400 Bad Request](../errors.md#http-400) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-400"></a> Ошибка валидации, пустое или неверное JSON-тело, либо счёт уже оплачен. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [201 Created](#addinventoryoutgoinginvoicemodifypaymentv1-http-201) | Resource created with fields `accountingTransactionId`, `message`, `organizationId` | [`AccountingTransactionUserResponse`](models-accounting.md#accountingtransactionuserresponse) | [`*AccountingTransactionUserResponse`](../../api.gen.go#L2359) |
+| [400 Bad Request](../errors.md#http-400) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-400"></a> Validation failed, the JSON body is missing or invalid, or the bill has already been paid. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="addinventoryoutgoinginvoicemodifypaymentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### AddInventoryOutgoingInvoiceModifyPaymentV1 HTTP 201
 
-Объект создан, поля `accountingTransactionId`, `message`, `organizationId`.
+Resource created with fields `accountingTransactionId`, `message`, `organizationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountingTransactionId` | Идентификатор — учёт / транзакция. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | необязательное | — |
+| `accountingTransactionId` | ID of accounting / transaction. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -514,37 +514,37 @@ if err != nil {
 
 ## SetInventoryOutgoingInvoicePatchPaymentDateV1
 
-[К строке в таблице](#index-setinventoryoutgoinginvoicepatchpaymentdatev1)
+[Back to the operation table](#index-setinventoryoutgoinginvoicepatchpaymentdatev1)
 
 `POST /api/inventory/v1/outgoing_invoice/patch/set_payment_date`
 
-Устанавливает данные ресурса `patch` в группе «Inventory.OutgoingInvoices». Поля операции `set_payment_date` указаны ниже.
+Sets the `patch` resource in Inventory.OutgoingInvoices. See the fields for `set_payment_date` below.
 
 ```go
 SetInventoryOutgoingInvoicePatchPaymentDateV1(ctx context.Context, request InventoryV1OutgoingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoicePatchSetPaymentDateRequest`](../../models.gen.go#L2178).
+Pass a [`InventoryV1OutgoingInvoicePatchSetPaymentDateRequest`](../../models.gen.go#L2178) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`SetPaymentDateOutgoingRequest`](models-set.md#setpaymentdateoutgoingrequest).
+The JSON model is [`SetPaymentDateOutgoingRequest`](models-set.md#setpaymentdateoutgoingrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `paymentDate` | Дата — оплата. | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `paymentDate` | Date for payment. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -554,9 +554,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoicePatchSetPaymentDateRequest
@@ -567,32 +567,32 @@ result, err := conn.SetInventoryOutgoingInvoicePatchPaymentDateV1(ctx, request, 
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200) | Поля `message` | [`SetPaymentDateOutgoingResponse`](models-set.md#setpaymentdateoutgoingresponse) | [`*SetPaymentDateOutgoingResponse`](../../api.gen.go#L12499) |
-| [400 Bad Request](../errors.md#http-400) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-400"></a> Данные не прошли проверку, JSON не разобран или у счёта ещё нет оплаты. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200) | Fields `message` | [`SetPaymentDateOutgoingResponse`](models-set.md#setpaymentdateoutgoingresponse) | [`*SetPaymentDateOutgoingResponse`](../../api.gen.go#L12499) |
+| [400 Bad Request](../errors.md#http-400) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-400"></a> Validation failed, the JSON could not be parsed, or the bill is unpaid. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="setinventoryoutgoinginvoicepatchpaymentdatev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### SetInventoryOutgoingInvoicePatchPaymentDateV1 HTTP 200
 
-Поля `message`.
+Fields `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -602,36 +602,36 @@ if err != nil {
 
 ## PostInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-postinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-postinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/post`
 
-Проводит данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Posts the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 PostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoicePostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="postinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoicePostRequest`](../../models.gen.go#L2181).
+Pass a [`InventoryV1OutgoingInvoicePostRequest`](../../models.gen.go#L2181) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -640,9 +640,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoicePostRequest
@@ -653,34 +653,34 @@ result, err := conn.PostInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryoutgoinginvoicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryoutgoinginvoicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryoutgoinginvoicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#postinventoryoutgoinginvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryoutgoinginvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryoutgoinginvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### PostInventoryOutgoingInvoiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -690,36 +690,36 @@ if err != nil {
 
 ## UnpostInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-unpostinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-unpostinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/unpost`
 
-Отменяет проведение данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Reverses posting for the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 UnpostInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUnpostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="unpostinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceUnpostRequest`](../../models.gen.go#L2184).
+Pass a [`InventoryV1OutgoingInvoiceUnpostRequest`](../../models.gen.go#L2184) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -728,9 +728,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceUnpostRequest
@@ -741,34 +741,34 @@ result, err := conn.UnpostInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryoutgoinginvoicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryoutgoinginvoicev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryoutgoinginvoicev1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#unpostinventoryoutgoinginvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryoutgoinginvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryoutgoinginvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UnpostInventoryOutgoingInvoiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -778,49 +778,49 @@ if err != nil {
 
 ## UpdateInventoryOutgoingInvoiceV1
 
-[К строке в таблице](#index-updateinventoryoutgoinginvoicev1)
+[Back to the operation table](#index-updateinventoryoutgoinginvoicev1)
 
 `POST /api/inventory/v1/outgoing_invoice/update`
 
-Обновляет данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Updates the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 UpdateInventoryOutgoingInvoiceV1(ctx context.Context, request InventoryV1OutgoingInvoiceUpdateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventoryoutgoinginvoicev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1OutgoingInvoiceUpdateRequest`](../../models.gen.go#L2187).
+Pass a [`InventoryV1OutgoingInvoiceUpdateRequest`](../../models.gen.go#L2187) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`OutgoingInvoiceRequest`](models-outgoing.md#outgoinginvoicerequest).
+The JSON model is [`OutgoingInvoiceRequest`](models-outgoing.md#outgoinginvoicerequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comment` | Свободный комментарий к записи или операции. | `string` | необязательное | — |
-| `conception` | Концепция, к которой отнесена запись. | `string` | необязательное | — |
-| `counteragent` | Контрагент, участвующий в операции. | `string` | обязательное | — |
-| `date` | Дата, к которой относится запись или операция. | `string` | обязательное | — |
-| `defaultStore` | Склад, используемый по умолчанию. | `string` | необязательное | — |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `dueDate` | Крайний срок исполнения или оплаты, в зависимости от вида документа. | `string` | необязательное | — |
-| `expenseAccount` | Счёт, на который относят расход. | `string` | необязательное | — |
-| `internalIncomingInvoiceId` | Идентификатор — `internal` / `incoming` / накладная. | `string` | необязательное | — |
-| `isAutomatic` | Признак автоматического формирования записи или выполнения действия. | `boolean` | необязательное | — |
-| `isEditable` | Указывает, разрешено ли редактирование записи. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`OutgoingInvoiceRequestItem`](models-outgoing.md#outgoinginvoicerequestitem) | обязательное | — |
-| `number` | Номер записи или документа. | `string` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
-| `revenueAccount` | Счёт, на который относят доход. | `string` | необязательное | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `counteragent` | Counterparty involved in the operation. | `string` | required | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `defaultStore` | Storage location used by default. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `dueDate` | Due date for fulfillment or payment, depending on the document type. | `string` | optional | — |
+| `expenseAccount` | Account to which the expense is posted. | `string` | optional | — |
+| `internalIncomingInvoiceId` | ID of `internal` / `incoming` / invoice. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`OutgoingInvoiceRequestItem`](models-outgoing.md#outgoinginvoicerequestitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `revenueAccount` | Account to which revenue is posted. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -838,9 +838,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1OutgoingInvoiceUpdateRequest
@@ -851,34 +851,34 @@ result, err := conn.UpdateInventoryOutgoingInvoiceV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryoutgoinginvoicev1-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryoutgoinginvoicev1-http-400"></a> Ошибка валидации, отсутствие или неверный формат JSON либо документ не найден. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryoutgoinginvoicev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryoutgoinginvoicev1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryoutgoinginvoicev1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryoutgoinginvoicev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventoryoutgoinginvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryoutgoinginvoicev1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryoutgoinginvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryoutgoinginvoicev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryoutgoinginvoicev1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryoutgoinginvoicev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryOutgoingInvoiceV1 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -888,36 +888,36 @@ if err != nil {
 
 ## DeleteInventoryOutgoingInvoiceV2
 
-[К строке в таблице](#index-deleteinventoryoutgoinginvoicev2)
+[Back to the operation table](#index-deleteinventoryoutgoinginvoicev2)
 
 `POST /api/inventory/v2/outgoing_invoice/delete`
 
-Удаляет данные ресурса `outgoing_invoice` в группе «Inventory.OutgoingInvoices».
+Deletes the `outgoing_invoice` resource in Inventory.OutgoingInvoices.
 
 ```go
 DeleteInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceDeleteRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventoryoutgoinginvoicev2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2OutgoingInvoiceDeleteRequest`](../../models.gen.go#L2358).
+Pass a [`InventoryV2OutgoingInvoiceDeleteRequest`](../../models.gen.go#L2358) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetByIDRequest`](models-get.md#getbyidrequest).
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` | обязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -926,9 +926,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2OutgoingInvoiceDeleteRequest
@@ -939,34 +939,34 @@ result, err := conn.DeleteInventoryOutgoingInvoiceV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryoutgoinginvoicev2-http-200) | Поля `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryoutgoinginvoicev2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryoutgoinginvoicev2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryoutgoinginvoicev2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryoutgoinginvoicev2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryoutgoinginvoicev2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventoryoutgoinginvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingInvoiceSaveResponse`](models-outgoing.md#outgoinginvoicesaveresponse) | [`*OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryoutgoinginvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryoutgoinginvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryoutgoinginvoicev2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryoutgoinginvoicev2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryoutgoinginvoicev2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryOutgoingInvoiceV2 HTTP 200
 
-Поля `documentId`, `documentNumber`, `message`.
+Fields `documentId`, `documentNumber`, `message`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `documentId` | Идентификатор документа. Для изменения существующего документа используйте ID из чтения этого типа документа. | `string` | необязательное | — |
-| `documentNumber` | Номер документа для отображения и поиска. | `string` | необязательное | — |
-| `message` | Текст, которым Syrve поясняет результат операции. | `string` | необязательное | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

@@ -2,50 +2,50 @@
 
 # Inventory.CostPrices
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateRequest`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
-| <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateRequest`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Поля `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
+| <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateRequest`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Fields `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
+| <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateRequest`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Fields `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
 
 ## CalculateInventoryCostingsV1
 
-[К строке в таблице](#index-calculateinventorycostingsv1)
+[Back to the operation table](#index-calculateinventorycostingsv1)
 
 `POST /api/inventory/v1/costings/calculate`
 
-Рассчитывает данные ресурса `costings` в группе «Inventory.CostPrices».
+Calculates the `costings` resource in Inventory.CostPrices.
 
-Syrve пометила операцию как устаревшую.
+Syrve has deprecated this operation.
 
 ```go
 CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="calculateinventorycostingsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2001).
+Pass a [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2001) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetCostPricesRequest`](models-get.md#getcostpricesrequest).
+The JSON model is [`GetCostPricesRequest`](models-get.md#getcostpricesrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateIncoming` | Данные — дата / `incoming`. | `string` | обязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceItem`](models-price.md#priceitem) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `dateIncoming` | Data for date / `incoming`. | `string` | required | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PriceItem`](models-price.md#priceitem) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -61,9 +61,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1CostingsCalculateRequest
@@ -74,33 +74,33 @@ result, err := conn.CalculateInventoryCostingsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv1-http-200) | Поля `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5403) |
-| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#calculateinventorycostingsv1-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5403) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CalculateInventoryCostingsV1 HTTP 200
 
-Поля `items`, `problemItems`.
+Fields `items`, `problemItems`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CostPriceItem`](models-cost.md#costpriceitem) | необязательное | — |
-| `problemItems` | Подробности приведены в описании схемы OpenAPI. | массив [`PriceItem`](models-price.md#priceitem) | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`CostPriceItem`](models-cost.md#costpriceitem) | optional | — |
+| `problemItems` | See the OpenAPI schema description for details. | array of [`PriceItem`](models-price.md#priceitem) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -114,37 +114,37 @@ if err != nil {
 
 ## CalculateInventoryCostingsV2
 
-[К строке в таблице](#index-calculateinventorycostingsv2)
+[Back to the operation table](#index-calculateinventorycostingsv2)
 
 `POST /api/inventory/v2/costings/calculate`
 
-Рассчитывает данные ресурса `costings` в группе «Inventory.CostPrices».
+Calculates the `costings` resource in Inventory.CostPrices.
 
 ```go
 CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCalculateRequest, timeoutSeconds *int) (*GetCostPricesResponseV2, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="calculateinventorycostingsv2-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2310).
+Pass a [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2310) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetCostPricesRequestV2`](models-get.md#getcostpricesrequestv2).
+The JSON model is [`GetCostPricesRequestV2`](models-get.md#getcostpricesrequestv2).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `date` | Дата, к которой относится запись или операция. | `string` (`date-time`) | обязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`PriceItemV2`](models-price.md#priceitemv2) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `date` | Date associated with the record or operation. | `string` (`date-time`) | required | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PriceItemV2`](models-price.md#priceitemv2) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -160,9 +160,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV2CostingsCalculateRequest
@@ -173,33 +173,33 @@ result, err := conn.CalculateInventoryCostingsV2(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv2-http-200) | Поля `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5412) |
-| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv2-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv2-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv2-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv2-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv2-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#calculateinventorycostingsv2-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5412) |
+| [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="calculateinventorycostingsv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="calculateinventorycostingsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CalculateInventoryCostingsV2 HTTP 200
 
-Поля `items`, `problemItems`.
+Fields `items`, `problemItems`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`CostPriceItemV2`](models-cost.md#costpriceitemv2) | необязательное | — |
-| `problemItems` | Подробности приведены в описании схемы OpenAPI. | массив [`PriceItemV2`](models-price.md#priceitemv2) | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`CostPriceItemV2`](models-cost.md#costpriceitemv2) | optional | — |
+| `problemItems` | See the OpenAPI schema description for details. | array of [`PriceItemV2`](models-price.md#priceitemv2) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

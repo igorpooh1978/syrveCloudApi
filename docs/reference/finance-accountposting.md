@@ -2,49 +2,49 @@
 
 # Finance.AccountPosting
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listfinanceaccountpostingsv1"></a> `POST /api/finance/v1/account-posting/list` | [`ListFinanceAccountPostingsV1`](#listfinanceaccountpostingsv1) | [`FinanceV1AccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest) | [`*FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [200](#listfinanceaccountpostingsv1-http-200) — Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [400](#listfinanceaccountpostingsv1-http-400), [401](#listfinanceaccountpostingsv1-http-401), [403](#listfinanceaccountpostingsv1-http-403), [404](#listfinanceaccountpostingsv1-http-404), [429](#listfinanceaccountpostingsv1-http-429), [500](#listfinanceaccountpostingsv1-http-500), [502](#listfinanceaccountpostingsv1-http-502) |
+| <a name="index-listfinanceaccountpostingsv1"></a> `POST /api/finance/v1/account-posting/list` | [`ListFinanceAccountPostingsV1`](#listfinanceaccountpostingsv1) | [`FinanceV1AccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest) | [`*FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [200](#listfinanceaccountpostingsv1-http-200) — Fields `accountId`, `canEdit`, `openingBalanceAmount` and 2 more | [400](#listfinanceaccountpostingsv1-http-400), [401](#listfinanceaccountpostingsv1-http-401), [403](#listfinanceaccountpostingsv1-http-403), [404](#listfinanceaccountpostingsv1-http-404), [429](#listfinanceaccountpostingsv1-http-429), [500](#listfinanceaccountpostingsv1-http-500), [502](#listfinanceaccountpostingsv1-http-502) |
 
 ## ListFinanceAccountPostingsV1
 
-[К строке в таблице](#index-listfinanceaccountpostingsv1)
+[Back to the operation table](#index-listfinanceaccountpostingsv1)
 
 `POST /api/finance/v1/account-posting/list`
 
-Получает список данные ресурса `account-posting` в группе «Finance.AccountPosting».
+Lists the `account-posting` resource in Finance.AccountPosting.
 
 ```go
 ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostingListRequest, timeoutSeconds *int) (*FinanceAccountpostingAccountPostingListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listfinanceaccountpostingsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`FinanceV1AccountPostingListRequest`](../../models.gen.go#L1593).
+Pass a [`FinanceV1AccountPostingListRequest`](../../models.gen.go#L1593) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`FinanceAccountpostingAccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest).
+The JSON model is [`FinanceAccountpostingAccountPostingListRequest`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountId` | Идентификатор — счёт. | `string` | необязательное | — |
-| `counteragentId` | Идентификатор — контрагент. | `string` | необязательное | — |
-| `from` | Данные — начальная граница или источник. | `string` | необязательное | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` | необязательное | — |
-| `to` | Данные — конечная граница или получатель. | `string` | необязательное | — |
+| `accountId` | ID of account. | `string` | optional | — |
+| `counteragentId` | ID of counterparty. | `string` | optional | — |
+| `from` | Data for from. | `string` | optional | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` | optional | — |
+| `to` | Data for to. | `string` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -54,9 +54,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.FinanceV1AccountPostingListRequest
@@ -67,38 +67,38 @@ result, err := conn.ListFinanceAccountPostingsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountpostingsv1-http-200) | Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2 | [`FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1488) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountpostingsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountpostingsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountpostingsv1-http-403"></a> Вызов запрещён для текущего ключа или организации. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="listfinanceaccountpostingsv1-http-404"></a> Ресурс не найден. Что именно отсутствует, уточняет ответ Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccountpostingsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccountpostingsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinanceaccountpostingsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listfinanceaccountpostingsv1-http-200) | Fields `accountId`, `canEdit`, `openingBalanceAmount` and 2 more | [`FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1488) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountpostingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountpostingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountpostingsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listfinanceaccountpostingsv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listfinanceaccountpostingsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listfinanceaccountpostingsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listfinanceaccountpostingsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListFinanceAccountPostingsV1 HTTP 200
 
-Поля `accountId`, `canEdit`, `openingBalanceAmount` и ещё 2.
+Fields `accountId`, `canEdit`, `openingBalanceAmount` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `accountId` | Идентификатор — счёт. | `string` | необязательное | — |
-| `canEdit` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `openingBalanceAmount` | Данные — `opening` / остаток или баланс / количество. | `number` | необязательное | — |
-| `periodChangeAmount` | Данные — период / изменение / количество. | `number` | необязательное | — |
-| `postings` | Подробности приведены в описании схемы OpenAPI. | массив [`FinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | необязательное | — |
+| `accountId` | ID of account. | `string` | optional | — |
+| `canEdit` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `openingBalanceAmount` | Data for `opening` / balance / amount. | `number` | optional | — |
+| `periodChangeAmount` | Data for period / change / amount. | `number` | optional | — |
+| `postings` | See the OpenAPI schema description for details. | array of [`FinanceAccountpostingPosting`](models-internal-finance-accountposting.md#internal-finance-accountposting-posting) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

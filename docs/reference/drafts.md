@@ -2,64 +2,64 @@
 
 # Drafts
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getdeliveriesdraftsbyfilterv1"></a> `POST /api/1/deliveries/drafts/by_filter` | [`GetDeliveriesDraftsByFilterV1`](#getdeliveriesdraftsbyfilterv1) | [`*V1DeliveriesDraftsByFilterRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [200](#getdeliveriesdraftsbyfilterv1-http-200) — Список в `drafts` | [400](#getdeliveriesdraftsbyfilterv1-http-400), [401](#getdeliveriesdraftsbyfilterv1-http-401), [408](#getdeliveriesdraftsbyfilterv1-http-408), [500](#getdeliveriesdraftsbyfilterv1-http-500) |
-| <a name="index-getdeliveriesdraftsbyidv1"></a> `POST /api/1/deliveries/drafts/by_id` | [`GetDeliveriesDraftsByIDV1`](#getdeliveriesdraftsbyidv1) | [`*V1DeliveriesDraftsByIdRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest) | [`*ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [200](#getdeliveriesdraftsbyidv1-http-200) — Поля `createdAt`, `lockedAt`, `lockedByUser` и ещё 3 | [400](#getdeliveriesdraftsbyidv1-http-400), [401](#getdeliveriesdraftsbyidv1-http-401), [408](#getdeliveriesdraftsbyidv1-http-408), [500](#getdeliveriesdraftsbyidv1-http-500) |
-| <a name="index-getdeliveriesdraftscommitv1"></a> `POST /api/1/deliveries/drafts/commit` | [`GetDeliveriesDraftsCommitV1`](#getdeliveriesdraftscommitv1) | [`*V1DeliveriesDraftsCommitRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest) | [`*ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [200](#getdeliveriesdraftscommitv1-http-200) — Поля `orderInfo` | [400](#getdeliveriesdraftscommitv1-http-400), [401](#getdeliveriesdraftscommitv1-http-401), [408](#getdeliveriesdraftscommitv1-http-408), [500](#getdeliveriesdraftscommitv1-http-500) |
-| <a name="index-createdeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/create` | [`CreateDeliveriesDraftsV1`](#createdeliveriesdraftsv1) | [`*V1DeliveriesDraftsCreateRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#createdeliveriesdraftsv1-http-200) — Поля `orderId` | [400](#createdeliveriesdraftsv1-http-400), [401](#createdeliveriesdraftsv1-http-401), [408](#createdeliveriesdraftsv1-http-408), [500](#createdeliveriesdraftsv1-http-500) |
-| <a name="index-deletedeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/delete` | [`DeleteDeliveriesDraftsV1`](#deletedeliveriesdraftsv1) | [`*V1DeliveriesDraftsDeleteRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#deletedeliveriesdraftsv1-http-200) — Поля `correlationId` | [400](#deletedeliveriesdraftsv1-http-400), [401](#deletedeliveriesdraftsv1-http-401), [408](#deletedeliveriesdraftsv1-http-408), [500](#deletedeliveriesdraftsv1-http-500) |
-| <a name="index-getdeliveriesdraftslockv1"></a> `POST /api/1/deliveries/drafts/lock` | [`GetDeliveriesDraftsLockV1`](#getdeliveriesdraftslockv1) | [`*V1DeliveriesDraftsLockRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftslockv1-http-200) — Поля `correlationId` | [400](#getdeliveriesdraftslockv1-http-400), [401](#getdeliveriesdraftslockv1-http-401), [408](#getdeliveriesdraftslockv1-http-408), [500](#getdeliveriesdraftslockv1-http-500) |
-| <a name="index-getdeliveriesdraftssavev1"></a> `POST /api/1/deliveries/drafts/save` | [`GetDeliveriesDraftsSaveV1`](#getdeliveriesdraftssavev1) | [`*V1DeliveriesDraftsSaveRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#getdeliveriesdraftssavev1-http-200) — Поля `orderId` | [400](#getdeliveriesdraftssavev1-http-400), [401](#getdeliveriesdraftssavev1-http-401), [408](#getdeliveriesdraftssavev1-http-408), [500](#getdeliveriesdraftssavev1-http-500) |
-| <a name="index-getdeliveriesdraftsunlockv1"></a> `POST /api/1/deliveries/drafts/unlock` | [`GetDeliveriesDraftsUnlockV1`](#getdeliveriesdraftsunlockv1) | [`*V1DeliveriesDraftsUnlockRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftsunlockv1-http-200) — Поля `correlationId` | [400](#getdeliveriesdraftsunlockv1-http-400), [401](#getdeliveriesdraftsunlockv1-http-401), [408](#getdeliveriesdraftsunlockv1-http-408), [500](#getdeliveriesdraftsunlockv1-http-500) |
+| <a name="index-getdeliveriesdraftsbyfilterv1"></a> `POST /api/1/deliveries/drafts/by_filter` | [`GetDeliveriesDraftsByFilterV1`](#getdeliveriesdraftsbyfilterv1) | [`*V1DeliveriesDraftsByFilterRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [200](#getdeliveriesdraftsbyfilterv1-http-200) — List in `drafts` | [400](#getdeliveriesdraftsbyfilterv1-http-400), [401](#getdeliveriesdraftsbyfilterv1-http-401), [408](#getdeliveriesdraftsbyfilterv1-http-408), [500](#getdeliveriesdraftsbyfilterv1-http-500) |
+| <a name="index-getdeliveriesdraftsbyidv1"></a> `POST /api/1/deliveries/drafts/by_id` | [`GetDeliveriesDraftsByIDV1`](#getdeliveriesdraftsbyidv1) | [`*V1DeliveriesDraftsByIdRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest) | [`*ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [200](#getdeliveriesdraftsbyidv1-http-200) — Fields `createdAt`, `lockedAt`, `lockedByUser` and 3 more | [400](#getdeliveriesdraftsbyidv1-http-400), [401](#getdeliveriesdraftsbyidv1-http-401), [408](#getdeliveriesdraftsbyidv1-http-408), [500](#getdeliveriesdraftsbyidv1-http-500) |
+| <a name="index-getdeliveriesdraftscommitv1"></a> `POST /api/1/deliveries/drafts/commit` | [`GetDeliveriesDraftsCommitV1`](#getdeliveriesdraftscommitv1) | [`*V1DeliveriesDraftsCommitRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest) | [`*ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [200](#getdeliveriesdraftscommitv1-http-200) — Fields `orderInfo` | [400](#getdeliveriesdraftscommitv1-http-400), [401](#getdeliveriesdraftscommitv1-http-401), [408](#getdeliveriesdraftscommitv1-http-408), [500](#getdeliveriesdraftscommitv1-http-500) |
+| <a name="index-createdeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/create` | [`CreateDeliveriesDraftsV1`](#createdeliveriesdraftsv1) | [`*V1DeliveriesDraftsCreateRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#createdeliveriesdraftsv1-http-200) — Fields `orderId` | [400](#createdeliveriesdraftsv1-http-400), [401](#createdeliveriesdraftsv1-http-401), [408](#createdeliveriesdraftsv1-http-408), [500](#createdeliveriesdraftsv1-http-500) |
+| <a name="index-deletedeliveriesdraftsv1"></a> `POST /api/1/deliveries/drafts/delete` | [`DeleteDeliveriesDraftsV1`](#deletedeliveriesdraftsv1) | [`*V1DeliveriesDraftsDeleteRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#deletedeliveriesdraftsv1-http-200) — Fields `correlationId` | [400](#deletedeliveriesdraftsv1-http-400), [401](#deletedeliveriesdraftsv1-http-401), [408](#deletedeliveriesdraftsv1-http-408), [500](#deletedeliveriesdraftsv1-http-500) |
+| <a name="index-getdeliveriesdraftslockv1"></a> `POST /api/1/deliveries/drafts/lock` | [`GetDeliveriesDraftsLockV1`](#getdeliveriesdraftslockv1) | [`*V1DeliveriesDraftsLockRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftslockv1-http-200) — Fields `correlationId` | [400](#getdeliveriesdraftslockv1-http-400), [401](#getdeliveriesdraftslockv1-http-401), [408](#getdeliveriesdraftslockv1-http-408), [500](#getdeliveriesdraftslockv1-http-500) |
+| <a name="index-getdeliveriesdraftssavev1"></a> `POST /api/1/deliveries/drafts/save` | [`GetDeliveriesDraftsSaveV1`](#getdeliveriesdraftssavev1) | [`*V1DeliveriesDraftsSaveRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [200](#getdeliveriesdraftssavev1-http-200) — Fields `orderId` | [400](#getdeliveriesdraftssavev1-http-400), [401](#getdeliveriesdraftssavev1-http-401), [408](#getdeliveriesdraftssavev1-http-408), [500](#getdeliveriesdraftssavev1-http-500) |
+| <a name="index-getdeliveriesdraftsunlockv1"></a> `POST /api/1/deliveries/drafts/unlock` | [`GetDeliveriesDraftsUnlockV1`](#getdeliveriesdraftsunlockv1) | [`*V1DeliveriesDraftsUnlockRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getdeliveriesdraftsunlockv1-http-200) — Fields `correlationId` | [400](#getdeliveriesdraftsunlockv1-http-400), [401](#getdeliveriesdraftsunlockv1-http-401), [408](#getdeliveriesdraftsunlockv1-http-408), [500](#getdeliveriesdraftsunlockv1-http-500) |
 
 ## GetDeliveriesDraftsByFilterV1
 
-[К строке в таблице](#index-getdeliveriesdraftsbyfilterv1)
+[Back to the operation table](#index-getdeliveriesdraftsbyfilterv1)
 
 `POST /api/1/deliveries/drafts/by_filter`
 
-Получает данные для `drafts/by_filter` в группе «Drafts».
+Reads `drafts/by_filter` data in Drafts.
 
 ```go
 GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsByFilterRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsFilterDraftsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftsbyfilterv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L2889).
+Pass a [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L2889) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsFilterDraftsRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest).
+The JSON model is [`ContractsDeliveriesDraftsFilterDraftsRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `dateTo` | Конечная граница периода. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `operatorIds` | Список идентификаторов — `operator`. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `orderTypeIds` | Список идентификаторов — заказ / вид. | массив `string` (`uuid`) | необязательное, допускает `null` | — |
-| `organizationIds` | Организации, по которым запрашиваются данные. См. [GetOrganizations](organizations.md#getorganizations). | массив `string` (`uuid`) | обязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | необязательное, допускает `null` | — |
-| `searchText` | Данные — `search` / текст. | `string` | необязательное, допускает `null` | — |
-| `sortDirection` | Данные — сортировка / `direction`. | `allOf` ([`ContractsCommonSortDirection`](models-common.md#iikotransport-publicapi-contracts-common-sortdirection)) | необязательное, допускает `null` | — |
-| `sortProperty` | Данные — сортировка / `property`. | `allOf` ([`ContractsDeliveriesDraftsOrderDraftSortProperty`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-orderdraftsortproperty)) | необязательное, допускает `null` | — |
-| `sourceKeys` | Список — источник / `keys`. | массив `string` | необязательное, допускает `null` | — |
-| `terminalGroupIds` | Идентификаторы групп терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | массив `string` (`uuid`) | необязательное, допускает `null` | — |
+| `dateFrom` | Start of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
+| `dateTo` | End of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
+| `limit` | Maximum number of records on a page. | `integer` (`int32`) | optional, nullable | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` (`int32`) | optional, nullable | — |
+| `operatorIds` | IDs of `operator`. | array of `string` (`uuid`) | optional, nullable | — |
+| `orderTypeIds` | IDs of order / type. | array of `string` (`uuid`) | optional, nullable | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | required | — |
+| `phone` | Phone number associated with the record. | `string` | optional, nullable | — |
+| `searchText` | Data for `search` / text. | `string` | optional, nullable | — |
+| `sortDirection` | Data for sort / `direction`. | `allOf` ([`ContractsCommonSortDirection`](models-common.md#iikotransport-publicapi-contracts-common-sortdirection)) | optional, nullable | — |
+| `sortProperty` | Data for sort / `property`. | `allOf` ([`ContractsDeliveriesDraftsOrderDraftSortProperty`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-orderdraftsortproperty)) | optional, nullable | — |
+| `sourceKeys` | List of source / `keys`. | array of `string` | optional, nullable | — |
+| `terminalGroupIds` | IDs of the POS terminal groups. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | array of `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -70,9 +70,9 @@ GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsBy
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsByFilterRequest
@@ -83,32 +83,32 @@ result, err := conn.GetDeliveriesDraftsByFilterV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsbyfilterv1-http-200) | Список в `drafts` | [`ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L210) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyfilterv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyfilterv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyfilterv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyfilterv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftsbyfilterv1-http-200) | List in `drafts` | [`ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L210) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyfilterv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyfilterv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyfilterv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyfilterv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsByFilterV1 HTTP 200
 
-Список в `drafts`.
+List in `drafts`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `drafts` | Подробности приведены в описании схемы OpenAPI. | массив [`ContractsDeliveriesDraftsOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-orderdraft) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `drafts` | See the OpenAPI schema description for details. | array of [`ContractsDeliveriesDraftsOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-orderdraft) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -135,36 +135,36 @@ if err != nil {
 
 ## GetDeliveriesDraftsByIDV1
 
-[К строке в таблице](#index-getdeliveriesdraftsbyidv1)
+[Back to the operation table](#index-getdeliveriesdraftsbyidv1)
 
 `POST /api/1/deliveries/drafts/by_id`
 
-Получает данные для `drafts/by_id` в группе «Drafts».
+Reads `drafts/by_id` data in Drafts.
 
 ```go
 GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsGetDraftResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftsbyidv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L2892).
+Pass a [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L2892) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsGetDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsGetDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -173,9 +173,9 @@ GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdRe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsByIdRequest
@@ -186,37 +186,37 @@ result, err := conn.GetDeliveriesDraftsByIDV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsbyidv1-http-200) | Поля `createdAt`, `lockedAt`, `lockedByUser` и ещё 3 | [`ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [`*ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L216) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyidv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyidv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyidv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyidv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftsbyidv1-http-200) | Fields `createdAt`, `lockedAt`, `lockedByUser` and 3 more | [`ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [`*ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L216) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyidv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyidv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyidv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsbyidv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsByIDV1 HTTP 200
 
-Поля `createdAt`, `lockedAt`, `lockedByUser` и ещё 3.
+Fields `createdAt`, `lockedAt`, `lockedByUser` and 3 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `createdAt` | Дата и время создания записи. В OpenAPI указано время UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | обязательное | — |
-| `lockedAt` | Подробности приведены в описании схемы OpenAPI. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | необязательное, допускает `null` | — |
-| `lockedByUser` | Идентификатор — `locked` / `by` / пользователь. | `string` (`uuid`) | необязательное, допускает `null` | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `createdAt` | When the record was created. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | required | — |
+| `lockedAt` | See the OpenAPI schema description for details. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
+| `lockedByUser` | ID of `locked` / `by` / user. | `string` (`uuid`) | optional, nullable | — |
+| `order` | Order details. The nested model defines items, payments, and related fields. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | optional, nullable | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -239,38 +239,38 @@ if err != nil {
 
 ## GetDeliveriesDraftsCommitV1
 
-[К строке в таблице](#index-getdeliveriesdraftscommitv1)
+[Back to the operation table](#index-getdeliveriesdraftscommitv1)
 
 `POST /api/1/deliveries/drafts/commit`
 
-Получает данные для `drafts/commit` в группе «Drafts».
+Reads `drafts/commit` data in Drafts.
 
 ```go
 GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsCommitRequest, timeoutSeconds *int) (*ContractsDeliveriesResponseOrderResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftscommitv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L2895).
+Pass a [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L2895) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsCommitDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsCommitDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `createOrderSettings` | Данные — `create` / заказ / настройки. | `allOf` ([`ContractsOrdersCommonCreateOrderSettings`](models-orders.md#iikotransport-publicapi-contracts-orders-common-createordersettings)) | необязательное | — |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `createOrderSettings` | Data for `create` / order / settings. | `allOf` ([`ContractsOrdersCommonCreateOrderSettings`](models-orders.md#iikotransport-publicapi-contracts-orders-common-createordersettings)) | optional | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -279,9 +279,9 @@ GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsComm
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsCommitRequest
@@ -292,32 +292,32 @@ result, err := conn.GetDeliveriesDraftsCommitV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftscommitv1-http-200) | Поля `orderInfo` | [`ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [`*ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L582) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftscommitv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftscommitv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftscommitv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftscommitv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftscommitv1-http-200) | Fields `orderInfo` | [`ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [`*ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L582) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftscommitv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftscommitv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftscommitv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftscommitv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsCommitV1 HTTP 200
 
-Поля `orderInfo`.
+Fields `orderInfo`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderInfo` | Сведения о заказе, включая текущее состояние обработки, если оно входит в модель. | `allOf` ([`ContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `orderInfo` | Order details, including processing state when this model provides it. | `allOf` ([`ContractsDeliveriesResponseOrderOrderInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderinfo)) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -333,37 +333,37 @@ if err != nil {
 
 ## CreateDeliveriesDraftsV1
 
-[К строке в таблице](#index-createdeliveriesdraftsv1)
+[Back to the operation table](#index-createdeliveriesdraftsv1)
 
 `POST /api/1/deliveries/drafts/create`
 
-Создаёт данные ресурса `drafts` в группе «Drafts».
+Creates the `drafts` resource in Drafts.
 
 ```go
 CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsCreateOrSaveDraftResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createdeliveriesdraftsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L2898).
+Pass a [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L2898) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsCreateDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsCreateDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `order` | Order details. The nested model defines items, payments, and related fields. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -381,9 +381,9 @@ CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateR
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsCreateRequest
@@ -394,32 +394,32 @@ result, err := conn.CreateDeliveriesDraftsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createdeliveriesdraftsv1-http-200) | Поля `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createdeliveriesdraftsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createdeliveriesdraftsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="createdeliveriesdraftsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createdeliveriesdraftsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createdeliveriesdraftsv1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createdeliveriesdraftsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createdeliveriesdraftsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="createdeliveriesdraftsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createdeliveriesdraftsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateDeliveriesDraftsV1 HTTP 200
 
-Поля `orderId`.
+Fields `orderId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -430,36 +430,36 @@ if err != nil {
 
 ## DeleteDeliveriesDraftsV1
 
-[К строке в таблице](#index-deletedeliveriesdraftsv1)
+[Back to the operation table](#index-deletedeliveriesdraftsv1)
 
 `POST /api/1/deliveries/drafts/delete`
 
-Удаляет данные ресурса `drafts` в группе «Drafts».
+Deletes the `drafts` resource in Drafts.
 
 ```go
 DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deletedeliveriesdraftsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L2901).
+Pass a [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L2901) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsDeleteDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsDeleteDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -468,9 +468,9 @@ DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteR
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsDeleteRequest
@@ -481,31 +481,31 @@ result, err := conn.DeleteDeliveriesDraftsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletedeliveriesdraftsv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deletedeliveriesdraftsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deletedeliveriesdraftsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="deletedeliveriesdraftsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deletedeliveriesdraftsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deletedeliveriesdraftsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deletedeliveriesdraftsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deletedeliveriesdraftsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="deletedeliveriesdraftsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deletedeliveriesdraftsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteDeliveriesDraftsV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -515,37 +515,37 @@ if err != nil {
 
 ## GetDeliveriesDraftsLockV1
 
-[К строке в таблице](#index-getdeliveriesdraftslockv1)
+[Back to the operation table](#index-getdeliveriesdraftslockv1)
 
 `POST /api/1/deliveries/drafts/lock`
 
-Получает данные для `drafts/lock` в группе «Drafts».
+Reads `drafts/lock` data in Drafts.
 
 ```go
 GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftslockv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L2904).
+Pass a [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L2904) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -555,9 +555,9 @@ GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockRe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsLockRequest
@@ -568,31 +568,31 @@ result, err := conn.GetDeliveriesDraftsLockV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftslockv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftslockv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftslockv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftslockv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftslockv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftslockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftslockv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftslockv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftslockv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftslockv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsLockV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -602,38 +602,38 @@ if err != nil {
 
 ## GetDeliveriesDraftsSaveV1
 
-[К строке в таблице](#index-getdeliveriesdraftssavev1)
+[Back to the operation table](#index-getdeliveriesdraftssavev1)
 
 `POST /api/1/deliveries/drafts/save`
 
-Получает данные для `drafts/save` в группе «Drafts».
+Reads `drafts/save` data in Drafts.
 
 ```go
 GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveRequest, timeoutSeconds *int) (*ContractsDeliveriesDraftsCreateOrSaveDraftResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftssavev1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L2907).
+Pass a [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L2907) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsSaveDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsSaveDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `order` | Данные заказа. Состав позиций, оплат и других блоков задаёт вложенная модель. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `terminalGroupId` | Идентификатор группы терминалов Syrve POS. См. [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | необязательное, допускает `null` | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `order` | Order details. The nested model defines items, payments, and related fields. | `allOf` ([`ContractsDeliveriesDraftsDeliveryOrderDraft`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft)) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `terminalGroupId` | ID of the POS terminal group. See [GetTerminalGroupsV1](terminal-groups.md#getterminalgroupsv1). | `string` (`uuid`) | optional, nullable | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -652,9 +652,9 @@ GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveRe
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsSaveRequest
@@ -665,32 +665,32 @@ result, err := conn.GetDeliveriesDraftsSaveV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftssavev1-http-200) | Поля `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftssavev1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftssavev1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftssavev1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftssavev1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftssavev1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftssavev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftssavev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftssavev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftssavev1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsSaveV1 HTTP 200
 
-Поля `orderId`.
+Fields `orderId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -701,37 +701,37 @@ if err != nil {
 
 ## GetDeliveriesDraftsUnlockV1
 
-[К строке в таблице](#index-getdeliveriesdraftsunlockv1)
+[Back to the operation table](#index-getdeliveriesdraftsunlockv1)
 
 `POST /api/1/deliveries/drafts/unlock`
 
-Получает данные для `drafts/unlock` в группе «Drafts».
+Reads `drafts/unlock` data in Drafts.
 
 ```go
 GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlockRequest, timeoutSeconds *int) (*ContractsCommonCorrelationIdResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getdeliveriesdraftsunlockv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L2910).
+Pass a [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L2910) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest).
+The JSON model is [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `employeeId` | Идентификатор — сотрудник. | `string` (`uuid`) | обязательное | — |
-| `orderId` | Идентификатор заказа в Syrve Cloud. | `string` (`uuid`) | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `employeeId` | ID of employee. | `string` (`uuid`) | required | — |
+| `orderId` | Syrve Cloud ID of the order. | `string` (`uuid`) | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -741,9 +741,9 @@ GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlo
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1DeliveriesDraftsUnlockRequest
@@ -754,31 +754,31 @@ result, err := conn.GetDeliveriesDraftsUnlockV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsunlockv1-http-200) | Поля `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsunlockv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsunlockv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsunlockv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsunlockv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getdeliveriesdraftsunlockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsunlockv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsunlockv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsunlockv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getdeliveriesdraftsunlockv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetDeliveriesDraftsUnlockV1 HTTP 200
 
-Поля `correlationId`.
+Fields `correlationId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `correlationId` | Идентификатор вызова для диагностики и обращения в поддержку. | `string` (`uuid`) | обязательное | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

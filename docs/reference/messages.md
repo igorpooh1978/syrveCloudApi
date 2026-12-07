@@ -2,48 +2,48 @@
 
 # Messages
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-checkloyaltysyrvesmssendingpossibilityv1"></a> `POST /api/1/loyalty/syrve/check_sms_sending_possibility` | [`CheckLoyaltySyrveSmsSendingPossibilityV1`](#checkloyaltysyrvesmssendingpossibilityv1) | [`*V1LoyaltySyrveCheckSmsSendingPossibilityRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest) | [`*IikoNetNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [200](#checkloyaltysyrvesmssendingpossibilityv1-http-200) — Поля `availableSmsCount`, `status` | [400](#checkloyaltysyrvesmssendingpossibilityv1-http-400), [401](#checkloyaltysyrvesmssendingpossibilityv1-http-401), [408](#checkloyaltysyrvesmssendingpossibilityv1-http-408), [500](#checkloyaltysyrvesmssendingpossibilityv1-http-500) |
-| <a name="index-checkloyaltysyrvesmsstatusv1"></a> `POST /api/1/loyalty/syrve/check_sms_status` | [`CheckLoyaltySyrveSmsStatusV1`](#checkloyaltysyrvesmsstatusv1) | [`*V1LoyaltySyrveCheckSmsStatusRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest) | [`*IikoNetNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [200](#checkloyaltysyrvesmsstatusv1-http-200) — Список в `statuses` | [400](#checkloyaltysyrvesmsstatusv1-http-400), [401](#checkloyaltysyrvesmsstatusv1-http-401), [408](#checkloyaltysyrvesmsstatusv1-http-408), [500](#checkloyaltysyrvesmsstatusv1-http-500) |
-| <a name="index-sendloyaltysyrvemessageemailv1"></a> `POST /api/1/loyalty/syrve/message/send_email` | [`SendLoyaltySyrveMessageEmailV1`](#sendloyaltysyrvemessageemailv1) | [`*V1LoyaltySyrveMessageSendEmailRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailrequest) | [`*IikoNetNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [200](#sendloyaltysyrvemessageemailv1-http-200) — JSON-объект без объявленных полей | [400](#sendloyaltysyrvemessageemailv1-http-400), [401](#sendloyaltysyrvemessageemailv1-http-401), [408](#sendloyaltysyrvemessageemailv1-http-408), [500](#sendloyaltysyrvemessageemailv1-http-500) |
-| <a name="index-sendloyaltysyrvemessagesmsv1"></a> `POST /api/1/loyalty/syrve/message/send_sms` | [`SendLoyaltySyrveMessageSmsV1`](#sendloyaltysyrvemessagesmsv1) | [`*V1LoyaltySyrveMessageSendSmsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest) | [`*IikoNetNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [200](#sendloyaltysyrvemessagesmsv1-http-200) — Поля `smsId` | [400](#sendloyaltysyrvemessagesmsv1-http-400), [401](#sendloyaltysyrvemessagesmsv1-http-401), [408](#sendloyaltysyrvemessagesmsv1-http-408), [500](#sendloyaltysyrvemessagesmsv1-http-500) |
+| <a name="index-checkloyaltysyrvesmssendingpossibilityv1"></a> `POST /api/1/loyalty/syrve/check_sms_sending_possibility` | [`CheckLoyaltySyrveSmsSendingPossibilityV1`](#checkloyaltysyrvesmssendingpossibilityv1) | [`*V1LoyaltySyrveCheckSmsSendingPossibilityRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest) | [`*IikoNetNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [200](#checkloyaltysyrvesmssendingpossibilityv1-http-200) — Fields `availableSmsCount`, `status` | [400](#checkloyaltysyrvesmssendingpossibilityv1-http-400), [401](#checkloyaltysyrvesmssendingpossibilityv1-http-401), [408](#checkloyaltysyrvesmssendingpossibilityv1-http-408), [500](#checkloyaltysyrvesmssendingpossibilityv1-http-500) |
+| <a name="index-checkloyaltysyrvesmsstatusv1"></a> `POST /api/1/loyalty/syrve/check_sms_status` | [`CheckLoyaltySyrveSmsStatusV1`](#checkloyaltysyrvesmsstatusv1) | [`*V1LoyaltySyrveCheckSmsStatusRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest) | [`*IikoNetNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [200](#checkloyaltysyrvesmsstatusv1-http-200) — List in `statuses` | [400](#checkloyaltysyrvesmsstatusv1-http-400), [401](#checkloyaltysyrvesmsstatusv1-http-401), [408](#checkloyaltysyrvesmsstatusv1-http-408), [500](#checkloyaltysyrvesmsstatusv1-http-500) |
+| <a name="index-sendloyaltysyrvemessageemailv1"></a> `POST /api/1/loyalty/syrve/message/send_email` | [`SendLoyaltySyrveMessageEmailV1`](#sendloyaltysyrvemessageemailv1) | [`*V1LoyaltySyrveMessageSendEmailRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailrequest) | [`*IikoNetNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [200](#sendloyaltysyrvemessageemailv1-http-200) — JSON object without declared fields | [400](#sendloyaltysyrvemessageemailv1-http-400), [401](#sendloyaltysyrvemessageemailv1-http-401), [408](#sendloyaltysyrvemessageemailv1-http-408), [500](#sendloyaltysyrvemessageemailv1-http-500) |
+| <a name="index-sendloyaltysyrvemessagesmsv1"></a> `POST /api/1/loyalty/syrve/message/send_sms` | [`SendLoyaltySyrveMessageSmsV1`](#sendloyaltysyrvemessagesmsv1) | [`*V1LoyaltySyrveMessageSendSmsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest) | [`*IikoNetNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [200](#sendloyaltysyrvemessagesmsv1-http-200) — Fields `smsId` | [400](#sendloyaltysyrvemessagesmsv1-http-400), [401](#sendloyaltysyrvemessagesmsv1-http-401), [408](#sendloyaltysyrvemessagesmsv1-http-408), [500](#sendloyaltysyrvemessagesmsv1-http-500) |
 
 ## CheckLoyaltySyrveSmsSendingPossibilityV1
 
-[К строке в таблице](#index-checkloyaltysyrvesmssendingpossibilityv1)
+[Back to the operation table](#index-checkloyaltysyrvesmssendingpossibilityv1)
 
 `POST /api/1/loyalty/syrve/check_sms_sending_possibility`
 
-Проверяет данные ресурса `syrve` в группе «Messages». Поля операции `check_sms_sending_possibility` указаны ниже.
+Checks the `syrve` resource in Messages. See the fields for `check_sms_sending_possibility` below.
 
 ```go
 CheckLoyaltySyrveSmsSendingPossibilityV1(ctx context.Context, request *V1LoyaltySyrveCheckSmsSendingPossibilityRequest, timeoutSeconds *int) (*IikoNetNotificationSmsSendingPossibilityResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="checkloyaltysyrvesmssendingpossibilityv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCheckSmsSendingPossibilityRequest`](../../models.gen.go#L2979).
+Pass a [`*V1LoyaltySyrveCheckSmsSendingPossibilityRequest`](../../models.gen.go#L2979) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetNotificationSmsSendingPossibilityRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest).
+The JSON model is [`IikoNetNotificationSmsSendingPossibilityRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -51,9 +51,9 @@ CheckLoyaltySyrveSmsSendingPossibilityV1(ctx context.Context, request *V1Loyalty
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCheckSmsSendingPossibilityRequest
@@ -64,32 +64,32 @@ result, err := conn.CheckLoyaltySyrveSmsSendingPossibilityV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#checkloyaltysyrvesmssendingpossibilityv1-http-200) | Поля `availableSmsCount`, `status` | [`IikoNetNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [`*IikoNetNotificationSmsSendingPossibilityResponse`](../../models.gen.go#L1926) |
-| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#checkloyaltysyrvesmssendingpossibilityv1-http-200) | Fields `availableSmsCount`, `status` | [`IikoNetNotificationSmsSendingPossibilityResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse) | [`*IikoNetNotificationSmsSendingPossibilityResponse`](../../models.gen.go#L1926) |
+| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltysyrvesmssendingpossibilityv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CheckLoyaltySyrveSmsSendingPossibilityV1 HTTP 200
 
-Поля `availableSmsCount`, `status`.
+Fields `availableSmsCount`, `status`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `availableSmsCount` | Количество — `availablesms`. | `integer` (`int32`) | необязательное, допускает `null` | — |
-| `status` | Состояние записи в её жизненном цикле. Допустимые значения задаёт модель статуса. | `allOf` ([`IikoNetNotificationNotificationSendingCapabilityCheckStatus`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-notificationsendingcapabilitycheckstatus)) | необязательное | — |
+| `availableSmsCount` | Count of `availablesms`. | `integer` (`int32`) | optional, nullable | — |
+| `status` | Current state of the record or operation. | `allOf` ([`IikoNetNotificationNotificationSendingCapabilityCheckStatus`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-notificationsendingcapabilitycheckstatus)) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -97,36 +97,36 @@ if err != nil {
 
 ## CheckLoyaltySyrveSmsStatusV1
 
-[К строке в таблице](#index-checkloyaltysyrvesmsstatusv1)
+[Back to the operation table](#index-checkloyaltysyrvesmsstatusv1)
 
 `POST /api/1/loyalty/syrve/check_sms_status`
 
-Проверяет данные ресурса `syrve` в группе «Messages». Поля операции `check_sms_status` указаны ниже.
+Checks the `syrve` resource in Messages. See the fields for `check_sms_status` below.
 
 ```go
 CheckLoyaltySyrveSmsStatusV1(ctx context.Context, request *V1LoyaltySyrveCheckSmsStatusRequest, timeoutSeconds *int) (*IikoNetNotificationCheckSmsStatusResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="checkloyaltysyrvesmsstatusv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveCheckSmsStatusRequest`](../../models.gen.go#L2982).
+Pass a [`*V1LoyaltySyrveCheckSmsStatusRequest`](../../models.gen.go#L2982) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetNotificationCheckSmsStatusRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest).
+The JSON model is [`IikoNetNotificationCheckSmsStatusRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `smsIds` | Список идентификаторов — `sms`. | массив `string` (`uuid`) | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `smsIds` | IDs of `sms`. | array of `string` (`uuid`) | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -137,9 +137,9 @@ CheckLoyaltySyrveSmsStatusV1(ctx context.Context, request *V1LoyaltySyrveCheckSm
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveCheckSmsStatusRequest
@@ -150,31 +150,31 @@ result, err := conn.CheckLoyaltySyrveSmsStatusV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#checkloyaltysyrvesmsstatusv1-http-200) | Список в `statuses` | [`IikoNetNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [`*IikoNetNotificationCheckSmsStatusResponse`](../../models.gen.go#L1905) |
-| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltysyrvesmsstatusv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltysyrvesmsstatusv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltysyrvesmsstatusv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltysyrvesmsstatusv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#checkloyaltysyrvesmsstatusv1-http-200) | List in `statuses` | [`IikoNetNotificationCheckSmsStatusResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse) | [`*IikoNetNotificationCheckSmsStatusResponse`](../../models.gen.go#L1905) |
+| [400 Bad Request](../errors.md#http-400) | <a name="checkloyaltysyrvesmsstatusv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="checkloyaltysyrvesmsstatusv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="checkloyaltysyrvesmsstatusv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="checkloyaltysyrvesmsstatusv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CheckLoyaltySyrveSmsStatusV1 HTTP 200
 
-Список в `statuses`.
+List in `statuses`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `statuses` | Состояния объектов или операций, перечисленные в ответе. | массив [`IikoNetNotificationSmsSendingStatusInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingstatusinfo) | обязательное | — |
+| `statuses` | States included in the operation or filter. | array of [`IikoNetNotificationSmsSendingStatusInfo`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-smssendingstatusinfo) | required | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -189,38 +189,38 @@ if err != nil {
 
 ## SendLoyaltySyrveMessageEmailV1
 
-[К строке в таблице](#index-sendloyaltysyrvemessageemailv1)
+[Back to the operation table](#index-sendloyaltysyrvemessageemailv1)
 
 `POST /api/1/loyalty/syrve/message/send_email`
 
-Отправляет данные ресурса `message` в группе «Messages». Поля операции `send_email` указаны ниже.
+Sends the `message` resource in Messages. See the fields for `send_email` below.
 
 ```go
 SendLoyaltySyrveMessageEmailV1(ctx context.Context, request *V1LoyaltySyrveMessageSendEmailRequest, timeoutSeconds *int) (*IikoNetNotificationSendEmailResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="sendloyaltysyrvemessageemailv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveMessageSendEmailRequest`](../../models.gen.go#L3045).
+Pass a [`*V1LoyaltySyrveMessageSendEmailRequest`](../../models.gen.go#L3045) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetNotificationSendEmailRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailrequest).
+The JSON model is [`IikoNetNotificationSendEmailRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `body` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `receiver` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
-| `subject` | Подробности приведены в описании схемы OpenAPI. | `string` | обязательное | — |
+| `body` | See the OpenAPI schema description for details. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `receiver` | See the OpenAPI schema description for details. | `string` | required | — |
+| `subject` | See the OpenAPI schema description for details. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -231,9 +231,9 @@ SendLoyaltySyrveMessageEmailV1(ctx context.Context, request *V1LoyaltySyrveMessa
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveMessageSendEmailRequest
@@ -244,27 +244,27 @@ result, err := conn.SendLoyaltySyrveMessageEmailV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#sendloyaltysyrvemessageemailv1-http-200) | JSON-объект без объявленных полей | [`IikoNetNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [`*IikoNetNotificationSendEmailResponse`](../../models.gen.go#L1914) |
-| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltysyrvemessageemailv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltysyrvemessageemailv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltysyrvemessageemailv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltysyrvemessageemailv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#sendloyaltysyrvemessageemailv1-http-200) | JSON object without declared fields | [`IikoNetNotificationSendEmailResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendemailresponse) | [`*IikoNetNotificationSendEmailResponse`](../../models.gen.go#L1914) |
+| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltysyrvemessageemailv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltysyrvemessageemailv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltysyrvemessageemailv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltysyrvemessageemailv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### SendLoyaltySyrveMessageEmailV1 HTTP 200
 
-JSON-объект без объявленных полей.
+JSON object without declared fields.
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -272,37 +272,37 @@ JSON-объект без объявленных полей.
 
 ## SendLoyaltySyrveMessageSmsV1
 
-[К строке в таблице](#index-sendloyaltysyrvemessagesmsv1)
+[Back to the operation table](#index-sendloyaltysyrvemessagesmsv1)
 
 `POST /api/1/loyalty/syrve/message/send_sms`
 
-Отправляет данные ресурса `message` в группе «Messages». Поля операции `send_sms` указаны ниже.
+Sends the `message` resource in Messages. See the fields for `send_sms` below.
 
 ```go
 SendLoyaltySyrveMessageSmsV1(ctx context.Context, request *V1LoyaltySyrveMessageSendSmsRequest, timeoutSeconds *int) (*IikoNetNotificationSendSmsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="sendloyaltysyrvemessagesmsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`*V1LoyaltySyrveMessageSendSmsRequest`](../../models.gen.go#L3048).
+Pass a [`*V1LoyaltySyrveMessageSendSmsRequest`](../../models.gen.go#L3048) as `request`.
 
-При `nil` SDK отправляет запрос без тела. Обязательные поля в таблице относятся к переданному JSON.
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
-Модель JSON — [`IikoNetNotificationSendSmsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest).
+The JSON model is [`IikoNetNotificationSendSmsRequest`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | обязательное | — |
-| `phone` | Телефон, связанный с записью. | `string` | обязательное | — |
-| `text` | Данные — текст. | `string` | обязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
+| `phone` | Phone number associated with the record. | `string` | required | — |
+| `text` | Data for text. | `string` | required | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -312,9 +312,9 @@ SendLoyaltySyrveMessageSmsV1(ctx context.Context, request *V1LoyaltySyrveMessage
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.V1LoyaltySyrveMessageSendSmsRequest
@@ -325,31 +325,31 @@ result, err := conn.SendLoyaltySyrveMessageSmsV1(ctx, &request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#sendloyaltysyrvemessagesmsv1-http-200) | Поля `smsId` | [`IikoNetNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [`*IikoNetNotificationSendSmsResponse`](../../models.gen.go#L1920) |
-| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltysyrvemessagesmsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltysyrvemessagesmsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltysyrvemessagesmsv1-http-408"></a> Истекло время, отведённое на обработку запроса. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltysyrvemessagesmsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#sendloyaltysyrvemessagesmsv1-http-200) | Fields `smsId` | [`IikoNetNotificationSendSmsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse) | [`*IikoNetNotificationSendSmsResponse`](../../models.gen.go#L1920) |
+| [400 Bad Request](../errors.md#http-400) | <a name="sendloyaltysyrvemessagesmsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="sendloyaltysyrvemessagesmsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="sendloyaltysyrvemessagesmsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="sendloyaltysyrvemessagesmsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### SendLoyaltySyrveMessageSmsV1 HTTP 200
 
-Поля `smsId`.
+Fields `smsId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `smsId` | Идентификатор — `sms`. | `string` (`uuid`) | необязательное | — |
+| `smsId` | ID of `sms`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}

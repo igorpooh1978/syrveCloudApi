@@ -2,55 +2,55 @@
 
 # Employees.Positions
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-getemployeespositionsv1"></a> `POST /api/employees/v1/positions/get` | [`GetEmployeesPositionsV1`](#getemployeespositionsv1) | [`EmployeesV1PositionsGetRequest`](models-get.md#getpositionrequest) | [`*EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [200](#getemployeespositionsv1-http-200) — Поля `canWorkBySubstitutedCard`, `code`, `id` и ещё 5 | [400](#getemployeespositionsv1-http-400), [401](#getemployeespositionsv1-http-401), [403](#getemployeespositionsv1-http-403), [404](#getemployeespositionsv1-http-404), [405](#getemployeespositionsv1-http-405), [429](#getemployeespositionsv1-http-429), [500](#getemployeespositionsv1-http-500) |
-| <a name="index-listemployeespositionsv1"></a> `POST /api/employees/v1/positions/list` | [`ListEmployeesPositionsV1`](#listemployeespositionsv1) | [`EmployeesV1PositionsListRequest`](models-list.md#listpositionsrequest) | [`*ListPositionsResponse`](models-list.md#listpositionsresponse) | [200](#listemployeespositionsv1-http-200) — Список в `items` | [400](#listemployeespositionsv1-http-400), [401](#listemployeespositionsv1-http-401), [405](#listemployeespositionsv1-http-405), [429](#listemployeespositionsv1-http-429), [500](#listemployeespositionsv1-http-500) |
+| <a name="index-getemployeespositionsv1"></a> `POST /api/employees/v1/positions/get` | [`GetEmployeesPositionsV1`](#getemployeespositionsv1) | [`EmployeesV1PositionsGetRequest`](models-get.md#getpositionrequest) | [`*EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [200](#getemployeespositionsv1-http-200) — Fields `canWorkBySubstitutedCard`, `code`, `id` and 5 more | [400](#getemployeespositionsv1-http-400), [401](#getemployeespositionsv1-http-401), [403](#getemployeespositionsv1-http-403), [404](#getemployeespositionsv1-http-404), [405](#getemployeespositionsv1-http-405), [429](#getemployeespositionsv1-http-429), [500](#getemployeespositionsv1-http-500) |
+| <a name="index-listemployeespositionsv1"></a> `POST /api/employees/v1/positions/list` | [`ListEmployeesPositionsV1`](#listemployeespositionsv1) | [`EmployeesV1PositionsListRequest`](models-list.md#listpositionsrequest) | [`*ListPositionsResponse`](models-list.md#listpositionsresponse) | [200](#listemployeespositionsv1-http-200) — List in `items` | [400](#listemployeespositionsv1-http-400), [401](#listemployeespositionsv1-http-401), [405](#listemployeespositionsv1-http-405), [429](#listemployeespositionsv1-http-429), [500](#listemployeespositionsv1-http-500) |
 
 ## GetEmployeesPositionsV1
 
-[К строке в таблице](#index-getemployeespositionsv1)
+[Back to the operation table](#index-getemployeespositionsv1)
 
 `POST /api/employees/v1/positions/get`
 
-Читает данные ресурса `positions` в группе «Employees.Positions».
+Reads the `positions` resource in Employees.Positions.
 
 ```go
 GetEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsGetRequest, timeoutSeconds *int) (*EmployeePositionResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="getemployeespositionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1PositionsGetRequest`](../../models.gen.go#L1419).
+Pass a [`EmployeesV1PositionsGetRequest`](../../models.gen.go#L1419) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`GetPositionRequest`](models-get.md#getpositionrequest).
+The JSON model is [`GetPositionRequest`](models-get.md#getpositionrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `revisionFrom` | Данные — ревизия / начальная граница или источник. | `integer` | необязательное | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `revisionFrom` | Data for revision / from. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {}
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1PositionsGetRequest
@@ -61,41 +61,41 @@ result, err := conn.GetEmployeesPositionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeespositionsv1-http-200) | Поля `canWorkBySubstitutedCard`, `code`, `id` и ещё 5 | [`EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [`*EmployeePositionResponse`](../../api.gen.go#L4421) |
-| [400 Bad Request](../errors.md#http-400) | <a name="getemployeespositionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeespositionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="getemployeespositionsv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="getemployeespositionsv1-http-404"></a> Не найдена сущность «должность сотрудника». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="getemployeespositionsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeespositionsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeespositionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#getemployeespositionsv1-http-200) | Fields `canWorkBySubstitutedCard`, `code`, `id` and 5 more | [`EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [`*EmployeePositionResponse`](../../api.gen.go#L4421) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getemployeespositionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getemployeespositionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getemployeespositionsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="getemployeespositionsv1-http-404"></a> Resource not found (employee position). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getemployeespositionsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getemployeespositionsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getemployeespositionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### GetEmployeesPositionsV1 HTTP 200
 
-Поля `canWorkBySubstitutedCard`, `code`, `id` и ещё 5.
+Fields `canWorkBySubstitutedCard`, `code`, `id` and 5 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `canWorkBySubstitutedCard` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
-| `code` | Код записи в соответствующем справочнике. Для ошибок назначение указано в модели ошибки. | `string` | необязательное | — |
-| `id` | Идентификатор этой записи в Syrve Cloud. | `string` | необязательное | — |
-| `isDeleted` | Указывает, помечена ли запись как удалённая. | `boolean` | необязательное | — |
-| `name` | Отображаемое наименование записи. | `string` | необязательное | — |
-| `paymentPerHour` | Данные — оплата / `per` / час. | `number` | необязательное | — |
-| `scheduleType` | Вид — график. | `string` | необязательное | — |
-| `steadySalary` | Данные — `steady` / зарплата. | `number` | необязательное | — |
+| `canWorkBySubstitutedCard` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `paymentPerHour` | Data for payment / `per` / hour. | `number` | optional | — |
+| `scheduleType` | Type of schedule. | `string` | optional | — |
+| `steadySalary` | Data for `steady` / salary. | `number` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -106,38 +106,38 @@ if err != nil {
 
 ## ListEmployeesPositionsV1
 
-[К строке в таблице](#index-listemployeespositionsv1)
+[Back to the operation table](#index-listemployeespositionsv1)
 
 `POST /api/employees/v1/positions/list`
 
-Получает список данные ресурса `positions` в группе «Employees.Positions».
+Lists the `positions` resource in Employees.Positions.
 
 ```go
 ListEmployeesPositionsV1(ctx context.Context, request EmployeesV1PositionsListRequest, timeoutSeconds *int) (*ListPositionsResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listemployeespositionsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`EmployeesV1PositionsListRequest`](../../models.gen.go#L1422).
+Pass a [`EmployeesV1PositionsListRequest`](../../models.gen.go#L1422) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`ListPositionsRequest`](models-list.md#listpositionsrequest).
+The JSON model is [`ListPositionsRequest`](models-list.md#listpositionsrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `filters` | Условия, по которым отбираются записи. | массив [`EmployeePositionFilterItem`](models-employee.md#employeepositionfilteritem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `revisionFrom` | Данные — ревизия / начальная граница или источник. | `integer` | необязательное | — |
+| `filters` | Conditions that select records. | array of [`EmployeePositionFilterItem`](models-employee.md#employeepositionfilteritem) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `revisionFrom` | Data for revision / from. | `integer` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -145,9 +145,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.EmployeesV1PositionsListRequest
@@ -158,35 +158,35 @@ result, err := conn.ListEmployeesPositionsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeespositionsv1-http-200) | Список в `items` | [`ListPositionsResponse`](models-list.md#listpositionsresponse) | [`*ListPositionsResponse`](../../api.gen.go#L7731) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listemployeespositionsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeespositionsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listemployeespositionsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeespositionsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeespositionsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listemployeespositionsv1-http-200) | List in `items` | [`ListPositionsResponse`](models-list.md#listpositionsresponse) | [`*ListPositionsResponse`](../../api.gen.go#L7731) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listemployeespositionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listemployeespositionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listemployeespositionsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listemployeespositionsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listemployeespositionsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListEmployeesPositionsV1 HTTP 200
 
-Список в `items`.
+List in `items`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`EmployeePositionDTO`](models-employee.md#employeepositiondto) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`EmployeePositionDTO`](models-employee.md#employeepositiondto) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {

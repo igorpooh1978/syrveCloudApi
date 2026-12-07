@@ -2,54 +2,54 @@
 
 # Inventory.IndependentPriceList
 
-[Все группы](../operations.md)
+[All groups](../operations.md)
 
-## Таблица операций
+## Operation table
 
-| HTTP | Метод Connection | Request | Response | Успех | Ошибки по OpenAPI |
+| HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-createinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/create` | [`CreateInventoryIndependentPriceListV1`](#createinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListCreateRequest`](models-independent.md#independentpricelistcreaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#createinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#createinventoryindependentpricelistv1-http-400), [401](#createinventoryindependentpricelistv1-http-401), [403](#createinventoryindependentpricelistv1-http-403), [405](#createinventoryindependentpricelistv1-http-405), [429](#createinventoryindependentpricelistv1-http-429), [500](#createinventoryindependentpricelistv1-http-500), [502](#createinventoryindependentpricelistv1-http-502), [504](#createinventoryindependentpricelistv1-http-504) |
-| <a name="index-deleteinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/delete` | [`DeleteInventoryIndependentPriceListV1`](#deleteinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListDeleteRequest`](models-independent.md#independentpricelistdeleterequest) | [`*IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [200](#deleteinventoryindependentpricelistv1-http-200) — Поля `priceListId` | [400](#deleteinventoryindependentpricelistv1-http-400), [401](#deleteinventoryindependentpricelistv1-http-401), [403](#deleteinventoryindependentpricelistv1-http-403), [404](#deleteinventoryindependentpricelistv1-http-404), [405](#deleteinventoryindependentpricelistv1-http-405), [429](#deleteinventoryindependentpricelistv1-http-429), [500](#deleteinventoryindependentpricelistv1-http-500), [502](#deleteinventoryindependentpricelistv1-http-502), [504](#deleteinventoryindependentpricelistv1-http-504) |
-| <a name="index-listinventoryindependentpricelistsv1"></a> `POST /api/inventory/v1/independent-price-list/list` | [`ListInventoryIndependentPriceListsV1`](#listinventoryindependentpricelistsv1) | [`InventoryV1IndependentPriceListListRequest`](models-independent.md#independentpricelistlistrequest) | [`*IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [200](#listinventoryindependentpricelistsv1-http-200) — Поля `date`, `dateFrom`, `dateTo` и ещё 2 | [400](#listinventoryindependentpricelistsv1-http-400), [401](#listinventoryindependentpricelistsv1-http-401), [403](#listinventoryindependentpricelistsv1-http-403), [405](#listinventoryindependentpricelistsv1-http-405), [429](#listinventoryindependentpricelistsv1-http-429), [500](#listinventoryindependentpricelistsv1-http-500), [502](#listinventoryindependentpricelistsv1-http-502), [504](#listinventoryindependentpricelistsv1-http-504) |
-| <a name="index-updateinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/update` | [`UpdateInventoryIndependentPriceListV1`](#updateinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListUpdateRequest`](models-independent.md#independentpricelistupdaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#updateinventoryindependentpricelistv1-http-200) — Поля `messages`, `priceListId` | [400](#updateinventoryindependentpricelistv1-http-400), [401](#updateinventoryindependentpricelistv1-http-401), [403](#updateinventoryindependentpricelistv1-http-403), [404](#updateinventoryindependentpricelistv1-http-404), [405](#updateinventoryindependentpricelistv1-http-405), [429](#updateinventoryindependentpricelistv1-http-429), [500](#updateinventoryindependentpricelistv1-http-500), [502](#updateinventoryindependentpricelistv1-http-502), [504](#updateinventoryindependentpricelistv1-http-504) |
+| <a name="index-createinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/create` | [`CreateInventoryIndependentPriceListV1`](#createinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListCreateRequest`](models-independent.md#independentpricelistcreaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#createinventoryindependentpricelistv1-http-200) — Fields `messages`, `priceListId` | [400](#createinventoryindependentpricelistv1-http-400), [401](#createinventoryindependentpricelistv1-http-401), [403](#createinventoryindependentpricelistv1-http-403), [405](#createinventoryindependentpricelistv1-http-405), [429](#createinventoryindependentpricelistv1-http-429), [500](#createinventoryindependentpricelistv1-http-500), [502](#createinventoryindependentpricelistv1-http-502), [504](#createinventoryindependentpricelistv1-http-504) |
+| <a name="index-deleteinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/delete` | [`DeleteInventoryIndependentPriceListV1`](#deleteinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListDeleteRequest`](models-independent.md#independentpricelistdeleterequest) | [`*IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [200](#deleteinventoryindependentpricelistv1-http-200) — Fields `priceListId` | [400](#deleteinventoryindependentpricelistv1-http-400), [401](#deleteinventoryindependentpricelistv1-http-401), [403](#deleteinventoryindependentpricelistv1-http-403), [404](#deleteinventoryindependentpricelistv1-http-404), [405](#deleteinventoryindependentpricelistv1-http-405), [429](#deleteinventoryindependentpricelistv1-http-429), [500](#deleteinventoryindependentpricelistv1-http-500), [502](#deleteinventoryindependentpricelistv1-http-502), [504](#deleteinventoryindependentpricelistv1-http-504) |
+| <a name="index-listinventoryindependentpricelistsv1"></a> `POST /api/inventory/v1/independent-price-list/list` | [`ListInventoryIndependentPriceListsV1`](#listinventoryindependentpricelistsv1) | [`InventoryV1IndependentPriceListListRequest`](models-independent.md#independentpricelistlistrequest) | [`*IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [200](#listinventoryindependentpricelistsv1-http-200) — Fields `date`, `dateFrom`, `dateTo` and 2 more | [400](#listinventoryindependentpricelistsv1-http-400), [401](#listinventoryindependentpricelistsv1-http-401), [403](#listinventoryindependentpricelistsv1-http-403), [405](#listinventoryindependentpricelistsv1-http-405), [429](#listinventoryindependentpricelistsv1-http-429), [500](#listinventoryindependentpricelistsv1-http-500), [502](#listinventoryindependentpricelistsv1-http-502), [504](#listinventoryindependentpricelistsv1-http-504) |
+| <a name="index-updateinventoryindependentpricelistv1"></a> `POST /api/inventory/v1/independent-price-list/update` | [`UpdateInventoryIndependentPriceListV1`](#updateinventoryindependentpricelistv1) | [`InventoryV1IndependentPriceListUpdateRequest`](models-independent.md#independentpricelistupdaterequest) | [`*IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [200](#updateinventoryindependentpricelistv1-http-200) — Fields `messages`, `priceListId` | [400](#updateinventoryindependentpricelistv1-http-400), [401](#updateinventoryindependentpricelistv1-http-401), [403](#updateinventoryindependentpricelistv1-http-403), [404](#updateinventoryindependentpricelistv1-http-404), [405](#updateinventoryindependentpricelistv1-http-405), [429](#updateinventoryindependentpricelistv1-http-429), [500](#updateinventoryindependentpricelistv1-http-500), [502](#updateinventoryindependentpricelistv1-http-502), [504](#updateinventoryindependentpricelistv1-http-504) |
 
 ## CreateInventoryIndependentPriceListV1
 
-[К строке в таблице](#index-createinventoryindependentpricelistv1)
+[Back to the operation table](#index-createinventoryindependentpricelistv1)
 
 `POST /api/inventory/v1/independent-price-list/create`
 
-Создаёт данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
+Creates the `independent-price-list` resource in Inventory.IndependentPriceList.
 
 ```go
 CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListCreateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="createinventoryindependentpricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListCreateRequest`](../../models.gen.go#L2118).
+Pass a [`InventoryV1IndependentPriceListCreateRequest`](../../models.gen.go#L2118) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IndependentPriceListCreateRequest`](models-independent.md#independentpricelistcreaterequest).
+The JSON model is [`IndependentPriceListCreateRequest`](models-independent.md#independentpricelistcreaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
-| `defaultDeviationAction` | Данные — значение по умолчанию / `deviation` / `action`. | `string` | необязательное | Значения `DISABLE_GREATER`, `DISABLE`, `NOTIFY`, `NOT_NOTIFY` |
-| `deleteWithSameDate` | Дата — `deletewithsame`. | `boolean` | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IndependentPriceListItemRequest`](models-independent.md#independentpricelistitemrequest) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | optional | — |
+| `defaultDeviationAction` | Data for default / `deviation` / `action`. | `string` | optional | Values `DISABLE_GREATER`, `DISABLE`, `NOTIFY`, `NOT_NOTIFY` |
+| `deleteWithSameDate` | Date for `deletewithsame`. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IndependentPriceListItemRequest`](models-independent.md#independentpricelistitemrequest) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `saveWithErrors` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -57,9 +57,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1IndependentPriceListCreateRequest
@@ -70,36 +70,36 @@ result, err := conn.CreateInventoryIndependentPriceListV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createinventoryindependentpricelistv1-http-200) | Поля `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7062) |
-| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryindependentpricelistv1-http-400"></a> Syrve отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryindependentpricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="createinventoryindependentpricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryindependentpricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryindependentpricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryindependentpricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventoryindependentpricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="createinventoryindependentpricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#createinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7062) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="createinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryindependentpricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryindependentpricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryindependentpricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="createinventoryindependentpricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="createinventoryindependentpricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### CreateInventoryIndependentPriceListV1 HTTP 200
 
-Поля `messages`, `priceListId`.
+Fields `messages`, `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `messages` | See the OpenAPI schema description for details. | array of `string` | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -107,36 +107,36 @@ if err != nil {
 
 ## DeleteInventoryIndependentPriceListV1
 
-[К строке в таблице](#index-deleteinventoryindependentpricelistv1)
+[Back to the operation table](#index-deleteinventoryindependentpricelistv1)
 
 `POST /api/inventory/v1/independent-price-list/delete`
 
-Удаляет данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
+Deletes the `independent-price-list` resource in Inventory.IndependentPriceList.
 
 ```go
 DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListDeleteRequest, timeoutSeconds *int) (*IndependentPriceListDeleteResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="deleteinventoryindependentpricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListDeleteRequest`](../../models.gen.go#L2121).
+Pass a [`InventoryV1IndependentPriceListDeleteRequest`](../../models.gen.go#L2121) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IndependentPriceListDeleteRequest`](models-independent.md#independentpricelistdeleterequest).
+The JSON model is [`IndependentPriceListDeleteRequest`](models-independent.md#independentpricelistdeleterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -144,9 +144,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1IndependentPriceListDeleteRequest
@@ -157,36 +157,36 @@ result, err := conn.DeleteInventoryIndependentPriceListV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryindependentpricelistv1-http-200) | Поля `priceListId` | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L6981) |
-| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryindependentpricelistv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryindependentpricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="deleteinventoryindependentpricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="deleteinventoryindependentpricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryindependentpricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryindependentpricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryindependentpricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteinventoryindependentpricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="deleteinventoryindependentpricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#deleteinventoryindependentpricelistv1-http-200) | Fields `priceListId` | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L6981) |
+| [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="deleteinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="deleteinventoryindependentpricelistv1-http-404"></a> Resource not found (price list). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryindependentpricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="deleteinventoryindependentpricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="deleteinventoryindependentpricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="deleteinventoryindependentpricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="deleteinventoryindependentpricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### DeleteInventoryIndependentPriceListV1 HTTP 200
 
-Поля `priceListId`.
+Fields `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
@@ -194,38 +194,38 @@ if err != nil {
 
 ## ListInventoryIndependentPriceListsV1
 
-[К строке в таблице](#index-listinventoryindependentpricelistsv1)
+[Back to the operation table](#index-listinventoryindependentpricelistsv1)
 
 `POST /api/inventory/v1/independent-price-list/list`
 
-Получает список данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
+Lists the `independent-price-list` resource in Inventory.IndependentPriceList.
 
 ```go
 ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1IndependentPriceListListRequest, timeoutSeconds *int) (*IndependentPriceListListResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="listinventoryindependentpricelistsv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListListRequest`](../../models.gen.go#L2124).
+Pass a [`InventoryV1IndependentPriceListListRequest`](../../models.gen.go#L2124) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IndependentPriceListListRequest`](models-independent.md#independentpricelistlistrequest).
+The JSON model is [`IndependentPriceListListRequest`](models-independent.md#independentpricelistlistrequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `date` | Дата, к которой относится запись или операция. | `string` (`date`) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
+| `date` | Date associated with the record or operation. | `string` (`date`) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -233,9 +233,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1IndependentPriceListListRequest
@@ -246,43 +246,43 @@ result, err := conn.ListInventoryIndependentPriceListsV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryindependentpricelistsv1-http-200) | Поля `date`, `dateFrom`, `dateTo` и ещё 2 | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7032) |
-| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryindependentpricelistsv1-http-400"></a> Syrve отклонила формат, параметры или данные запроса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryindependentpricelistsv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="listinventoryindependentpricelistsv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryindependentpricelistsv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryindependentpricelistsv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryindependentpricelistsv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventoryindependentpricelistsv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventoryindependentpricelistsv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#listinventoryindependentpricelistsv1-http-200) | Fields `date`, `dateFrom`, `dateTo` and 2 more | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7032) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventoryindependentpricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryindependentpricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventoryindependentpricelistsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventoryindependentpricelistsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryindependentpricelistsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventoryindependentpricelistsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventoryindependentpricelistsv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventoryindependentpricelistsv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### ListInventoryIndependentPriceListsV1 HTTP 200
 
-Поля `date`, `dateFrom`, `dateTo` и ещё 2.
+Fields `date`, `dateFrom`, `dateTo` and 2 more.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `date` | Дата, к которой относится запись или операция. | `string` (`date`) | необязательное | — |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IndependentPriceListItem`](models-independent.md#independentpricelistitem) | необязательное | — |
-| `limit` | Верхняя граница числа элементов в одной странице выдачи. | `integer` | необязательное | — |
-| `offset` | Число записей, пропускаемых с начала выборки. Ноль соответствует первой позиции. | `integer` | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
-| `revision` | Версия записи для выгрузки изменений и синхронизации. | `integer` | необязательное | — |
-| `totalCount` | Общее число записей, удовлетворяющих запросу, до разбиения на страницы. | `integer` | необязательное | — |
+| `date` | Date associated with the record or operation. | `string` (`date`) | optional | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IndependentPriceListItem`](models-independent.md#independentpricelistitem) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {
@@ -298,41 +298,41 @@ if err != nil {
 
 ## UpdateInventoryIndependentPriceListV1
 
-[К строке в таблице](#index-updateinventoryindependentpricelistv1)
+[Back to the operation table](#index-updateinventoryindependentpricelistv1)
 
 `POST /api/inventory/v1/independent-price-list/update`
 
-Обновляет данные ресурса `independent-price-list` в группе «Inventory.IndependentPriceList».
+Updates the `independent-price-list` resource in Inventory.IndependentPriceList.
 
 ```go
 UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1IndependentPriceListUpdateRequest, timeoutSeconds *int) (*IndependentPriceListSaveResponse, error)
 ```
 
-`Authorization: Bearer …` добавляет `Connection`.
+`Connection` sets `Authorization: Bearer …`.
 
-`Timeout` — необязательный заголовок в секундах. При `nil` SDK отправляет 15.
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
 <a name="updateinventoryindependentpricelistv1-request"></a>
 
-### Тело запроса
+### Request body
 
-Тип аргумента `request` — [`InventoryV1IndependentPriceListUpdateRequest`](../../models.gen.go#L2127).
+Pass a [`InventoryV1IndependentPriceListUpdateRequest`](../../models.gen.go#L2127) as `request`.
 
-OpenAPI требует JSON-тело.
+OpenAPI requires a JSON body.
 
-Модель JSON — [`IndependentPriceListUpdateRequest`](models-independent.md#independentpricelistupdaterequest).
+The JSON model is [`IndependentPriceListUpdateRequest`](models-independent.md#independentpricelistupdaterequest).
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `dateFrom` | Начальная граница периода. | `string` (`date`) | необязательное | — |
-| `dateTo` | Конечная граница периода. | `string` (`date`) | необязательное | — |
-| `defaultDeviationAction` | Данные — значение по умолчанию / `deviation` / `action`. | `string` | необязательное | Значения `DISABLE_GREATER`, `DISABLE`, `NOTIFY`, `NOT_NOTIFY` |
-| `items` | Элементы коллекции. Формат одного элемента задаёт вложенная модель. | массив [`IndependentPriceListItemRequest`](models-independent.md#independentpricelistitemrequest) | необязательное | — |
-| `organizationId` | Идентификатор организации, в рамках которой выполняется запрос или хранится запись. См. [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
-| `saveWithErrors` | Подробности приведены в описании схемы OpenAPI. | `boolean` | необязательное | — |
+| `dateFrom` | Start of the requested date range. | `string` (`date`) | optional | — |
+| `dateTo` | End of the requested date range. | `string` (`date`) | optional | — |
+| `defaultDeviationAction` | Data for default / `deviation` / `action`. | `string` | optional | Values `DISABLE_GREATER`, `DISABLE`, `NOTIFY`, `NOT_NOTIFY` |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IndependentPriceListItemRequest`](models-independent.md#independentpricelistitemrequest) | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
+| `saveWithErrors` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 
-### Пример тела
+### Example body
 
 ```json
 {
@@ -340,9 +340,9 @@ OpenAPI требует JSON-тело.
 }
 ```
 
-### Вызов
+### Go example
 
-`requestJSON` содержит JSON из примера. Замените демонстрационные значения на данные вашей организации.
+Set `requestJSON` to the example JSON with values for your organization.
 
 ```go
 var request syrvecloud.InventoryV1IndependentPriceListUpdateRequest
@@ -353,37 +353,37 @@ result, err := conn.UpdateInventoryIndependentPriceListV1(ctx, request, nil)
 if err != nil {
     return err
 }
-// Здесь можно работать с result.
+// Use result here.
 ```
 
-### Ответы
+### Responses
 
-| HTTP | Когда приходит | Тело ответа Syrve | Результат Go |
+| HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryindependentpricelistv1-http-200) | Поля `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7062) |
-| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryindependentpricelistv1-http-400"></a> Syrve отклонила входные данные или содержимое прайс-листа. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryindependentpricelistv1-http-401"></a> Токен отсутствует, недействителен или просрочен, либо API-ключу ограничили доступ. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryindependentpricelistv1-http-403"></a> Переданная организация недоступна с текущим API-ключом. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [404 Not Found](../errors.md#http-404) | <a name="updateinventoryindependentpricelistv1-http-404"></a> Не найдена сущность «прайс-лист». Проверьте идентификатор и организацию. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryindependentpricelistv1-http-405"></a> HTTP-метод не поддерживается для этого маршрута. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryindependentpricelistv1-http-429"></a> Превышен лимит частоты вызовов. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryindependentpricelistv1-http-500"></a> Внутренний сбой Syrve Cloud. Точную причину уточняйте по данным ошибки. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventoryindependentpricelistv1-http-502"></a> Ошибка шлюза или внутреннего сервиса Syrve. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
-| [504 Gateway Timeout](../errors.md#http-504) | <a name="updateinventoryindependentpricelistv1-http-504"></a> Шлюз не дождался ответа внутреннего сервиса. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` и [`*APIError`](../errors.md#поля-apierror) |
+| [200 OK](#updateinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7062) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="updateinventoryindependentpricelistv1-http-404"></a> Resource not found (price list). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryindependentpricelistv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryindependentpricelistv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryindependentpricelistv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventoryindependentpricelistv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="updateinventoryindependentpricelistv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
-Таблица перечисляет статусы из OpenAPI для маршрута. `Connection` обрабатывает и другие ответы вне `2xx` как [`APIError`](../errors.md#поля-apierror).
-[Как проверить `err` и что происходит при неожиданном ответе](../errors.md#как-читать-результат).
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
 
 #### UpdateInventoryIndependentPriceListV1 HTTP 200
 
-Поля `messages`, `priceListId`.
+Fields `messages`, `priceListId`.
 
-| JSON-поле | Назначение | Тип | Наличие | Ограничения |
+| JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `messages` | Подробности приведены в описании схемы OpenAPI. | массив `string` | необязательное | — |
-| `priceListId` | Идентификатор — цена / `list`. | `string` (`uuid`) | необязательное | — |
+| `messages` | See the OpenAPI schema description for details. | array of `string` | optional | — |
+| `priceListId` | ID of price / `list`. | `string` (`uuid`) | optional | — |
 
-Пример структуры JSON. Значения демонстрационные.
+The following JSON uses example values.
 
 ```json
 {}
