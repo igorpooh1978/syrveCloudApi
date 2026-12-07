@@ -1,16 +1,25 @@
 # Changelog
 
-## Unreleased
+## v0.2.0
 
 ### Added
 
-- `IterNomenclatureProductsV2` and `ListAllNomenclatureProductsV2` paginate the catalog and retry the current page on HTTP 429 using Retry-After.
-- Typed page iterators for operations with pagination limits, including loyalty routes. Single-array responses also have `ListAll…` methods where appropriate.
-- Per-route limits reference with links to requests, responses, examples, and stopping conditions.
+- Typed page iterators for 46 active and 3 deprecated routes. They support offsets, page numbers, and loyalty transaction cursors, and preserve complete responses.
+- `IterNomenclatureProductsV2` for processing catalog products one at a time and `ListAllNomenclatureProductsV2` for collecting them into a slice. Other suitable routes also have `ListAll…` methods.
+- An English pagination limits reference with per-route request and response fields, stopping conditions, and examples. The README, AGENTS.md, and SDK skill link to it.
 
 ### Changed
 
-- The reference and OpenAPI check include recognized pagination limits from field descriptions.
+- Page iterators share an HTTP 429 retry policy. They retry the same page according to `Retry-After`, the retry budget, and the context deadline.
+- The reference and scheduled OpenAPI check include recognized pagination limits from field descriptions.
+
+### Deprecated
+
+- Pagination wrappers for `/api/inventory/v1/stores/list`, `/api/nomenclature/v1/group/list`, and `/api/nomenclature/v1/product/list` carry the API provider's deprecation markers. Use the corresponding v2 routes for new integrations.
+
+### Removed
+
+- None.
 
 ## v0.1.0
 

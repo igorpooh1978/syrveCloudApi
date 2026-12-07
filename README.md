@@ -3,7 +3,7 @@
 A Go 1.27.4 SDK for Syrve Cloud EU. It provides typed methods for all 420 operations in the published API, manages tokens per API key, and returns structured HTTP errors.
 
 ~~~bash
-go get github.com/igorpooh1978/syrveCloudApi@v0.1.0
+go get github.com/igorpooh1978/syrveCloudApi@v0.2.0
 ~~~
 
 ~~~go
