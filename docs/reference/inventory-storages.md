@@ -66,6 +66,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listinventorystoragesv2-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max unspecified, `0` means unlimited, SDK starts at 100.
+
+`offset` advances by the number of records in `stores`. The iterator stops on an empty page.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterInventoryStoragesV2Pages(ctx context.Context, request InventoryV2StoragesListRequest, timeoutSeconds *int) iter.Seq2[*StorageListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryStoragesV2Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Stores != nil {
+        fmt.Println(len(*page.Stores))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryStoragesV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

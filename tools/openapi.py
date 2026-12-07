@@ -10,7 +10,8 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-from reference import connection_name, describe_operations, generate_methods, generate_reference, write_reference
+from pagination import describe_pagination, doc_section, generate_index, generate_pagination
+from reference import connection_name, describe_operations, generate_methods, generate_reference, tag_slug, write_reference
 from semantics import pagination_limits
 from type_names import generate_aliases, package_symbols, public_aliases
 
@@ -203,10 +204,20 @@ def generate(spec, state):
         alias_code = generate_aliases(aliases)
         operations = describe_operations(spec, state, code, aliases)
         methods_code = generate_methods(operations)
-        index, reference = generate_reference(operations, spec, state, code, alias_code.decode("utf-8"), aliases)
+        pages = describe_pagination(spec, operations, code, aliases)
+        page_sections = {route: doc_section(page) for route, page in pages.items()}
+        pagination_code = generate_pagination(pages)
+        index, reference = generate_reference(operations, spec, state, code, alias_code.decode("utf-8"), aliases, page_sections)
+        pagination_links = {
+            op.route: (op.name, f"{tag_slug(next(iter(op.tags), 'Other'))}.md#{op.name.lower()}")
+            for op in operations
+        }
+        pagination_index = generate_index(pages, pagination_links)
         (ROOT / "api.gen.go").write_bytes(generated.read_bytes())
     alias_file.write_bytes(alias_code)
     (ROOT / "methods.gen.go").write_bytes(methods_code)
+    (ROOT / "pagination.gen.go").write_bytes(pagination_code)
+    (ROOT / "docs" / "pagination-methods.md").write_text(pagination_index, encoding="utf-8", newline="\n")
     write_reference(index, reference)
     BASELINE.write_text(json.dumps(state, indent=2, sort_keys=True, ensure_ascii=False) + "\n",
                         encoding="utf-8", newline="\n")

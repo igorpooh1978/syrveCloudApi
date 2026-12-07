@@ -161,6 +161,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listemployeespositionsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · max 1000, API default 50, SDK starts at 50.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterEmployeesPositionsV1Pages(ctx context.Context, request EmployeesV1PositionsListRequest, timeoutSeconds *int) iter.Seq2[*ListPositionsResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterEmployeesPositionsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllEmployeesPositionsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |

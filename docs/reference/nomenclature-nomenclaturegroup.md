@@ -282,6 +282,43 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="listnomenclaturegroupsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `groups`. The iterator stops on an empty page.
+
+~~~go
+IterNomenclatureGroupsV1Pages(ctx context.Context, request NomenclatureV1GroupListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureGroupListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureGroupsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Groups != nil {
+        fmt.Println(len(*page.Groups))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureGroupsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
@@ -768,6 +805,43 @@ if err != nil {
 }
 // Use result here.
 ```
+
+<a name="listnomenclaturegroupsv2-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, SDK starts at 100.
+
+`offset` advances by the number of records in `groups`. The iterator stops on an empty page.
+
+~~~go
+IterNomenclatureGroupsV2Pages(ctx context.Context, request NomenclatureV2GroupListRequest, timeoutSeconds *int) iter.Seq2[*NomenclatureGroupListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterNomenclatureGroupsV2Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Groups != nil {
+        fmt.Println(len(*page.Groups))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllNomenclatureGroupsV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
 
 ### Responses
 

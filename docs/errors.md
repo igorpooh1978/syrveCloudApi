@@ -88,6 +88,8 @@ Syrve reports a locked key or resource. Check the error details and current reco
 
 ### HTTP 429
 
+[Page iterators](pagination-methods.md) retry the current page according to `Retry-After`. Direct SDK methods return the error to the caller.
+
 A rate limit was exceeded. Reduce request frequency and honor `RetryAfter` when present.
 
 ### HTTP 500

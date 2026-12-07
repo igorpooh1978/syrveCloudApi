@@ -27,15 +27,20 @@ func (transport catalogTransport) RoundTrip(req *http.Request) (*http.Response, 
 
 func catalogConnection(t *testing.T, handler http.HandlerFunc) *sdk.Connection {
 	t.Helper()
+	return paginationConnection(t, "/api/nomenclature/v2/product/list", handler)
+}
+
+func paginationConnection(t *testing.T, path string, handler http.HandlerFunc) *sdk.Connection {
+	t.Helper()
 	conn, err := sdk.Connect(t.Context(), sdk.Config{
 		AppID: appID, ClientSecret: "example-secret", APIKey: "example-key",
 		Transport: catalogTransport(func(w http.ResponseWriter, r *http.Request) {
 			switch r.URL.Path {
 			case "/api/v2/access_token":
 				sendToken(w, "example-token")
-			case "/api/nomenclature/v2/product/list":
+			case path:
 				if r.Header.Get("Authorization") != "Bearer example-token" {
-					t.Error("catalog request did not carry the session token")
+					t.Error("paginated request did not carry the session token")
 				}
 				handler(w, r)
 			default:

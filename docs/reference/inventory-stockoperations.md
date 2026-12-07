@@ -78,6 +78,44 @@ if err != nil {
 // Use result here.
 ```
 
+<a name="calculateinventorystockoperationsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 0, max 10000, API default 1000, `0` returns the total only, SDK starts at 1000.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+An explicit unlimited or count-only value makes one page request. The SDK's default page size is used when the limit is omitted.
+
+~~~go
+IterCalculateInventoryStockOperationsV1Pages(ctx context.Context, request InventoryV1StockOperationsCalculateRequest, timeoutSeconds *int) iter.Seq2[*StockOperationsCalculateResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterCalculateInventoryStockOperationsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllCalculateInventoryStockOperationsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
 ### Responses
 
 | HTTP | Condition | Syrve response body | Go result |
