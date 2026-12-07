@@ -3,7 +3,7 @@
 - Start with the [README](README.md), [operation index](docs/operations.md), and [Syrve Cloud SDK skill](.agents/skills/syrve-cloud-sdk/SKILL.md). Use the operation page to verify the SDK signature, fields, examples, and HTTP responses.
 - Verify methods, paths, required fields, status codes, and deprecations against the [Syrve Cloud EU OpenAPI source](https://api-eu.syrve.live/api-docs/docs).
 - Use one `Connection` per API key. For tokens that must survive a restart, use the [Redis or Memcached example](docs/token-store.md). Use the full `TokenScope` and return a zero token on a cache miss. The SDK refreshes and retries typed requests once after a 401. Keep secrets out of logs, fixtures, and examples.
-- Check each request's `limit`, `offset`, and array size constraints before bulk reads. See [pagination and HTTP 429](docs/pagination.md).
+- Use `IterNomenclatureProductsV2` or `ListAllNomenclatureProductsV2` to read the product catalog. Check each request's `limit`, `offset`, and array size constraints before bulk reads. See [pagination and HTTP 429](docs/pagination.md).
 - Regenerate `api.gen.go`, `methods.gen.go`, `models.gen.go`, and the reference with `python tools/openapi.py generate`. Follow the [maintenance guide](docs/maintenance.md). Use local TLS fixtures in `test/contract`. Confirm the organization and allowed operations before using a live Syrve environment.
 - Write documentation, issues, pull requests, maintenance reports, and release notes in English.
 

@@ -4,6 +4,7 @@
 
 ### Added
 
+- `IterNomenclatureProductsV2` and `ListAllNomenclatureProductsV2` paginate the catalog and retry the current page on HTTP 429 using Retry-After.
 - Example of product catalog pagination and HTTP 429 handling.
 
 ### Changed
