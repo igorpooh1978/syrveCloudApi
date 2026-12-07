@@ -6,7 +6,7 @@ from pathlib import Path
 import re
 import subprocess
 
-from semantics import ASYNC_CREATES, STATUS_NOTES, field_description, response_condition
+from semantics import ASYNC_CREATES, STATUS_NOTES, field_description, pagination_limits, response_condition
 from type_names import preferred_type
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -325,6 +325,15 @@ def field_table(schema, schemas, positions, schema_names, model_links, operation
         for key in ("default", "minLength", "maxLength", "minimum", "maximum", "minItems", "maxItems", "pattern"):
             if key in info:
                 constraints.append(inline_code(f"{key}={info[key]}"))
+        for key, value in pagination_limits(field, info).items():
+            if key == "unlimited":
+                constraints.append(f"`{value}` means no page size limit")
+            elif key == "omittedUnlimited":
+                constraints.append("Omitting this field means no page size limit")
+            elif key == "countOnly":
+                constraints.append(f"`{value}` returns only `totalCount`")
+            else:
+                constraints.append(inline_code(f"{key}={value}"))
         type_name = wire_type(info, positions, schema_names, model_links)
         meaning = field_description(field, info, model, route, operation_links)
         lines.append(f"| {inline_code(field)} | {meaning} | {type_name} | {presence} | {', '.join(constraints) or '—'} |")
@@ -487,9 +496,11 @@ def request_example(schema, schemas):
     sample = model_example(schema, schemas)
     if isinstance(sample, dict):
         _, props = schema_properties(schema, schemas)
-        for key, value in (("organizationIds", [DEMO_UUID]), ("limit", 10)):
-            if key in props and key not in sample:
-                sample[key] = value
+        if "organizationIds" in props and "organizationIds" not in sample:
+            sample["organizationIds"] = [DEMO_UUID]
+        if "limit" in props and "limit" not in sample:
+            rule = pagination_limits("limit", props["limit"]) | props["limit"]
+            sample["limit"] = max(rule.get("minimum", 0), min(10, rule.get("maximum", 10)))
         if not sample and "organizationId" in props:
             sample["organizationId"] = DEMO_UUID
     return json.dumps(sample, indent=2, ensure_ascii=False)
@@ -500,6 +511,8 @@ def operation_doc(op, schemas, positions, schema_names, model_links, operation_l
     response_codes = op.spec["responses"]
     lines = [f"## {op.name}", "", f"[Back to the operation table](#{index_anchor(op)})", "",
              f"`{op.route}`", "", operation_purpose(op), ""]
+    if op.route == "POST /api/nomenclature/v2/product/list":
+        lines.extend(["[Pagination example and HTTP 429 handling](../pagination.md).", ""])
     if op.deprecated:
         lines.extend(["Syrve has deprecated this operation.", ""])
     lines.extend(["```go", f"{op.name}({op.go_params()}) {op.go_result()}", "```", ""])

@@ -21,8 +21,8 @@ OpenAPI `ContainerListRequest`. Go [`ContainerListRequest`](../../api.gen.go#L33
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesContainerFilter`](models-internal-entities-container.md#internal-entities-container-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 Used by
 
@@ -35,8 +35,8 @@ OpenAPI `ContainerListResponse`. Go [`ContainerListResponse`](../../api.gen.go#L
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`Container`](models-container.md#container) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by

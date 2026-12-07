@@ -72,7 +72,7 @@ OpenAPI `internal_attendance.AttendanceListRequest`. Go [`AttendanceAttendanceLi
 | `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
 | `endAt` | When the interval ends. | `string` | required | — |
 | `isClosed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 | `shouldIncludePaymentDetails` | Controls `include` / payment / `details`. | `boolean` | optional | — |
@@ -89,7 +89,7 @@ OpenAPI `internal_attendance.AttendanceListResponse`. Go [`AttendanceAttendanceL
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
@@ -143,7 +143,7 @@ OpenAPI `internal_attendance.AttendanceTypeListResponse`. Go [`AttendanceAttenda
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 

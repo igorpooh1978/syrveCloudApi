@@ -221,8 +221,8 @@ The JSON model is [`IndependentPriceListListRequest`](models-independent.md#inde
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `date` | Date associated with the record or operation. | `string` (`date`) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
 
 ### Example body

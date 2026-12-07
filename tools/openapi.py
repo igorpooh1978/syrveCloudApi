@@ -11,6 +11,7 @@ import urllib.request
 from pathlib import Path
 
 from reference import connection_name, describe_operations, generate_methods, generate_reference, write_reference
+from semantics import pagination_limits
 from type_names import generate_aliases, package_symbols, public_aliases
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -61,6 +62,20 @@ def operation_name(path, method, operations):
     return name
 
 
+def pagination_snapshot(node, path=()):
+    if isinstance(node, dict):
+        for field, info in node.get("properties", {}).items():
+            limits = pagination_limits(field, info)
+            if limits:
+                yield "/".join((*path, "properties", field)), limits
+        for key, value in node.items():
+            if key not in PROSE:
+                yield from pagination_snapshot(value, (*path, key))
+    elif isinstance(node, list):
+        for index, value in enumerate(node):
+            yield from pagination_snapshot(value, (*path, str(index)))
+
+
 def snapshot(spec):
     operations = {}
     seen = set()
@@ -96,6 +111,7 @@ def snapshot(spec):
         "source": UPSTREAM,
         "openapi": spec["openapi"],
         "operations": operations,
+        "pagination": dict(pagination_snapshot({"schemas": schemas, "paths": spec["paths"]})),
         "schemas": {name: fingerprint(contract_node(schema)) for name, schema in schemas.items()},
         "webhooks": {
             name: fingerprint(contract_node(schema))
@@ -202,8 +218,8 @@ def compare(state):
     if previous["openapi"] != state["openapi"]:
         print(f'OpenAPI version: {previous["openapi"]} -> {state["openapi"]}')
         changed = True
-    for kind in ("operations", "schemas", "webhooks"):
-        old, new = previous[kind], state[kind]
+    for kind in ("operations", "schemas", "webhooks", "pagination"):
+        old, new = previous.get(kind, {}), state[kind]
         for name in sorted(new.keys() - old.keys()):
             note = " (deprecated)" if kind == "operations" and new[name]["deprecated"] else ""
             print(f"+ {kind}: {name}{note}")
@@ -225,7 +241,8 @@ def compare(state):
                 before = {key: value for key, value in before.items() if key != "deprecated"}
                 after = {key: value for key, value in after.items() if key != "deprecated"}
             if before != after:
-                print(f"~ {kind}: {name}")
+                detail = f" ({before} -> {after})" if kind == "pagination" else ""
+                print(f"~ {kind}: {name}{detail}")
                 changed = True
     if not changed:
         print(f'No contract changes ({len(state["operations"])} operations, '

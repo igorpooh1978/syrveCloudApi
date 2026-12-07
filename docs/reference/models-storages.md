@@ -11,7 +11,7 @@ OpenAPI `StoragesListRequest`. Go [`StoragesListRequest`](../../api.gen.go#L1284
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`FilterCondition`](models-filter.md#filtercondition) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
 Used by

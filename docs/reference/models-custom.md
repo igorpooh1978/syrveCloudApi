@@ -21,8 +21,8 @@ OpenAPI `CustomCategoryListRequest`. Go [`CustomCategoryListRequest`](../../api.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesCustomCategoryFilter`](models-internal-entities-custom-category.md#internal-entities-custom-category-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 Used by
 
@@ -35,8 +35,8 @@ OpenAPI `CustomCategoryListResponse`. Go [`CustomCategoryListResponse`](../../ap
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`CustomCategory`](models-custom.md#customcategory) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by

@@ -218,7 +218,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRequest
 | --- | --- | --- | --- | --- |
 | `dateFrom` | Start of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
 | `dateTo` | End of the requested date range. OpenAPI specifies UTC. | `string` (`yyyy-MM-dd HH:mm:ss.fff`) | optional, nullable | — |
-| `limit` | Maximum number of records on a page. | `integer` (`int32`) | optional, nullable | — |
+| `limit` | Maximum number of records on a page. | `integer` (`int32`) | optional, nullable | `default=50` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` (`int32`) | optional, nullable | — |
 | `operatorIds` | IDs of `operator`. | array of `string` (`uuid`) | optional, nullable | — |
 | `orderTypeIds` | IDs of order / type. | array of `string` (`uuid`) | optional, nullable | — |

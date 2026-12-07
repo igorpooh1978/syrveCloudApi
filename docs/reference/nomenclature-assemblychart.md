@@ -1658,8 +1658,8 @@ The JSON model is [`AssemblyChartListRequestV3`](models-assembly.md#assemblychar
 | `includeDeletedProducts` | Includes deleted / `products`. | `boolean` | optional | — |
 | `includePreparedCharts` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `knownRevision` | Revision of `known`. | `integer` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `<=0` means no page size limit, Omitting this field means no page size limit |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0` |
 
 ### Example body
 

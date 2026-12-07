@@ -132,7 +132,7 @@ The JSON model is [`AccountingCategoryListRequest`](models-accounting.md#account
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
@@ -309,7 +309,7 @@ The JSON model is [`ConceptionListRequest`](models-conception.md#conceptionlistr
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
@@ -487,7 +487,7 @@ The JSON model is [`MeasureUnitListRequest`](models-measure.md#measureunitlistre
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 
@@ -664,7 +664,7 @@ The JSON model is [`PaymentTypeListRequest`](models-payment.md#paymenttypelistre
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `0` means no page size limit |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
 

@@ -11,7 +11,7 @@ OpenAPI `AttendanceTypeListRequest`. Go [`AttendanceTypeListRequest`](../../api.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
 Used by

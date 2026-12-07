@@ -210,8 +210,8 @@ The JSON model is [`NomenclatureCategoryListRequest`](models-nomenclature.md#nom
 | --- | --- | --- | --- | --- |
 | `ids` | See the OpenAPI schema description for details. | array of `string` (`uuid`) | optional | — |
 | `includeDeleted` | Whether to include deleted records. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `<=0` means no page size limit |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -259,8 +259,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`NomenclatureCategoryResponse`](models-nomenclature.md#nomenclaturecategoryresponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `<=0` means no page size limit |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.

@@ -323,8 +323,8 @@ The JSON model is [`NomenclatureProductListRequest`](models-nomenclature.md#nome
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Catalog filters. A record must satisfy every supplied condition. | array of [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -371,8 +371,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Product records returned for this page. | array of [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.
@@ -1036,6 +1036,8 @@ The following JSON uses example values.
 
 Lists catalog products using filters and pagination. Use the returned IDs to address individual products.
 
+[Pagination example and HTTP 429 handling](../pagination.md).
+
 ```go
 ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductListRequest, timeoutSeconds *int) (*NomenclatureProductListResponse, error)
 ```
@@ -1057,8 +1059,8 @@ The JSON model is [`NomenclatureProductListRequest`](models-nomenclature.md#nome
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Catalog filters. A record must satisfy every supplied condition. | array of [`NomenclatureProductV2Filter`](models-internal-document-nomenclature-product-v2.md#internal-document-nomenclature-product-v2-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 ### Example body
 
@@ -1105,8 +1107,8 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Product records returned for this page. | array of [`NomenclatureProductResponse`](models-nomenclature.md#nomenclatureproductresponse) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 The following JSON uses example values.

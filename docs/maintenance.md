@@ -24,6 +24,8 @@ go test -race -shuffle=on ./...
 
 Review required and nullable fields, success and error schemas, operation tags, and supported auth headers. Make the same changes to examples and cross-links. Keep deprecated operations while they remain in OpenAPI. The SDK session supplies the Authorization header for protected operations.
 
+The check also tracks recognized `limit` and `offset` constraints from OpenAPI descriptions. Changes appear under `pagination`. Verify the limits of each method and handle request-rate limits separately from page size.
+
 ## Daily check
 
 The Codex schedule compares the Syrve Cloud EU contract daily. Before changing files, fetch the remote default branch and check relevant issues, pull requests, and task branches. Record the active issue, owner, branch, environment, and baseline SHA. Keep all generated code, reference, examples, and release notes in one pull request per issue.

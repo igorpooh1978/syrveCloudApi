@@ -44,7 +44,7 @@ The JSON model is [`AttendanceTypeListRequest`](models-attendance.md#attendancet
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 
 ### Example body
@@ -94,7 +94,7 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceTypeItem`](models-internal-attendance.md#internal-attendance-attendancetypeitem) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
@@ -431,7 +431,7 @@ The JSON model is [`AttendanceAttendanceListRequest`](models-internal-attendance
 | `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
 | `endAt` | When the interval ends. | `string` | required | — |
 | `isClosed` | See the OpenAPI schema description for details. | `boolean` | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 | `shouldIncludePaymentDetails` | Controls `include` / payment / `details`. | `boolean` | optional | — |
@@ -487,7 +487,7 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`AttendanceAttendanceResponse`](models-internal-attendance.md#internal-attendance-attendanceresponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 

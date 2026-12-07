@@ -248,7 +248,7 @@ The JSON model is [`ScheduleScheduleListRequest`](models-internal-schedule.md#in
 | `dateFrom` | Start of the requested date range. | `string` (`date`) | required | — |
 | `dateTo` | End of the requested date range. | `string` (`date`) | required | — |
 | `employeeIds` | IDs of employee. | array of `string` (`uuid`) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
 | `withPaymentDetails` | Flag for `with` / payment / `details`. | `boolean` | optional | — |
@@ -306,7 +306,7 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
@@ -352,7 +352,7 @@ The JSON model is [`ScheduleScheduleTypeListRequest`](models-internal-schedule.m
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional | — |
 
@@ -406,7 +406,7 @@ List in `items`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ScheduleScheduleTypeResponse`](models-internal-schedule.md#internal-schedule-scheduletyperesponse) | optional | — |
-| `limit` | Maximum number of records on a page. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 

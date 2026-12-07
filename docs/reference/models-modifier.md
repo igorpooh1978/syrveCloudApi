@@ -45,8 +45,8 @@ OpenAPI `ModifierSchemaListRequest`. Go [`ModifierSchemaListRequest`](../../api.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `filters` | Conditions that select records. | array of [`EntitiesModifierSchemaFilter`](models-internal-entities-modifier-schema.md#internal-entities-modifier-schema-filter) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 
 Used by
 
@@ -59,8 +59,8 @@ OpenAPI `ModifierSchemaListResponse`. Go [`ModifierSchemaListResponse`](../../ap
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ModifierSchema`](models-modifier.md#modifierschema) | optional | — |
-| `limit` | Maximum number of records on a page. Allowed range: 1 to 1000. | `integer` | optional | — |
-| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
 | `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
 
 Used by

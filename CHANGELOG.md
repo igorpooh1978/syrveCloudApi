@@ -1,5 +1,15 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Example of product catalog pagination and HTTP 429 handling.
+
+### Changed
+
+- The reference and OpenAPI check include recognized pagination limits from field descriptions.
+
 ## v0.1.0
 
 ### Added

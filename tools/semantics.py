@@ -523,6 +523,38 @@ def reference_targets(field, description, route):
     return dict.fromkeys(target for target in targets if target != route)
 
 
+def pagination_limits(field, schema):
+    """Extract numeric and explicit zero-value pagination rules from OpenAPI prose."""
+    if field.lower() not in {"limit", "offset", "pagesize", "perpage"}:
+        return {}
+    description = unescape(schema.get("description", "") or "").lower().replace("\x60", "")
+    values = {}
+    bounds = re.search(r"\b(?:from\s+|allowed values:\s*)(\d+)\s+to\s+(\d+)\b"
+                       r"|\b(\d+)\s*(?:\.\.|[-–])\s*(\d+)\b", description)
+    if bounds:
+        low, high = (group for group in bounds.groups() if group is not None)
+        values.update(minimum=int(low), maximum=int(high))
+    else:
+        ceiling = re.search(r"\bmax(?:imum)?\s*:?\s*(\d+)\b", description)
+        if ceiling:
+            values["maximum"] = int(ceiling[1])
+    default = re.search(r"\bdefault(?:s to| value)?\s*:?\s*(\d+)\b|\b(\d+)\s+by default\b", description)
+    if default:
+        values["default"] = int(default[1] or default[2])
+    if field.lower() == "offset" and re.search(r"\b(?:0-based|non-negative)\b", description):
+        values["minimum"] = 0
+    if "no limit" in description:
+        if re.search(r"(?:<=|≤)\s*0\b", description):
+            values["unlimited"] = "<=0"
+        elif re.search(r"\b0\s*=\s*no limit\b", description):
+            values["unlimited"] = "0"
+        if "not set" in description:
+            values["omittedUnlimited"] = True
+    if re.search(r"\b0 returns only totalcount\b", description):
+        values["countOnly"] = 0
+    return {key: value for key, value in values.items() if key not in schema}
+
+
 def field_description(field, schema, model, route, operation_links=None, link_prefix=""):
     description = unescape(schema.get("description", "") or "")
     meaning = ROUTE_FIELDS.get((route, field))
@@ -533,7 +565,7 @@ def field_description(field, schema, model, route, operation_links=None, link_pr
     # Extract factual notes from the vendor text while keeping the wording here
     # original and retaining the exact values, units, and integration links.
     allowed_range = re.search(r"allowed values:\s*(\d+)\s+to\s+(\d+)", description, re.I)
-    if allowed_range:
+    if allowed_range and not pagination_limits(field, schema):
         meaning += f" Allowed range: {allowed_range[1]} to {allowed_range[2]}."
     if field in {"width", "height"} and re.search(r"\bin px\b|\bin pixels\b", description, re.I):
         meaning += " Measured in pixels."
