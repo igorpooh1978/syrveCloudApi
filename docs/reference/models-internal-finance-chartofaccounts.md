@@ -6,7 +6,7 @@
 
 ## internal-finance-chartofaccounts-chartofaccount
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`FinanceChartofaccountsChartOfAccount`](../../models.gen.go#L1572).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`FinanceChartofaccountsChartOfAccount`](../../models.gen.go#L1662).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ OpenAPI `internal_finance_chartofaccounts.ChartOfAccount`. Go [`FinanceChartofac
 
 ## internal-finance-chartofaccounts-chartofaccountslistrequest
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`FinanceChartofaccountsChartOfAccountsListRequest`](../../models.gen.go#L1575).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListRequest`. Go [`FinanceChartofaccountsChartOfAccountsListRequest`](../../models.gen.go#L1665).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Used by
 
 ## internal-finance-chartofaccounts-chartofaccountslistresponse
 
-OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1578).
+OpenAPI `internal_finance_chartofaccounts.ChartOfAccountsListResponse`. Go [`FinanceChartofaccountsChartOfAccountsListResponse`](../../models.gen.go#L1668).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

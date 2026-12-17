@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-address-citiesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`ContractsAddressCitiesRequest`](../../models.gen.go#L60).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesRequest`. Go [`ContractsAddressCitiesRequest`](../../models.gen.go#L66).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,11 +19,11 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-citiesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`ContractsAddressCitiesResponse`](../../models.gen.go#L63).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.CitiesResponse`. Go [`ContractsAddressCitiesResponse`](../../models.gen.go#L69).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 Used by
@@ -32,7 +32,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-city
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`ContractsAddressCity`](../../models.gen.go#L66).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`ContractsAddressCity`](../../models.gen.go#L72).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.City`. Go [`ContractsAddressC
 
 ## iikotransport-publicapi-contracts-address-region
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`ContractsAddressRegion`](../../models.gen.go#L75).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`ContractsAddressRegion`](../../models.gen.go#L81).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.Region`. Go [`ContractsAddres
 
 ## iikotransport-publicapi-contracts-address-regionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`ContractsAddressRegionsRequest`](../../models.gen.go#L81).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsRequest`. Go [`ContractsAddressRegionsRequest`](../../models.gen.go#L87).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -68,12 +68,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-regionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`ContractsAddressRegionsResponse`](../../models.gen.go#L84).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.RegionsResponse`. Go [`ContractsAddressRegionsResponse`](../../models.gen.go#L90).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -81,7 +81,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-street
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`ContractsAddressStreet`](../../models.gen.go#L87).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`ContractsAddressStreet`](../../models.gen.go#L93).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.Street`. Go [`ContractsAddres
 
 ## iikotransport-publicapi-contracts-address-streetbyid
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`ContractsAddressStreetById`](../../models.gen.go#L90).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`ContractsAddressStreetById`](../../models.gen.go#L96).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetById`. Go [`ContractsAd
 
 ## iikotransport-publicapi-contracts-address-streetsbycityrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`ContractsAddressStreetsByCityRequest`](../../models.gen.go#L93).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest`. Go [`ContractsAddressStreetsByCityRequest`](../../models.gen.go#L99).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -119,7 +119,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-streetsbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`ContractsAddressStreetsByIdRequest`](../../models.gen.go#L96).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdRequest`. Go [`ContractsAddressStreetsByIdRequest`](../../models.gen.go#L102).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -133,7 +133,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-streetsbyidresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`ContractsAddressStreetsByIdResponse`](../../models.gen.go#L99).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsByIdResponse`. Go [`ContractsAddressStreetsByIdResponse`](../../models.gen.go#L105).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-address-streetsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`ContractsAddressStreetsResponse`](../../models.gen.go#L102).
+OpenAPI `iikoTransport.PublicApi.Contracts.Address.StreetsResponse`. Go [`ContractsAddressStreetsResponse`](../../models.gen.go#L108).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

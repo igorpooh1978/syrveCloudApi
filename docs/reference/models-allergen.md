@@ -6,7 +6,7 @@
 
 ## allergengroup
 
-OpenAPI `AllergenGroup`. Go [`AllergenGroup`](../../api.gen.go#L2413).
+OpenAPI `AllergenGroup`. Go [`AllergenGroup`](../../api.gen.go#L2515).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `AllergenGroup`. Go [`AllergenGroup`](../../api.gen.go#L2413).
 
 ## allergengroupdto
 
-OpenAPI `AllergenGroupDto`. Go [`AllergenGroupDto`](../../api.gen.go#L2428).
+OpenAPI `AllergenGroupDto`. Go [`AllergenGroupDto`](../../api.gen.go#L2530).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ OpenAPI `AllergenGroupDto`. Go [`AllergenGroupDto`](../../api.gen.go#L2428).
 
 ## allergengrouplistrequest
 
-OpenAPI `AllergenGroupListRequest`. Go [`AllergenGroupListRequest`](../../api.gen.go#L2443).
+OpenAPI `AllergenGroupListRequest`. Go [`AllergenGroupListRequest`](../../api.gen.go#L2545).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Used by
 
 ## allergengrouplistresponse
 
-OpenAPI `AllergenGroupListResponse`. Go [`AllergenGroupListResponse`](../../api.gen.go#L2455).
+OpenAPI `AllergenGroupListResponse`. Go [`AllergenGroupListResponse`](../../api.gen.go#L2557).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

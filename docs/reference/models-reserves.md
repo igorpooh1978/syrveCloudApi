@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-reserves-addorderitemstobanquetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetRequest`. Go [`ContractsReservesAddOrderItemsToBanquetRequest`](../../models.gen.go#L1089).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderItemsToBanquetRequest`. Go [`ContractsReservesAddOrderItemsToBanquetRequest`](../../models.gen.go#L1164).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-addorderpaymentstobanquetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetRequest`. Go [`ContractsReservesAddOrderPaymentsToBanquetRequest`](../../models.gen.go#L1092).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.AddOrderPaymentsToBanquetRequest`. Go [`ContractsReservesAddOrderPaymentsToBanquetRequest`](../../models.gen.go#L1167).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-cancelreserverequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`ContractsReservesCancelReserveRequest`](../../models.gen.go#L1095).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CancelReserveRequest`. Go [`ContractsReservesCancelReserveRequest`](../../models.gen.go#L1170).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-changebanquetorderitemsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsRequest`. Go [`ContractsReservesChangeBanquetOrderItemsRequest`](../../models.gen.go#L1098).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeBanquetOrderItemsRequest`. Go [`ContractsReservesChangeBanquetOrderItemsRequest`](../../models.gen.go#L1173).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-changereserveestimatedstarttimerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartTimeRequest`. Go [`ContractsReservesChangeReserveEstimatedStartTimeRequest`](../../models.gen.go#L1101).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveEstimatedStartTimeRequest`. Go [`ContractsReservesChangeReserveEstimatedStartTimeRequest`](../../models.gen.go#L1176).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-changereservetablesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`. Go [`ContractsReservesChangeReserveTablesRequest`](../../models.gen.go#L1104).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ChangeReserveTablesRequest`. Go [`ContractsReservesChangeReserveTablesRequest`](../../models.gen.go#L1179).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-color
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`ContractsReservesColor`](../../models.gen.go#L1107).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`ContractsReservesColor`](../../models.gen.go#L1182).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -103,7 +103,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Color`. Go [`ContractsReserv
 
 ## iikotransport-publicapi-contracts-reserves-createreserverequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`ContractsReservesCreateReserveRequest`](../../models.gen.go#L1110).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.CreateReserveRequest`. Go [`ContractsReservesCreateReserveRequest`](../../models.gen.go#L1185).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-font
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`ContractsReservesFont`](../../models.gen.go#L1113).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`ContractsReservesFont`](../../models.gen.go#L1188).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Font`. Go [`ContractsReserve
 
 ## iikotransport-publicapi-contracts-reserves-fontstyle
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.FontStyle`. Go [`ContractsReservesFontStyle`](../../models.gen.go#L1116).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.FontStyle`. Go [`ContractsReservesFontStyle`](../../models.gen.go#L1191).
 
 JSON type is `string`.
 
@@ -149,7 +149,7 @@ Allowed values `Regular`, `Bold`, `Italic`, `Underline`, `Strikeout`.
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest`. Go [`ContractsReservesGetRestaurantSectionsRequest`](../../models.gen.go#L1119).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsRequest`. Go [`ContractsReservesGetRestaurantSectionsRequest`](../../models.gen.go#L1194).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -163,7 +163,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsResponse`. Go [`ContractsReservesGetRestaurantSectionsResponse`](../../models.gen.go#L1122).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsResponse`. Go [`ContractsReservesGetRestaurantSectionsResponse`](../../models.gen.go#L1197).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadRequest`. Go [`ContractsReservesGetRestaurantSectionsWorkloadRequest`](../../models.gen.go#L1125).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadRequest`. Go [`ContractsReservesGetRestaurantSectionsWorkloadRequest`](../../models.gen.go#L1200).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -191,7 +191,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-getrestaurantsectionsworkloadresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadResponse`. Go [`ContractsReservesGetRestaurantSectionsWorkloadResponse`](../../models.gen.go#L1128).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GetRestaurantSectionsWorkloadResponse`. Go [`ContractsReservesGetRestaurantSectionsWorkloadResponse`](../../models.gen.go#L1203).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-guestsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`ContractsReservesGuestsInfo`](../../models.gen.go#L1131).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`ContractsReservesGuestsInfo`](../../models.gen.go#L1206).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.GuestsInfo`. Go [`ContractsR
 
 ## iikotransport-publicapi-contracts-reserves-request-reserveorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Request.ReserveOrder`. Go [`ContractsReservesRequestReserveOrder`](../../models.gen.go#L1134).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Request.ReserveOrder`. Go [`ContractsReservesRequestReserveOrder`](../../models.gen.go#L1209).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -230,7 +230,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Request.ReserveOrder`. Go [`
 
 ## iikotransport-publicapi-contracts-reserves-reserve
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Reserve`. Go [`ContractsReservesReserve`](../../models.gen.go#L1137).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Reserve`. Go [`ContractsReservesReserve`](../../models.gen.go#L1212).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -250,7 +250,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Reserve`. Go [`ContractsRese
 
 ## iikotransport-publicapi-contracts-reserves-reservecancelreason
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveCancelReason`. Go [`ContractsReservesReserveCancelReason`](../../models.gen.go#L1140).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveCancelReason`. Go [`ContractsReservesReserveCancelReason`](../../models.gen.go#L1215).
 
 JSON type is `string`.
 
@@ -258,7 +258,7 @@ Allowed values `ClientNotAppeared`, `ClientRefused`, `Other`.
 
 ## iikotransport-publicapi-contracts-reserves-reserveinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInfo`. Go [`ContractsReservesReserveInfo`](../../models.gen.go#L1146).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInfo`. Go [`ContractsReservesReserveInfo`](../../models.gen.go#L1221).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -273,7 +273,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInfo`. Go [`Contracts
 
 ## iikotransport-publicapi-contracts-reserves-reserveinworkload
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`ContractsReservesReserveInWorkload`](../../models.gen.go#L1143).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`ContractsReservesReserveInWorkload`](../../models.gen.go#L1218).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -285,7 +285,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveInWorkload`. Go [`Con
 
 ## iikotransport-publicapi-contracts-reserves-reserveresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`ContractsReservesReserveResponse`](../../models.gen.go#L1149).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveResponse`. Go [`ContractsReservesReserveResponse`](../../models.gen.go#L1224).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -298,7 +298,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-reservesbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`ContractsReservesReservesByIdRequest`](../../models.gen.go#L1155).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesByIdRequest`. Go [`ContractsReservesReservesByIdRequest`](../../models.gen.go#L1230).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -312,7 +312,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-reservesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`ContractsReservesReservesResponse`](../../models.gen.go#L1158).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReservesResponse`. Go [`ContractsReservesReservesResponse`](../../models.gen.go#L1233).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -325,7 +325,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-reserves-reservestatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveStatus`. Go [`ContractsReservesReserveStatus`](../../models.gen.go#L1152).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.ReserveStatus`. Go [`ContractsReservesReserveStatus`](../../models.gen.go#L1227).
 
 JSON type is `string`.
 
@@ -333,7 +333,7 @@ Allowed values `New`, `Started`, `Closed`.
 
 ## iikotransport-publicapi-contracts-reserves-response-reserveorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Response.ReserveOrder`. Go [`ContractsReservesResponseReserveOrder`](../../models.gen.go#L1161).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Response.ReserveOrder`. Go [`ContractsReservesResponseReserveOrder`](../../models.gen.go#L1236).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -358,7 +358,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Response.ReserveOrder`. Go [
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsection
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSection`. Go [`ContractsReservesRestaurantSection`](../../models.gen.go#L1164).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSection`. Go [`ContractsReservesRestaurantSection`](../../models.gen.go#L1239).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -370,7 +370,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSection`. Go [`Con
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionellipse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. Go [`ContractsReservesRestaurantSectionEllipse`](../../models.gen.go#L1167).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. Go [`ContractsReservesRestaurantSectionEllipse`](../../models.gen.go#L1242).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -384,7 +384,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionEllipse`. G
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionmark
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [`ContractsReservesRestaurantSectionMark`](../../models.gen.go#L1170).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [`ContractsReservesRestaurantSectionMark`](../../models.gen.go#L1245).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -400,7 +400,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionMark`. Go [
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectionrectangle
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`. Go [`ContractsReservesRestaurantSectionRectangle`](../../models.gen.go#L1173).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`. Go [`ContractsReservesRestaurantSectionRectangle`](../../models.gen.go#L1248).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -414,7 +414,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionRectangle`.
 
 ## iikotransport-publicapi-contracts-reserves-restaurantsectiontable
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go [`ContractsReservesRestaurantSectionTable`](../../models.gen.go#L1176).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go [`ContractsReservesRestaurantSectionTable`](../../models.gen.go#L1251).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -428,7 +428,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.RestaurantSectionTable`. Go 
 
 ## iikotransport-publicapi-contracts-reserves-sectionschema
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.SectionSchema`. Go [`ContractsReservesSectionSchema`](../../models.gen.go#L1179).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.SectionSchema`. Go [`ContractsReservesSectionSchema`](../../models.gen.go#L1254).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -443,7 +443,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.SectionSchema`. Go [`Contrac
 
 ## iikotransport-publicapi-contracts-reserves-table
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Table`. Go [`ContractsReservesTable`](../../models.gen.go#L1182).
+OpenAPI `iikoTransport.PublicApi.Contracts.Reserves.Table`. Go [`ContractsReservesTable`](../../models.gen.go#L1257).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

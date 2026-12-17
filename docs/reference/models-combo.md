@@ -6,7 +6,7 @@
 
 ## combocategorydto
 
-OpenAPI `ComboCategoryDto`. Go [`ComboCategoryDto`](../../api.gen.go#L3118).
+OpenAPI `ComboCategoryDto`. Go [`ComboCategoryDto`](../../api.gen.go#L3220).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `ComboCategoryDto`. Go [`ComboCategoryDto`](../../api.gen.go#L3118).
 
 ## combodto
 
-OpenAPI `ComboDto`. Go [`ComboDto`](../../api.gen.go#L3130).
+OpenAPI `ComboDto`. Go [`ComboDto`](../../api.gen.go#L3232).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ OpenAPI `ComboDto`. Go [`ComboDto`](../../api.gen.go#L3130).
 
 ## combogroupdto
 
-OpenAPI `ComboGroupDto`. Go [`ComboGroupDto`](../../api.gen.go#L3168).
+OpenAPI `ComboGroupDto`. Go [`ComboGroupDto`](../../api.gen.go#L3270).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ OpenAPI `ComboGroupDto`. Go [`ComboGroupDto`](../../api.gen.go#L3168).
 
 ## combogroupitemdto
 
-OpenAPI `ComboGroupItemDto`. Go [`ComboGroupItemDto`](../../api.gen.go#L3186).
+OpenAPI `ComboGroupItemDto`. Go [`ComboGroupItemDto`](../../api.gen.go#L3288).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ OpenAPI `ComboGroupItemDto`. Go [`ComboGroupItemDto`](../../api.gen.go#L3186).
 
 ## combogroupitemsizedto
 
-OpenAPI `ComboGroupItemSizeDto`. Go [`ComboGroupItemSizeDto`](../../api.gen.go#L3204).
+OpenAPI `ComboGroupItemSizeDto`. Go [`ComboGroupItemSizeDto`](../../api.gen.go#L3306).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ OpenAPI `ComboGroupItemSizeDto`. Go [`ComboGroupItemSizeDto`](../../api.gen.go#L
 
 ## combosizedto
 
-OpenAPI `ComboSizeDto`. Go [`ComboSizeDto`](../../api.gen.go#L3222).
+OpenAPI `ComboSizeDto`. Go [`ComboSizeDto`](../../api.gen.go#L3324).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

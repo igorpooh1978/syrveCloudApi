@@ -6,7 +6,7 @@
 
 ## internal-entities-container-filter
 
-OpenAPI `internal_entities_container.Filter`. Go [`EntitiesContainerFilter`](../../models.gen.go#L1449).
+OpenAPI `internal_entities_container.Filter`. Go [`EntitiesContainerFilter`](../../models.gen.go#L1539).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

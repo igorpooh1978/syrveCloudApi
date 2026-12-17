@@ -23,6 +23,8 @@ def short_model_names(name):
     ):
         if name.startswith(prefix):
             return (replacement + name.removeprefix(prefix),)
+    if name.startswith("InternalSalarySalary"):
+        return (name.removeprefix("InternalSalary"),)
     if name.startswith("InternalDocument"):
         return (name.removeprefix("InternalDocument"), name.removeprefix("Internal"))
     if name.startswith("Internal"):

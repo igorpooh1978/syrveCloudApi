@@ -6,7 +6,7 @@
 
 ## returnedinvoicecreateitem
 
-OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.gen.go#L11845).
+OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.gen.go#L11953).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.
 
 ## returnedinvoicecreaterequest
 
-OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../../api.gen.go#L11884).
+OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../../api.gen.go#L11992).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,10 +44,11 @@ OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../.
 Used by
 
 - [`CreateInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#createinventoryreturnedinvoicev1-request)
+- [`CreateInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#createinventoryreturnedinvoicev2-request)
 
 ## returnedinvoicegetitem
 
-OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go#L11920).
+OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go#L12028).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -71,7 +72,7 @@ OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go
 
 ## returnedinvoicegetresponse
 
-OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../api.gen.go#L11974).
+OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../api.gen.go#L12082).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -95,10 +96,11 @@ OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../ap
 Used by
 
 - [`GetInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#getinventoryreturnedinvoicev1-http-200)
+- [`GetInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#getinventoryreturnedinvoicev2-http-200)
 
 ## returnedinvoicelistitem
 
-OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.go#L12025).
+OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.go#L12133).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -125,10 +127,11 @@ OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.
 Used by
 
 - [`ListInventoryReturnedInvoicesV1` HTTP 200](inventory-returnedinvoice.md#listinventoryreturnedinvoicesv1-http-200)
+- [`ListInventoryReturnedInvoicesV2` HTTP 200](inventory-returnedinvoice.md#listinventoryreturnedinvoicesv2-http-200)
 
 ## returnedinvoicesaveresponse
 
-OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../api.gen.go#L12085).
+OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -143,11 +146,16 @@ Used by
 - [`PostInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#postinventoryreturnedinvoicev1-http-200)
 - [`UnpostInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev1-http-200)
 - [`UpdateInventoryReturnedInvoiceV1` HTTP 200](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev1-http-200)
+- [`CreateInventoryReturnedInvoiceV2` HTTP 201](inventory-returnedinvoice.md#createinventoryreturnedinvoicev2-http-201)
 - [`DeleteInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#deleteinventoryreturnedinvoicev2-http-200)
+- [`PostInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#postinventoryreturnedinvoicev2-http-200)
+- [`RestoreInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#restoreinventoryreturnedinvoicev2-http-200)
+- [`UnpostInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev2-http-200)
+- [`UpdateInventoryReturnedInvoiceV2` HTTP 200](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev2-http-200)
 
 ## returnedinvoiceupdaterequest
 
-OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../../api.gen.go#L12097).
+OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../../api.gen.go#L12205).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -166,3 +174,4 @@ OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../.
 Used by
 
 - [`UpdateInventoryReturnedInvoiceV1` Request](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev1-request)
+- [`UpdateInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#updateinventoryreturnedinvoicev2-request)

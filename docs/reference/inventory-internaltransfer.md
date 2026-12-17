@@ -14,12 +14,13 @@
 | <a name="index-listinventoryinternaltransfersv1"></a> `POST /api/inventory/v1/internal_transfer/list` | [`ListInventoryInternalTransfersV1`](#listinventoryinternaltransfersv1) · deprecated | [`InventoryV1InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItem`](models-internaltransfer.md#internaltransferlistitem) | [200](#listinventoryinternaltransfersv1-http-200) — Array of `TransferListItem` items | [400](#listinventoryinternaltransfersv1-http-400), [401](#listinventoryinternaltransfersv1-http-401), [405](#listinventoryinternaltransfersv1-http-405), [429](#listinventoryinternaltransfersv1-http-429), [500](#listinventoryinternaltransfersv1-http-500) |
 | <a name="index-postinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/post` | [`PostInventoryInternalTransferV1`](#postinventoryinternaltransferv1) | [`InventoryV1InternalTransferPostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#postinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventoryinternaltransferv1-http-400), [401](#postinventoryinternaltransferv1-http-401), [405](#postinventoryinternaltransferv1-http-405), [429](#postinventoryinternaltransferv1-http-429), [500](#postinventoryinternaltransferv1-http-500) |
 | <a name="index-unpostinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/unpost` | [`UnpostInventoryInternalTransferV1`](#unpostinventoryinternaltransferv1) | [`InventoryV1InternalTransferUnpostRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#unpostinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventoryinternaltransferv1-http-400), [401](#unpostinventoryinternaltransferv1-http-401), [405](#unpostinventoryinternaltransferv1-http-405), [429](#unpostinventoryinternaltransferv1-http-429), [500](#unpostinventoryinternaltransferv1-http-500) |
-| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
+| <a name="index-updateinventoryinternaltransferv1"></a> `POST /api/inventory/v1/internal_transfer/update` | [`UpdateInventoryInternalTransferV1`](#updateinventoryinternaltransferv1) · deprecated | [`InventoryV1InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv1-http-400), [401](#updateinventoryinternaltransferv1-http-401), [405](#updateinventoryinternaltransferv1-http-405), [409](#updateinventoryinternaltransferv1-http-409), [429](#updateinventoryinternaltransferv1-http-429), [500](#updateinventoryinternaltransferv1-http-500) |
 | <a name="index-createinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/create` | [`CreateInventoryInternalTransferV2`](#createinventoryinternaltransferv2) | [`InventoryV2InternalTransferCreateRequest`](models-internaltransfer.md#internaltransfercreaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [201](#createinventoryinternaltransferv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventoryinternaltransferv2-http-400), [401](#createinventoryinternaltransferv2-http-401), [429](#createinventoryinternaltransferv2-http-429), [500](#createinventoryinternaltransferv2-http-500) |
 | <a name="index-deleteinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/delete` | [`DeleteInventoryInternalTransferV2`](#deleteinventoryinternaltransferv2) | [`InventoryV2InternalTransferDeleteRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#deleteinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventoryinternaltransferv2-http-400), [401](#deleteinventoryinternaltransferv2-http-401), [405](#deleteinventoryinternaltransferv2-http-405), [429](#deleteinventoryinternaltransferv2-http-429), [500](#deleteinventoryinternaltransferv2-http-500) |
 | <a name="index-getinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/get` | [`GetInventoryInternalTransferV2`](#getinventoryinternaltransferv2) | [`InventoryV2InternalTransferGetRequest`](models-get.md#getbyidrequest) | [`*TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [200](#getinventoryinternaltransferv2-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventoryinternaltransferv2-http-400), [401](#getinventoryinternaltransferv2-http-401), [404](#getinventoryinternaltransferv2-http-404), [429](#getinventoryinternaltransferv2-http-429), [500](#getinventoryinternaltransferv2-http-500) |
 | <a name="index-listinventoryinternaltransfersv2"></a> `POST /api/inventory/v2/internal_transfer/list` | [`ListInventoryInternalTransfersV2`](#listinventoryinternaltransfersv2) | [`InventoryV2InternalTransferListRequest`](models-list.md#listrequest) | [`*[]TransferListItemV2`](models-internaltransfer.md#internaltransferlistitemv2) | [200](#listinventoryinternaltransfersv2-http-200) — Array of `TransferListItemV2` items | [400](#listinventoryinternaltransfersv2-http-400), [429](#listinventoryinternaltransfersv2-http-429), [500](#listinventoryinternaltransfersv2-http-500) |
-| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
+| <a name="index-restoreinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/restore` | [`RestoreInventoryInternalTransferV2`](#restoreinventoryinternaltransferv2) | [`InventoryV2InternalTransferRestoreRequest`](models-get.md#getbyidrequest) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#restoreinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#restoreinventoryinternaltransferv2-http-400), [401](#restoreinventoryinternaltransferv2-http-401), [405](#restoreinventoryinternaltransferv2-http-405), [429](#restoreinventoryinternaltransferv2-http-429), [500](#restoreinventoryinternaltransferv2-http-500) |
+| <a name="index-updateinventoryinternaltransferv2"></a> `POST /api/inventory/v2/internal_transfer/update` | [`UpdateInventoryInternalTransferV2`](#updateinventoryinternaltransferv2) | [`InventoryV2InternalTransferUpdateRequest`](models-internaltransfer.md#internaltransferupdaterequestv2) | [`*TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [200](#updateinventoryinternaltransferv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryinternaltransferv2-http-400), [401](#updateinventoryinternaltransferv2-http-401), [409](#updateinventoryinternaltransferv2-http-409), [429](#updateinventoryinternaltransferv2-http-429), [500](#updateinventoryinternaltransferv2-http-500) |
 
 ## CancelInventoryInternalTransferV1
 
@@ -43,7 +44,7 @@ CancelInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferCancelRequest`](../../models.gen.go#L2130) as `request`.
+Pass a [`InventoryV1InternalTransferCancelRequest`](../../models.gen.go#L2220) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -52,6 +53,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -83,7 +85,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#cancelinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -133,7 +135,7 @@ CreateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferCreateRequest`](../../models.gen.go#L2133) as `request`.
+Pass a [`InventoryV1InternalTransferCreateRequest`](../../models.gen.go#L2223) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -191,7 +193,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [201 Created](#createinventoryinternaltransferv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -241,7 +243,7 @@ GetInventoryInternalTransferV1(ctx context.Context, request InventoryV1InternalT
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferGetRequest`](../../models.gen.go#L2136) as `request`.
+Pass a [`InventoryV1InternalTransferGetRequest`](../../models.gen.go#L2226) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -250,6 +252,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -281,7 +284,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*TransferGetResponse`](../../models.gen.go#L2790) |
+| [200 OK](#getinventoryinternaltransferv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponse`](models-internaltransfer.md#internaltransfergetresponse) | [`*TransferGetResponse`](../../models.gen.go#L3066) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getinventoryinternaltransferv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -348,7 +351,7 @@ ListInventoryInternalTransfersV1(ctx context.Context, request InventoryV1Interna
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferListRequest`](../../models.gen.go#L2139) as `request`.
+Pass a [`InventoryV1InternalTransferListRequest`](../../models.gen.go#L2229) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -357,6 +360,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -439,7 +443,7 @@ PostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Internal
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferPostRequest`](../../models.gen.go#L2142) as `request`.
+Pass a [`InventoryV1InternalTransferPostRequest`](../../models.gen.go#L2232) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -448,6 +452,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -479,7 +484,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#postinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -527,7 +532,7 @@ UnpostInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferUnpostRequest`](../../models.gen.go#L2145) as `request`.
+Pass a [`InventoryV1InternalTransferUnpostRequest`](../../models.gen.go#L2235) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -536,6 +541,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -567,7 +573,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#unpostinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryinternaltransferv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -617,7 +623,7 @@ UpdateInventoryInternalTransferV1(ctx context.Context, request InventoryV1Intern
 
 ### Request body
 
-Pass a [`InventoryV1InternalTransferUpdateRequest`](../../models.gen.go#L2148) as `request`.
+Pass a [`InventoryV1InternalTransferUpdateRequest`](../../models.gen.go#L2238) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -677,10 +683,11 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#updateinventoryinternaltransferv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryinternaltransferv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryinternaltransferv1-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
@@ -725,7 +732,7 @@ CreateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Request body
 
-Pass a [`InventoryV2InternalTransferCreateRequest`](../../models.gen.go#L2340) as `request`.
+Pass a [`InventoryV2InternalTransferCreateRequest`](../../models.gen.go#L2502) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -783,7 +790,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryinternaltransferv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [201 Created](#createinventoryinternaltransferv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryinternaltransferv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -830,7 +837,7 @@ DeleteInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Request body
 
-Pass a [`InventoryV2InternalTransferDeleteRequest`](../../models.gen.go#L2343) as `request`.
+Pass a [`InventoryV2InternalTransferDeleteRequest`](../../models.gen.go#L2505) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -839,6 +846,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -870,7 +878,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#deleteinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryinternaltransferv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryinternaltransferv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -918,7 +926,7 @@ GetInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalT
 
 ### Request body
 
-Pass a [`InventoryV2InternalTransferGetRequest`](../../models.gen.go#L2346) as `request`.
+Pass a [`InventoryV2InternalTransferGetRequest`](../../models.gen.go#L2508) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -927,6 +935,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -958,7 +967,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryinternaltransferv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*TransferGetResponseV2`](../../models.gen.go#L2793) |
+| [200 OK](#getinventoryinternaltransferv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`TransferGetResponseV2`](models-internaltransfer.md#internaltransfergetresponsev2) | [`*TransferGetResponseV2`](../../models.gen.go#L3069) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryinternaltransferv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryinternaltransferv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1021,7 +1030,7 @@ ListInventoryInternalTransfersV2(ctx context.Context, request InventoryV2Interna
 
 ### Request body
 
-Pass a [`InventoryV2InternalTransferListRequest`](../../models.gen.go#L2349) as `request`.
+Pass a [`InventoryV2InternalTransferListRequest`](../../models.gen.go#L2511) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1030,6 +1039,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -1090,6 +1100,95 @@ The following JSON uses example values.
 ]
 ```
 
+## RestoreInventoryInternalTransferV2
+
+[Back to the operation table](#index-restoreinventoryinternaltransferv2)
+
+`POST /api/inventory/v2/internal_transfer/restore`
+
+Restores the `internal_transfer` resource in Inventory.InternalTransfer.
+
+```go
+RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreRequest, timeoutSeconds *int) (*TransferSaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="restoreinventoryinternaltransferv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2InternalTransferRestoreRequest`](../../models.gen.go#L2514) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2InternalTransferRestoreRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.RestoreInventoryInternalTransferV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#restoreinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryinternaltransferv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryinternaltransferv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### RestoreInventoryInternalTransferV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
 ## UpdateInventoryInternalTransferV2
 
 [Back to the operation table](#index-updateinventoryinternaltransferv2)
@@ -1110,7 +1209,7 @@ UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2Intern
 
 ### Request body
 
-Pass a [`InventoryV2InternalTransferUpdateRequest`](../../models.gen.go#L2352) as `request`.
+Pass a [`InventoryV2InternalTransferUpdateRequest`](../../models.gen.go#L2517) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1170,9 +1269,10 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L2802) |
+| [200 OK](#updateinventoryinternaltransferv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransferSaveResponse`](models-internaltransfer.md#internaltransfersaveresponse) | [`*TransferSaveResponse`](../../models.gen.go#L3078) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryinternaltransferv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryinternaltransferv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryinternaltransferv2-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryinternaltransferv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryinternaltransferv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 

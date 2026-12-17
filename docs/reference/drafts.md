@@ -37,7 +37,7 @@ GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsBy
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L2889) as `request`.
+Pass a [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L3165) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -126,7 +126,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsbyfilterv1-http-200) | List in `drafts` | [`ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L210) |
+| [200 OK](#getdeliveriesdraftsbyfilterv1-http-200) | List in `drafts` | [`ContractsDeliveriesDraftsFilterDraftsResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse) | [`*ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L216) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyfilterv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyfilterv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyfilterv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -189,7 +189,7 @@ GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L2892) as `request`.
+Pass a [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L3168) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -229,7 +229,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsbyidv1-http-200) | Fields `createdAt`, `lockedAt`, `lockedByUser` and 3 more | [`ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [`*ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L216) |
+| [200 OK](#getdeliveriesdraftsbyidv1-http-200) | Fields `createdAt`, `lockedAt`, `lockedByUser` and 3 more | [`ContractsDeliveriesDraftsGetDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse) | [`*ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L222) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsbyidv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsbyidv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsbyidv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -293,7 +293,7 @@ GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsComm
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L2895) as `request`.
+Pass a [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L3171) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -335,7 +335,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftscommitv1-http-200) | Fields `orderInfo` | [`ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [`*ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L582) |
+| [200 OK](#getdeliveriesdraftscommitv1-http-200) | Fields `orderInfo` | [`ContractsDeliveriesResponseOrderResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-orderresponse) | [`*ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L588) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftscommitv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftscommitv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftscommitv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -387,7 +387,7 @@ CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateR
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L2898) as `request`.
+Pass a [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L3174) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -437,7 +437,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createdeliveriesdraftsv1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
+| [200 OK](#createdeliveriesdraftsv1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L204) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createdeliveriesdraftsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createdeliveriesdraftsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="createdeliveriesdraftsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -484,7 +484,7 @@ DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteR
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L2901) as `request`.
+Pass a [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L3177) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -524,7 +524,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletedeliveriesdraftsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#deletedeliveriesdraftsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletedeliveriesdraftsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletedeliveriesdraftsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="deletedeliveriesdraftsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -569,7 +569,7 @@ GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L2904) as `request`.
+Pass a [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L3180) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -611,7 +611,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftslockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#getdeliveriesdraftslockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftslockv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftslockv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftslockv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -656,7 +656,7 @@ GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L2907) as `request`.
+Pass a [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L3183) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -708,7 +708,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftssavev1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198) |
+| [200 OK](#getdeliveriesdraftssavev1-http-200) | Fields `orderId` | [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse) | [`*ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L204) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftssavev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftssavev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftssavev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -755,7 +755,7 @@ GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlo
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L2910) as `request`.
+Pass a [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L3186) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -797,7 +797,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveriesdraftsunlockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#getdeliveriesdraftsunlockv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveriesdraftsunlockv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveriesdraftsunlockv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveriesdraftsunlockv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

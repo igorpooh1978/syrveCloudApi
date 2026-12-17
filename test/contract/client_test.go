@@ -215,6 +215,17 @@ func TestConcurrentUnauthorizedSharesRefresh(t *testing.T) {
 	}
 }
 
+func TestInventoryUpdateConflict(t *testing.T) {
+	conn := paginationConnection(t, "/api/inventory/v2/disassemble_document/update", func(w http.ResponseWriter, r *http.Request) {
+		sendJSON(w, http.StatusConflict, `{"error":"DOCUMENT_NOT_DRAFT"}`)
+	})
+	result, err := conn.UpdateInventoryDisassembleDocumentV2(t.Context(), syrve.InventoryV2DisassembleDocumentUpdateRequest{}, nil)
+	var apiErr *syrve.APIError
+	if result != nil || !errors.As(err, &apiErr) || apiErr.StatusCode != http.StatusConflict {
+		t.Fatalf("got result %v and error %v, want nil and an HTTP 409 APIError", result, err)
+	}
+}
+
 func TestAPIErrors(t *testing.T) {
 	tests := []struct {
 		name       string

@@ -6,7 +6,7 @@
 
 ## listpositionsrequest
 
-OpenAPI `ListPositionsRequest`. Go [`ListPositionsRequest`](../../api.gen.go#L7716).
+OpenAPI `ListPositionsRequest`. Go [`ListPositionsRequest`](../../api.gen.go#L7821).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## listpositionsresponse
 
-OpenAPI `ListPositionsResponse`. Go [`ListPositionsResponse`](../../api.gen.go#L7731).
+OpenAPI `ListPositionsResponse`. Go [`ListPositionsResponse`](../../api.gen.go#L7836).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,11 +36,12 @@ Used by
 
 ## listrequest
 
-OpenAPI `ListRequest`. Go [`ListRequest`](../../api.gen.go#L7746).
+OpenAPI `ListRequest`. Go [`ListRequest`](../../api.gen.go#L7851).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -64,15 +65,20 @@ Used by
 - [`ListInventoryWriteoffDocumentsV1` Request](inventory-writeoffdocument.md#listinventorywriteoffdocumentsv1-request)
 - [`ListInventoryDisassembleDocumentsV2` Request](inventory-disassembledocument.md#listinventorydisassembledocumentsv2-request)
 - [`ListInventoryIncomingInventoriesV2` Request](inventory-incominginventory.md#listinventoryincominginventoriesv2-request)
+- [`ListInventoryIncomingInvoicesV2` Request](inventory-incominginvoices.md#listinventoryincominginvoicesv2-request)
+- [`ListInventoryIncomingReturnedInvoicesV2` Request](inventory-incomingreturnedinvoice.md#listinventoryincomingreturnedinvoicesv2-request)
 - [`ListInventoryInternalTransfersV2` Request](inventory-internaltransfer.md#listinventoryinternaltransfersv2-request)
+- [`ListInventoryOutgoingInvoicesV2` Request](inventory-outgoinginvoices.md#listinventoryoutgoinginvoicesv2-request)
 - [`ListInventoryProductionDocumentsV2` Request](inventory-productiondocument.md#listinventoryproductiondocumentsv2-request)
-- [`ListInventorySubstitutionRecordsV2` Request](inventory-substitutionrecords.md#listinventorysubstitutionrecordsv2-request)
+- [`ListInventoryReturnedInvoicesV2` Request](inventory-returnedinvoice.md#listinventoryreturnedinvoicesv2-request)
+- [`ListInventorySalesDocumentsV2` Request](inventory-salesdocument.md#listinventorysalesdocumentsv2-request)
+- [`ListInventoryTransformationDocumentsV2` Request](inventory-transformationdocument.md#listinventorytransformationdocumentsv2-request)
 - [`ListInventoryWriteoffDocumentsV2` Request](inventory-writeoffdocument.md#listinventorywriteoffdocumentsv2-request)
 - [`ListNomenclatureAssemblyChartsV1` Request](nomenclature-assemblychart.md#listnomenclatureassemblychartsv1-request)
 
 ## listresponse
 
-OpenAPI `ListResponse`. Go [`ListResponse`](../../api.gen.go#L7767).
+OpenAPI `ListResponse`. Go [`ListResponse`](../../api.gen.go#L7875).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

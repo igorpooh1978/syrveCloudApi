@@ -6,7 +6,7 @@
 
 ## conception
 
-OpenAPI `Conception`. Go [`Conception`](../../api.gen.go#L3242).
+OpenAPI `Conception`. Go [`Conception`](../../api.gen.go#L3344).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## conceptiongetbyidrequest
 
-OpenAPI `ConceptionGetByIDRequest`. Go [`ConceptionGetByIDRequest`](../../api.gen.go#L3257).
+OpenAPI `ConceptionGetByIDRequest`. Go [`ConceptionGetByIDRequest`](../../api.gen.go#L3359).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Used by
 
 ## conceptionlistrequest
 
-OpenAPI `ConceptionListRequest`. Go [`ConceptionListRequest`](../../api.gen.go#L3263).
+OpenAPI `ConceptionListRequest`. Go [`ConceptionListRequest`](../../api.gen.go#L3365).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## conceptionlistresponse
 
-OpenAPI `ConceptionListResponse`. Go [`ConceptionListResponse`](../../api.gen.go#L3278).
+OpenAPI `ConceptionListResponse`. Go [`ConceptionListResponse`](../../api.gen.go#L3380).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

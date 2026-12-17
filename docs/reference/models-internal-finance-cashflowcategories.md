@@ -6,7 +6,7 @@
 
 ## internal-finance-cashflowcategories-cashflowcategory
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`FinanceCashflowcategoriesCashFlowCategory`](../../models.gen.go#L1539).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`FinanceCashflowcategoriesCashFlowCategory`](../../models.gen.go#L1629).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ OpenAPI `internal_finance_cashflowcategories.CashFlowCategory`. Go [`FinanceCash
 
 ## internal-finance-cashflowcategories-cashflowcategorycascaderesponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCascadeResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1632).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategorycreaterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](../../models.gen.go#L1545).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryCreateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryCreateRequest`](../../models.gen.go#L1635).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategorydeleterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](../../models.gen.go#L1548).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryDeleteRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryDeleteRequest`](../../models.gen.go#L1638).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategorygetrequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](../../models.gen.go#L1551).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryGetRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryGetRequest`](../../models.gen.go#L1641).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategorylistrequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](../../models.gen.go#L1554).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryListRequest`](../../models.gen.go#L1644).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategorylistresponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1557).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryListResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1647).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategoryresponse
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryResponse`. Go [`FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1650).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategoryrestorerequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](../../models.gen.go#L1563).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryRestoreRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryRestoreRequest`](../../models.gen.go#L1653).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -142,7 +142,7 @@ Used by
 
 ## internal-finance-cashflowcategories-cashflowcategoryupdaterequest
 
-OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](../../models.gen.go#L1566).
+OpenAPI `internal_finance_cashflowcategories.CashFlowCategoryUpdateRequest`. Go [`FinanceCashflowcategoriesCashFlowCategoryUpdateRequest`](../../models.gen.go#L1656).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -158,7 +158,7 @@ Used by
 
 ## internal-finance-cashflowcategories-filter
 
-OpenAPI `internal_finance_cashflowcategories.Filter`. Go [`FinanceCashflowcategoriesFilter`](../../models.gen.go#L1569).
+OpenAPI `internal_finance_cashflowcategories.Filter`. Go [`FinanceCashflowcategoriesFilter`](../../models.gen.go#L1659).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

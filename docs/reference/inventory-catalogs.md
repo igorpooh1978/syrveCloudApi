@@ -37,7 +37,7 @@ GetInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1Accou
 
 ### Request body
 
-Pass a [`InventoryV1AccountingCategoriesGetRequest`](../../models.gen.go#L1989) as `request`.
+Pass a [`InventoryV1AccountingCategoriesGetRequest`](../../models.gen.go#L2079) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryaccountingcategoriesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`AccountingCategory`](models-accounting.md#accountingcategory) | [`*AccountingCategory`](../../api.gen.go#L2308) |
+| [200 OK](#getinventoryaccountingcategoriesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`AccountingCategory`](models-accounting.md#accountingcategory) | [`*AccountingCategory`](../../api.gen.go#L2410) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryaccountingcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryaccountingcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryaccountingcategoriesv1-http-404"></a> Resource not found (accounting category). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -123,7 +123,7 @@ ListInventoryAccountingCategoriesV1(ctx context.Context, request InventoryV1Acco
 
 ### Request body
 
-Pass a [`InventoryV1AccountingCategoriesListRequest`](../../models.gen.go#L1992) as `request`.
+Pass a [`InventoryV1AccountingCategoriesListRequest`](../../models.gen.go#L2082) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -202,7 +202,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryaccountingcategoriesv1-http-200) | List in `entities` | [`AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [`*AccountingCategoryListResponse`](../../api.gen.go#L2344) |
+| [200 OK](#listinventoryaccountingcategoriesv1-http-200) | List in `entities` | [`AccountingCategoryListResponse`](models-accounting.md#accountingcategorylistresponse) | [`*AccountingCategoryListResponse`](../../api.gen.go#L2446) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryaccountingcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryaccountingcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryaccountingcategoriesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -252,7 +252,7 @@ GetInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsGet
 
 ### Request body
 
-Pass a [`InventoryV1ConceptionsGetRequest`](../../models.gen.go#L1995) as `request`.
+Pass a [`InventoryV1ConceptionsGetRequest`](../../models.gen.go#L2085) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -288,7 +288,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryconceptionsv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`Conception`](models-conception.md#conception) | [`*Conception`](../../api.gen.go#L3242) |
+| [200 OK](#getinventoryconceptionsv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`Conception`](models-conception.md#conception) | [`*Conception`](../../api.gen.go#L3344) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryconceptionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryconceptionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryconceptionsv1-http-404"></a> Resource not found (conception). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -338,7 +338,7 @@ ListInventoryConceptionsV1(ctx context.Context, request InventoryV1ConceptionsLi
 
 ### Request body
 
-Pass a [`InventoryV1ConceptionsListRequest`](../../models.gen.go#L1998) as `request`.
+Pass a [`InventoryV1ConceptionsListRequest`](../../models.gen.go#L2088) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -417,7 +417,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryconceptionsv1-http-200) | List in `entities` | [`ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [`*ConceptionListResponse`](../../api.gen.go#L3278) |
+| [200 OK](#listinventoryconceptionsv1-http-200) | List in `entities` | [`ConceptionListResponse`](models-conception.md#conceptionlistresponse) | [`*ConceptionListResponse`](../../api.gen.go#L3380) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryconceptionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryconceptionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryconceptionsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -467,7 +467,7 @@ GetInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnitsG
 
 ### Request body
 
-Pass a [`InventoryV1MeasureUnitsGetRequest`](../../models.gen.go#L2151) as `request`.
+Pass a [`InventoryV1MeasureUnitsGetRequest`](../../models.gen.go#L2241) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -503,7 +503,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorymeasureunitsv1-http-200) | Fields `code`, `fullName`, `id` and 2 more | [`MeasureUnit`](models-measure.md#measureunit) | [`*MeasureUnit`](../../api.gen.go#L7776) |
+| [200 OK](#getinventorymeasureunitsv1-http-200) | Fields `code`, `fullName`, `id` and 2 more | [`MeasureUnit`](models-measure.md#measureunit) | [`*MeasureUnit`](../../api.gen.go#L7884) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorymeasureunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorymeasureunitsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventorymeasureunitsv1-http-404"></a> Resource not found (unit of measure). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -554,7 +554,7 @@ ListInventoryMeasureUnitsV1(ctx context.Context, request InventoryV1MeasureUnits
 
 ### Request body
 
-Pass a [`InventoryV1MeasureUnitsListRequest`](../../models.gen.go#L2154) as `request`.
+Pass a [`InventoryV1MeasureUnitsListRequest`](../../models.gen.go#L2244) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -633,7 +633,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorymeasureunitsv1-http-200) | List in `entities` | [`MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [`*MeasureUnitListResponse`](../../api.gen.go#L7815) |
+| [200 OK](#listinventorymeasureunitsv1-http-200) | List in `entities` | [`MeasureUnitListResponse`](models-measure.md#measureunitlistresponse) | [`*MeasureUnitListResponse`](../../api.gen.go#L7923) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorymeasureunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorymeasureunitsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorymeasureunitsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -683,7 +683,7 @@ GetInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypesG
 
 ### Request body
 
-Pass a [`InventoryV1PaymentTypesGetRequest`](../../models.gen.go#L2190) as `request`.
+Pass a [`InventoryV1PaymentTypesGetRequest`](../../models.gen.go#L2280) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -719,7 +719,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorypaymenttypesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`PaymentType`](models-payment.md#paymenttype) | [`*PaymentType`](../../api.gen.go#L10752) |
+| [200 OK](#getinventorypaymenttypesv1-http-200) | Fields `code`, `id`, `isDeleted` and 1 more | [`PaymentType`](models-payment.md#paymenttype) | [`*PaymentType`](../../api.gen.go#L10860) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorypaymenttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorypaymenttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventorypaymenttypesv1-http-404"></a> Resource not found (payment type). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -769,7 +769,7 @@ ListInventoryPaymentTypesV1(ctx context.Context, request InventoryV1PaymentTypes
 
 ### Request body
 
-Pass a [`InventoryV1PaymentTypesListRequest`](../../models.gen.go#L2193) as `request`.
+Pass a [`InventoryV1PaymentTypesListRequest`](../../models.gen.go#L2283) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -848,7 +848,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorypaymenttypesv1-http-200) | List in `entities` | [`PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [`*PaymentTypeListResponse`](../../api.gen.go#L10788) |
+| [200 OK](#listinventorypaymenttypesv1-http-200) | List in `entities` | [`PaymentTypeListResponse`](models-payment.md#paymenttypelistresponse) | [`*PaymentTypeListResponse`](../../api.gen.go#L10896) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorypaymenttypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorypaymenttypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorypaymenttypesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -30,7 +30,7 @@ ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1Document
 
 ### Request body
 
-Pass a [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1632) as `request`.
+Pass a [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1722) as `request`.
 
 OpenAPI requires a JSON body.
 

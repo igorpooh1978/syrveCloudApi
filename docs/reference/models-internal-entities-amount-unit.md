@@ -6,7 +6,7 @@
 
 ## internal-entities-amount-unit-filter
 
-OpenAPI `internal_entities_amount_unit.Filter`. Go [`EntitiesAmountUnitFilter`](../../models.gen.go#L1446).
+OpenAPI `internal_entities_amount_unit.Filter`. Go [`EntitiesAmountUnitFilter`](../../models.gen.go#L1536).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

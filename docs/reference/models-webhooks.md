@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-webhooks-deliveryordererrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderErrorWebHookEventInfo`](../../models.gen.go#L1314).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderErrorWebHookEventInfo`](../../models.gen.go#L1389).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEve
 
 ## iikotransport-publicapi-contracts-webhooks-deliveryorderupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderUpdateWebHookEventInfo`](../../models.gen.go#L1317).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksDeliveryOrderUpdateWebHookEventInfo`](../../models.gen.go#L1392).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderUpdateWebHookEv
 
 ## iikotransport-publicapi-contracts-webhooks-getwebhooksettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. Go [`ContractsWebHooksGetWebHookSettingsRequest`](../../models.gen.go#L1320).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsRequest`. Go [`ContractsWebHooksGetWebHookSettingsRequest`](../../models.gen.go#L1395).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -42,7 +42,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`. Go [`ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1323).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.GetWebHookSettingsResponse`. Go [`ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1398).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-webhooks-personalshiftwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.PersonalShiftWebHookEventInfo`. Go [`ContractsWebHooksPersonalShiftWebHookEventInfo`](../../models.gen.go#L1326).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.PersonalShiftWebHookEventInfo`. Go [`ContractsWebHooksPersonalShiftWebHookEventInfo`](../../models.gen.go#L1401).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.PersonalShiftWebHookEventInf
 
 ## iikotransport-publicapi-contracts-webhooks-reserveerrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveErrorWebHookEventInfo`. Go [`ContractsWebHooksReserveErrorWebHookEventInfo`](../../models.gen.go#L1329).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveErrorWebHookEventInfo`. Go [`ContractsWebHooksReserveErrorWebHookEventInfo`](../../models.gen.go#L1404).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveErrorWebHookEventInfo
 
 ## iikotransport-publicapi-contracts-webhooks-reserveupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveUpdateWebHookEventInfo`. Go [`ContractsWebHooksReserveUpdateWebHookEventInfo`](../../models.gen.go#L1332).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveUpdateWebHookEventInfo`. Go [`ContractsWebHooksReserveUpdateWebHookEventInfo`](../../models.gen.go#L1407).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.ReserveUpdateWebHookEventInf
 
 ## iikotransport-publicapi-contracts-webhooks-stoplistupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.StopListUpdateWebHookEventInfo`. Go [`ContractsWebHooksStopListUpdateWebHookEventInfo`](../../models.gen.go#L1335).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.StopListUpdateWebHookEventInfo`. Go [`ContractsWebHooksStopListUpdateWebHookEventInfo`](../../models.gen.go#L1410).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.StopListUpdateWebHookEventIn
 
 ## iikotransport-publicapi-contracts-webhooks-tableordererrorwebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksTableOrderErrorWebHookEventInfo`](../../models.gen.go#L1338).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderErrorWebHookEventInfo`. Go [`ContractsWebHooksTableOrderErrorWebHookEventInfo`](../../models.gen.go#L1413).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderErrorWebHookEventI
 
 ## iikotransport-publicapi-contracts-webhooks-tableorderupdatewebhookeventinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksTableOrderUpdateWebHookEventInfo`](../../models.gen.go#L1341).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderUpdateWebHookEventInfo`. Go [`ContractsWebHooksTableOrderUpdateWebHookEventInfo`](../../models.gen.go#L1416).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.TableOrderUpdateWebHookEvent
 
 ## iikotransport-publicapi-contracts-webhooks-updatewebhooksettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest`. Go [`ContractsWebHooksUpdateWebHookSettingsRequest`](../../models.gen.go#L1344).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.UpdateWebHookSettingsRequest`. Go [`ContractsWebHooksUpdateWebHookSettingsRequest`](../../models.gen.go#L1419).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -145,7 +145,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-webhooks-webhookeventtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.WebHookEventType`. Go [`ContractsWebHooksWebHookEventType`](../../models.gen.go#L1347).
+OpenAPI `iikoTransport.PublicApi.Contracts.WebHooks.WebHookEventType`. Go [`ContractsWebHooksWebHookEventType`](../../models.gen.go#L1422).
 
 JSON type is `string`.
 

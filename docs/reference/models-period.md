@@ -6,7 +6,7 @@
 
 ## periodscheduledto
 
-OpenAPI `PeriodScheduleDto`. Go [`PeriodScheduleDto`](../../api.gen.go#L10803).
+OpenAPI `PeriodScheduleDto`. Go [`PeriodScheduleDto`](../../api.gen.go#L10911).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`ContractsRemovalTypesRemovalType`](../../models.gen.go#L1080).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`ContractsRemovalTypesRemovalType`](../../models.gen.go#L1155).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalType`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go [`ContractsRemovalTypesRemovalTypesRequest`](../../models.gen.go#L1083).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesRequest`. Go [`ContractsRemovalTypesRemovalTypesRequest`](../../models.gen.go#L1158).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-removaltypes-removaltypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. Go [`ContractsRemovalTypesRemovalTypesResponse`](../../models.gen.go#L1086).
+OpenAPI `iikoTransport.PublicApi.Contracts.RemovalTypes.RemovalTypesResponse`. Go [`ContractsRemovalTypesRemovalTypesResponse`](../../models.gen.go#L1161).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

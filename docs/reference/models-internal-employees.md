@@ -6,7 +6,7 @@
 
 ## internal-employees-employeecreaterequest
 
-OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`EmployeesEmployeeCreateRequest`](../../models.gen.go#L1350).
+OpenAPI `internal_employees.EmployeeCreateRequest`. Go [`EmployeesEmployeeCreateRequest`](../../models.gen.go#L1425).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## internal-employees-employeefirerequest
 
-OpenAPI `internal_employees.EmployeeFireRequest`. Go [`EmployeesEmployeeFireRequest`](../../models.gen.go#L1353).
+OpenAPI `internal_employees.EmployeeFireRequest`. Go [`EmployeesEmployeeFireRequest`](../../models.gen.go#L1428).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Used by
 
 ## internal-employees-employeefireresponse
 
-OpenAPI `internal_employees.EmployeeFireResponse`. Go [`EmployeesEmployeeFireResponse`](../../models.gen.go#L1356).
+OpenAPI `internal_employees.EmployeeFireResponse`. Go [`EmployeesEmployeeFireResponse`](../../models.gen.go#L1431).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ Used by
 
 ## internal-employees-employeegetrequest
 
-OpenAPI `internal_employees.EmployeeGetRequest`. Go [`EmployeesEmployeeGetRequest`](../../models.gen.go#L1359).
+OpenAPI `internal_employees.EmployeeGetRequest`. Go [`EmployeesEmployeeGetRequest`](../../models.gen.go#L1434).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Used by
 
 ## internal-employees-employeelistrequest
 
-OpenAPI `internal_employees.EmployeeListRequest`. Go [`EmployeesEmployeeListRequest`](../../models.gen.go#L1362).
+OpenAPI `internal_employees.EmployeeListRequest`. Go [`EmployeesEmployeeListRequest`](../../models.gen.go#L1437).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ Used by
 
 ## internal-employees-employeeresponse
 
-OpenAPI `internal_employees.EmployeeResponse`. Go [`EmployeesEmployeeResponse`](../../models.gen.go#L1365).
+OpenAPI `internal_employees.EmployeeResponse`. Go [`EmployeesEmployeeResponse`](../../models.gen.go#L1440).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -114,7 +114,7 @@ Used by
 
 ## internal-employees-employeerestorerequest
 
-OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`EmployeesEmployeeRestoreRequest`](../../models.gen.go#L1368).
+OpenAPI `internal_employees.EmployeeRestoreRequest`. Go [`EmployeesEmployeeRestoreRequest`](../../models.gen.go#L1443).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -126,7 +126,7 @@ Used by
 
 ## internal-employees-employeerestoreresponse
 
-OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1371).
+OpenAPI `internal_employees.EmployeeRestoreResponse`. Go [`EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1446).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ Used by
 
 ## internal-employees-employeeupdaterequest
 
-OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`EmployeesEmployeeUpdateRequest`](../../models.gen.go#L1374).
+OpenAPI `internal_employees.EmployeeUpdateRequest`. Go [`EmployeesEmployeeUpdateRequest`](../../models.gen.go#L1449).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -164,7 +164,7 @@ Used by
 
 ## internal-employees-filter
 
-OpenAPI `internal_employees.Filter`. Go [`EmployeesFilter`](../../models.gen.go#L1377).
+OpenAPI `internal_employees.Filter`. Go [`EmployeesFilter`](../../models.gen.go#L1452).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -173,7 +173,7 @@ OpenAPI `internal_employees.Filter`. Go [`EmployeesFilter`](../../models.gen.go#
 
 ## internal-employees-swaggeremployeelistresponse
 
-OpenAPI `internal_employees.SwaggerEmployeeListResponse`. Go [`EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1380).
+OpenAPI `internal_employees.SwaggerEmployeeListResponse`. Go [`EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1455).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

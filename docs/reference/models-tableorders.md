@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-tableorders-request-addcustomertotableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddCustomerToTableOrderRequest`](../../models.gen.go#L1227).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddCustomerToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddCustomerToTableOrderRequest`](../../models.gen.go#L1302).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-additemstotableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddItemsToTableOrderRequest`](../../models.gen.go#L1230).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddItemsToTableOrderRequest`. Go [`ContractsTableOrdersRequestAddItemsToTableOrderRequest`](../../models.gen.go#L1305).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-addtableorderitemssettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItemsSettings`. Go [`ContractsTableOrdersRequestAddTableOrderItemsSettings`](../../models.gen.go#L1233).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItemsSettings`. Go [`ContractsTableOrdersRequestAddTableOrderItemsSettings`](../../models.gen.go#L1308).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.AddTableOrderItem
 
 ## iikotransport-publicapi-contracts-tableorders-request-createtableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderRequest`. Go [`ContractsTableOrdersRequestCreateTableOrderRequest`](../../models.gen.go#L1236).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderRequest`. Go [`ContractsTableOrdersRequestCreateTableOrderRequest`](../../models.gen.go#L1311).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-createtableordersettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderSettings`. Go [`ContractsTableOrdersRequestCreateTableOrderSettings`](../../models.gen.go#L1239).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderSettings`. Go [`ContractsTableOrdersRequestCreateTableOrderSettings`](../../models.gen.go#L1314).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -69,7 +69,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.CreateTableOrderS
 
 ## iikotransport-publicapi-contracts-tableorders-request-gettableordersbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByIdRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByIdRequest`](../../models.gen.go#L1242).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByIdRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByIdRequest`](../../models.gen.go#L1317).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -85,7 +85,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-gettableordersbytablerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByTableRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByTableRequest`](../../models.gen.go#L1245).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GetTableOrdersByTableRequest`. Go [`ContractsTableOrdersRequestGetTableOrdersByTableRequest`](../../models.gen.go#L1320).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-guestsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [`ContractsTableOrdersRequestGuestsInfo`](../../models.gen.go#L1248).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [`ContractsTableOrdersRequestGuestsInfo`](../../models.gen.go#L1323).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -110,7 +110,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.GuestsInfo`. Go [
 
 ## iikotransport-publicapi-contracts-tableorders-request-inittableorderbyposorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByPosOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](../../models.gen.go#L1251).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderByPosOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderByPosOrderRequest`](../../models.gen.go#L1326).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -124,7 +124,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-inittableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderRequest`](../../models.gen.go#L1254).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.InitTableOrderRequest`. Go [`ContractsTableOrdersRequestInitTableOrderRequest`](../../models.gen.go#L1329).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-request-tableorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrder`. Go [`ContractsTableOrdersRequestTableOrder`](../../models.gen.go#L1257).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrder`. Go [`ContractsTableOrdersRequestTableOrder`](../../models.gen.go#L1332).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrder`. Go [
 
 ## iikotransport-publicapi-contracts-tableorders-request-tableordercustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustomer`. Go [`ContractsTableOrdersRequestTableOrderCustomer`](../../models.gen.go#L1260).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustomer`. Go [`ContractsTableOrdersRequestTableOrderCustomer`](../../models.gen.go#L1335).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -181,7 +181,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Request.TableOrderCustome
 
 ## iikotransport-publicapi-contracts-tableorders-response-splitorderbetweencashregisters
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.SplitOrderBetweenCashRegisters`. Go [`ContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](../../models.gen.go#L1263).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.SplitOrderBetweenCashRegisters`. Go [`ContractsTableOrdersResponseSplitOrderBetweenCashRegisters`](../../models.gen.go#L1338).
 
 JSON type is `string`.
 
@@ -189,7 +189,7 @@ Allowed values `Disabled`, `Allowed`, `Required`.
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrder`. Go [`ContractsTableOrdersResponseTableOrder`](../../models.gen.go#L1266).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrder`. Go [`ContractsTableOrdersResponseTableOrder`](../../models.gen.go#L1341).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrder`. Go 
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorderinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderInfo`. Go [`ContractsTableOrdersResponseTableOrderInfo`](../../models.gen.go#L1269).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderInfo`. Go [`ContractsTableOrdersResponseTableOrderInfo`](../../models.gen.go#L1344).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderInfo`.
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableorderresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderResponse`. Go [`ContractsTableOrdersResponseTableOrderResponse`](../../models.gen.go#L1272).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrderResponse`. Go [`ContractsTableOrdersResponseTableOrderResponse`](../../models.gen.go#L1347).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -251,7 +251,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-tableorders-response-tableordersresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersResponse`. Go [`ContractsTableOrdersResponseTableOrdersResponse`](../../models.gen.go#L1275).
+OpenAPI `iikoTransport.PublicApi.Contracts.TableOrders.Response.TableOrdersResponse`. Go [`ContractsTableOrdersResponseTableOrdersResponse`](../../models.gen.go#L1350).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

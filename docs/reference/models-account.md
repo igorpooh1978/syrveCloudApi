@@ -6,7 +6,7 @@
 
 ## accounttransactionslistrequest
 
-OpenAPI `AccountTransactionsListRequest`. Go [`AccountTransactionsListRequest`](../../api.gen.go#L2269).
+OpenAPI `AccountTransactionsListRequest`. Go [`AccountTransactionsListRequest`](../../api.gen.go#L2371).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## accounttransactionsresponse
 
-OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../api.gen.go#L2284).
+OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../api.gen.go#L2386).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Used by
 
 ## accounttype
 
-OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2296).
+OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2398).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## accounttypelistrequest
 
-OpenAPI `AccountTypeListRequest`. Go [`AccountTypeListRequest`](../../api.gen.go#L2305).
+OpenAPI `AccountTypeListRequest`. Go [`AccountTypeListRequest`](../../api.gen.go#L2407).
 
 JSON type is `object`.
 

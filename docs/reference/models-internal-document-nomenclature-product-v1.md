@@ -6,7 +6,7 @@
 
 ## internal-document-nomenclature-product-v1-filter
 
-OpenAPI `internal_document_nomenclature_product_v1.Filter`. Go [`NomenclatureProductV1Filter`](../../models.gen.go#L2433).
+OpenAPI `internal_document_nomenclature_product_v1.Filter`. Go [`NomenclatureProductV1Filter`](../../models.gen.go#L2676).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

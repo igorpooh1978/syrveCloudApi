@@ -30,7 +30,7 @@ ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListR
 
 ### Request body
 
-Pass a [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1602) as `request`.
+Pass a [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1692) as `request`.
 
 OpenAPI requires a JSON body.
 

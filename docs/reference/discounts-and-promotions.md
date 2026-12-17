@@ -35,7 +35,7 @@ CalculateLoyaltySyrveV1(ctx context.Context, request *V1LoyaltySyrveCalculateReq
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveCalculateRequest`](../../models.gen.go#L2976) as `request`.
+Pass a [`*V1LoyaltySyrveCalculateRequest`](../../models.gen.go#L3252) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -90,7 +90,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateloyaltysyrvev1-http-200) | Fields `Warnings`, `availablePayments`, `loyaltyProgramResults` and 2 more | [`IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1794) |
+| [200 OK](#calculateloyaltysyrvev1-http-200) | Fields `Warnings`, `availablePayments`, `loyaltyProgramResults` and 2 more | [`IikoNetLoyaltyResultCalculateCheckinResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse) | [`*IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1884) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateloyaltysyrvev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateloyaltysyrvev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="calculateloyaltysyrvev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -137,7 +137,7 @@ GetLoyaltySyrveCouponsBySeriesV1(ctx context.Context, request *V1LoyaltySyrveCou
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveCouponsBySeriesRequest`](../../models.gen.go#L2985) as `request`.
+Pass a [`*V1LoyaltySyrveCouponsBySeriesRequest`](../../models.gen.go#L3261) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -218,7 +218,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsbyseriesv1-http-200) | List in `notActivatedCoupon` | [`IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1875) |
+| [200 OK](#getloyaltysyrvecouponsbyseriesv1-http-200) | List in `notActivatedCoupon` | [`IikoNetLoyaltyResultNotActivatedCouponResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse) | [`*IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1965) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsbyseriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsbyseriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsbyseriesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -261,7 +261,7 @@ GetLoyaltySyrveCouponsInfoV1(ctx context.Context, request *V1LoyaltySyrveCoupons
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveCouponsInfoRequest`](../../models.gen.go#L2988) as `request`.
+Pass a [`*V1LoyaltySyrveCouponsInfoRequest`](../../models.gen.go#L3264) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -302,7 +302,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsinfov1-http-200) | List in `couponInfo` | [`IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [`*IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1827) |
+| [200 OK](#getloyaltysyrvecouponsinfov1-http-200) | List in `couponInfo` | [`IikoNetLoyaltyResultCouponInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse) | [`*IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1917) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsinfov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsinfov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsinfov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -345,7 +345,7 @@ GetLoyaltySyrveCouponsSeriesV1(ctx context.Context, request *V1LoyaltySyrveCoupo
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveCouponsSeriesRequest`](../../models.gen.go#L2991) as `request`.
+Pass a [`*V1LoyaltySyrveCouponsSeriesRequest`](../../models.gen.go#L3267) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -383,7 +383,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvecouponsseriesv1-http-200) | List in `seriesWithNotActivatedCoupons` | [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1887) |
+| [200 OK](#getloyaltysyrvecouponsseriesv1-http-200) | List in `seriesWithNotActivatedCoupons` | [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse) | [`*IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1977) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvecouponsseriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvecouponsseriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvecouponsseriesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -426,7 +426,7 @@ GetLoyaltySyrveManualConditionV1(ctx context.Context, request *V1LoyaltySyrveMan
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveManualConditionRequest`](../../models.gen.go#L3042) as `request`.
+Pass a [`*V1LoyaltySyrveManualConditionRequest`](../../models.gen.go#L3318) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -464,7 +464,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrvemanualconditionv1-http-200) | List in `manualConditions` | [`IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1857) |
+| [200 OK](#getloyaltysyrvemanualconditionv1-http-200) | List in `manualConditions` | [`IikoNetLoyaltyResultGetManualConditionsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse) | [`*IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1947) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrvemanualconditionv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrvemanualconditionv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrvemanualconditionv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -507,7 +507,7 @@ GetLoyaltySyrveProgramV1(ctx context.Context, request *V1LoyaltySyrveProgramRequ
 
 ### Request body
 
-Pass a [`*V1LoyaltySyrveProgramRequest`](../../models.gen.go#L3051) as `request`.
+Pass a [`*V1LoyaltySyrveProgramRequest`](../../models.gen.go#L3327) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -546,7 +546,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getloyaltysyrveprogramv1-http-200) | List in `Programs` | [`IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [`*IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L1938) |
+| [200 OK](#getloyaltysyrveprogramv1-http-200) | List in `Programs` | [`IikoNetOrganizationGetProgramsResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse) | [`*IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L2028) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getloyaltysyrveprogramv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getloyaltysyrveprogramv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getloyaltysyrveprogramv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

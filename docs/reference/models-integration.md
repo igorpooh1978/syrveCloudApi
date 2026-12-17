@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-deliveryorderwebhooksfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryOrderWebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](../../models.gen.go#L786).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryOrderWebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersDeliveryOrderWebHooksFilter`](../../models.gen.go#L861).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryO
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-reservewebhookfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersReserveWebHookFilter`](../../models.gen.go#L789).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersReserveWebHookFilter`](../../models.gen.go#L864).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWe
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-tableorderwebhookfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrderWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](../../models.gen.go#L792).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrderWebHookFilter`. Go [`ContractsIntegrationWebHooksFiltersTableOrderWebHookFilter`](../../models.gen.go#L867).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrde
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-webhooksfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHooksFilter`](../../models.gen.go#L798).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHooksFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHooksFilter`](../../models.gen.go#L873).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHooksF
 
 ## iikotransport-publicapi-contracts-integration-webhooksfilters-webhookshortfilter
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHookShortFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](../../models.gen.go#L795).
+OpenAPI `iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.WebHookShortFilter`. Go [`ContractsIntegrationWebHooksFiltersWebHookShortFilter`](../../models.gen.go#L870).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

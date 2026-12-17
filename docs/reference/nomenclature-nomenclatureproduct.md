@@ -43,7 +43,7 @@ CreateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductCr
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductCreateRequest`](../../models.gen.go#L2526) as `request`.
+Pass a [`NomenclatureV1ProductCreateRequest`](../../models.gen.go#L2769) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -173,7 +173,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureproductv1-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
+| [201 Created](#createnomenclatureproductv1-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -225,7 +225,7 @@ DeleteNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductDe
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductDeleteRequest`](../../models.gen.go#L2529) as `request`.
+Pass a [`NomenclatureV1ProductDeleteRequest`](../../models.gen.go#L2772) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -265,7 +265,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
+| [200 OK](#deletenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -314,7 +314,7 @@ ListNomenclatureProductsV1(ctx context.Context, request NomenclatureV1ProductLis
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductListRequest`](../../models.gen.go#L2532) as `request`.
+Pass a [`NomenclatureV1ProductListRequest`](../../models.gen.go#L2775) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -391,7 +391,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductsv1-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
+| [200 OK](#listnomenclatureproductsv1-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -449,7 +449,7 @@ RestoreNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductR
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductRestoreRequest`](../../models.gen.go#L2535) as `request`.
+Pass a [`NomenclatureV1ProductRestoreRequest`](../../models.gen.go#L2778) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -489,7 +489,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
+| [200 OK](#restorenomenclatureproductv1-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -538,7 +538,7 @@ UpdateNomenclatureProductV1(ctx context.Context, request NomenclatureV1ProductUp
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductUpdateRequest`](../../models.gen.go#L2562) as `request`.
+Pass a [`NomenclatureV1ProductUpdateRequest`](../../models.gen.go#L2805) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -669,7 +669,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductv1-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
+| [200 OK](#updatenomenclatureproductv1-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -721,7 +721,7 @@ UpdateNomenclatureProductBarcodesV1(ctx context.Context, request NomenclatureV1P
 
 ### Request body
 
-Pass a [`NomenclatureV1ProductUpdateBarcodesRequest`](../../models.gen.go#L2559) as `request`.
+Pass a [`NomenclatureV1ProductUpdateBarcodesRequest`](../../models.gen.go#L2802) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -766,7 +766,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductbarcodesv1-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
+| [200 OK](#updatenomenclatureproductbarcodesv1-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -818,7 +818,7 @@ CreateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductCr
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductCreateRequest`](../../models.gen.go#L2607) as `request`.
+Pass a [`NomenclatureV2ProductCreateRequest`](../../models.gen.go#L2850) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -948,7 +948,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureproductv2-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8757) |
+| [201 Created](#createnomenclatureproductv2-http-201) | Resource created with fields `message`, `productArticle`, `productId` | [`NomenclatureProductCreateResponse`](models-nomenclature.md#nomenclatureproductcreateresponse) | [`*NomenclatureProductCreateResponse`](../../api.gen.go#L8865) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -998,7 +998,7 @@ DeleteNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductDe
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductDeleteRequest`](../../models.gen.go#L2610) as `request`.
+Pass a [`NomenclatureV2ProductDeleteRequest`](../../models.gen.go#L2853) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1038,7 +1038,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8790) |
+| [200 OK](#deletenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductDeleteResponse`](models-nomenclature.md#nomenclatureproductdeleteresponse) | [`*NomenclatureProductDeleteResponse`](../../api.gen.go#L8898) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1087,7 +1087,7 @@ ListNomenclatureProductsV2(ctx context.Context, request NomenclatureV2ProductLis
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductListRequest`](../../models.gen.go#L2613) as `request`.
+Pass a [`NomenclatureV2ProductListRequest`](../../models.gen.go#L2856) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1164,7 +1164,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureproductsv2-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8823) |
+| [200 OK](#listnomenclatureproductsv2-http-200) | List in `items` | [`NomenclatureProductListResponse`](models-nomenclature.md#nomenclatureproductlistresponse) | [`*NomenclatureProductListResponse`](../../api.gen.go#L8931) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureproductsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureproductsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureproductsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1220,7 +1220,7 @@ RestoreNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductR
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductRestoreRequest`](../../models.gen.go#L2616) as `request`.
+Pass a [`NomenclatureV2ProductRestoreRequest`](../../models.gen.go#L2859) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1260,7 +1260,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9300) |
+| [200 OK](#restorenomenclatureproductv2-http-200) | Fields `message` | [`NomenclatureProductUndeleteResponse`](models-nomenclature.md#nomenclatureproductundeleteresponse) | [`*NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1307,7 +1307,7 @@ UpdateNomenclatureProductV2(ctx context.Context, request NomenclatureV2ProductUp
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductUpdateRequest`](../../models.gen.go#L2622) as `request`.
+Pass a [`NomenclatureV2ProductUpdateRequest`](../../models.gen.go#L2865) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1438,7 +1438,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductv2-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9597) |
+| [200 OK](#updatenomenclatureproductv2-http-200) | Fields `message`, `productArticle`, `productId` | [`NomenclatureProductUpdateResponse`](models-nomenclature.md#nomenclatureproductupdateresponse) | [`*NomenclatureProductUpdateResponse`](../../api.gen.go#L9705) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1488,7 +1488,7 @@ UpdateNomenclatureProductBarcodesV2(ctx context.Context, request NomenclatureV2P
 
 ### Request body
 
-Pass a [`NomenclatureV2ProductUpdateBarcodesRequest`](../../models.gen.go#L2619) as `request`.
+Pass a [`NomenclatureV2ProductUpdateBarcodesRequest`](../../models.gen.go#L2862) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1533,7 +1533,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureproductbarcodesv2-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9315) |
+| [200 OK](#updatenomenclatureproductbarcodesv2-http-200) | Fields `message`, `productId` | [`NomenclatureProductUpdateBarcodesResponse`](models-nomenclature.md#nomenclatureproductupdatebarcodesresponse) | [`*NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureproductbarcodesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureproductbarcodesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureproductbarcodesv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

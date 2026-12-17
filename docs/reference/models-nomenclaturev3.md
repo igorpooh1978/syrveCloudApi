@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-allergengroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.AllergenGroup`. Go [`ContractsNomenclatureV3AllergenGroup`](../../models.gen.go#L879).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.AllergenGroup`. Go [`ContractsNomenclatureV3AllergenGroup`](../../models.gen.go#L954).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.AllergenGroup`. Go [`C
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-barcodeinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.BarcodeInfo`. Go [`ContractsNomenclatureV3BarcodeInfo`](../../models.gen.go#L882).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.BarcodeInfo`. Go [`ContractsNomenclatureV3BarcodeInfo`](../../models.gen.go#L957).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.BarcodeInfo`. Go [`Con
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Combo`. Go [`ContractsNomenclatureV3Combo`](../../models.gen.go#L885).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Combo`. Go [`ContractsNomenclatureV3Combo`](../../models.gen.go#L960).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Combo`. Go [`Contracts
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combocomponentgroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentGroup`. Go [`ContractsNomenclatureV3ComboComponentGroup`](../../models.gen.go#L888).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentGroup`. Go [`ContractsNomenclatureV3ComboComponentGroup`](../../models.gen.go#L963).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentGroup`. 
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combocomponentproduct
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentProduct`. Go [`ContractsNomenclatureV3ComboComponentProduct`](../../models.gen.go#L891).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentProduct`. Go [`ContractsNomenclatureV3ComboComponentProduct`](../../models.gen.go#L966).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboComponentProduct`
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combosize
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSize`. Go [`ContractsNomenclatureV3ComboSize`](../../models.gen.go#L894).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSize`. Go [`ContractsNomenclatureV3ComboSize`](../../models.gen.go#L969).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSize`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combosizeprice
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSizePrice`. Go [`ContractsNomenclatureV3ComboSizePrice`](../../models.gen.go#L897).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSizePrice`. Go [`ContractsNomenclatureV3ComboSizePrice`](../../models.gen.go#L972).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSizePrice`. Go [`
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-customertaggroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroup`. Go [`ContractsNomenclatureV3CustomerTagGroup`](../../models.gen.go#L900).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroup`. Go [`ContractsNomenclatureV3CustomerTagGroup`](../../models.gen.go#L975).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroup`. Go 
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-customertaggroupitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroupItem`. Go [`ContractsNomenclatureV3CustomerTagGroupItem`](../../models.gen.go#L903).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroupItem`. Go [`ContractsNomenclatureV3CustomerTagGroupItem`](../../models.gen.go#L978).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.CustomerTagGroupItem`.
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-image
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Image`. Go [`ContractsNomenclatureV3Image`](../../models.gen.go#L906).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Image`. Go [`ContractsNomenclatureV3Image`](../../models.gen.go#L981).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -116,7 +116,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Image`. Go [`Contracts
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-item
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Item`. Go [`ContractsNomenclatureV3Item`](../../models.gen.go#L909).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Item`. Go [`ContractsNomenclatureV3Item`](../../models.gen.go#L984).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -134,7 +134,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Item`. Go [`ContractsN
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-itemsgroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ItemsGroup`. Go [`ContractsNomenclatureV3ItemsGroup`](../../models.gen.go#L912).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ItemsGroup`. Go [`ContractsNomenclatureV3ItemsGroup`](../../models.gen.go#L987).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ItemsGroup`. Go [`Cont
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-measureunittype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MeasureUnitType`. Go [`ContractsNomenclatureV3MeasureUnitType`](../../models.gen.go#L915).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MeasureUnitType`. Go [`ContractsNomenclatureV3MeasureUnitType`](../../models.gen.go#L990).
 
 JSON type is `string`.
 
@@ -158,7 +158,7 @@ Allowed values `GRAM`, `KILOGRAM`, `MILLILITER`, `LITER`.
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuRequestV3`. Go [`ContractsNomenclatureV3MenuRequestV3`](../../models.gen.go#L918).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuRequestV3`. Go [`ContractsNomenclatureV3MenuRequestV3`](../../models.gen.go#L993).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-menuv3
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuV3`. Go [`ContractsNomenclatureV3MenuV3`](../../models.gen.go#L921).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.MenuV3`. Go [`ContractsNomenclatureV3MenuV3`](../../models.gen.go#L996).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -196,7 +196,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-modifier
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Modifier`. Go [`ContractsNomenclatureV3Modifier`](../../models.gen.go#L924).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Modifier`. Go [`ContractsNomenclatureV3Modifier`](../../models.gen.go#L999).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -225,7 +225,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Modifier`. Go [`Contra
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-modifiergroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierGroup`. Go [`ContractsNomenclatureV3ModifierGroup`](../../models.gen.go#L927).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierGroup`. Go [`ContractsNomenclatureV3ModifierGroup`](../../models.gen.go#L1002).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -240,7 +240,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierGroup`. Go [`C
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-modifieritem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierItem`. Go [`ContractsNomenclatureV3ModifierItem`](../../models.gen.go#L930).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierItem`. Go [`ContractsNomenclatureV3ModifierItem`](../../models.gen.go#L1005).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ModifierItem`. Go [`Co
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-nutritions
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Nutritions`. Go [`ContractsNomenclatureV3Nutritions`](../../models.gen.go#L933).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Nutritions`. Go [`ContractsNomenclatureV3Nutritions`](../../models.gen.go#L1008).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -270,7 +270,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Nutritions`. Go [`Cont
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-orderitemtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.OrderItemType`. Go [`ContractsNomenclatureV3OrderItemType`](../../models.gen.go#L936).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.OrderItemType`. Go [`ContractsNomenclatureV3OrderItemType`](../../models.gen.go#L1011).
 
 JSON type is `string`.
 
@@ -278,7 +278,7 @@ Allowed values `Product`, `Compound`.
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-period
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Period`. Go [`ContractsNomenclatureV3Period`](../../models.gen.go#L939).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Period`. Go [`ContractsNomenclatureV3Period`](../../models.gen.go#L1014).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Period`. Go [`Contract
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-pricestrategy
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.PriceStrategy`. Go [`ContractsNomenclatureV3PriceStrategy`](../../models.gen.go#L942).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.PriceStrategy`. Go [`ContractsNomenclatureV3PriceStrategy`](../../models.gen.go#L1017).
 
 JSON type is `string`.
 
@@ -296,7 +296,7 @@ Allowed values `BY_COMPONENT`, `FIXED`.
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-product
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Product`. Go [`ContractsNomenclatureV3Product`](../../models.gen.go#L945).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Product`. Go [`ContractsNomenclatureV3Product`](../../models.gen.go#L1020).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Product`. Go [`Contrac
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-productcategory
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ProductCategory`. Go [`ContractsNomenclatureV3ProductCategory`](../../models.gen.go#L948).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ProductCategory`. Go [`ContractsNomenclatureV3ProductCategory`](../../models.gen.go#L1023).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -330,7 +330,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ProductCategory`. Go [
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-producttype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ProductType`. Go [`ContractsNomenclatureV3ProductType`](../../models.gen.go#L951).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ProductType`. Go [`ContractsNomenclatureV3ProductType`](../../models.gen.go#L1026).
 
 JSON type is `string`.
 
@@ -338,7 +338,7 @@ Allowed values `DISH`, `GOODS`, `SERVICE`, `COMBO`, `PREPARED`.
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-restrictions
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Restrictions`. Go [`ContractsNomenclatureV3Restrictions`](../../models.gen.go#L954).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Restrictions`. Go [`ContractsNomenclatureV3Restrictions`](../../models.gen.go#L1029).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -350,7 +350,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Restrictions`. Go [`Co
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-schedule
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Schedule`. Go [`ContractsNomenclatureV3Schedule`](../../models.gen.go#L957).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Schedule`. Go [`ContractsNomenclatureV3Schedule`](../../models.gen.go#L1032).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -360,7 +360,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.Schedule`. Go [`Contra
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-sizeprice
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePrice`. Go [`ContractsNomenclatureV3SizePrice`](../../models.gen.go#L960).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePrice`. Go [`ContractsNomenclatureV3SizePrice`](../../models.gen.go#L1035).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -380,7 +380,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePrice`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-sizepriceshort
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePriceShort`. Go [`ContractsNomenclatureV3SizePriceShort`](../../models.gen.go#L963).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePriceShort`. Go [`ContractsNomenclatureV3SizePriceShort`](../../models.gen.go#L1038).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -390,7 +390,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.SizePriceShort`. Go [`
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-tagitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TagItem`. Go [`ContractsNomenclatureV3TagItem`](../../models.gen.go#L966).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TagItem`. Go [`ContractsNomenclatureV3TagItem`](../../models.gen.go#L1041).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -399,7 +399,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TagItem`. Go [`Contrac
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-taxcategory
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategory`. Go [`ContractsNomenclatureV3TaxCategory`](../../models.gen.go#L969).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategory`. Go [`ContractsNomenclatureV3TaxCategory`](../../models.gen.go#L1044).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -410,7 +410,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategory`. Go [`Con
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-taxcategoryoverride
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategoryOverride`. Go [`ContractsNomenclatureV3TaxCategoryOverride`](../../models.gen.go#L972).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategoryOverride`. Go [`ContractsNomenclatureV3TaxCategoryOverride`](../../models.gen.go#L1047).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -420,7 +420,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.TaxCategoryOverride`. 
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-weekday
 
-OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.WeekDay`. Go [`ContractsNomenclatureV3WeekDay`](../../models.gen.go#L975).
+OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.WeekDay`. Go [`ContractsNomenclatureV3WeekDay`](../../models.gen.go#L1050).
 
 JSON type is `string`.
 

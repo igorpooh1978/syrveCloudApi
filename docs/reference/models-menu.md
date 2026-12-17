@@ -6,7 +6,7 @@
 
 ## menusection
 
-OpenAPI `MenuSection`. Go [`MenuSection`](../../api.gen.go#L7830).
+OpenAPI `MenuSection`. Go [`MenuSection`](../../api.gen.go#L7938).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `MenuSection`. Go [`MenuSection`](../../api.gen.go#L7830).
 
 ## menusectionlistrequest
 
-OpenAPI `MenuSectionListRequest`. Go [`MenuSectionListRequest`](../../api.gen.go#L7842).
+OpenAPI `MenuSectionListRequest`. Go [`MenuSectionListRequest`](../../api.gen.go#L7950).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Used by
 
 ## menusectionlistresponse
 
-OpenAPI `MenuSectionListResponse`. Go [`MenuSectionListResponse`](../../api.gen.go#L7854).
+OpenAPI `MenuSectionListResponse`. Go [`MenuSectionListResponse`](../../api.gen.go#L7962).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

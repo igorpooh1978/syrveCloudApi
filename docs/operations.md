@@ -1,6 +1,6 @@
 # Syrve Cloud SDK operations
 
-420 operations, 1090 schemas, and 8 webhook event types.
+477 operations, 1126 schemas, and 8 webhook event types.
 
 Open a group to find links to request and response models. The status links open the corresponding response details.
 
@@ -69,6 +69,14 @@ Open a group to find links to request and response models. The status links open
 ## Employees.Positions
 
 [Browse Employees.Positions operations](reference/employees-positions.md#operation-table)
+
+## Employees.Reports
+
+[Browse Employees.Reports operations](reference/employees-reports.md#operation-table)
+
+## Employees.Salary
+
+[Browse Employees.Salary operations](reference/employees-salary.md#operation-table)
 
 ## Employees.Schedule
 
@@ -162,6 +170,10 @@ Open a group to find links to request and response models. The status links open
 
 [Browse Inventory.OutgoingInvoices operations](reference/inventory-outgoinginvoices.md#operation-table)
 
+## Inventory.PriceList
+
+[Browse Inventory.PriceList operations](reference/inventory-pricelist.md#operation-table)
+
 ## Inventory.ProductionDocument
 
 [Browse Inventory.ProductionDocument operations](reference/inventory-productiondocument.md#operation-table)
@@ -185,10 +197,6 @@ Open a group to find links to request and response models. The status links open
 ## Inventory.Storages
 
 [Browse Inventory.Storages operations](reference/inventory-storages.md#operation-table)
-
-## Inventory.SubstitutionRecords
-
-[Browse Inventory.SubstitutionRecords operations](reference/inventory-substitutionrecords.md#operation-table)
 
 ## Inventory.TransformationDocument
 
@@ -258,10 +266,6 @@ Open a group to find links to request and response models. The status links open
 
 [Browse Platform.Events operations](reference/platform-events.md#operation-table)
 
-## Pricing.PriceList
-
-[Browse Pricing.PriceList operations](reference/pricing-pricelist.md#operation-table)
-
 ## PublicApiPurchasing.Order
 
 [Browse PublicApiPurchasing.Order operations](reference/publicapipurchasing-order.md#operation-table)
@@ -297,3 +301,11 @@ Open a group to find links to request and response models. The status links open
 ## Webhooks
 
 [Browse Webhooks operations](reference/webhooks.md#operation-table)
+
+## Inventory.SubstitutionRecords
+
+[Moved operations](reference/inventory-substitutionrecords.md)
+
+## Pricing.PriceList
+
+[Moved operations](reference/pricing-pricelist.md)

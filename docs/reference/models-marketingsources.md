@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsource
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go [`ContractsMarketingSourcesMarketingSource`](../../models.gen.go#L813).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go [`ContractsMarketingSourcesMarketingSource`](../../models.gen.go#L888).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSource`. Go
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsourcesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequest`. Go [`ContractsMarketingSourcesMarketingSourcesRequest`](../../models.gen.go#L816).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesRequest`. Go [`ContractsMarketingSourcesMarketingSourcesRequest`](../../models.gen.go#L891).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResponse`. Go [`ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L819).
+OpenAPI `iikoTransport.PublicApi.Contracts.MarketingSources.MarketingSourcesResponse`. Go [`ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L894).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

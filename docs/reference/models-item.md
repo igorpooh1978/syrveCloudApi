@@ -6,7 +6,7 @@
 
 ## itemcategory
 
-OpenAPI `ItemCategory`. Go [`ItemCategory`](../../api.gen.go#L7518).
+OpenAPI `ItemCategory`. Go [`ItemCategory`](../../api.gen.go#L7623).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `ItemCategory`. Go [`ItemCategory`](../../api.gen.go#L7518).
 
 ## itemcategorylistrequest
 
-OpenAPI `ItemCategoryListRequest`. Go [`ItemCategoryListRequest`](../../api.gen.go#L7533).
+OpenAPI `ItemCategoryListRequest`. Go [`ItemCategoryListRequest`](../../api.gen.go#L7638).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## itemcategorylistresponse
 
-OpenAPI `ItemCategoryListResponse`. Go [`ItemCategoryListResponse`](../../api.gen.go#L7545).
+OpenAPI `ItemCategoryListResponse`. Go [`ItemCategoryListResponse`](../../api.gen.go#L7650).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Used by
 
 ## itemunit
 
-OpenAPI `ItemUnit`. Go [`ItemUnit`](../../api.gen.go#L7560).
+OpenAPI `ItemUnit`. Go [`ItemUnit`](../../api.gen.go#L7665).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ OpenAPI `ItemUnit`. Go [`ItemUnit`](../../api.gen.go#L7560).
 
 ## itemwarning
 
-OpenAPI `ItemWarning`. Go [`ItemWarning`](../../api.gen.go#L7596).
+OpenAPI `ItemWarning`. Go [`ItemWarning`](../../api.gen.go#L7701).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

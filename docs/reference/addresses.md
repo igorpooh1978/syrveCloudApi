@@ -33,7 +33,7 @@ GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) 
 
 ### Request body
 
-Pass a [`*V1CitiesRequest`](../../models.gen.go#L2817) as `request`.
+Pass a [`*V1CitiesRequest`](../../models.gen.go#L3093) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -74,7 +74,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getcitiesv1-http-200) | Cities in `cities` | [`ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*ContractsAddressCitiesResponse`](../../models.gen.go#L63) |
+| [200 OK](#getcitiesv1-http-200) | Cities in `cities` | [`ContractsAddressCitiesResponse`](models-address.md#iikotransport-publicapi-contracts-address-citiesresponse) | [`*ContractsAddressCitiesResponse`](../../models.gen.go#L69) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getcitiesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getcitiesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getcitiesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -89,7 +89,7 @@ Cities in `cities`.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 The following JSON uses example values.
@@ -132,7 +132,7 @@ GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int
 
 ### Request body
 
-Pass a [`*V1RegionsRequest`](../../models.gen.go#L3114) as `request`.
+Pass a [`*V1RegionsRequest`](../../models.gen.go#L3390) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -172,7 +172,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getregionsv1-http-200) | Regions in `regions` | [`ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*ContractsAddressRegionsResponse`](../../models.gen.go#L84) |
+| [200 OK](#getregionsv1-http-200) | Regions in `regions` | [`ContractsAddressRegionsResponse`](models-address.md#iikotransport-publicapi-contracts-address-regionsresponse) | [`*ContractsAddressRegionsResponse`](../../models.gen.go#L90) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getregionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getregionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getregionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -188,7 +188,7 @@ Regions in `regions`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -230,7 +230,7 @@ GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeout
 
 ### Request body
 
-Pass a [`*V1StreetsByCityRequest`](../../models.gen.go#L3171) as `request`.
+Pass a [`*V1StreetsByCityRequest`](../../models.gen.go#L3447) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -271,7 +271,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbycityv1-http-200) | Streets in the selected city in `streets` | [`ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*ContractsAddressStreetsResponse`](../../models.gen.go#L102) |
+| [200 OK](#getstreetsbycityv1-http-200) | Streets in the selected city in `streets` | [`ContractsAddressStreetsResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsresponse) | [`*ContractsAddressStreetsResponse`](../../models.gen.go#L108) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbycityv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbycityv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbycityv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -324,7 +324,7 @@ GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeco
 
 ### Request body
 
-Pass a [`*V1StreetsByIdRequest`](../../models.gen.go#L3174) as `request`.
+Pass a [`*V1StreetsByIdRequest`](../../models.gen.go#L3450) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -364,7 +364,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstreetsbyidv1-http-200) | Matching streets in `streets` | [`ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*ContractsAddressStreetsByIdResponse`](../../models.gen.go#L99) |
+| [200 OK](#getstreetsbyidv1-http-200) | Matching streets in `streets` | [`ContractsAddressStreetsByIdResponse`](models-address.md#iikotransport-publicapi-contracts-address-streetsbyidresponse) | [`*ContractsAddressStreetsByIdResponse`](../../models.gen.go#L105) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getstreetsbyidv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getstreetsbyidv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getstreetsbyidv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

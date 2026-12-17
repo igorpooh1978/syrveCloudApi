@@ -39,7 +39,7 @@ GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersRequest,
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersRequest`](../../models.gen.go#L2958) as `request`.
+Pass a [`*V1EmployeesCouriersRequest`](../../models.gen.go#L3234) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -79,7 +79,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersv1-http-200) | List in `employees` | [`ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [`*ContractsEmployeesEmployeesResponse`](../../models.gen.go#L750) |
+| [200 OK](#getemployeescouriersv1-http-200) | List in `employees` | [`ContractsEmployeesEmployeesResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeesresponse) | [`*ContractsEmployeesEmployeesResponse`](../../models.gen.go#L756) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -95,7 +95,7 @@ List in `employees`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `employees` | See the OpenAPI schema description for details. | array of [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `employees` | See the OpenAPI schema description for details. | array of [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -135,7 +135,7 @@ GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCo
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L2949) as `request`.
+Pass a [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L3225) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -175,7 +175,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersactivelocationv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
+| [200 OK](#getemployeescouriersactivelocationv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L705) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -190,7 +190,7 @@ List in `activeCourierLocations`.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 The following JSON uses example values.
@@ -229,7 +229,7 @@ GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1E
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L2946) as `request`.
+Pass a [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L3222) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -269,7 +269,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersactivelocationbyterminalv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699) |
+| [200 OK](#getemployeescouriersactivelocationbyterminalv1-http-200) | List in `activeCourierLocations` | [`ContractsEmployeesActiveCourierLocationsResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocationsresponse) | [`*ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L705) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersactivelocationbyterminalv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersactivelocationbyterminalv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersactivelocationbyterminalv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -284,7 +284,7 @@ List in `activeCourierLocations`.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 The following JSON uses example values.
@@ -323,7 +323,7 @@ GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersBy
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L2952) as `request`.
+Pass a [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L3228) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -367,7 +367,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescouriersbyrolev1-http-200) | List in `employeesWithCheckRoles` | [`ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L753) |
+| [200 OK](#getemployeescouriersbyrolev1-http-200) | List in `employeesWithCheckRoles` | [`ContractsEmployeesEmployeesWithRoleSignResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse) | [`*ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L759) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeescouriersbyrolev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescouriersbyrolev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescouriersbyrolev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -383,7 +383,7 @@ List in `employeesWithCheckRoles`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `employeesWithCheckRoles` | List of `employees` / `with` / check / `roles`. | array of [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `employeesWithCheckRoles` | List of `employees` / `with` / check / `roles`. | array of [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -423,7 +423,7 @@ GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1Empl
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L2955) as `request`.
+Pass a [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L3231) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -464,7 +464,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeescourierslocationsbytimeoffsetv1-http-200) | List in `courierLocations` | [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L717) |
+| [200 OK](#getemployeescourierslocationsbytimeoffsetv1-http-200) | List in `courierLocations` | [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse) | [`*ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L723) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeescourierslocationsbytimeoffsetv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -480,7 +480,7 @@ List in `courierLocations`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `courierLocations` | List of courier / `locations`. | array of [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `courierLocations` | List of courier / `locations`. | array of [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -527,7 +527,7 @@ GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoRequest, timeout
 
 ### Request body
 
-Pass a [`*V1EmployeesInfoRequest`](../../models.gen.go#L2961) as `request`.
+Pass a [`*V1EmployeesInfoRequest`](../../models.gen.go#L3237) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -567,7 +567,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesinfov1-http-200) | Fields `employeeInfo` | [`ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [`*ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L738) |
+| [200 OK](#getemployeesinfov1-http-200) | Fields `employeeInfo` | [`ContractsEmployeesEmployeeInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-employeeinforesponse) | [`*ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L744) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesinfov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesinfov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesinfov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -616,7 +616,7 @@ GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockin
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L2964) as `request`.
+Pass a [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L3240) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -659,7 +659,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftclockinv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
+| [200 OK](#getemployeesshiftclockinv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L708) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockinv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockinv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockinv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -705,7 +705,7 @@ GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClocko
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L2967) as `request`.
+Pass a [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L3243) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -747,7 +747,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftclockoutv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702) |
+| [200 OK](#getemployeesshiftclockoutv1-http-200) | Fields `error` | [`ContractsEmployeesChangePersonalSessionResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-changepersonalsessionresponse) | [`*ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L708) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftclockoutv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftclockoutv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftclockoutv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -793,7 +793,7 @@ GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenRe
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L2970) as `request`.
+Pass a [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L3246) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -835,7 +835,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftisopenv1-http-200) | Fields `error`, `isSessionOpened` | [`ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L759) |
+| [200 OK](#getemployeesshiftisopenv1-http-200) | Fields `error`, `isSessionOpened` | [`ContractsEmployeesGetPersonalSessionInfoResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse) | [`*ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L765) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftisopenv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftisopenv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftisopenv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -882,7 +882,7 @@ GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByC
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L2973) as `request`.
+Pass a [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L3249) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -920,7 +920,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesshiftsbycourierv1-http-200) | List in `terminalGroupIds` | [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L765) |
+| [200 OK](#getemployeesshiftsbycourierv1-http-200) | List in `terminalGroupIds` | [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](models-employees.md#iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse) | [`*ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L771) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesshiftsbycourierv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesshiftsbycourierv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getemployeesshiftsbycourierv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

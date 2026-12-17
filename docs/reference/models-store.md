@@ -6,7 +6,7 @@
 
 ## store
 
-OpenAPI `Store`. Go [`Store`](../../api.gen.go#L12856).
+OpenAPI `Store`. Go [`Store`](../../api.gen.go#L12982).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ OpenAPI `Store`. Go [`Store`](../../api.gen.go#L12856).
 
 ## storelistresponse
 
-OpenAPI `StoreListResponse`. Go [`StoreListResponse`](../../api.gen.go#L12907).
+OpenAPI `StoreListResponse`. Go [`StoreListResponse`](../../api.gen.go#L13033).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## storespecification
 
-OpenAPI `StoreSpecification`. Go [`StoreSpecification`](../../api.gen.go#L12913).
+OpenAPI `StoreSpecification`. Go [`StoreSpecification`](../../api.gen.go#L13039).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ OpenAPI `StoreSpecification`. Go [`StoreSpecification`](../../api.gen.go#L12913)
 
 ## storespecificationv3
 
-OpenAPI `StoreSpecificationV3`. Go [`StoreSpecificationV3`](../../api.gen.go#L12922).
+OpenAPI `StoreSpecificationV3`. Go [`StoreSpecificationV3`](../../api.gen.go#L13048).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

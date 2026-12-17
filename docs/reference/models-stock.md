@@ -6,7 +6,7 @@
 
 ## stockbalancedetails
 
-OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L12550).
+OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L12676).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L1255
 
 ## stockbalanceitem
 
-OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12586).
+OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12712).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12586).
 
 ## stockbalancelistrequest
 
-OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.go#L12607).
+OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.go#L12733).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -56,7 +56,7 @@ Used by
 
 ## stockbalancelistresponse
 
-OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.gen.go#L12634).
+OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.gen.go#L12760).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Used by
 
 ## stockoperationitem
 
-OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L12661).
+OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L12787).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L12661)
 
 ## stockoperationscalculaterequest
 
-OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`](../../api.gen.go#L12730).
+OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`](../../api.gen.go#L12856).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -123,7 +123,7 @@ Used by
 
 ## stockoperationscalculateresponse
 
-OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateResponse`](../../api.gen.go#L12766).
+OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateResponse`](../../api.gen.go#L12892).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

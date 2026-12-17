@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-discounts-discountcardmode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode`. Go [`ContractsDiscountsDiscountCardMode`](../../models.gen.go#L672).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode`. Go [`ContractsDiscountsDiscountCardMode`](../../models.gen.go#L678).
 
 JSON type is `string`.
 
@@ -14,7 +14,7 @@ Allowed values `Percent`, `FlexibleSum`, `FixedSum`.
 
 ## iikotransport-publicapi-contracts-discounts-discountcardtypeinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [`ContractsDiscountsDiscountCardTypeInfo`](../../models.gen.go#L675).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [`ContractsDiscountsDiscountCardTypeInfo`](../../models.gen.go#L681).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo`. Go [
 
 ## iikotransport-publicapi-contracts-discounts-discountsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`ContractsDiscountsDiscountsRequest`](../../models.gen.go#L681).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest`. Go [`ContractsDiscountsDiscountsRequest`](../../models.gen.go#L687).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,12 +48,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-discounts-discountsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`ContractsDiscountsDiscountsResponse`](../../models.gen.go#L684).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`ContractsDiscountsDiscountsResponse`](../../models.gen.go#L690).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -61,7 +61,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-discounts-productcategorydiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.ProductCategoryDiscount`. Go [`ContractsDiscountsProductCategoryDiscount`](../../models.gen.go#L687).
+OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.ProductCategoryDiscount`. Go [`ContractsDiscountsProductCategoryDiscount`](../../models.gen.go#L693).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## accountingcategory
 
-OpenAPI `AccountingCategory`. Go [`AccountingCategory`](../../api.gen.go#L2308).
+OpenAPI `AccountingCategory`. Go [`AccountingCategory`](../../api.gen.go#L2410).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## accountingcategorygetbyidrequest
 
-OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDRequest`](../../api.gen.go#L2323).
+OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDRequest`](../../api.gen.go#L2425).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Used by
 
 ## accountingcategorylistrequest
 
-OpenAPI `AccountingCategoryListRequest`. Go [`AccountingCategoryListRequest`](../../api.gen.go#L2329).
+OpenAPI `AccountingCategoryListRequest`. Go [`AccountingCategoryListRequest`](../../api.gen.go#L2431).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## accountingcategorylistresponse
 
-OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](../../api.gen.go#L2344).
+OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](../../api.gen.go#L2446).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Used by
 
 ## accountingtransactionuserresponse
 
-OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserResponse`](../../api.gen.go#L2359).
+OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserResponse`](../../api.gen.go#L2461).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -75,3 +75,5 @@ Used by
 
 - [`AddInventoryIncomingInvoiceModifyPaymentV1` HTTP 201](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv1-http-201)
 - [`AddInventoryOutgoingInvoiceModifyPaymentV1` HTTP 201](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv1-http-201)
+- [`AddInventoryIncomingInvoiceModifyPaymentV2` HTTP 201](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv2-http-201)
+- [`AddInventoryOutgoingInvoiceModifyPaymentV2` HTTP 201](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv2-http-201)

@@ -6,7 +6,7 @@
 
 ## storageslistrequest
 
-OpenAPI `StoragesListRequest`. Go [`StoragesListRequest`](../../api.gen.go#L12844).
+OpenAPI `StoragesListRequest`. Go [`StoragesListRequest`](../../api.gen.go#L12970).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

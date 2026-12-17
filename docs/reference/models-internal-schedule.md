@@ -6,7 +6,7 @@
 
 ## internal-schedule-schedulecreaterequest
 
-OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`ScheduleScheduleCreateRequest`](../../models.gen.go#L2739).
+OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`ScheduleScheduleCreateRequest`](../../models.gen.go#L3015).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `internal_schedule.ScheduleCreateRequest`. Go [`ScheduleScheduleCreateRe
 | `nonPaidMinutes` | Data for `non` / paid / `minutes`. | `integer` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 | `roleId` | ID of role. | `string` (`uuid`) | optional | — |
-| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | optional | — |
+| `scheduleTypeId` | ID of schedule / type. | `string` (`uuid`) | required | — |
 
 Used by
 
@@ -24,7 +24,7 @@ Used by
 
 ## internal-schedule-scheduledeleterequest
 
-OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`ScheduleScheduleDeleteRequest`](../../models.gen.go#L2742).
+OpenAPI `internal_schedule.ScheduleDeleteRequest`. Go [`ScheduleScheduleDeleteRequest`](../../models.gen.go#L3018).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Used by
 
 ## internal-schedule-scheduledeleteresponse
 
-OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`ScheduleScheduleDeleteResponse`](../../models.gen.go#L2745).
+OpenAPI `internal_schedule.ScheduleDeleteResponse`. Go [`ScheduleScheduleDeleteResponse`](../../models.gen.go#L3021).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Used by
 
 ## internal-schedule-schedulelistrequest
 
-OpenAPI `internal_schedule.ScheduleListRequest`. Go [`ScheduleScheduleListRequest`](../../models.gen.go#L2748).
+OpenAPI `internal_schedule.ScheduleListRequest`. Go [`ScheduleScheduleListRequest`](../../models.gen.go#L3024).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ Used by
 
 ## internal-schedule-schedulelistresponse
 
-OpenAPI `internal_schedule.ScheduleListResponse`. Go [`ScheduleScheduleListResponse`](../../models.gen.go#L2751).
+OpenAPI `internal_schedule.ScheduleListResponse`. Go [`ScheduleScheduleListResponse`](../../models.gen.go#L3027).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Used by
 
 ## internal-schedule-schedulepaymentdetails
 
-OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`ScheduleSchedulePaymentDetails`](../../models.gen.go#L2754).
+OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`ScheduleSchedulePaymentDetails`](../../models.gen.go#L3030).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ OpenAPI `internal_schedule.SchedulePaymentDetails`. Go [`ScheduleSchedulePayment
 
 ## internal-schedule-scheduleresponse
 
-OpenAPI `internal_schedule.ScheduleResponse`. Go [`ScheduleScheduleResponse`](../../models.gen.go#L2757).
+OpenAPI `internal_schedule.ScheduleResponse`. Go [`ScheduleScheduleResponse`](../../models.gen.go#L3033).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ Used by
 
 ## internal-schedule-scheduletypelistrequest
 
-OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`ScheduleScheduleTypeListRequest`](../../models.gen.go#L2760).
+OpenAPI `internal_schedule.ScheduleTypeListRequest`. Go [`ScheduleScheduleTypeListRequest`](../../models.gen.go#L3036).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ Used by
 
 ## internal-schedule-scheduletypelistresponse
 
-OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`ScheduleScheduleTypeListResponse`](../../models.gen.go#L2763).
+OpenAPI `internal_schedule.ScheduleTypeListResponse`. Go [`ScheduleScheduleTypeListResponse`](../../models.gen.go#L3039).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ Used by
 
 ## internal-schedule-scheduletyperesponse
 
-OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`ScheduleScheduleTypeResponse`](../../models.gen.go#L2766).
+OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`ScheduleScheduleTypeResponse`](../../models.gen.go#L3042).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -171,7 +171,7 @@ OpenAPI `internal_schedule.ScheduleTypeResponse`. Go [`ScheduleScheduleTypeRespo
 
 ## internal-schedule-scheduleupdaterequest
 
-OpenAPI `internal_schedule.ScheduleUpdateRequest`. Go [`ScheduleScheduleUpdateRequest`](../../models.gen.go#L2769).
+OpenAPI `internal_schedule.ScheduleUpdateRequest`. Go [`ScheduleScheduleUpdateRequest`](../../models.gen.go#L3045).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## writeoffdocumentcreateitem
 
-OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../api.gen.go#L13918).
+OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../api.gen.go#L14044).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../ap
 
 ## writeoffdocumentcreaterequest
 
-OpenAPI `WriteoffDocumentCreateRequest`. Go [`WriteoffDocumentCreateRequest`](../../api.gen.go#L13939).
+OpenAPI `WriteoffDocumentCreateRequest`. Go [`WriteoffDocumentCreateRequest`](../../api.gen.go#L14065).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## writeoffdocumentcreaterequestv2
 
-OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`](../../api.gen.go#L13975).
+OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`](../../api.gen.go#L14101).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Used by
 
 ## writeoffdocumentgetitem
 
-OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.go#L14011).
+OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.go#L14137).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.
 
 ## writeoffdocumentgetresponse
 
-OpenAPI `WriteoffDocumentGetResponse`. Go [`WriteoffDocumentGetResponse`](../../api.gen.go#L14035).
+OpenAPI `WriteoffDocumentGetResponse`. Go [`WriteoffDocumentGetResponse`](../../api.gen.go#L14161).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Used by
 
 ## writeoffdocumentgetresponsev2
 
-OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](../../api.gen.go#L14086).
+OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](../../api.gen.go#L14212).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Used by
 
 ## writeoffdocumentlistitem
 
-OpenAPI `WriteoffDocumentListItem`. Go [`WriteoffDocumentListItem`](../../api.gen.go#L14137).
+OpenAPI `WriteoffDocumentListItem`. Go [`WriteoffDocumentListItem`](../../api.gen.go#L14263).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ Used by
 
 ## writeoffdocumentlistitemv2
 
-OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../api.gen.go#L14194).
+OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../api.gen.go#L14320).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Used by
 
 ## writeoffdocumentsaveresponse
 
-OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../../api.gen.go#L14251).
+OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../../api.gen.go#L14377).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -206,11 +206,12 @@ Used by
 - [`UpdateInventoryWriteoffDocumentV1` HTTP 200](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv1-http-200)
 - [`CreateInventoryWriteoffDocumentV2` HTTP 201](inventory-writeoffdocument.md#createinventorywriteoffdocumentv2-http-201)
 - [`DeleteInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#deleteinventorywriteoffdocumentv2-http-200)
+- [`RestoreInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#restoreinventorywriteoffdocumentv2-http-200)
 - [`UpdateInventoryWriteoffDocumentV2` HTTP 200](inventory-writeoffdocument.md#updateinventorywriteoffdocumentv2-http-200)
 
 ## writeoffdocumentupdaterequest
 
-OpenAPI `WriteoffDocumentUpdateRequest`. Go [`WriteoffDocumentUpdateRequest`](../../api.gen.go#L14263).
+OpenAPI `WriteoffDocumentUpdateRequest`. Go [`WriteoffDocumentUpdateRequest`](../../api.gen.go#L14389).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -232,7 +233,7 @@ Used by
 
 ## writeoffdocumentupdaterequestv2
 
-OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`](../../api.gen.go#L14299).
+OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`](../../api.gen.go#L14425).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

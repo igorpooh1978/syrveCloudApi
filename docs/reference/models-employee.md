@@ -6,7 +6,7 @@
 
 ## employeepositiondto
 
-OpenAPI `EmployeePositionDTO`. Go [`EmployeePositionDTO`](../../api.gen.go#L4379).
+OpenAPI `EmployeePositionDTO`. Go [`EmployeePositionDTO`](../../api.gen.go#L4481).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ OpenAPI `EmployeePositionDTO`. Go [`EmployeePositionDTO`](../../api.gen.go#L4379
 
 ## employeepositionfilteritem
 
-OpenAPI `EmployeePositionFilterItem`. Go [`EmployeePositionFilterItem`](../../api.gen.go#L4406).
+OpenAPI `EmployeePositionFilterItem`. Go [`EmployeePositionFilterItem`](../../api.gen.go#L4508).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ OpenAPI `EmployeePositionFilterItem`. Go [`EmployeePositionFilterItem`](../../ap
 
 ## employeepositionresponse
 
-OpenAPI `EmployeePositionResponse`. Go [`EmployeePositionResponse`](../../api.gen.go#L4421).
+OpenAPI `EmployeePositionResponse`. Go [`EmployeePositionResponse`](../../api.gen.go#L4523).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-orders-common-addorderpaymentsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest`. Go [`ContractsOrdersCommonAddOrderPaymentsRequest`](../../models.gen.go#L1008).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest`. Go [`ContractsOrdersCommonAddOrderPaymentsRequest`](../../models.gen.go#L1083).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-orders-common-createordersettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. Go [`ContractsOrdersCommonCreateOrderSettings`](../../models.gen.go#L1011).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. Go [`ContractsOrdersCommonCreateOrderSettings`](../../models.gen.go#L1086).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings`. G
 
 ## iikotransport-publicapi-contracts-orders-common-createordersettingsbase
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase`. Go [`ContractsOrdersCommonCreateOrderSettingsBase`](../../models.gen.go#L1014).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase`. Go [`ContractsOrdersCommonCreateOrderSettingsBase`](../../models.gen.go#L1089).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase
 
 ## iikotransport-publicapi-contracts-orders-common-orderstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.OrderStatus`. Go [`ContractsOrdersCommonOrderStatus`](../../models.gen.go#L1017).
+OpenAPI `iikoTransport.PublicApi.Contracts.Orders.Common.OrderStatus`. Go [`ContractsOrdersCommonOrderStatus`](../../models.gen.go#L1092).
 
 JSON type is `string`.
 

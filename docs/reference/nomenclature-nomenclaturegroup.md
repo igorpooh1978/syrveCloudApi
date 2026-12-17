@@ -41,7 +41,7 @@ CreateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupCreate
 
 ### Request body
 
-Pass a [`NomenclatureV1GroupCreateRequest`](../../models.gen.go#L2487) as `request`.
+Pass a [`NomenclatureV1GroupCreateRequest`](../../models.gen.go#L2730) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -103,7 +103,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturegroupv1-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
+| [201 Created](#createnomenclaturegroupv1-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -153,7 +153,7 @@ DeleteNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupDelete
 
 ### Request body
 
-Pass a [`NomenclatureV1GroupDeleteRequest`](../../models.gen.go#L2490) as `request`.
+Pass a [`NomenclatureV1GroupDeleteRequest`](../../models.gen.go#L2733) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -193,7 +193,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
+| [200 OK](#deletenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -242,7 +242,7 @@ ListNomenclatureGroupsV1(ctx context.Context, request NomenclatureV1GroupListReq
 
 ### Request body
 
-Pass a [`NomenclatureV1GroupListRequest`](../../models.gen.go#L2493) as `request`.
+Pass a [`NomenclatureV1GroupListRequest`](../../models.gen.go#L2736) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -323,7 +323,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturegroupsv1-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
+| [200 OK](#listnomenclaturegroupsv1-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -369,7 +369,7 @@ RestoreNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupResto
 
 ### Request body
 
-Pass a [`NomenclatureV1GroupRestoreRequest`](../../models.gen.go#L2496) as `request`.
+Pass a [`NomenclatureV1GroupRestoreRequest`](../../models.gen.go#L2739) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -410,7 +410,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
+| [200 OK](#restorenomenclaturegroupv1-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -459,7 +459,7 @@ UpdateNomenclatureGroupV1(ctx context.Context, request NomenclatureV1GroupUpdate
 
 ### Request body
 
-Pass a [`NomenclatureV1GroupUpdateRequest`](../../models.gen.go#L2499) as `request`.
+Pass a [`NomenclatureV1GroupUpdateRequest`](../../models.gen.go#L2742) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -521,7 +521,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturegroupv1-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
+| [200 OK](#updatenomenclaturegroupv1-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -569,7 +569,7 @@ CreateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupCreate
 
 ### Request body
 
-Pass a [`NomenclatureV2GroupCreateRequest`](../../models.gen.go#L2592) as `request`.
+Pass a [`NomenclatureV2GroupCreateRequest`](../../models.gen.go#L2835) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -631,7 +631,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturegroupv2-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8094) |
+| [201 Created](#createnomenclaturegroupv2-http-201) | Resource created with fields `groupId`, `message` | [`NomenclatureGroupCreateResponse`](models-nomenclature.md#nomenclaturegroupcreateresponse) | [`*NomenclatureGroupCreateResponse`](../../api.gen.go#L8202) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -679,7 +679,7 @@ DeleteNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupDelete
 
 ### Request body
 
-Pass a [`NomenclatureV2GroupDeleteRequest`](../../models.gen.go#L2595) as `request`.
+Pass a [`NomenclatureV2GroupDeleteRequest`](../../models.gen.go#L2838) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -719,7 +719,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8118) |
+| [200 OK](#deletenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupDeleteResponse`](models-nomenclature.md#nomenclaturegroupdeleteresponse) | [`*NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -766,7 +766,7 @@ ListNomenclatureGroupsV2(ctx context.Context, request NomenclatureV2GroupListReq
 
 ### Request body
 
-Pass a [`NomenclatureV2GroupListRequest`](../../models.gen.go#L2598) as `request`.
+Pass a [`NomenclatureV2GroupListRequest`](../../models.gen.go#L2841) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -847,7 +847,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturegroupsv2-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8145) |
+| [200 OK](#listnomenclaturegroupsv2-http-200) | List in `groups` | [`NomenclatureGroupListResponse`](models-nomenclature.md#nomenclaturegrouplistresponse) | [`*NomenclatureGroupListResponse`](../../api.gen.go#L8253) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturegroupsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturegroupsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturegroupsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -891,7 +891,7 @@ RestoreNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupResto
 
 ### Request body
 
-Pass a [`NomenclatureV2GroupRestoreRequest`](../../models.gen.go#L2601) as `request`.
+Pass a [`NomenclatureV2GroupRestoreRequest`](../../models.gen.go#L2844) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -932,7 +932,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8313) |
+| [200 OK](#restorenomenclaturegroupv2-http-200) | Fields `message` | [`NomenclatureGroupUndeleteResponse`](models-nomenclature.md#nomenclaturegroupundeleteresponse) | [`*NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -979,7 +979,7 @@ UpdateNomenclatureGroupV2(ctx context.Context, request NomenclatureV2GroupUpdate
 
 ### Request body
 
-Pass a [`NomenclatureV2GroupUpdateRequest`](../../models.gen.go#L2604) as `request`.
+Pass a [`NomenclatureV2GroupUpdateRequest`](../../models.gen.go#L2847) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1041,7 +1041,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturegroupv2-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8391) |
+| [200 OK](#updatenomenclaturegroupv2-http-200) | Fields `groupId`, `message` | [`NomenclatureGroupUpdateResponse`](models-nomenclature.md#nomenclaturegroupupdateresponse) | [`*NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturegroupv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturegroupv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturegroupv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

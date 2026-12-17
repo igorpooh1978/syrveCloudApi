@@ -6,7 +6,7 @@
 
 ## internal-entities-menu-section-filter
 
-OpenAPI `internal_entities_menu_section.Filter`. Go [`EntitiesMenuSectionFilter`](../../models.gen.go#L1458).
+OpenAPI `internal_entities_menu_section.Filter`. Go [`EntitiesMenuSectionFilter`](../../models.gen.go#L1548).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

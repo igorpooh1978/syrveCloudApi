@@ -6,7 +6,7 @@
 
 ## internal-workflow-workflowgetrequest
 
-OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`WorkflowWorkflowGetRequest`](../../models.gen.go#L3198).
+OpenAPI `internal_workflow.WorkflowGetRequest`. Go [`WorkflowWorkflowGetRequest`](../../models.gen.go#L3474).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Used by
 
 ## internal-workflow-workflowlistrequest
 
-OpenAPI `internal_workflow.WorkflowListRequest`. Go [`WorkflowWorkflowListRequest`](../../models.gen.go#L3201).
+OpenAPI `internal_workflow.WorkflowListRequest`. Go [`WorkflowWorkflowListRequest`](../../models.gen.go#L3477).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## internal-workflow-workflowlistresponse
 
-OpenAPI `internal_workflow.WorkflowListResponse`. Go [`WorkflowWorkflowListResponse`](../../models.gen.go#L3204).
+OpenAPI `internal_workflow.WorkflowListResponse`. Go [`WorkflowWorkflowListResponse`](../../models.gen.go#L3480).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Used by
 
 ## internal-workflow-workflowstatustoggleresponse
 
-OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3207).
+OpenAPI `internal_workflow.WorkflowStatusToggleResponse`. Go [`WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3483).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Used by
 
 ## internal-workflow-workflowtogglerequest
 
-OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`WorkflowWorkflowToggleRequest`](../../models.gen.go#L3210).
+OpenAPI `internal_workflow.WorkflowToggleRequest`. Go [`WorkflowWorkflowToggleRequest`](../../models.gen.go#L3486).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

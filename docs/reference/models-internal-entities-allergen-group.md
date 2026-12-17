@@ -6,7 +6,7 @@
 
 ## internal-entities-allergen-group-filter
 
-OpenAPI `internal_entities_allergen_group.Filter`. Go [`EntitiesAllergenGroupFilter`](../../models.gen.go#L1443).
+OpenAPI `internal_entities_allergen_group.Filter`. Go [`EntitiesAllergenGroupFilter`](../../models.gen.go#L1533).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

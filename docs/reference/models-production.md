@@ -6,7 +6,7 @@
 
 ## productiondocumentcreateitem
 
-OpenAPI `ProductionDocumentCreateItem`. Go [`ProductionDocumentCreateItem`](../../api.gen.go#L11364).
+OpenAPI `ProductionDocumentCreateItem`. Go [`ProductionDocumentCreateItem`](../../api.gen.go#L11472).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `ProductionDocumentCreateItem`. Go [`ProductionDocumentCreateItem`](../.
 
 ## productiondocumentcreaterequest
 
-OpenAPI `ProductionDocumentCreateRequest`. Go [`ProductionDocumentCreateRequest`](../../api.gen.go#L11385).
+OpenAPI `ProductionDocumentCreateRequest`. Go [`ProductionDocumentCreateRequest`](../../api.gen.go#L11493).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## productiondocumentcreaterequestv2
 
-OpenAPI `ProductionDocumentCreateRequestV2`. Go [`ProductionDocumentCreateRequestV2`](../../api.gen.go#L11421).
+OpenAPI `ProductionDocumentCreateRequestV2`. Go [`ProductionDocumentCreateRequestV2`](../../api.gen.go#L11529).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Used by
 
 ## productiondocumentgetitem
 
-OpenAPI `ProductionDocumentGetItem`. Go [`ProductionDocumentGetItem`](../../api.gen.go#L11457).
+OpenAPI `ProductionDocumentGetItem`. Go [`ProductionDocumentGetItem`](../../api.gen.go#L11565).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ OpenAPI `ProductionDocumentGetItem`. Go [`ProductionDocumentGetItem`](../../api.
 
 ## productiondocumentgetresponse
 
-OpenAPI `ProductionDocumentGetResponse`. Go [`ProductionDocumentGetResponse`](../../api.gen.go#L11481).
+OpenAPI `ProductionDocumentGetResponse`. Go [`ProductionDocumentGetResponse`](../../api.gen.go#L11589).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Used by
 
 ## productiondocumentgetresponsev2
 
-OpenAPI `ProductionDocumentGetResponseV2`. Go [`ProductionDocumentGetResponseV2`](../../api.gen.go#L11532).
+OpenAPI `ProductionDocumentGetResponseV2`. Go [`ProductionDocumentGetResponseV2`](../../api.gen.go#L11640).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Used by
 
 ## productiondocumentlistitem
 
-OpenAPI `ProductionDocumentListItem`. Go [`ProductionDocumentListItem`](../../api.gen.go#L11583).
+OpenAPI `ProductionDocumentListItem`. Go [`ProductionDocumentListItem`](../../api.gen.go#L11691).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ Used by
 
 ## productiondocumentlistitemv2
 
-OpenAPI `ProductionDocumentListItemV2`. Go [`ProductionDocumentListItemV2`](../../api.gen.go#L11640).
+OpenAPI `ProductionDocumentListItemV2`. Go [`ProductionDocumentListItemV2`](../../api.gen.go#L11748).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Used by
 
 ## productiondocumentsaveresponse
 
-OpenAPI `ProductionDocumentSaveResponse`. Go [`ProductionDocumentSaveResponse`](../../api.gen.go#L11697).
+OpenAPI `ProductionDocumentSaveResponse`. Go [`ProductionDocumentSaveResponse`](../../api.gen.go#L11805).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -206,11 +206,12 @@ Used by
 - [`UpdateInventoryProductionDocumentV1` HTTP 200](inventory-productiondocument.md#updateinventoryproductiondocumentv1-http-200)
 - [`CreateInventoryProductionDocumentV2` HTTP 201](inventory-productiondocument.md#createinventoryproductiondocumentv2-http-201)
 - [`DeleteInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#deleteinventoryproductiondocumentv2-http-200)
+- [`RestoreInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#restoreinventoryproductiondocumentv2-http-200)
 - [`UpdateInventoryProductionDocumentV2` HTTP 200](inventory-productiondocument.md#updateinventoryproductiondocumentv2-http-200)
 
 ## productiondocumentupdaterequest
 
-OpenAPI `ProductionDocumentUpdateRequest`. Go [`ProductionDocumentUpdateRequest`](../../api.gen.go#L11709).
+OpenAPI `ProductionDocumentUpdateRequest`. Go [`ProductionDocumentUpdateRequest`](../../api.gen.go#L11817).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -232,7 +233,7 @@ Used by
 
 ## productiondocumentupdaterequestv2
 
-OpenAPI `ProductionDocumentUpdateRequestV2`. Go [`ProductionDocumentUpdateRequestV2`](../../api.gen.go#L11745).
+OpenAPI `ProductionDocumentUpdateRequestV2`. Go [`ProductionDocumentUpdateRequestV2`](../../api.gen.go#L11853).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

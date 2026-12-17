@@ -35,7 +35,7 @@ CreateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryCreateRequest`](../../models.gen.go#L1611) as `request`.
+Pass a [`FinanceV1CashFlowCategoryCreateRequest`](../../models.gen.go#L1701) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -78,7 +78,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinancecashflowcategoryv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [201 Created](#createfinancecashflowcategoryv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1650) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createfinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -138,7 +138,7 @@ DeleteFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryDeleteRequest`](../../models.gen.go#L1614) as `request`.
+Pass a [`FinanceV1CashFlowCategoryDeleteRequest`](../../models.gen.go#L1704) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -176,7 +176,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
+| [200 OK](#deletefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1632) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -228,7 +228,7 @@ GetFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCateg
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryGetRequest`](../../models.gen.go#L1617) as `request`.
+Pass a [`FinanceV1CashFlowCategoryGetRequest`](../../models.gen.go#L1707) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -266,7 +266,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [200 OK](#getfinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1650) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getfinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -324,7 +324,7 @@ ListFinanceCashFlowCategoriesV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryListRequest`](../../models.gen.go#L1620) as `request`.
+Pass a [`FinanceV1CashFlowCategoryListRequest`](../../models.gen.go#L1710) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -406,7 +406,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Fields `cashFlowCategories`, `count` | [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1557) |
+| [200 OK](#listfinancecashflowcategoriesv1-http-200) | Fields `cashFlowCategories`, `count` | [`FinanceCashflowcategoriesCashFlowCategoryListResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorylistresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryListResponse`](../../models.gen.go#L1647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancecashflowcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancecashflowcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancecashflowcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -457,7 +457,7 @@ RestoreFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowC
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryRestoreRequest`](../../models.gen.go#L1623) as `request`.
+Pass a [`FinanceV1CashFlowCategoryRestoreRequest`](../../models.gen.go#L1713) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -497,7 +497,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1542) |
+| [200 OK](#restorefinancecashflowcategoryv1-http-200) | Fields `affectedIds`, `id`, `isDeleted` | [`FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategorycascaderesponse) | [`*FinanceCashflowcategoriesCashFlowCategoryCascadeResponse`](../../models.gen.go#L1632) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -549,7 +549,7 @@ UpdateFinanceCashFlowCategoryV1(ctx context.Context, request FinanceV1CashFlowCa
 
 ### Request body
 
-Pass a [`FinanceV1CashFlowCategoryUpdateRequest`](../../models.gen.go#L1626) as `request`.
+Pass a [`FinanceV1CashFlowCategoryUpdateRequest`](../../models.gen.go#L1716) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -594,7 +594,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1560) |
+| [200 OK](#updatefinancecashflowcategoryv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 6 more | [`FinanceCashflowcategoriesCashFlowCategoryResponse`](models-internal-finance-cashflowcategories.md#internal-finance-cashflowcategories-cashflowcategoryresponse) | [`*FinanceCashflowcategoriesCashFlowCategoryResponse`](../../models.gen.go#L1650) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinancecashflowcategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinancecashflowcategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatefinancecashflowcategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -6,7 +6,7 @@
 
 ## setpaymentdateoutgoingrequest
 
-OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](../../api.gen.go#L12487).
+OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](../../api.gen.go#L12613).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,10 +17,11 @@ OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](..
 Used by
 
 - [`SetInventoryOutgoingInvoicePatchPaymentDateV1` Request](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev1-request)
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV2` Request](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev2-request)
 
 ## setpaymentdateoutgoingresponse
 
-OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](../../api.gen.go#L12499).
+OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](../../api.gen.go#L12625).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -29,10 +30,11 @@ OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](
 Used by
 
 - [`SetInventoryOutgoingInvoicePatchPaymentDateV1` HTTP 200](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev1-http-200)
+- [`SetInventoryOutgoingInvoicePatchPaymentDateV2` HTTP 200](inventory-outgoinginvoices.md#setinventoryoutgoinginvoicepatchpaymentdatev2-http-200)
 
 ## setpaymentdaterequest
 
-OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L12505).
+OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L12631).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,10 +45,11 @@ OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L
 Used by
 
 - [`SetInventoryIncomingInvoicePatchPaymentDateV1` Request](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev1-request)
+- [`SetInventoryIncomingInvoicePatchPaymentDateV2` Request](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev2-request)
 
 ## setpaymentdateresponse
 
-OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go#L12517).
+OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go#L12643).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -55,3 +58,4 @@ OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go
 Used by
 
 - [`SetInventoryIncomingInvoicePatchPaymentDateV1` HTTP 200](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev1-http-200)
+- [`SetInventoryIncomingInvoicePatchPaymentDateV2` HTTP 200](inventory-incominginvoices.md#setinventoryincominginvoicepatchpaymentdatev2-http-200)

@@ -6,7 +6,7 @@
 
 ## buttonimagedto
 
-OpenAPI `ButtonImageDto`. Go [`ButtonImageDto`](../../api.gen.go#L3001).
+OpenAPI `ButtonImageDto`. Go [`ButtonImageDto`](../../api.gen.go#L3103).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

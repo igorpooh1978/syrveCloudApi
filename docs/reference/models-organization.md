@@ -6,7 +6,7 @@
 
 ## organization
 
-OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L9990).
+OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L10098).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L9990).
 
 ## organizationrequest
 
-OpenAPI `OrganizationRequest`. Go [`OrganizationRequest`](../../api.gen.go#L10026).
+OpenAPI `OrganizationRequest`. Go [`OrganizationRequest`](../../api.gen.go#L10134).
 
 JSON type is `object`.
 
@@ -36,7 +36,7 @@ Used by
 
 ## organizationv2
 
-OpenAPI `OrganizationV2`. Go [`OrganizationV2`](../../api.gen.go#L10029).
+OpenAPI `OrganizationV2`. Go [`OrganizationV2`](../../api.gen.go#L10137).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## placetype
 
-OpenAPI `PlaceType`. Go [`PlaceType`](../../api.gen.go#L10818).
+OpenAPI `PlaceType`. Go [`PlaceType`](../../api.gen.go#L10926).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `PlaceType`. Go [`PlaceType`](../../api.gen.go#L10818).
 
 ## placetypelistrequest
 
-OpenAPI `PlaceTypeListRequest`. Go [`PlaceTypeListRequest`](../../api.gen.go#L10830).
+OpenAPI `PlaceTypeListRequest`. Go [`PlaceTypeListRequest`](../../api.gen.go#L10938).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Used by
 
 ## placetypelistresponse
 
-OpenAPI `PlaceTypeListResponse`. Go [`PlaceTypeListResponse`](../../api.gen.go#L10842).
+OpenAPI `PlaceTypeListResponse`. Go [`PlaceTypeListResponse`](../../api.gen.go#L10950).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
