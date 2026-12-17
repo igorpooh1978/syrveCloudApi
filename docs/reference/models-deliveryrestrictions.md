@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-actiononvalidationrejection
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.ActionOnValidationRejection`. Go [`ContractsDeliveryRestrictionsActionOnValidationRejection`](../../models.gen.go#L606).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.ActionOnValidationRejection`. Go [`ContractsDeliveryRestrictionsActionOnValidationRejection`](../../models.gen.go#L612).
 
 JSON type is `integer` (`int32`).
 
@@ -14,7 +14,7 @@ Allowed values `1`, `2`.
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-alloweditemwithduration
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.AllowedItemWithDuration`. Go [`ContractsDeliveryRestrictionsAllowedItemWithDuration`](../../models.gen.go#L609).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.AllowedItemWithDuration`. Go [`ContractsDeliveryRestrictionsAllowedItemWithDuration`](../../models.gen.go#L615).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-deliveryrestrictionrejectcode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.DeliveryRestrictionRejectCode`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionRejectCode`](../../models.gen.go#L621).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.DeliveryRestrictionRejectCode`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionRejectCode`](../../models.gen.go#L627).
 
 JSON type is `string`.
 
@@ -34,7 +34,7 @@ Allowed values `Undefined`, `SumIsLessThenMinimum`, `DayOfWeekIsUnacceptable`, `
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.GetAllowedRestrictionsRequest`. Go [`ContractsDeliveryRestrictionsGetAllowedRestrictionsRequest`](../../models.gen.go#L636).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.GetAllowedRestrictionsRequest`. Go [`ContractsDeliveryRestrictionsGetAllowedRestrictionsRequest`](../../models.gen.go#L642).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.GetAllowedRestrictionsResponse`. Go [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L639).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.GetAllowedRestrictionsResponse`. Go [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L645).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-orderlocation
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.OrderLocation`. Go [`ContractsDeliveryRestrictionsOrderLocation`](../../models.gen.go#L654).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.OrderLocation`. Go [`ContractsDeliveryRestrictionsOrderLocation`](../../models.gen.go#L660).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-rejectitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RejectItem`. Go [`ContractsDeliveryRestrictionsRejectItem`](../../models.gen.go#L657).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RejectItem`. Go [`ContractsDeliveryRestrictionsRejectItem`](../../models.gen.go#L663).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-rejectitemdata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RejectItemData`. Go [`ContractsDeliveryRestrictionsRejectItemData`](../../models.gen.go#L660).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RejectItemData`. Go [`ContractsDeliveryRestrictionsRejectItemData`](../../models.gen.go#L666).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsaddress
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsAddress`. Go [`ContractsDeliveryRestrictionsRestrictionsAddress`](../../models.gen.go#L663).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsAddress`. Go [`ContractsDeliveryRestrictionsRestrictionsAddress`](../../models.gen.go#L669).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsOrderItem`. Go [`ContractsDeliveryRestrictionsRestrictionsOrderItem`](../../models.gen.go#L666).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsOrderItem`. Go [`ContractsDeliveryRestrictionsRestrictionsOrderItem`](../../models.gen.go#L672).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-restrictionsorderitemmodifier
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsOrderItemModifier`. Go [`ContractsDeliveryRestrictionsRestrictionsOrderItemModifier`](../../models.gen.go#L669).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestrictions.RestrictionsOrderItemModifier`. Go [`ContractsDeliveryRestrictionsRestrictionsOrderItemModifier`](../../models.gen.go#L675).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.AllowedRestricti
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-coordinates
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.Coordinates`. Go [`ContractsDeliveryRestrictionsCoordinates`](../../models.gen.go#L612).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.Coordinates`. Go [`ContractsDeliveryRestrictionsCoordinates`](../../models.gen.go#L618).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.Coordinates`. Go
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliverygeocodeservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryGeocodeServiceType`. Go [`ContractsDeliveryRestrictionsDeliveryGeocodeServiceType`](../../models.gen.go#L615).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryGeocodeServiceType`. Go [`ContractsDeliveryRestrictionsDeliveryGeocodeServiceType`](../../models.gen.go#L621).
 
 JSON type is `integer` (`int32`).
 
@@ -158,7 +158,7 @@ Allowed values `1`, `2`, `3`, `4`.
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictionitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictionItem`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionItem`](../../models.gen.go#L618).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictionItem`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionItem`](../../models.gen.go#L624).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -175,7 +175,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrict
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictions
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictions`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictions`](../../models.gen.go#L624).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictions`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictions`](../../models.gen.go#L630).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -207,7 +207,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrict
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliveryrestrictionsmode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictionsMode`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionsMode`](../../models.gen.go#L627).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryRestrictionsMode`. Go [`ContractsDeliveryRestrictionsDeliveryRestrictionsMode`](../../models.gen.go#L633).
 
 JSON type is `integer` (`int32`).
 
@@ -215,7 +215,7 @@ Allowed values `0`, `1`, `2`.
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliveryzone
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZone`. Go [`ContractsDeliveryRestrictionsDeliveryZone`](../../models.gen.go#L630).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZone`. Go [`ContractsDeliveryRestrictionsDeliveryZone`](../../models.gen.go#L636).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -225,7 +225,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZone`. G
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-deliveryzoneaddressbinding
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZoneAddressBinding`. Go [`ContractsDeliveryRestrictionsDeliveryZoneAddressBinding`](../../models.gen.go#L633).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZoneAddressBinding`. Go [`ContractsDeliveryRestrictionsDeliveryZoneAddressBinding`](../../models.gen.go#L639).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -235,7 +235,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.DeliveryZoneAddr
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestrictionsRequest`. Go [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsRequest`](../../models.gen.go#L642).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestrictionsRequest`. Go [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsRequest`](../../models.gen.go#L648).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -247,7 +247,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestrictionsResponse`. Go [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L645).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.GetDeliveryRestrictionsResponse`. Go [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L651).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -260,7 +260,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-housesrange
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.HousesRange`. Go [`ContractsDeliveryRestrictionsHousesRange`](../../models.gen.go#L648).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.HousesRange`. Go [`ContractsDeliveryRestrictionsHousesRange`](../../models.gen.go#L654).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -272,7 +272,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.HousesRange`. Go
 
 ## iikotransport-publicapi-contracts-deliveryrestrictions-housesrangetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.HousesRangeType`. Go [`ContractsDeliveryRestrictionsHousesRangeType`](../../models.gen.go#L651).
+OpenAPI `iikoTransport.PublicApi.Contracts.DeliveryRestrictions.HousesRangeType`. Go [`ContractsDeliveryRestrictionsHousesRangeType`](../../models.gen.go#L657).
 
 JSON type is `integer` (`int32`).
 

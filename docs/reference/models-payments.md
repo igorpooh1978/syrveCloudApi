@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-payments-paymentlink
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLink`. Go [`ContractsPaymentsPaymentLink`](../../models.gen.go#L1074).
+OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLink`. Go [`ContractsPaymentsPaymentLink`](../../models.gen.go#L1149).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLink`. Go [`Contracts
 
 ## iikotransport-publicapi-contracts-payments-paymentlinkstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLinkStatus`. Go [`ContractsPaymentsPaymentLinkStatus`](../../models.gen.go#L1077).
+OpenAPI `iikoTransport.PublicApi.Contracts.Payments.PaymentLinkStatus`. Go [`ContractsPaymentsPaymentLinkStatus`](../../models.gen.go#L1152).
 
 JSON type is `string`.
 

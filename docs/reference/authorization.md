@@ -34,7 +34,7 @@ For existing integrations using an API login, use `NewClientWithResponses` and `
 
 ### Request body
 
-Pass a [`*V1AccessTokenRequest`](../../models.gen.go#L2811) as `request`.
+Pass a [`*V1AccessTokenRequest`](../../models.gen.go#L3087) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -72,7 +72,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getaccesstokenv1-http-200) | Fields `token` | [`ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [`*ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L108) |
+| [200 OK](#getaccesstokenv1-http-200) | Fields `token` | [`ContractsAuthGetAccessTokenResponse`](models-auth.md#iikotransport-publicapi-contracts-auth-getaccesstokenresponse) | [`*ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L114) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getaccesstokenv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getaccesstokenv1-http-401"></a> Syrve rejected the v1 exchange. Check the API login and integration access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getaccesstokenv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

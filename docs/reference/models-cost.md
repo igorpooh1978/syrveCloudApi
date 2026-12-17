@@ -6,7 +6,7 @@
 
 ## costpriceitem
 
-OpenAPI `CostPriceItem`. Go [`CostPriceItem`](../../api.gen.go#L3389).
+OpenAPI `CostPriceItem`. Go [`CostPriceItem`](../../api.gen.go#L3491).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `CostPriceItem`. Go [`CostPriceItem`](../../api.gen.go#L3389).
 
 ## costpriceitemv2
 
-OpenAPI `CostPriceItemV2`. Go [`CostPriceItemV2`](../../api.gen.go#L3410).
+OpenAPI `CostPriceItemV2`. Go [`CostPriceItemV2`](../../api.gen.go#L3512).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

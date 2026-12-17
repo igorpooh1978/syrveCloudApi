@@ -30,7 +30,7 @@ GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, t
 
 ### Request body
 
-Pass a [`*V1MarketingSourcesRequest`](../../models.gen.go#L3057) as `request`.
+Pass a [`*V1MarketingSourcesRequest`](../../models.gen.go#L3333) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -70,7 +70,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getmarketingsourcesv1-http-200) | List in `marketingSources` | [`ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L819) |
+| [200 OK](#getmarketingsourcesv1-http-200) | List in `marketingSources` | [`ContractsMarketingSourcesMarketingSourcesResponse`](models-marketingsources.md#iikotransport-publicapi-contracts-marketingsources-marketingsourcesresponse) | [`*ContractsMarketingSourcesMarketingSourcesResponse`](../../models.gen.go#L894) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getmarketingsourcesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getmarketingsourcesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getmarketingsourcesv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

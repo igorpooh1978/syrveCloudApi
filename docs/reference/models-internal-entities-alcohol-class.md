@@ -6,7 +6,7 @@
 
 ## internal-entities-alcohol-class-filter
 
-OpenAPI `internal_entities_alcohol_class.Filter`. Go [`EntitiesAlcoholClassFilter`](../../models.gen.go#L1440).
+OpenAPI `internal_entities_alcohol_class.Filter`. Go [`EntitiesAlcoholClassFilter`](../../models.gen.go#L1530).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

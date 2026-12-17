@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-commands-errorcommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`ContractsCommandsErrorCommandStatus`](../../models.gen.go#L126).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`ContractsCommandsErrorCommandStatus`](../../models.gen.go#L132).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.ErrorCommandStatus`. Go [`Co
 
 ## iikotransport-publicapi-contracts-commands-getcommandstatusrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go [`ContractsCommandsGetCommandStatusRequest`](../../models.gen.go#L129).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusRequest`. Go [`ContractsCommandsGetCommandStatusRequest`](../../models.gen.go#L135).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-commands-getcommandstatusresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. Go [`ContractsCommandsGetCommandStatusResponse`](../../models.gen.go#L132).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.GetCommandStatusResponse`. Go [`ContractsCommandsGetCommandStatusResponse`](../../models.gen.go#L138).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-commands-inprogresscommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go [`ContractsCommandsInProgressCommandStatus`](../../models.gen.go#L135).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go [`ContractsCommandsInProgressCommandStatus`](../../models.gen.go#L141).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Commands.InProgressCommandStatus`. Go
 
 ## iikotransport-publicapi-contracts-commands-successcommandstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Commands.SuccessCommandStatus`. Go [`ContractsCommandsSuccessCommandStatus`](../../models.gen.go#L138).
+OpenAPI `iikoTransport.PublicApi.Contracts.Commands.SuccessCommandStatus`. Go [`ContractsCommandsSuccessCommandStatus`](../../models.gen.go#L144).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

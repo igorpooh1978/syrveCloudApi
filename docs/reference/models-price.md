@@ -6,7 +6,7 @@
 
 ## priceitem
 
-OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L10962).
+OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L11070).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L10962).
 
 ## priceitemv2
 
-OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L10974).
+OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L11082).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L10974).
 
 ## pricelistdeltaitem
 
-OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L10986).
+OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L11094).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L10986)
 
 ## pricelistdeltarequest
 
-OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L11019).
+OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L11127).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -59,11 +59,11 @@ OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L
 
 Used by
 
-- [`ListPricingPriceListsV1` Request](pricing-pricelist.md#listpricingpricelistsv1-request)
+- [`ListInventoryPriceListsV1` Request](inventory-pricelist.md#listinventorypricelistsv1-request)
 
 ## pricelistdeltaresponse
 
-OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go#L11049).
+OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go#L11157).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -75,11 +75,11 @@ OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go
 
 Used by
 
-- [`ListPricingPriceListsV1` HTTP 200](pricing-pricelist.md#listpricingpricelistsv1-http-200)
+- [`ListInventoryPriceListsV1` HTTP 200](inventory-pricelist.md#listinventorypricelistsv1-http-200)
 
 ## pricelistitem
 
-OpenAPI `PriceListItem`. Go [`PriceListItem`](../../api.gen.go#L11070).
+OpenAPI `PriceListItem`. Go [`PriceListItem`](../../api.gen.go#L11178).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

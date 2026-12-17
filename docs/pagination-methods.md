@@ -2,7 +2,7 @@
 
 # Paginated operations and limits
 
-46 active routes and 3 deprecated routes.
+47 active routes and 3 deprecated routes.
 
 Click a route for the typed iterator, request example, response models, and route-specific notes.
 
@@ -18,6 +18,7 @@ Click a route for the typed iterator, request example, response models, and rout
 | [`POST /api/employees/v1/attendance/list`](reference/employees-attendance.md#listemployeesattendancesv1) | [`IterEmployeesAttendancesV1Pages`](reference/employees-attendance.md#listemployeesattendancesv1-pagination) | `limit` · min 1, max 1000, SDK starts at 100 | `offset` · `totalCount` | `items` |
 | [`POST /api/employees/v1/employee/list`](reference/employees-employees.md#listemployeesemployeesv1) | [`IterEmployeesEmployeesV1Pages`](reference/employees-employees.md#listemployeesemployeesv1-pagination) | `limit` · max unspecified, SDK starts at 100 | `offset` · `totalCount` | `items` |
 | [`POST /api/employees/v1/positions/list`](reference/employees-positions.md#listemployeespositionsv1) | [`IterEmployeesPositionsV1Pages`](reference/employees-positions.md#listemployeespositionsv1-pagination) | `limit` · max 1000, API default 50, SDK starts at 50 | `offset` · `totalCount` | `items` |
+| [`POST /api/employees/v1/salary/list`](reference/employees-salary.md#listemployeessalariesv1) | [`IterEmployeesSalariesV1Pages`](reference/employees-salary.md#listemployeessalariesv1-pagination) | `limit` · min 1, max 1000, API default 50, SDK starts at 50 | `offset` · `totalCount` | `items` |
 | [`POST /api/employees/v1/schedule/list`](reference/employees-schedule.md#listemployeesschedulesv1) | [`IterEmployeesSchedulesV1Pages`](reference/employees-schedule.md#listemployeesschedulesv1-pagination) | `limit` · min 1, max 1000, SDK starts at 100 | `offset` · `totalCount` | `items` |
 | [`POST /api/employees/v1/schedule/schedule_types/list`](reference/employees-schedule.md#listemployeesschedulescheduletypesv1) | [`IterEmployeesScheduleScheduleTypesV1Pages`](reference/employees-schedule.md#listemployeesschedulescheduletypesv1-pagination) | `limit` · min 1, max 1000, SDK starts at 100 | `offset` · `totalCount` | `items` |
 | [`POST /api/finance/v1/account/list`](reference/finance-account.md#listfinanceaccountsv1) | [`IterFinanceAccountsV1Pages`](reference/finance-account.md#listfinanceaccountsv1-pagination) | `limit` · max unspecified, SDK starts at 100 | `offset` | `accounts` |

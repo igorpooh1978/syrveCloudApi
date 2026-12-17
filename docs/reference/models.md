@@ -50,6 +50,8 @@ Use the field tables to follow links to nested models.
 - [FilterCondition …](models-filter.md) · 2
 - [GetByIDRequest …](models-get.md) · 18
 - [iikoNet.Common.Enums.CounterMetric …](models-iikonet.md) · 106
+- [iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AddressV2 …](models-iikoweballoweddeliveryrestrictions.md) · 8
+- [iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule …](models-iikowebdeliveryrestrictions.md) · 15
 - [IncomePlanItem …](models-income.md) · 1
 - [IncomingInventoryCreateFirstStepItem …](models-incoming.md) · 30
 - [IndependentPriceListCreateRequest …](models-independent.md) · 9
@@ -85,6 +87,8 @@ Use the field tables to follow links to nested models.
 - [internal_finance_cashflowcategories.CashFlowCategory …](models-internal-finance-cashflowcategories.md) · 11
 - [internal_finance_chartofaccounts.ChartOfAccount …](models-internal-finance-chartofaccounts.md) · 3
 - [internal_orders.CreateOrderRequest …](models-internal-orders.md) · 12
+- [internal_reports.EmployeeTransaction …](models-internal-reports.md) · 7
+- [internal_salary.SalaryGetRequest …](models-internal-salary.md) · 5
 - [internal_schedule.ScheduleCreateRequest …](models-internal-schedule.md) · 11
 - [internal_workflow.WorkflowGetRequest …](models-internal-workflow.md) · 5
 - [InternalTransferCreateItem …](models-internaltransfer.md) · 11
@@ -131,7 +135,7 @@ Use the field tables to follow links to nested models.
 - [ResponsiblePerson …](models-responsible.md) · 1
 - [RetrieveExternalMenuRequestDto …](models-retrieve.md) · 1
 - [ReturnedInvoiceCreateItem …](models-returned.md) · 7
-- [SalesDocumentCreateItem …](models-sales.md) · 7
+- [SalesDocumentCreateItem …](models-sales.md) · 8
 - [SaveCounteragentResponse …](models-save.md) · 1
 - [ScheduleType …](models-schedule.md) · 3
 - [SelectedCustomerTag …](models-selected.md) · 1

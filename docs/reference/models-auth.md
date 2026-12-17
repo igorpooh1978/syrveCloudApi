@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest`. Go [`ContractsAuthGetAccessTokenRequest`](../../models.gen.go#L105).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest`. Go [`ContractsAuthGetAccessTokenRequest`](../../models.gen.go#L111).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenResponse`. Go [`ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L108).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenResponse`. Go [`ContractsAuthGetAccessTokenResponse`](../../models.gen.go#L114).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenv2request
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`ContractsAuthGetAccessTokenV2Request`](../../models.gen.go#L111).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Request`. Go [`ContractsAuthGetAccessTokenV2Request`](../../models.gen.go#L117).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-auth-getaccesstokenv2response
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`ContractsAuthGetAccessTokenV2Response`](../../models.gen.go#L114).
+OpenAPI `iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenV2Response`. Go [`ContractsAuthGetAccessTokenV2Response`](../../models.gen.go#L120).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

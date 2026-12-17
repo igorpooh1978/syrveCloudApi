@@ -6,7 +6,7 @@
 
 ## internal-entities-product-size-filter
 
-OpenAPI `internal_entities_product_size.Filter`. Go [`EntitiesProductSizeFilter`](../../models.gen.go#L1476).
+OpenAPI `internal_entities_product_size.Filter`. Go [`EntitiesProductSizeFilter`](../../models.gen.go#L1566).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -33,7 +33,7 @@ ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1Org
 
 ### Request body
 
-Pass a [`InventoryV1OrganizationsSettingsListRequest`](../../models.gen.go#L2157) as `request`.
+Pass a [`InventoryV1OrganizationsSettingsListRequest`](../../models.gen.go#L2247) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -67,7 +67,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryorganizationssettingsv1-http-200) | Fields `crmId`, `currency`, `defaultDeviationAction` and 15 more | [`CorporationSettings`](models-corporation.md#corporationsettings) | [`*CorporationSettings`](../../api.gen.go#L3332) |
+| [200 OK](#listinventoryorganizationssettingsv1-http-200) | Fields `crmId`, `currency`, `defaultDeviationAction` and 15 more | [`CorporationSettings`](models-corporation.md#corporationsettings) | [`*CorporationSettings`](../../api.gen.go#L3434) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryorganizationssettingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryorganizationssettingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryorganizationssettingsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -132,7 +132,7 @@ GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1Organiza
 
 ### Request body
 
-Pass a [`InventoryV1OrganizationsTreeRequest`](../../models.gen.go#L2160) as `request`.
+Pass a [`InventoryV1OrganizationsTreeRequest`](../../models.gen.go#L2250) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -211,7 +211,7 @@ ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListRequest,
 
 ### Request body
 
-Pass a [`InventoryV1StoresListRequest`](../../models.gen.go#L2265) as `request`.
+Pass a [`InventoryV1StoresListRequest`](../../models.gen.go#L2358) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -289,7 +289,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystoresv1-http-200) | List in `stores` | [`StoreListResponse`](models-store.md#storelistresponse) | [`*StoreListResponse`](../../api.gen.go#L12907) |
+| [200 OK](#listinventorystoresv1-http-200) | List in `stores` | [`StoreListResponse`](models-store.md#storelistresponse) | [`*StoreListResponse`](../../api.gen.go#L13033) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorystoresv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystoresv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystoresv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -332,7 +332,7 @@ GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2Organiza
 
 ### Request body
 
-Pass a [`InventoryV2OrganizationsTreeRequest`](../../models.gen.go#L2355) as `request`.
+Pass a [`InventoryV2OrganizationsTreeRequest`](../../models.gen.go#L2520) as `request`.
 
 OpenAPI requires a JSON body.
 

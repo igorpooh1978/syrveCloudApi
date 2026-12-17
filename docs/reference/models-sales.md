@@ -6,7 +6,7 @@
 
 ## salesdocumentcreateitem
 
-OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.go#L12133).
+OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.go#L12241).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.
 
 ## salesdocumentcreaterequest
 
-OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../api.gen.go#L12169).
+OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../api.gen.go#L12277).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,10 +45,11 @@ OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../ap
 Used by
 
 - [`CreateInventorySalesDocumentV1` Request](inventory-salesdocument.md#createinventorysalesdocumentv1-request)
+- [`CreateInventorySalesDocumentV2` Request](inventory-salesdocument.md#createinventorysalesdocumentv2-request)
 
 ## salesdocumentgetitem
 
-OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12211).
+OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12319).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,6 +58,7 @@ OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12
 | `amountUnit` | Unit used to measure the product quantity. | `string` | optional | — |
 | `containerId` | ID of the packaging or container. | `string` | optional | — |
 | `discountSum` | Monetary value of the discount. | `number` | optional | — |
+| `ingredients` | See the OpenAPI schema description for details. | array of [`SalesDocumentIngredient`](models-sales.md#salesdocumentingredient) | optional | — |
 | `num` | Number assigned to the record. | `integer` | optional | — |
 | `price` | Price of the item in this document or catalog. | `number` | optional | — |
 | `priceWithoutVat` | Data for price / `without` / vat. | `number` | optional | — |
@@ -70,7 +72,7 @@ OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12
 
 ## salesdocumentgetresponse
 
-OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.gen.go#L12259).
+OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.gen.go#L12370).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -96,10 +98,22 @@ OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.ge
 Used by
 
 - [`GetInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#getinventorysalesdocumentv1-http-200)
+- [`GetInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#getinventorysalesdocumentv2-http-200)
+
+## salesdocumentingredient
+
+OpenAPI `SalesDocumentIngredient`. Go [`SalesDocumentIngredient`](../../api.gen.go#L12427).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` | optional | — |
+| `amountPerUnit` | Data for amount / `per` / unit. | `number` | optional | — |
+| `product` | Product associated with the line item. | `string` | optional | — |
+| `productSize` | Size of the product on this line. | `string` | optional | — |
 
 ## salesdocumentlistitem
 
-OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L12316).
+OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L12442).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -126,10 +140,11 @@ OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L
 Used by
 
 - [`ListInventorySalesDocumentsV1` HTTP 200](inventory-salesdocument.md#listinventorysalesdocumentsv1-http-200)
+- [`ListInventorySalesDocumentsV2` HTTP 200](inventory-salesdocument.md#listinventorysalesdocumentsv2-http-200)
 
 ## salesdocumentsaveresponse
 
-OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.gen.go#L12376).
+OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.gen.go#L12502).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -144,11 +159,16 @@ Used by
 - [`PostInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#postinventorysalesdocumentv1-http-200)
 - [`UnpostInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#unpostinventorysalesdocumentv1-http-200)
 - [`UpdateInventorySalesDocumentV1` HTTP 200](inventory-salesdocument.md#updateinventorysalesdocumentv1-http-200)
+- [`CreateInventorySalesDocumentV2` HTTP 201](inventory-salesdocument.md#createinventorysalesdocumentv2-http-201)
 - [`DeleteInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#deleteinventorysalesdocumentv2-http-200)
+- [`PostInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#postinventorysalesdocumentv2-http-200)
+- [`RestoreInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#restoreinventorysalesdocumentv2-http-200)
+- [`UnpostInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#unpostinventorysalesdocumentv2-http-200)
+- [`UpdateInventorySalesDocumentV2` HTTP 200](inventory-salesdocument.md#updateinventorysalesdocumentv2-http-200)
 
 ## salesdocumentupdaterequest
 
-OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../api.gen.go#L12388).
+OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../api.gen.go#L12514).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -169,3 +189,4 @@ OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../ap
 Used by
 
 - [`UpdateInventorySalesDocumentV1` Request](inventory-salesdocument.md#updateinventorysalesdocumentv1-request)
+- [`UpdateInventorySalesDocumentV2` Request](inventory-salesdocument.md#updateinventorysalesdocumentv2-request)

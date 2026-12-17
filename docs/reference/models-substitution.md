@@ -6,7 +6,7 @@
 
 ## substitutionrecordcreateitem
 
-OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../../api.gen.go#L12943).
+OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../../api.gen.go#L13069).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../.
 
 ## substitutionrecordcreaterequest
 
-OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`](../../api.gen.go#L12961).
+OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`](../../api.gen.go#L13087).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,11 +40,11 @@ OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`
 
 Used by
 
-- [`CreateInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#createinventorysubstitutionrecordv2-request)
+- [`CreateInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#createinventorytransformationdocumentv2-request)
 
 ## substitutionrecordgetitem
 
-OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.gen.go#L13009).
+OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.gen.go#L13135).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.
 
 ## substitutionrecordgetresponse
 
-OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](../../api.gen.go#L13030).
+OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](../../api.gen.go#L13156).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -84,11 +84,11 @@ OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](..
 
 Used by
 
-- [`GetInventorySubstitutionRecordV2` HTTP 200](inventory-substitutionrecords.md#getinventorysubstitutionrecordv2-http-200)
+- [`GetInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#getinventorytransformationdocumentv2-http-200)
 
 ## substitutionrecordlistitem
 
-OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../api.gen.go#L13093).
+OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../api.gen.go#L13219).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -113,11 +113,11 @@ OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../ap
 
 Used by
 
-- [`ListInventorySubstitutionRecordsV2` HTTP 200](inventory-substitutionrecords.md#listinventorysubstitutionrecordsv2-http-200)
+- [`ListInventoryTransformationDocumentsV2` HTTP 200](inventory-transformationdocument.md#listinventorytransformationdocumentsv2-http-200)
 
 ## substitutionrecordsaveresponse
 
-OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](../../api.gen.go#L13150).
+OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](../../api.gen.go#L13276).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -127,15 +127,16 @@ OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](
 
 Used by
 
-- [`CreateInventorySubstitutionRecordV2` HTTP 201](inventory-substitutionrecords.md#createinventorysubstitutionrecordv2-http-201)
-- [`DeleteInventorySubstitutionRecordV2` HTTP 200](inventory-substitutionrecords.md#deleteinventorysubstitutionrecordv2-http-200)
-- [`PostInventorySubstitutionRecordV2` HTTP 200](inventory-substitutionrecords.md#postinventorysubstitutionrecordv2-http-200)
-- [`UnpostInventorySubstitutionRecordV2` HTTP 200](inventory-substitutionrecords.md#unpostinventorysubstitutionrecordv2-http-200)
-- [`UpdateInventorySubstitutionRecordV2` HTTP 200](inventory-substitutionrecords.md#updateinventorysubstitutionrecordv2-http-200)
+- [`CreateInventoryTransformationDocumentV2` HTTP 201](inventory-transformationdocument.md#createinventorytransformationdocumentv2-http-201)
+- [`DeleteInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#deleteinventorytransformationdocumentv2-http-200)
+- [`PostInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#postinventorytransformationdocumentv2-http-200)
+- [`RestoreInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#restoreinventorytransformationdocumentv2-http-200)
+- [`UnpostInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#unpostinventorytransformationdocumentv2-http-200)
+- [`UpdateInventoryTransformationDocumentV2` HTTP 200](inventory-transformationdocument.md#updateinventorytransformationdocumentv2-http-200)
 
 ## substitutionrecordupdaterequest
 
-OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`](../../api.gen.go#L13162).
+OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`](../../api.gen.go#L13288).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -157,4 +158,4 @@ OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`
 
 Used by
 
-- [`UpdateInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#updateinventorysubstitutionrecordv2-request)
+- [`UpdateInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#updateinventorytransformationdocumentv2-request)

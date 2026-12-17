@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-stoplists-addproductstostoplistitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListItem`. Go [`ContractsStopListsAddProductsToStopListItem`](../../models.gen.go#L1185).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListItem`. Go [`ContractsStopListsAddProductsToStopListItem`](../../models.gen.go#L1260).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListItem`.
 
 ## iikotransport-publicapi-contracts-stoplists-addproductstostoplistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListRequest`. Go [`ContractsStopListsAddProductsToStopListRequest`](../../models.gen.go#L1188).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListRequest`. Go [`ContractsStopListsAddProductsToStopListRequest`](../../models.gen.go#L1263).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-checkstoplistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListRequest`. Go [`ContractsStopListsCheckStopListRequest`](../../models.gen.go#L1191).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListRequest`. Go [`ContractsStopListsCheckStopListRequest`](../../models.gen.go#L1266).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-checkstoplistresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListResponse`. Go [`ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1194).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.CheckStopListResponse`. Go [`ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1269).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-clearstoplistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.ClearStopListRequest`. Go [`ContractsStopListsClearStopListRequest`](../../models.gen.go#L1197).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.ClearStopListRequest`. Go [`ContractsStopListsClearStopListRequest`](../../models.gen.go#L1272).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListItem`. Go [`ContractsStopListsRemoveProductsFromStopListItem`](../../models.gen.go#L1200).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListItem`. Go [`ContractsStopListsRemoveProductsFromStopListItem`](../../models.gen.go#L1275).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListI
 
 ## iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListRequest`. Go [`ContractsStopListsRemoveProductsFromStopListRequest`](../../models.gen.go#L1203).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListRequest`. Go [`ContractsStopListsRemoveProductsFromStopListRequest`](../../models.gen.go#L1278).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-stoplistitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListItem`. Go [`ContractsStopListsStopListItem`](../../models.gen.go#L1206).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListItem`. Go [`ContractsStopListsStopListItem`](../../models.gen.go#L1281).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -105,7 +105,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListItem`. Go [`Contrac
 
 ## iikotransport-publicapi-contracts-stoplists-stoplistsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsRequest`. Go [`ContractsStopListsStopListsRequest`](../../models.gen.go#L1209).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsRequest`. Go [`ContractsStopListsStopListsRequest`](../../models.gen.go#L1284).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -119,12 +119,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-stoplistsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse`. Go [`ContractsStopListsStopListsResponse`](../../models.gen.go#L1212).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse`. Go [`ContractsStopListsStopListsResponse`](../../models.gen.go#L1287).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -132,7 +132,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList`. Go [`ContractsStopListsTerminalGroupStopList`](../../models.gen.go#L1215).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList`. Go [`ContractsStopListsTerminalGroupStopList`](../../models.gen.go#L1290).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList`. Go 
 
 ## iikotransport-publicapi-contracts-stoplists-terminalgroupstoplistupdate
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopListUpdate`. Go [`ContractsStopListsTerminalGroupStopListUpdate`](../../models.gen.go#L1221).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopListUpdate`. Go [`ContractsStopListsTerminalGroupStopListUpdate`](../../models.gen.go#L1296).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopListUpdate
 
 ## iikotransport-publicapi-contracts-stoplists-webhookonstoplistchangedata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.WebHookOnStopListChangeData`. Go [`ContractsStopListsWebHookOnStopListChangeData`](../../models.gen.go#L1224).
+OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.WebHookOnStopListChangeData`. Go [`ContractsStopListsWebHookOnStopListChangeData`](../../models.gen.go#L1299).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

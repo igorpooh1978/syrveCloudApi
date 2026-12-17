@@ -44,7 +44,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getorganizationslegacyv1-http-200) | List in `organizations` | [`ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1038) |
+| [200 OK](#getorganizationslegacyv1-http-200) | List in `organizations` | [`ContractsOrganizationsGetSimpleOrganizationsResponse`](models-organizations.md#iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse) | [`*ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1113) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getorganizationslegacyv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getorganizationslegacyv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getorganizationslegacyv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

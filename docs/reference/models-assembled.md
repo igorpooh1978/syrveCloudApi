@@ -6,7 +6,7 @@
 
 ## assembledrequest
 
-OpenAPI `AssembledRequest`. Go [`AssembledRequest`](../../api.gen.go#L2521).
+OpenAPI `AssembledRequest`. Go [`AssembledRequest`](../../api.gen.go#L2623).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

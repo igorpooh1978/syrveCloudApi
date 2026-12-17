@@ -6,7 +6,7 @@
 
 ## alcoholclass
 
-OpenAPI `AlcoholClass`. Go [`AlcoholClass`](../../api.gen.go#L2371).
+OpenAPI `AlcoholClass`. Go [`AlcoholClass`](../../api.gen.go#L2473).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `AlcoholClass`. Go [`AlcoholClass`](../../api.gen.go#L2371).
 
 ## alcoholclasslistrequest
 
-OpenAPI `AlcoholClassListRequest`. Go [`AlcoholClassListRequest`](../../api.gen.go#L2386).
+OpenAPI `AlcoholClassListRequest`. Go [`AlcoholClassListRequest`](../../api.gen.go#L2488).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## alcoholclasslistresponse
 
-OpenAPI `AlcoholClassListResponse`. Go [`AlcoholClassListResponse`](../../api.gen.go#L2398).
+OpenAPI `AlcoholClassListResponse`. Go [`AlcoholClassListResponse`](../../api.gen.go#L2500).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## updatecounteragentrequest
 
-OpenAPI `UpdateCounteragentRequest`. Go [`UpdateCounteragentRequest`](../../api.gen.go#L13762).
+OpenAPI `UpdateCounteragentRequest`. Go [`UpdateCounteragentRequest`](../../api.gen.go#L13888).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

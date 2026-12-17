@@ -237,6 +237,32 @@ func (c *Connection) ListAllEmployeesPositionsV1(ctx context.Context, request Em
 		func(page *ListPositionsResponse) []EmployeePositionDTO { return pageItems(page.Items) })
 }
 
+// IterEmployeesSalariesV1Pages reads complete pages from ListEmployeesSalariesV1 and retries HTTP 429.
+// Pass a context deadline to bound the traversal and retry waits.
+func (c *Connection) IterEmployeesSalariesV1Pages(ctx context.Context, request EmployeesV1SalaryListRequest, timeoutSeconds *int) iter.Seq2[*SalaryListResponse, error] {
+	body := request
+	return numberedPages(ctx, numberedPageConfig{
+		limit:        body.Limit,
+		position:     body.Offset,
+		defaultLimit: 50,
+		maxLimit:     1000,
+	}, func(limit, position int) (*SalaryListResponse, error) {
+		body := body
+		body.Limit = &limit
+		body.Offset = &position
+		return c.ListEmployeesSalariesV1(ctx, body, timeoutSeconds)
+	}, func(page *SalaryListResponse) (int, *int) {
+		return len(pageItems(page.Items)), page.TotalCount
+	})
+}
+
+// ListAllEmployeesSalariesV1 collects the records from IterEmployeesSalariesV1Pages.
+// If any page fails, it returns a nil slice and the error.
+func (c *Connection) ListAllEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListRequest, timeoutSeconds *int) ([]SalaryResponse, error) {
+	return collectPageItems(ctx, c.IterEmployeesSalariesV1Pages(ctx, request, timeoutSeconds),
+		func(page *SalaryListResponse) []SalaryResponse { return pageItems(page.Items) })
+}
+
 // IterEmployeesSchedulesV1Pages reads complete pages from ListEmployeesSchedulesV1 and retries HTTP 429.
 // Pass a context deadline to bound the traversal and retry waits.
 func (c *Connection) IterEmployeesSchedulesV1Pages(ctx context.Context, request EmployeesV1ScheduleListRequest, timeoutSeconds *int) iter.Seq2[*ScheduleScheduleListResponse, error] {

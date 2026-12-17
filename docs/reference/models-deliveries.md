@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-deliveries-common-cardpaymentadditionaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CardPaymentAdditionalData`. Go [`ContractsDeliveriesCommonCardPaymentAdditionalData`](../../models.gen.go#L153).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CardPaymentAdditionalData`. Go [`ContractsDeliveriesCommonCardPaymentAdditionalData`](../../models.gen.go#L159).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CardPaymentAddition
 
 ## iikotransport-publicapi-contracts-deliveries-common-chequeadditionalinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ChequeAdditionalInfo`. Go [`ContractsDeliveriesCommonChequeAdditionalInfo`](../../models.gen.go#L156).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ChequeAdditionalInfo`. Go [`ContractsDeliveriesCommonChequeAdditionalInfo`](../../models.gen.go#L162).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ChequeAdditionalInf
 
 ## iikotransport-publicapi-contracts-deliveries-common-coordinates
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.Coordinates`. Go [`ContractsDeliveriesCommonCoordinates`](../../models.gen.go#L159).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.Coordinates`. Go [`ContractsDeliveriesCommonCoordinates`](../../models.gen.go#L165).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.Coordinates`. Go [`
 
 ## iikotransport-publicapi-contracts-deliveries-common-creditpaymentadditionaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CreditPaymentAdditionalData`. Go [`ContractsDeliveriesCommonCreditPaymentAdditionalData`](../../models.gen.go#L162).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CreditPaymentAdditionalData`. Go [`ContractsDeliveriesCommonCreditPaymentAdditionalData`](../../models.gen.go#L168).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.CreditPaymentAdditi
 
 ## iikotransport-publicapi-contracts-deliveries-common-deliverystatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.DeliveryStatus`. Go [`ContractsDeliveriesCommonDeliveryStatus`](../../models.gen.go#L165).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.DeliveryStatus`. Go [`ContractsDeliveriesCommonDeliveryStatus`](../../models.gen.go#L171).
 
 JSON type is `string`.
 
@@ -56,7 +56,7 @@ Allowed values `Unconfirmed`, `WaitCooking`, `ReadyForCooking`, `CookingStarted`
 
 ## iikotransport-publicapi-contracts-deliveries-common-deliverystatusforupdate
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.DeliveryStatusForUpdate`. Go [`ContractsDeliveriesCommonDeliveryStatusForUpdate`](../../models.gen.go#L168).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.DeliveryStatusForUpdate`. Go [`ContractsDeliveriesCommonDeliveryStatusForUpdate`](../../models.gen.go#L174).
 
 JSON type is `string`.
 
@@ -64,7 +64,7 @@ Allowed values `Waiting`, `OnWay`, `Delivered`.
 
 ## iikotransport-publicapi-contracts-deliveries-common-externalpaymentadditionaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ExternalPaymentAdditionalData`. Go [`ContractsDeliveriesCommonExternalPaymentAdditionalData`](../../models.gen.go#L171).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ExternalPaymentAdditionalData`. Go [`ContractsDeliveriesCommonExternalPaymentAdditionalData`](../../models.gen.go#L177).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -73,7 +73,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.ExternalPaymentAddi
 
 ## iikotransport-publicapi-contracts-deliveries-common-gender
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.Gender`. Go [`ContractsDeliveriesCommonGender`](../../models.gen.go#L174).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.Gender`. Go [`ContractsDeliveriesCommonGender`](../../models.gen.go#L180).
 
 JSON type is `string`.
 
@@ -81,7 +81,7 @@ Allowed values `NotSpecified`, `Male`, `Female`.
 
 ## iikotransport-publicapi-contracts-deliveries-common-iikocardsearchscope
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.IikoCardSearchScope`. Go [`ContractsDeliveriesCommonIikoCardSearchScope`](../../models.gen.go#L177).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.IikoCardSearchScope`. Go [`ContractsDeliveriesCommonIikoCardSearchScope`](../../models.gen.go#L183).
 
 JSON type is `string`.
 
@@ -89,7 +89,7 @@ Allowed values `Reserved`, `Phone`, `CardNumber`, `CardTrack`, `PaymentToken`, `
 
 ## iikotransport-publicapi-contracts-deliveries-common-loyaltycardpaymentadditionaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.LoyaltyCardPaymentAdditionalData`. Go [`ContractsDeliveriesCommonLoyaltyCardPaymentAdditionalData`](../../models.gen.go#L180).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.LoyaltyCardPaymentAdditionalData`. Go [`ContractsDeliveriesCommonLoyaltyCardPaymentAdditionalData`](../../models.gen.go#L186).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -99,7 +99,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.LoyaltyCardPaymentA
 
 ## iikotransport-publicapi-contracts-deliveries-common-orderservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.OrderServiceType`. Go [`ContractsDeliveriesCommonOrderServiceType`](../../models.gen.go#L183).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.OrderServiceType`. Go [`ContractsDeliveriesCommonOrderServiceType`](../../models.gen.go#L189).
 
 JSON type is `string`.
 
@@ -107,7 +107,7 @@ Allowed values `Common`, `DeliveryByCourier`, `DeliveryByClient`.
 
 ## iikotransport-publicapi-contracts-deliveries-common-paymentadditionaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.PaymentAdditionalData`. Go [`ContractsDeliveriesCommonPaymentAdditionalData`](../../models.gen.go#L186).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.PaymentAdditionalData`. Go [`ContractsDeliveriesCommonPaymentAdditionalData`](../../models.gen.go#L192).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.PaymentAdditionalDa
 
 ## iikotransport-publicapi-contracts-deliveries-common-paymenttypekind
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.PaymentTypeKind`. Go [`ContractsDeliveriesCommonPaymentTypeKind`](../../models.gen.go#L189).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Common.PaymentTypeKind`. Go [`ContractsDeliveriesCommonPaymentTypeKind`](../../models.gen.go#L195).
 
 JSON type is `string`.
 
@@ -123,7 +123,7 @@ Allowed values `Unknown`, `Cash`, `Card`, `Credit`, `Writeoff`, `Voucher`, `Exte
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-commitdraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CommitDraftRequest`. Go [`ContractsDeliveriesDraftsCommitDraftRequest`](../../models.gen.go#L192).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CommitDraftRequest`. Go [`ContractsDeliveriesDraftsCommitDraftRequest`](../../models.gen.go#L198).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -138,7 +138,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-createdraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateDraftRequest`. Go [`ContractsDeliveriesDraftsCreateDraftRequest`](../../models.gen.go#L195).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateDraftRequest`. Go [`ContractsDeliveriesDraftsCreateDraftRequest`](../../models.gen.go#L201).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-createorsavedraftresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateOrSaveDraftResponse`. Go [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L198).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.CreateOrSaveDraftResponse`. Go [`ContractsDeliveriesDraftsCreateOrSaveDraftResponse`](../../models.gen.go#L204).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-deletedraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeleteDraftRequest`. Go [`ContractsDeliveriesDraftsDeleteDraftRequest`](../../models.gen.go#L201).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeleteDraftRequest`. Go [`ContractsDeliveriesDraftsDeleteDraftRequest`](../../models.gen.go#L207).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-deliveryorderdraft
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeliveryOrderDraft`. Go [`ContractsDeliveriesDraftsDeliveryOrderDraft`](../../models.gen.go#L204).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeliveryOrderDraft`. Go [`ContractsDeliveriesDraftsDeliveryOrderDraft`](../../models.gen.go#L210).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.DeliveryOrderDraft`
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRequest`. Go [`ContractsDeliveriesDraftsFilterDraftsRequest`](../../models.gen.go#L207).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsRequest`. Go [`ContractsDeliveriesDraftsFilterDraftsRequest`](../../models.gen.go#L213).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -236,7 +236,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-filterdraftsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsResponse`. Go [`ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L210).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.FilterDraftsResponse`. Go [`ContractsDeliveriesDraftsFilterDraftsResponse`](../../models.gen.go#L216).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -249,7 +249,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-getdraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftRequest`. Go [`ContractsDeliveriesDraftsGetDraftRequest`](../../models.gen.go#L213).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftRequest`. Go [`ContractsDeliveriesDraftsGetDraftRequest`](../../models.gen.go#L219).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -262,7 +262,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-getdraftresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftResponse`. Go [`ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L216).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.GetDraftResponse`. Go [`ContractsDeliveriesDraftsGetDraftResponse`](../../models.gen.go#L222).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -280,7 +280,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-lockorunlockdraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.LockOrUnlockDraftRequest`. Go [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](../../models.gen.go#L219).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.LockOrUnlockDraftRequest`. Go [`ContractsDeliveriesDraftsLockOrUnlockDraftRequest`](../../models.gen.go#L225).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -295,7 +295,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-orderdraft
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.OrderDraft`. Go [`ContractsDeliveriesDraftsOrderDraft`](../../models.gen.go#L222).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.OrderDraft`. Go [`ContractsDeliveriesDraftsOrderDraft`](../../models.gen.go#L228).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -309,7 +309,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.OrderDraft`. Go [`C
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-orderdraftsortproperty
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.OrderDraftSortProperty`. Go [`ContractsDeliveriesDraftsOrderDraftSortProperty`](../../models.gen.go#L225).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.OrderDraftSortProperty`. Go [`ContractsDeliveriesDraftsOrderDraftSortProperty`](../../models.gen.go#L231).
 
 JSON type is `string`.
 
@@ -317,7 +317,7 @@ Allowed values `CompleteBefore`, `Customer`.
 
 ## iikotransport-publicapi-contracts-deliveries-drafts-savedraftrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.SaveDraftRequest`. Go [`ContractsDeliveriesDraftsSaveDraftRequest`](../../models.gen.go#L228).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Drafts.SaveDraftRequest`. Go [`ContractsDeliveriesDraftsSaveDraftRequest`](../../models.gen.go#L234).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -332,7 +332,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-addorderitemsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.AddOrderItemsRequest`. Go [`ContractsDeliveriesRequestAddOrderItemsRequest`](../../models.gen.go#L231).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.AddOrderItemsRequest`. Go [`ContractsDeliveriesRequestAddOrderItemsRequest`](../../models.gen.go#L237).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -347,7 +347,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-cancelorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelOrderRequest`. Go [`ContractsDeliveriesRequestCancelOrderRequest`](../../models.gen.go#L234).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelOrderRequest`. Go [`ContractsDeliveriesRequestCancelOrderRequest`](../../models.gen.go#L240).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -366,7 +366,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-canceltableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelTableOrderRequest`. Go [`ContractsDeliveriesRequestCancelTableOrderRequest`](../../models.gen.go#L237).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CancelTableOrderRequest`. Go [`ContractsDeliveriesRequestCancelTableOrderRequest`](../../models.gen.go#L243).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -382,7 +382,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-changedriverinforequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.ChangeDriverInfoRequest`. Go [`ContractsDeliveriesRequestChangeDriverInfoRequest`](../../models.gen.go#L240).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.ChangeDriverInfoRequest`. Go [`ContractsDeliveriesRequestChangeDriverInfoRequest`](../../models.gen.go#L246).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -397,7 +397,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-closedeliveryorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseDeliveryOrderRequest`. Go [`ContractsDeliveriesRequestCloseDeliveryOrderRequest`](../../models.gen.go#L243).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseDeliveryOrderRequest`. Go [`ContractsDeliveriesRequestCloseDeliveryOrderRequest`](../../models.gen.go#L249).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -411,7 +411,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-closetableorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseTableOrderRequest`. Go [`ContractsDeliveriesRequestCloseTableOrderRequest`](../../models.gen.go#L246).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseTableOrderRequest`. Go [`ContractsDeliveriesRequestCloseTableOrderRequest`](../../models.gen.go#L252).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -425,7 +425,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-address
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Address`. Go [`ContractsDeliveriesRequestCreateOrderAddress`](../../models.gen.go#L249).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Address`. Go [`ContractsDeliveriesRequestCreateOrderAddress`](../../models.gen.go#L255).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -433,7 +433,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Addres
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-addresscity
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressCity`. Go [`ContractsDeliveriesRequestCreateOrderAddressCity`](../../models.gen.go#L252).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressCity`. Go [`ContractsDeliveriesRequestCreateOrderAddressCity`](../../models.gen.go#L258).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -441,13 +441,13 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Addres
 | `entrance` | Building entrance for the address. | `string` | optional, nullable | `minLength=0`, `maxLength=10` |
 | `flat` | Apartment or unit number. | `string` | optional, nullable | `minLength=0`, `maxLength=10` |
 | `floor` | Data for floor. | `string` | optional, nullable | `minLength=0`, `maxLength=10` |
-| `line1` | Data for `line` / 1. | `string` | required | `minLength=0`, `maxLength=250` |
+| `line1` | Data for `line` / 1. | `string` | required | `minLength=1`, `maxLength=250` |
 | `regionId` | ID of region. | `string` (`uuid`) | optional, nullable | — |
 | `type` | Type of record or operation. See the model for supported values. | `string` | required | — |
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-addresslegacy
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressLegacy`. Go [`ContractsDeliveriesRequestCreateOrderAddressLegacy`](../../models.gen.go#L255).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressLegacy`. Go [`ContractsDeliveriesRequestCreateOrderAddressLegacy`](../../models.gen.go#L261).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -464,7 +464,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Addres
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-anonymouscustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AnonymousCustomer`. Go [`ContractsDeliveriesRequestCreateOrderAnonymousCustomer`](../../models.gen.go#L258).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AnonymousCustomer`. Go [`ContractsDeliveriesRequestCreateOrderAnonymousCustomer`](../../models.gen.go#L264).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -473,7 +473,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Anonym
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-cardpayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardPayment`. Go [`ContractsDeliveriesRequestCreateOrderCardPayment`](../../models.gen.go#L261).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardPayment`. Go [`ContractsDeliveriesRequestCreateOrderCardPayment`](../../models.gen.go#L267).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -488,7 +488,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardPa
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-cardtipspayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderCardTipsPayment`](../../models.gen.go#L264).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderCardTipsPayment`](../../models.gen.go#L270).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -504,7 +504,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardTi
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-cashpayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashPayment`. Go [`ContractsDeliveriesRequestCreateOrderCashPayment`](../../models.gen.go#L267).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashPayment`. Go [`ContractsDeliveriesRequestCreateOrderCashPayment`](../../models.gen.go#L273).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -518,7 +518,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashPa
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-cashtipspayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderCashTipsPayment`](../../models.gen.go#L270).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderCashTipsPayment`](../../models.gen.go#L276).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -533,7 +533,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CashTi
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-combo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Combo`. Go [`ContractsDeliveriesRequestCreateOrderCombo`](../../models.gen.go#L273).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Combo`. Go [`ContractsDeliveriesRequestCreateOrderCombo`](../../models.gen.go#L279).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -547,7 +547,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Combo`
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-comboiteminformation
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ComboItemInformation`. Go [`ContractsDeliveriesRequestCreateOrderComboItemInformation`](../../models.gen.go#L276).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ComboItemInformation`. Go [`ContractsDeliveriesRequestCreateOrderComboItemInformation`](../../models.gen.go#L282).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -558,7 +558,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ComboI
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-compoundorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CompoundOrderItem`. Go [`ContractsDeliveriesRequestCreateOrderCompoundOrderItem`](../../models.gen.go#L279).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CompoundOrderItem`. Go [`ContractsDeliveriesRequestCreateOrderCompoundOrderItem`](../../models.gen.go#L285).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -573,7 +573,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Compou
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-compoundorderitemcomponent
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CompoundOrderItemComponent`. Go [`ContractsDeliveriesRequestCreateOrderCompoundOrderItemComponent`](../../models.gen.go#L282).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CompoundOrderItemComponent`. Go [`ContractsDeliveriesRequestCreateOrderCompoundOrderItemComponent`](../../models.gen.go#L288).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -584,7 +584,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Compou
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-creditpayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CreditPayment`. Go [`ContractsDeliveriesRequestCreateOrderCreditPayment`](../../models.gen.go#L285).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CreditPayment`. Go [`ContractsDeliveriesRequestCreateOrderCreditPayment`](../../models.gen.go#L291).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -598,7 +598,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Credit
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-customer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Customer`. Go [`ContractsDeliveriesRequestCreateOrderCustomer`](../../models.gen.go#L288).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Customer`. Go [`ContractsDeliveriesRequestCreateOrderCustomer`](../../models.gen.go#L294).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -606,7 +606,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Custom
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-deliveryorder
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DeliveryOrder`. Go [`ContractsDeliveriesRequestCreateOrderDeliveryOrder`](../../models.gen.go#L291).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DeliveryOrder`. Go [`ContractsDeliveriesRequestCreateOrderDeliveryOrder`](../../models.gen.go#L297).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -639,7 +639,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Delive
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-deliverypoint
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DeliveryPoint`. Go [`ContractsDeliveriesRequestCreateOrderDeliveryPoint`](../../models.gen.go#L294).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DeliveryPoint`. Go [`ContractsDeliveriesRequestCreateOrderDeliveryPoint`](../../models.gen.go#L300).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -650,7 +650,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Delive
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-discount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Discount`. Go [`ContractsDeliveriesRequestCreateOrderDiscount`](../../models.gen.go#L297).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Discount`. Go [`ContractsDeliveriesRequestCreateOrderDiscount`](../../models.gen.go#L303).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -658,7 +658,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Discou
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-discountcard
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DiscountCard`. Go [`ContractsDeliveriesRequestCreateOrderDiscountCard`](../../models.gen.go#L300).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DiscountCard`. Go [`ContractsDeliveriesRequestCreateOrderDiscountCard`](../../models.gen.go#L306).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -666,7 +666,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Discou
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-discountsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DiscountsInfo`. Go [`ContractsDeliveriesRequestCreateOrderDiscountsInfo`](../../models.gen.go#L303).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DiscountsInfo`. Go [`ContractsDeliveriesRequestCreateOrderDiscountsInfo`](../../models.gen.go#L309).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -676,7 +676,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Discou
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-dynamicdiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DynamicDiscount`. Go [`ContractsDeliveriesRequestCreateOrderDynamicDiscount`](../../models.gen.go#L306).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.DynamicDiscount`. Go [`ContractsDeliveriesRequestCreateOrderDynamicDiscount`](../../models.gen.go#L312).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -685,7 +685,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Dynami
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-externaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalData`. Go [`ContractsDeliveriesRequestCreateOrderExternalData`](../../models.gen.go#L309).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalData`. Go [`ContractsDeliveriesRequestCreateOrderExternalData`](../../models.gen.go#L315).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -695,7 +695,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Extern
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-externalpayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalPayment`. Go [`ContractsDeliveriesRequestCreateOrderExternalPayment`](../../models.gen.go#L312).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalPayment`. Go [`ContractsDeliveriesRequestCreateOrderExternalPayment`](../../models.gen.go#L318).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -709,7 +709,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Extern
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-externaltipspayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderExternalTipsPayment`](../../models.gen.go#L315).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ExternalTipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderExternalTipsPayment`](../../models.gen.go#L321).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -724,7 +724,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Extern
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-guests
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Guests`. Go [`ContractsDeliveriesRequestCreateOrderGuests`](../../models.gen.go#L318).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Guests`. Go [`ContractsDeliveriesRequestCreateOrderGuests`](../../models.gen.go#L324).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -733,7 +733,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Guests
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-iikocarddiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCardDiscount`. Go [`ContractsDeliveriesRequestCreateOrderIikoCardDiscount`](../../models.gen.go#L321).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCardDiscount`. Go [`ContractsDeliveriesRequestCreateOrderIikoCardDiscount`](../../models.gen.go#L327).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -744,7 +744,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCa
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-iikocarddiscountitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCardDiscountItem`. Go [`ContractsDeliveriesRequestCreateOrderIikoCardDiscountItem`](../../models.gen.go#L324).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCardDiscountItem`. Go [`ContractsDeliveriesRequestCreateOrderIikoCardDiscountItem`](../../models.gen.go#L330).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -754,7 +754,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCa
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltycardpayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyCardPayment`. Go [`ContractsDeliveriesRequestCreateOrderLoyaltyCardPayment`](../../models.gen.go#L327).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyCardPayment`. Go [`ContractsDeliveriesRequestCreateOrderLoyaltyCardPayment`](../../models.gen.go#L333).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -768,7 +768,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Loyalt
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-loyaltyinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyInfo`. Go [`ContractsDeliveriesRequestCreateOrderLoyaltyInfo`](../../models.gen.go#L330).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyInfo`. Go [`ContractsDeliveriesRequestCreateOrderLoyaltyInfo`](../../models.gen.go#L336).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -778,11 +778,12 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Loyalt
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-modifier
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Modifier`. Go [`ContractsDeliveriesRequestCreateOrderModifier`](../../models.gen.go#L333).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Modifier`. Go [`ContractsDeliveriesRequestCreateOrderModifier`](../../models.gen.go#L339).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` (`double`) | required | — |
+| `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. See [GetMenuByIDV3](menu.md#getmenubyidv3). | `number` (`double`) | required | — |
+| `payableAmount` | Data for `payable` / amount. | `integer` (`int32`) | optional, nullable | — |
 | `positionId` | ID of position. | `string` (`uuid`) | optional, nullable | — |
 | `price` | Price of the item in this document or catalog. | `number` (`double`) | optional, nullable | — |
 | `productGroupId` | ID of product / group. See [GetMenuByIDV3](menu.md#getmenubyidv3). | `string` (`uuid`) | optional, nullable | — |
@@ -790,7 +791,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Modifi
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-order
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Order`. Go [`ContractsDeliveriesRequestCreateOrderOrder`](../../models.gen.go#L336).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Order`. Go [`ContractsDeliveriesRequestCreateOrderOrder`](../../models.gen.go#L342).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -822,7 +823,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Order`
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-orderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderItem`. Go [`ContractsDeliveriesRequestCreateOrderOrderItem`](../../models.gen.go#L339).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderItem`. Go [`ContractsDeliveriesRequestCreateOrderOrderItem`](../../models.gen.go#L345).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -834,7 +835,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderI
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-orderservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderServiceType`. Go [`ContractsDeliveriesRequestCreateOrderOrderServiceType`](../../models.gen.go#L342).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderServiceType`. Go [`ContractsDeliveriesRequestCreateOrderOrderServiceType`](../../models.gen.go#L348).
 
 JSON type is `string`.
 
@@ -842,7 +843,7 @@ Allowed values `DeliveryByCourier`, `DeliveryByClient`.
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-payment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Payment`. Go [`ContractsDeliveriesRequestCreateOrderPayment`](../../models.gen.go#L345).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Payment`. Go [`ContractsDeliveriesRequestCreateOrderPayment`](../../models.gen.go#L351).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -856,7 +857,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Paymen
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-productorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ProductOrderItem`. Go [`ContractsDeliveriesRequestCreateOrderProductOrderItem`](../../models.gen.go#L348).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.ProductOrderItem`. Go [`ContractsDeliveriesRequestCreateOrderProductOrderItem`](../../models.gen.go#L354).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -872,7 +873,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Produc
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-regularcustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.RegularCustomer`. Go [`ContractsDeliveriesRequestCreateOrderRegularCustomer`](../../models.gen.go#L351).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.RegularCustomer`. Go [`ContractsDeliveriesRequestCreateOrderRegularCustomer`](../../models.gen.go#L357).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -889,7 +890,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Regula
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-rmsdiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.RmsDiscount`. Go [`ContractsDeliveriesRequestCreateOrderRmsDiscount`](../../models.gen.go#L357).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.RmsDiscount`. Go [`ContractsDeliveriesRequestCreateOrderRmsDiscount`](../../models.gen.go#L363).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -900,7 +901,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.RmsDis
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-street
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Street`. Go [`ContractsDeliveriesRequestCreateOrderStreet`](../../models.gen.go#L360).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Street`. Go [`ContractsDeliveriesRequestCreateOrderStreet`](../../models.gen.go#L366).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -911,7 +912,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Street
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorder-tipspayment
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.TipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderTipsPayment`](../../models.gen.go#L363).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.TipsPayment`. Go [`ContractsDeliveriesRequestCreateOrderTipsPayment`](../../models.gen.go#L369).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -926,7 +927,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.TipsPa
 
 ## iikotransport-publicapi-contracts-deliveries-request-createorderrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrderRequest`. Go [`ContractsDeliveriesRequestCreateOrderRequest`](../../models.gen.go#L354).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrderRequest`. Go [`ContractsDeliveriesRequestCreateOrderRequest`](../../models.gen.go#L360).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -941,7 +942,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandfilterrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndFilterRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndFilterRequest`](../../models.gen.go#L369).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndFilterRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndFilterRequest`](../../models.gen.go#L375).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -968,7 +969,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandphonerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndPhoneRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndPhoneRequest`](../../models.gen.go#L372).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndPhoneRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndPhoneRequest`](../../models.gen.go#L378).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -986,7 +987,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbydeliverydateandstatusrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndStatusRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndStatusRequest`](../../models.gen.go#L375).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByDeliveryDateAndStatusRequest`. Go [`ContractsDeliveriesRequestOrdersByDeliveryDateAndStatusRequest`](../../models.gen.go#L381).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1003,7 +1004,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbyidrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByIdRequest`. Go [`ContractsDeliveriesRequestOrdersByIdRequest`](../../models.gen.go#L378).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByIdRequest`. Go [`ContractsDeliveriesRequestOrdersByIdRequest`](../../models.gen.go#L384).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1020,7 +1021,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersbyrevisionrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByRevisionRequest`. Go [`ContractsDeliveriesRequestOrdersByRevisionRequest`](../../models.gen.go#L381).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersByRevisionRequest`. Go [`ContractsDeliveriesRequestOrdersByRevisionRequest`](../../models.gen.go#L387).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1034,7 +1035,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordershistorybydeliverydateandphonerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersHistoryByDeliveryDateAndPhoneRequest`. Go [`ContractsDeliveriesRequestOrdersHistoryByDeliveryDateAndPhoneRequest`](../../models.gen.go#L384).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrdersHistoryByDeliveryDateAndPhoneRequest`. Go [`ContractsDeliveriesRequestOrdersHistoryByDeliveryDateAndPhoneRequest`](../../models.gen.go#L390).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1052,7 +1053,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-ordersortproperty
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrderSortProperty`. Go [`ContractsDeliveriesRequestOrderSortProperty`](../../models.gen.go#L366).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.OrderSortProperty`. Go [`ContractsDeliveriesRequestOrderSortProperty`](../../models.gen.go#L372).
 
 JSON type is `string`.
 
@@ -1060,7 +1061,7 @@ Allowed values `Number`, `CompleteBefore`, `Sum`, `Customer`, `Courier`, `Status
 
 ## iikotransport-publicapi-contracts-deliveries-request-printbillrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintBillRequest`. Go [`ContractsDeliveriesRequestPrintBillRequest`](../../models.gen.go#L387).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintBillRequest`. Go [`ContractsDeliveriesRequestPrintBillRequest`](../../models.gen.go#L393).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1073,7 +1074,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-printdeliverybillrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintDeliveryBillRequest`. Go [`ContractsDeliveriesRequestPrintDeliveryBillRequest`](../../models.gen.go#L390).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.PrintDeliveryBillRequest`. Go [`ContractsDeliveriesRequestPrintDeliveryBillRequest`](../../models.gen.go#L396).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1086,7 +1087,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updatedeliverystatusrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateDeliveryStatusRequest`. Go [`ContractsDeliveriesRequestUpdateDeliveryStatusRequest`](../../models.gen.go#L393).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateDeliveryStatusRequest`. Go [`ContractsDeliveriesRequestUpdateDeliveryStatusRequest`](../../models.gen.go#L399).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1101,7 +1102,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-canceldeliveryconfirmationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.CancelDeliveryConfirmationRequest`. Go [`ContractsDeliveriesRequestUpdateOrderCancelDeliveryConfirmationRequest`](../../models.gen.go#L396).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.CancelDeliveryConfirmationRequest`. Go [`ContractsDeliveriesRequestUpdateOrderCancelDeliveryConfirmationRequest`](../../models.gen.go#L402).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1114,7 +1115,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changecompletebeforerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeCompleteBeforeRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeCompleteBeforeRequest`](../../models.gen.go#L399).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeCompleteBeforeRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeCompleteBeforeRequest`](../../models.gen.go#L405).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1128,7 +1129,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliverycommentrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryCommentRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryCommentRequest`](../../models.gen.go#L402).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryCommentRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryCommentRequest`](../../models.gen.go#L408).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1142,7 +1143,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliveryoperatorrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryOperatorRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryOperatorRequest`](../../models.gen.go#L405).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryOperatorRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryOperatorRequest`](../../models.gen.go#L411).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1156,7 +1157,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changedeliverypointrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryPointRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryPointRequest`](../../models.gen.go#L408).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeDeliveryPointRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeDeliveryPointRequest`](../../models.gen.go#L414).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1170,7 +1171,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeexternaldatarequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeExternalDataRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeExternalDataRequest`](../../models.gen.go#L411).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeExternalDataRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeExternalDataRequest`](../../models.gen.go#L417).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1185,7 +1186,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changepaymentsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangePaymentsRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangePaymentsRequest`](../../models.gen.go#L414).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangePaymentsRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangePaymentsRequest`](../../models.gen.go#L420).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1201,7 +1202,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeservicetypedeliverybyclient
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeDeliveryByClient`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeDeliveryByClient`](../../models.gen.go#L417).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeDeliveryByClient`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeDeliveryByClient`](../../models.gen.go#L423).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1211,7 +1212,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeservicetypedeliverybycourier
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeDeliveryByCourier`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeDeliveryByCourier`](../../models.gen.go#L420).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeDeliveryByCourier`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeDeliveryByCourier`](../../models.gen.go#L426).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1222,7 +1223,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.Change
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-changeservicetyperequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeRequest`](../../models.gen.go#L423).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ChangeServiceTypeRequest`. Go [`ContractsDeliveriesRequestUpdateOrderChangeServiceTypeRequest`](../../models.gen.go#L429).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1236,7 +1237,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-confirmdeliveryrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ConfirmDeliveryRequest`. Go [`ContractsDeliveriesRequestUpdateOrderConfirmDeliveryRequest`](../../models.gen.go#L426).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.ConfirmDeliveryRequest`. Go [`ContractsDeliveriesRequestUpdateOrderConfirmDeliveryRequest`](../../models.gen.go#L432).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1249,7 +1250,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorder-orderpaymentitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.OrderPaymentItem`. Go [`ContractsDeliveriesRequestUpdateOrderOrderPaymentItem`](../../models.gen.go#L432).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.OrderPaymentItem`. Go [`ContractsDeliveriesRequestUpdateOrderOrderPaymentItem`](../../models.gen.go#L438).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1259,7 +1260,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrder.OrderP
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateordercourierrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderCourierRequest`. Go [`ContractsDeliveriesRequestUpdateOrderCourierRequest`](../../models.gen.go#L429).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderCourierRequest`. Go [`ContractsDeliveriesRequestUpdateOrderCourierRequest`](../../models.gen.go#L435).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1273,7 +1274,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorderpaymentsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderPaymentsRequest`. Go [`ContractsDeliveriesRequestUpdateOrderPaymentsRequest`](../../models.gen.go#L435).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderPaymentsRequest`. Go [`ContractsDeliveriesRequestUpdateOrderPaymentsRequest`](../../models.gen.go#L441).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1287,7 +1288,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updateorderproblemrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderProblemRequest`. Go [`ContractsDeliveriesRequestUpdateOrderProblemRequest`](../../models.gen.go#L438).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateOrderProblemRequest`. Go [`ContractsDeliveriesRequestUpdateOrderProblemRequest`](../../models.gen.go#L444).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1302,7 +1303,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-request-updatetrackinglinkrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateTrackingLinkRequest`. Go [`ContractsDeliveriesRequestUpdateTrackingLinkRequest`](../../models.gen.go#L441).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Request.UpdateTrackingLinkRequest`. Go [`ContractsDeliveriesRequestUpdateTrackingLinkRequest`](../../models.gen.go#L447).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1316,7 +1317,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-address
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Address`. Go [`ContractsDeliveriesResponseOrderAddress`](../../models.gen.go#L444).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Address`. Go [`ContractsDeliveriesResponseOrderAddress`](../../models.gen.go#L450).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1333,7 +1334,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Address`. G
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-anonymouscustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.AnonymousCustomer`. Go [`ContractsDeliveriesResponseOrderAnonymousCustomer`](../../models.gen.go#L447).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.AnonymousCustomer`. Go [`ContractsDeliveriesResponseOrderAnonymousCustomer`](../../models.gen.go#L453).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1342,7 +1343,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.AnonymousCu
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-cancelcause
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelCause`. Go [`ContractsDeliveriesResponseOrderCancelCause`](../../models.gen.go#L450).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelCause`. Go [`ContractsDeliveriesResponseOrderCancelCause`](../../models.gen.go#L456).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1351,7 +1352,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelCause
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-cancelinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelInfo`. Go [`ContractsDeliveriesResponseOrderCancelInfo`](../../models.gen.go#L453).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelInfo`. Go [`ContractsDeliveriesResponseOrderCancelInfo`](../../models.gen.go#L459).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1361,7 +1362,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CancelInfo`
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-city
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.City`. Go [`ContractsDeliveriesResponseOrderCity`](../../models.gen.go#L456).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.City`. Go [`ContractsDeliveriesResponseOrderCity`](../../models.gen.go#L462).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1370,7 +1371,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.City`. Go [
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-comboiteminformation
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ComboItemInformation`. Go [`ContractsDeliveriesResponseOrderComboItemInformation`](../../models.gen.go#L459).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ComboItemInformation`. Go [`ContractsDeliveriesResponseOrderComboItemInformation`](../../models.gen.go#L465).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1381,7 +1382,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ComboItemIn
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-compounditemtemplate
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundItemTemplate`. Go [`ContractsDeliveriesResponseOrderCompoundItemTemplate`](../../models.gen.go#L462).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundItemTemplate`. Go [`ContractsDeliveriesResponseOrderCompoundItemTemplate`](../../models.gen.go#L468).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1390,7 +1391,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundIte
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-compoundorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrderItem`. Go [`ContractsDeliveriesResponseOrderCompoundOrderItem`](../../models.gen.go#L465).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrderItem`. Go [`ContractsDeliveriesResponseOrderCompoundOrderItem`](../../models.gen.go#L471).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1409,7 +1410,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrd
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-compoundorderitemcomponent
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrderItemComponent`. Go [`ContractsDeliveriesResponseOrderCompoundOrderItemComponent`](../../models.gen.go#L468).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrderItemComponent`. Go [`ContractsDeliveriesResponseOrderCompoundOrderItemComponent`](../../models.gen.go#L474).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1424,7 +1425,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CompoundOrd
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-conception
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Conception`. Go [`ContractsDeliveriesResponseOrderConception`](../../models.gen.go#L471).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Conception`. Go [`ContractsDeliveriesResponseOrderConception`](../../models.gen.go#L477).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1434,7 +1435,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Conception`
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-courierinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CourierInfo`. Go [`ContractsDeliveriesResponseOrderCourierInfo`](../../models.gen.go#L474).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CourierInfo`. Go [`ContractsDeliveriesResponseOrderCourierInfo`](../../models.gen.go#L480).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1443,7 +1444,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CourierInfo
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-creationstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CreationStatus`. Go [`ContractsDeliveriesResponseOrderCreationStatus`](../../models.gen.go#L477).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.CreationStatus`. Go [`ContractsDeliveriesResponseOrderCreationStatus`](../../models.gen.go#L483).
 
 JSON type is `string`.
 
@@ -1451,7 +1452,7 @@ Allowed values `Success`, `InProgress`, `Error`, `Cancelled`.
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-customer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Customer`. Go [`ContractsDeliveriesResponseOrderCustomer`](../../models.gen.go#L480).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Customer`. Go [`ContractsDeliveriesResponseOrderCustomer`](../../models.gen.go#L486).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1459,7 +1460,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Customer`. 
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-deletionmethod
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeletionMethod`. Go [`ContractsDeliveriesResponseOrderDeletionMethod`](../../models.gen.go#L483).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeletionMethod`. Go [`ContractsDeliveriesResponseOrderDeletionMethod`](../../models.gen.go#L489).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1469,7 +1470,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeletionMet
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-deliverypoint
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeliveryPoint`. Go [`ContractsDeliveriesResponseOrderDeliveryPoint`](../../models.gen.go#L486).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeliveryPoint`. Go [`ContractsDeliveriesResponseOrderDeliveryPoint`](../../models.gen.go#L492).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1480,7 +1481,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DeliveryPoi
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-discountitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountItem`. Go [`ContractsDeliveriesResponseOrderDiscountItem`](../../models.gen.go#L489).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountItem`. Go [`ContractsDeliveriesResponseOrderDiscountItem`](../../models.gen.go#L495).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1491,7 +1492,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountIte
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-discounttype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountType`. Go [`ContractsDeliveriesResponseOrderDiscountType`](../../models.gen.go#L492).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountType`. Go [`ContractsDeliveriesResponseOrderDiscountType`](../../models.gen.go#L498).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1500,7 +1501,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DiscountTyp
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-dynamicdiscount
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DynamicDiscount`. Go [`ContractsDeliveriesResponseOrderDynamicDiscount`](../../models.gen.go#L495).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DynamicDiscount`. Go [`ContractsDeliveriesResponseOrderDynamicDiscount`](../../models.gen.go#L501).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1509,7 +1510,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.DynamicDisc
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-employee
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Employee`. Go [`ContractsDeliveriesResponseOrderEmployee`](../../models.gen.go#L498).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Employee`. Go [`ContractsDeliveriesResponseOrderEmployee`](../../models.gen.go#L504).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1519,7 +1520,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Employee`. 
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-externalcourierservice
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalCourierService`. Go [`ContractsDeliveriesResponseOrderExternalCourierService`](../../models.gen.go#L501).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalCourierService`. Go [`ContractsDeliveriesResponseOrderExternalCourierService`](../../models.gen.go#L507).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1528,7 +1529,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalCou
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-externaldata
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalData`. Go [`ContractsDeliveriesResponseOrderExternalData`](../../models.gen.go#L504).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalData`. Go [`ContractsDeliveriesResponseOrderExternalData`](../../models.gen.go#L510).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1537,7 +1538,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ExternalDat
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-guestsinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.GuestsInfo`. Go [`ContractsDeliveriesResponseOrderGuestsInfo`](../../models.gen.go#L507).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.GuestsInfo`. Go [`ContractsDeliveriesResponseOrderGuestsInfo`](../../models.gen.go#L513).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1546,7 +1547,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.GuestsInfo`
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-identifiercode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.IdentifierCode`. Go [`ContractsDeliveriesResponseOrderIdentifierCode`](../../models.gen.go#L510).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.IdentifierCode`. Go [`ContractsDeliveriesResponseOrderIdentifierCode`](../../models.gen.go#L516).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1554,7 +1555,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.IdentifierC
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-itemdeletedinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ItemDeletedInfo`. Go [`ContractsDeliveriesResponseOrderItemDeletedInfo`](../../models.gen.go#L513).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ItemDeletedInfo`. Go [`ContractsDeliveriesResponseOrderItemDeletedInfo`](../../models.gen.go#L519).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1562,7 +1563,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ItemDeleted
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-loyaltyinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.LoyaltyInfo`. Go [`ContractsDeliveriesResponseOrderLoyaltyInfo`](../../models.gen.go#L516).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.LoyaltyInfo`. Go [`ContractsDeliveriesResponseOrderLoyaltyInfo`](../../models.gen.go#L522).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1572,7 +1573,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.LoyaltyInfo
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-marketingsource
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.MarketingSource`. Go [`ContractsDeliveriesResponseOrderMarketingSource`](../../models.gen.go#L519).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.MarketingSource`. Go [`ContractsDeliveriesResponseOrderMarketingSource`](../../models.gen.go#L525).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1581,7 +1582,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.MarketingSo
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-order
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Order`. Go [`ContractsDeliveriesResponseOrderOrder`](../../models.gen.go#L522).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Order`. Go [`ContractsDeliveriesResponseOrderOrder`](../../models.gen.go#L528).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1645,7 +1646,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Order`. Go 
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-ordercombo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderCombo`. Go [`ContractsDeliveriesResponseOrderOrderCombo`](../../models.gen.go#L525).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderCombo`. Go [`ContractsDeliveriesResponseOrderOrderCombo`](../../models.gen.go#L531).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1658,7 +1659,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderCombo`
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderInfo`. Go [`ContractsDeliveriesResponseOrderOrderInfo`](../../models.gen.go#L528).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderInfo`. Go [`ContractsDeliveriesResponseOrderOrderInfo`](../../models.gen.go#L534).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1673,7 +1674,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderInfo`.
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItem`. Go [`ContractsDeliveriesResponseOrderOrderItem`](../../models.gen.go#L531).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItem`. Go [`ContractsDeliveriesResponseOrderOrderItem`](../../models.gen.go#L537).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1688,7 +1689,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItem`.
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderitemidentifiercode
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemIdentifierCode`. Go [`ContractsDeliveriesResponseOrderOrderItemIdentifierCode`](../../models.gen.go#L534).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemIdentifierCode`. Go [`ContractsDeliveriesResponseOrderOrderItemIdentifierCode`](../../models.gen.go#L540).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1698,17 +1699,18 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemId
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderitemmodifier
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemModifier`. Go [`ContractsDeliveriesResponseOrderOrderItemModifier`](../../models.gen.go#L537).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemModifier`. Go [`ContractsDeliveriesResponseOrderOrderItemModifier`](../../models.gen.go#L543).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `amount` | Quantity in the item's unit of measure, or a monetary amount for a payment. | `number` (`double`) | required | — |
 | `amountIndependentOfParentAmount` | Whether component quantity is independent of the main item's quantity. | `boolean` | required | — |
 | `codes` | See the OpenAPI schema description for details. | array of array of [`ContractsDeliveriesResponseOrderOrderItemIdentifierCode`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-orderitemidentifiercode) | optional, nullable | — |
-| `defaultAmount` | Data for default / amount. | `integer` (`int32`) | optional, nullable | — |
+| `defaultAmount` | Data for default / amount. See [GetMenuByIDV3](menu.md#getmenubyidv3). | `integer` (`int32`) | optional, nullable | — |
 | `deleted` | Whether the record is marked as deleted. | `allOf` ([`ContractsDeliveriesResponseOrderItemDeletedInfo`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-response-order-itemdeletedinfo)) | optional, nullable | — |
-| `freeOfChargeAmount` | Data for `free` / `of` / charge / amount. | `integer` (`int32`) | optional, nullable | — |
-| `hideIfDefaultAmount` | Flag for `hide` / `if` / default / amount. | `boolean` | optional, nullable | — |
+| `freeOfChargeAmount` | Data for `free` / `of` / charge / amount. See [GetMenuByIDV3](menu.md#getmenubyidv3). | `integer` (`int32`) | optional, nullable | — |
+| `hideIfDefaultAmount` | Flag for `hide` / `if` / default / amount. See [GetMenuByIDV3](menu.md#getmenubyidv3). | `boolean` | optional, nullable | — |
+| `payableAmount` | Data for `payable` / amount. | `number` (`double`) | optional, nullable | — |
 | `positionId` | ID of position. | `string` (`uuid`) | optional, nullable | — |
 | `price` | Price of the item in this document or catalog. | `number` (`double`) | required | — |
 | `pricePredefined` | Flag for price / `predefined`. | `boolean` | required | — |
@@ -1719,7 +1721,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemMo
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderitemstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemStatus`. Go [`ContractsDeliveriesResponseOrderOrderItemStatus`](../../models.gen.go#L540).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemStatus`. Go [`ContractsDeliveriesResponseOrderOrderItemStatus`](../../models.gen.go#L546).
 
 JSON type is `string`.
 
@@ -1727,7 +1729,7 @@ Allowed values `Added`, `PrintedNotCooking`, `CookingStarted`, `CookingCompleted
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-orderstatus
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderStatus`. Go [`ContractsDeliveriesResponseOrderOrderStatus`](../../models.gen.go#L543).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderStatus`. Go [`ContractsDeliveriesResponseOrderOrderStatus`](../../models.gen.go#L549).
 
 JSON type is `string`.
 
@@ -1735,7 +1737,7 @@ Allowed values `New`, `Bill`, `Closed`, `Deleted`.
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-ordertype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderType`. Go [`ContractsDeliveriesResponseOrderOrderType`](../../models.gen.go#L546).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderType`. Go [`ContractsDeliveriesResponseOrderOrderType`](../../models.gen.go#L552).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1745,7 +1747,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderType`.
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-paymentitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentItem`. Go [`ContractsDeliveriesResponseOrderPaymentItem`](../../models.gen.go#L549).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentItem`. Go [`ContractsDeliveriesResponseOrderPaymentItem`](../../models.gen.go#L555).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1760,7 +1762,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentItem
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-paymenttype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentType`. Go [`ContractsDeliveriesResponseOrderPaymentType`](../../models.gen.go#L552).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentType`. Go [`ContractsDeliveriesResponseOrderPaymentType`](../../models.gen.go#L558).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1770,7 +1772,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PaymentType
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-positionwithsum
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PositionWithSum`. Go [`ContractsDeliveriesResponseOrderPositionWithSum`](../../models.gen.go#L555).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PositionWithSum`. Go [`ContractsDeliveriesResponseOrderPositionWithSum`](../../models.gen.go#L561).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1779,7 +1781,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.PositionWit
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-problem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Problem`. Go [`ContractsDeliveriesResponseOrderProblem`](../../models.gen.go#L558).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Problem`. Go [`ContractsDeliveriesResponseOrderProblem`](../../models.gen.go#L564).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1788,7 +1790,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Problem`. G
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-product
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Product`. Go [`ContractsDeliveriesResponseOrderProduct`](../../models.gen.go#L561).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Product`. Go [`ContractsDeliveriesResponseOrderProduct`](../../models.gen.go#L567).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1797,7 +1799,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Product`. G
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-productgroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductGroup`. Go [`ContractsDeliveriesResponseOrderProductGroup`](../../models.gen.go#L564).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductGroup`. Go [`ContractsDeliveriesResponseOrderProductGroup`](../../models.gen.go#L570).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1806,7 +1808,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductGrou
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-productorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductOrderItem`. Go [`ContractsDeliveriesResponseOrderProductOrderItem`](../../models.gen.go#L567).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductOrderItem`. Go [`ContractsDeliveriesResponseOrderProductOrderItem`](../../models.gen.go#L573).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1830,7 +1832,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductOrde
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-productsize
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductSize`. Go [`ContractsDeliveriesResponseOrderProductSize`](../../models.gen.go#L570).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductSize`. Go [`ContractsDeliveriesResponseOrderProductSize`](../../models.gen.go#L576).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1839,7 +1841,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ProductSize
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-region
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Region`. Go [`ContractsDeliveriesResponseOrderRegion`](../../models.gen.go#L573).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Region`. Go [`ContractsDeliveriesResponseOrderRegion`](../../models.gen.go#L579).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1848,7 +1850,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Region`. Go
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-regularcustomer
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RegularCustomer`. Go [`ContractsDeliveriesResponseOrderRegularCustomer`](../../models.gen.go#L576).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RegularCustomer`. Go [`ContractsDeliveriesResponseOrderRegularCustomer`](../../models.gen.go#L582).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1864,7 +1866,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RegularCust
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-removaltype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RemovalType`. Go [`ContractsDeliveriesResponseOrderRemovalType`](../../models.gen.go#L579).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RemovalType`. Go [`ContractsDeliveriesResponseOrderRemovalType`](../../models.gen.go#L585).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1873,7 +1875,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.RemovalType
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-serviceorderitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ServiceOrderItem`. Go [`ContractsDeliveriesResponseOrderServiceOrderItem`](../../models.gen.go#L585).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ServiceOrderItem`. Go [`ContractsDeliveriesResponseOrderServiceOrderItem`](../../models.gen.go#L591).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1890,7 +1892,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.ServiceOrde
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-street
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Street`. Go [`ContractsDeliveriesResponseOrderStreet`](../../models.gen.go#L588).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Street`. Go [`ContractsDeliveriesResponseOrderStreet`](../../models.gen.go#L594).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1900,7 +1902,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.Street`. Go
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-tipspaymentitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsPaymentItem`. Go [`ContractsDeliveriesResponseOrderTipsPaymentItem`](../../models.gen.go#L591).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsPaymentItem`. Go [`ContractsDeliveriesResponseOrderTipsPaymentItem`](../../models.gen.go#L597).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1916,7 +1918,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsPayment
 
 ## iikotransport-publicapi-contracts-deliveries-response-order-tipstype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsType`. Go [`ContractsDeliveriesResponseOrderTipsType`](../../models.gen.go#L594).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsType`. Go [`ContractsDeliveriesResponseOrderTipsType`](../../models.gen.go#L600).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1925,7 +1927,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.TipsType`. 
 
 ## iikotransport-publicapi-contracts-deliveries-response-orderresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrderResponse`. Go [`ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L582).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrderResponse`. Go [`ContractsDeliveriesResponseOrderResponse`](../../models.gen.go#L588).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1939,7 +1941,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-response-ordersbyorganization
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersByOrganization`. Go [`ContractsDeliveriesResponseOrdersByOrganization`](../../models.gen.go#L597).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersByOrganization`. Go [`ContractsDeliveriesResponseOrdersByOrganization`](../../models.gen.go#L603).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1948,7 +1950,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersByOrganizat
 
 ## iikotransport-publicapi-contracts-deliveries-response-ordersresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersResponse`. Go [`ContractsDeliveriesResponseOrdersResponse`](../../models.gen.go#L600).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersResponse`. Go [`ContractsDeliveriesResponseOrdersResponse`](../../models.gen.go#L606).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1961,7 +1963,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-deliveries-response-orderswithrevisionresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersWithRevisionResponse`. Go [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L603).
+OpenAPI `iikoTransport.PublicApi.Contracts.Deliveries.Response.OrdersWithRevisionResponse`. Go [`ContractsDeliveriesResponseOrdersWithRevisionResponse`](../../models.gen.go#L609).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

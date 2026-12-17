@@ -6,7 +6,7 @@
 
 ## internal-entities-modifier-schema-filter
 
-OpenAPI `internal_entities_modifier_schema.Filter`. Go [`EntitiesModifierSchemaFilter`](../../models.gen.go#L1461).
+OpenAPI `internal_entities_modifier_schema.Filter`. Go [`EntitiesModifierSchemaFilter`](../../models.gen.go#L1551).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

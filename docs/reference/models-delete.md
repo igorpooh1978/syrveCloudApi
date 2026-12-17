@@ -6,7 +6,7 @@
 
 ## deleterequest
 
-OpenAPI `DeleteRequest`. Go [`DeleteRequest`](../../api.gen.go#L3782).
+OpenAPI `DeleteRequest`. Go [`DeleteRequest`](../../api.gen.go#L3884).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Used by
 
 ## deleterequestv3
 
-OpenAPI `DeleteRequestV3`. Go [`DeleteRequestV3`](../../api.gen.go#L3788).
+OpenAPI `DeleteRequestV3`. Go [`DeleteRequestV3`](../../api.gen.go#L3890).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

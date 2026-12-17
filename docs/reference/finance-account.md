@@ -35,7 +35,7 @@ CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateReques
 
 ### Request body
 
-Pass a [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1581) as `request`.
+Pass a [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1671) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -84,7 +84,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceaccountv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [201 Created](#createfinanceaccountv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -149,7 +149,7 @@ DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteReques
 
 ### Request body
 
-Pass a [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1584) as `request`.
+Pass a [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1674) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -187,7 +187,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinanceaccountv1-http-200) | Fields `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1503) |
+| [200 OK](#deletefinanceaccountv1-http-200) | Fields `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1593) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -238,7 +238,7 @@ GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetRequest, tim
 
 ### Request body
 
-Pass a [`FinanceV1AccountGetRequest`](../../models.gen.go#L1587) as `request`.
+Pass a [`FinanceV1AccountGetRequest`](../../models.gen.go#L1677) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -276,7 +276,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [200 OK](#getfinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -339,7 +339,7 @@ ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListRequest, 
 
 ### Request body
 
-Pass a [`FinanceV1AccountListRequest`](../../models.gen.go#L1590) as `request`.
+Pass a [`FinanceV1AccountListRequest`](../../models.gen.go#L1680) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -421,7 +421,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountsv1-http-200) | Fields `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1512) |
+| [200 OK](#listfinanceaccountsv1-http-200) | Fields `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1602) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -472,7 +472,7 @@ RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreRequ
 
 ### Request body
 
-Pass a [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1596) as `request`.
+Pass a [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1686) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -512,7 +512,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinanceaccountv1-http-200) | Fields `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1521) |
+| [200 OK](#restorefinanceaccountv1-http-200) | Fields `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1611) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -564,7 +564,7 @@ UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateReques
 
 ### Request body
 
-Pass a [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1605) as `request`.
+Pass a [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1695) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -614,7 +614,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1515) |
+| [200 OK](#updatefinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

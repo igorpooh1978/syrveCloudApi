@@ -6,7 +6,7 @@
 
 ## charttreenodedto
 
-OpenAPI `ChartTreeNodeDto`. Go [`ChartTreeNodeDto`](../../api.gen.go#L3061).
+OpenAPI `ChartTreeNodeDto`. Go [`ChartTreeNodeDto`](../../api.gen.go#L3163).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Used by
 
 ## charttreenodedtov3
 
-OpenAPI `ChartTreeNodeDtoV3`. Go [`ChartTreeNodeDtoV3`](../../api.gen.go#L3100).
+OpenAPI `ChartTreeNodeDtoV3`. Go [`ChartTreeNodeDtoV3`](../../api.gen.go#L3202).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

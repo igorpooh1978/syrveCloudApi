@@ -14,12 +14,13 @@
 | <a name="index-listinventorydisassembledocumentsv1"></a> `POST /api/inventory/v1/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV1`](#listinventorydisassembledocumentsv1) · deprecated | [`InventoryV1DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItem`](models-disassemble.md#disassembledocumentlistitem) | [200](#listinventorydisassembledocumentsv1-http-200) — Array of `DisassembleDocumentListItem` items | [400](#listinventorydisassembledocumentsv1-http-400) |
 | <a name="index-postinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/post` | [`PostInventoryDisassembleDocumentV1`](#postinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentPostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#postinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorydisassembledocumentv1-http-400), [401](#postinventorydisassembledocumentv1-http-401), [405](#postinventorydisassembledocumentv1-http-405), [429](#postinventorydisassembledocumentv1-http-429), [500](#postinventorydisassembledocumentv1-http-500) |
 | <a name="index-unpostinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/unpost` | [`UnpostInventoryDisassembleDocumentV1`](#unpostinventorydisassembledocumentv1) | [`InventoryV1DisassembleDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#unpostinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorydisassembledocumentv1-http-400), [401](#unpostinventorydisassembledocumentv1-http-401), [405](#unpostinventorydisassembledocumentv1-http-405), [429](#unpostinventorydisassembledocumentv1-http-429), [500](#unpostinventorydisassembledocumentv1-http-500) |
-| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
+| <a name="index-updateinventorydisassembledocumentv1"></a> `POST /api/inventory/v1/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV1`](#updateinventorydisassembledocumentv1) · deprecated | [`InventoryV1DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv1-http-400), [401](#updateinventorydisassembledocumentv1-http-401), [403](#updateinventorydisassembledocumentv1-http-403), [409](#updateinventorydisassembledocumentv1-http-409), [429](#updateinventorydisassembledocumentv1-http-429), [500](#updateinventorydisassembledocumentv1-http-500), [502](#updateinventorydisassembledocumentv1-http-502) |
 | <a name="index-createinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/create` | [`CreateInventoryDisassembleDocumentV2`](#createinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentCreateRequest`](models-disassemble.md#disassembledocumentcreaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [201](#createinventorydisassembledocumentv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorydisassembledocumentv2-http-400), [401](#createinventorydisassembledocumentv2-http-401), [429](#createinventorydisassembledocumentv2-http-429), [500](#createinventorydisassembledocumentv2-http-500) |
 | <a name="index-deleteinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/delete` | [`DeleteInventoryDisassembleDocumentV2`](#deleteinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#deleteinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventorydisassembledocumentv2-http-400), [401](#deleteinventorydisassembledocumentv2-http-401), [405](#deleteinventorydisassembledocumentv2-http-405), [429](#deleteinventorydisassembledocumentv2-http-429), [500](#deleteinventorydisassembledocumentv2-http-500) |
 | <a name="index-getinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/get` | [`GetInventoryDisassembleDocumentV2`](#getinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentGetRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [200](#getinventorydisassembledocumentv2-http-200) — Fields `amount`, `amountUnit`, `comment` and 13 more | [400](#getinventorydisassembledocumentv2-http-400), [401](#getinventorydisassembledocumentv2-http-401), [404](#getinventorydisassembledocumentv2-http-404), [429](#getinventorydisassembledocumentv2-http-429), [500](#getinventorydisassembledocumentv2-http-500) |
 | <a name="index-listinventorydisassembledocumentsv2"></a> `POST /api/inventory/v2/disassemble_document/list` | [`ListInventoryDisassembleDocumentsV2`](#listinventorydisassembledocumentsv2) | [`InventoryV2DisassembleDocumentListRequest`](models-list.md#listrequest) | [`*[]DisassembleDocumentListItemV2`](models-disassemble.md#disassembledocumentlistitemv2) | [200](#listinventorydisassembledocumentsv2-http-200) — Array of `DisassembleDocumentListItemV2` items | [400](#listinventorydisassembledocumentsv2-http-400), [429](#listinventorydisassembledocumentsv2-http-429), [500](#listinventorydisassembledocumentsv2-http-500) |
-| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
+| <a name="index-restoreinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/restore` | [`RestoreInventoryDisassembleDocumentV2`](#restoreinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#restoreinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#restoreinventorydisassembledocumentv2-http-400), [401](#restoreinventorydisassembledocumentv2-http-401), [405](#restoreinventorydisassembledocumentv2-http-405), [429](#restoreinventorydisassembledocumentv2-http-429), [500](#restoreinventorydisassembledocumentv2-http-500) |
+| <a name="index-updateinventorydisassembledocumentv2"></a> `POST /api/inventory/v2/disassemble_document/update` | [`UpdateInventoryDisassembleDocumentV2`](#updateinventorydisassembledocumentv2) | [`InventoryV2DisassembleDocumentUpdateRequest`](models-disassemble.md#disassembledocumentupdaterequestv2) | [`*DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [200](#updateinventorydisassembledocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorydisassembledocumentv2-http-400), [401](#updateinventorydisassembledocumentv2-http-401), [409](#updateinventorydisassembledocumentv2-http-409), [429](#updateinventorydisassembledocumentv2-http-429), [500](#updateinventorydisassembledocumentv2-http-500) |
 
 ## CancelInventoryDisassembleDocumentV1
 
@@ -43,7 +44,7 @@ CancelInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentCancelRequest`](../../models.gen.go#L2028) as `request`.
+Pass a [`InventoryV1DisassembleDocumentCancelRequest`](../../models.gen.go#L2118) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -52,6 +53,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -83,7 +85,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#cancelinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -133,7 +135,7 @@ CreateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentCreateRequest`](../../models.gen.go#L2031) as `request`.
+Pass a [`InventoryV1DisassembleDocumentCreateRequest`](../../models.gen.go#L2121) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -195,7 +197,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorydisassembledocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [201 Created](#createinventorydisassembledocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -246,7 +248,7 @@ GetInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disass
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentGetRequest`](../../models.gen.go#L2034) as `request`.
+Pass a [`InventoryV1DisassembleDocumentGetRequest`](../../models.gen.go#L2124) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -255,6 +257,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -286,7 +289,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorydisassembledocumentv1-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [`*DisassembleDocumentGetResponse`](../../api.gen.go#L3908) |
+| [200 OK](#getinventorydisassembledocumentv1-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponse`](models-disassemble.md#disassembledocumentgetresponse) | [`*DisassembleDocumentGetResponse`](../../api.gen.go#L4010) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -354,7 +357,7 @@ ListInventoryDisassembleDocumentsV1(ctx context.Context, request InventoryV1Disa
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentListRequest`](../../models.gen.go#L2037) as `request`.
+Pass a [`InventoryV1DisassembleDocumentListRequest`](../../models.gen.go#L2127) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -363,6 +366,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -441,7 +445,7 @@ PostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Disas
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentPostRequest`](../../models.gen.go#L2040) as `request`.
+Pass a [`InventoryV1DisassembleDocumentPostRequest`](../../models.gen.go#L2130) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -450,6 +454,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -481,7 +486,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#postinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -529,7 +534,7 @@ UnpostInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentUnpostRequest`](../../models.gen.go#L2043) as `request`.
+Pass a [`InventoryV1DisassembleDocumentUnpostRequest`](../../models.gen.go#L2133) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -538,6 +543,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -569,7 +575,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#unpostinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorydisassembledocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorydisassembledocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -619,7 +625,7 @@ UpdateInventoryDisassembleDocumentV1(ctx context.Context, request InventoryV1Dis
 
 ### Request body
 
-Pass a [`InventoryV1DisassembleDocumentUpdateRequest`](../../models.gen.go#L2046) as `request`.
+Pass a [`InventoryV1DisassembleDocumentUpdateRequest`](../../models.gen.go#L2136) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -683,10 +689,11 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#updateinventorydisassembledocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventorydisassembledocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorydisassembledocumentv1-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [502 Bad Gateway](../errors.md#http-502) | <a name="updateinventorydisassembledocumentv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -732,7 +739,7 @@ CreateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Request body
 
-Pass a [`InventoryV2DisassembleDocumentCreateRequest`](../../models.gen.go#L2313) as `request`.
+Pass a [`InventoryV2DisassembleDocumentCreateRequest`](../../models.gen.go#L2406) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -794,7 +801,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorydisassembledocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [201 Created](#createinventorydisassembledocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorydisassembledocumentv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -841,7 +848,7 @@ DeleteInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Request body
 
-Pass a [`InventoryV2DisassembleDocumentDeleteRequest`](../../models.gen.go#L2316) as `request`.
+Pass a [`InventoryV2DisassembleDocumentDeleteRequest`](../../models.gen.go#L2409) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -850,6 +857,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -881,7 +889,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#deleteinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorydisassembledocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorydisassembledocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -929,7 +937,7 @@ GetInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Disass
 
 ### Request body
 
-Pass a [`InventoryV2DisassembleDocumentGetRequest`](../../models.gen.go#L2319) as `request`.
+Pass a [`InventoryV2DisassembleDocumentGetRequest`](../../models.gen.go#L2412) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -938,6 +946,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -969,7 +978,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorydisassembledocumentv2-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [`*DisassembleDocumentGetResponseV2`](../../api.gen.go#L3962) |
+| [200 OK](#getinventorydisassembledocumentv2-http-200) | Fields `amount`, `amountUnit`, `comment` and 13 more | [`DisassembleDocumentGetResponseV2`](models-disassemble.md#disassembledocumentgetresponsev2) | [`*DisassembleDocumentGetResponseV2`](../../api.gen.go#L4064) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorydisassembledocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventorydisassembledocumentv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1033,7 +1042,7 @@ ListInventoryDisassembleDocumentsV2(ctx context.Context, request InventoryV2Disa
 
 ### Request body
 
-Pass a [`InventoryV2DisassembleDocumentListRequest`](../../models.gen.go#L2322) as `request`.
+Pass a [`InventoryV2DisassembleDocumentListRequest`](../../models.gen.go#L2415) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1042,6 +1051,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -1102,6 +1112,95 @@ The following JSON uses example values.
 ]
 ```
 
+## RestoreInventoryDisassembleDocumentV2
+
+[Back to the operation table](#index-restoreinventorydisassembledocumentv2)
+
+`POST /api/inventory/v2/disassemble_document/restore`
+
+Restores the `disassemble_document` resource in Inventory.DisassembleDocument.
+
+```go
+RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="restoreinventorydisassembledocumentv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2DisassembleDocumentRestoreRequest`](../../models.gen.go#L2418) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2DisassembleDocumentRestoreRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.RestoreInventoryDisassembleDocumentV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#restoreinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventorydisassembledocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventorydisassembledocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### RestoreInventoryDisassembleDocumentV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
 ## UpdateInventoryDisassembleDocumentV2
 
 [Back to the operation table](#index-updateinventorydisassembledocumentv2)
@@ -1122,7 +1221,7 @@ UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2Dis
 
 ### Request body
 
-Pass a [`InventoryV2DisassembleDocumentUpdateRequest`](../../models.gen.go#L2325) as `request`.
+Pass a [`InventoryV2DisassembleDocumentUpdateRequest`](../../models.gen.go#L2421) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1186,9 +1285,10 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4130) |
+| [200 OK](#updateinventorydisassembledocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`DisassembleDocumentSaveResponse`](models-disassemble.md#disassembledocumentsaveresponse) | [`*DisassembleDocumentSaveResponse`](../../api.gen.go#L4232) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorydisassembledocumentv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorydisassembledocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorydisassembledocumentv2-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorydisassembledocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorydisassembledocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 

@@ -30,7 +30,7 @@ ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSecon
 
 ### Request body
 
-Pass a [`*LicensesV2ListRequest`](../../models.gen.go#L2421) as `request`.
+Pass a [`*LicensesV2ListRequest`](../../models.gen.go#L2664) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -70,7 +70,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listlicensesv2-http-200) | List in `organizationLicenses` | [`ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L804) |
+| [200 OK](#listlicensesv2-http-200) | List in `organizationLicenses` | [`ContractsLicensingGetLicenseListResponse`](models-licensing.md#iikotransport-publicapi-contracts-licensing-getlicenselistresponse) | [`*ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L879) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listlicensesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listlicensesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="listlicensesv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

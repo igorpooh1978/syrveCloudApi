@@ -6,7 +6,7 @@
 
 ## outgoinginvoice
 
-OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10098).
+OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10206).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,10 +35,11 @@ OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10098).
 Used by
 
 - [`GetInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev1-http-200)
+- [`GetInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev2-http-200)
 
 ## outgoinginvoiceitem
 
-OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L10164).
+OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L10272).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -60,7 +61,7 @@ OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L1016
 
 ## outgoinginvoicelistitem
 
-OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.go#L10212).
+OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.go#L10320).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -87,10 +88,11 @@ OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.
 Used by
 
 - [`ListInventoryOutgoingInvoicesV1` HTTP 200](inventory-outgoinginvoices.md#listinventoryoutgoinginvoicesv1-http-200)
+- [`ListInventoryOutgoingInvoicesV2` HTTP 200](inventory-outgoinginvoices.md#listinventoryoutgoinginvoicesv2-http-200)
 
 ## outgoinginvoicerequest
 
-OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go#L10272).
+OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go#L10380).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -114,10 +116,12 @@ Used by
 
 - [`CreateInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev1-request)
 - [`UpdateInventoryOutgoingInvoiceV1` Request](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev1-request)
+- [`CreateInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev2-request)
+- [`UpdateInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev2-request)
 
 ## outgoinginvoicerequestitem
 
-OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../api.gen.go#L10320).
+OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../api.gen.go#L10428).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -135,7 +139,7 @@ OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../ap
 
 ## outgoinginvoicesaveresponse
 
-OpenAPI `OutgoingInvoiceSaveResponse`. Go [`OutgoingInvoiceSaveResponse`](../../api.gen.go#L10356).
+OpenAPI `OutgoingInvoiceSaveResponse`. Go [`OutgoingInvoiceSaveResponse`](../../api.gen.go#L10464).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -150,11 +154,16 @@ Used by
 - [`PostInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev1-http-200)
 - [`UnpostInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev1-http-200)
 - [`UpdateInventoryOutgoingInvoiceV1` HTTP 200](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev1-http-200)
+- [`CreateInventoryOutgoingInvoiceV2` HTTP 201](inventory-outgoinginvoices.md#createinventoryoutgoinginvoicev2-http-201)
 - [`DeleteInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#deleteinventoryoutgoinginvoicev2-http-200)
+- [`PostInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev2-http-200)
+- [`RestoreInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#restoreinventoryoutgoinginvoicev2-http-200)
+- [`UnpostInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev2-http-200)
+- [`UpdateInventoryOutgoingInvoiceV2` HTTP 200](inventory-outgoinginvoices.md#updateinventoryoutgoinginvoicev2-http-200)
 
 ## outgoingservicecreateitem
 
-OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.gen.go#L10368).
+OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.gen.go#L10476).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -170,7 +179,7 @@ OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.
 
 ## outgoingservicecreaterequest
 
-OpenAPI `OutgoingServiceCreateRequest`. Go [`OutgoingServiceCreateRequest`](../../api.gen.go#L10398).
+OpenAPI `OutgoingServiceCreateRequest`. Go [`OutgoingServiceCreateRequest`](../../api.gen.go#L10506).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -195,7 +204,7 @@ Used by
 
 ## outgoingservicegetitem
 
-OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go#L10443).
+OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go#L10551).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -214,7 +223,7 @@ OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go
 
 ## outgoingservicegetresponse
 
-OpenAPI `OutgoingServiceGetResponse`. Go [`OutgoingServiceGetResponse`](../../api.gen.go#L10482).
+OpenAPI `OutgoingServiceGetResponse`. Go [`OutgoingServiceGetResponse`](../../api.gen.go#L10590).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -245,7 +254,7 @@ Used by
 
 ## outgoingservicelistitem
 
-OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.go#L10545).
+OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.go#L10653).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -273,7 +282,7 @@ Used by
 
 ## outgoingservicesaveresponse
 
-OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../api.gen.go#L10599).
+OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../api.gen.go#L10707).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -291,7 +300,7 @@ Used by
 
 ## outgoingserviceupdaterequest
 
-OpenAPI `OutgoingServiceUpdateRequest`. Go [`OutgoingServiceUpdateRequest`](../../api.gen.go#L10611).
+OpenAPI `OutgoingServiceUpdateRequest`. Go [`OutgoingServiceUpdateRequest`](../../api.gen.go#L10719).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

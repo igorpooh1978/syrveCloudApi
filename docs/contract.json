@@ -2100,6 +2100,38 @@
         "Menu"
       ]
     },
+    "POST /api/business_hours_and_mapping/v2/allowed": {
+      "connection": "AllowedBusinessHoursAndMappingV2",
+      "deprecated": false,
+      "go": "BusinessHoursAndMappingV2Allowed",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
+      "sha256": "1043efc49fbdcda0f8c10a54c62b9b839577aacd7773f7d7b24ca33d1c655e40",
+      "tags": [
+        "Delivery restrictions"
+      ]
+    },
+    "POST /api/business_hours_and_mapping/v2/list": {
+      "connection": "ListBusinessHoursAndMappingsV2",
+      "deprecated": false,
+      "go": "BusinessHoursAndMappingV2List",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "408",
+        "500"
+      ],
+      "sha256": "6dec1282d15e76a5c0718e3df8f4ec09303d3d1404a9e40abf1bead4a49bf079",
+      "tags": [
+        "Delivery restrictions"
+      ]
+    },
     "POST /api/employees/v1/attendance-type/list": {
       "connection": "ListEmployeesAttendanceTypesV1",
       "deprecated": false,
@@ -2371,6 +2403,103 @@
       "sha256": "4b43b4a07c6c4d18c8a691022de435b6b577e8b60c947f9a3b2ace48e9e1feaf",
       "tags": [
         "Employees.Positions"
+      ]
+    },
+    "POST /api/employees/v1/reports/personal": {
+      "connection": "GetEmployeesReportsPersonalV1",
+      "deprecated": false,
+      "go": "EmployeesV1ReportsPersonal",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "7556445dd5c1210320bb1ea623e1a37aeba49b6a9b980fa8bc488a0ae20611c0",
+      "tags": [
+        "Employees.Reports"
+      ]
+    },
+    "POST /api/employees/v1/reports/transaction_totals": {
+      "connection": "GetEmployeesReportsTransactionTotalsV1",
+      "deprecated": false,
+      "go": "EmployeesV1ReportsTransactionTotals",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "fae92caeaba2d1c8eebb794753ffa428c13fb4c4fa03ec00a43a4955e3076f43",
+      "tags": [
+        "Employees.Reports"
+      ]
+    },
+    "POST /api/employees/v1/salary/get": {
+      "connection": "GetEmployeesSalaryV1",
+      "deprecated": false,
+      "go": "EmployeesV1SalaryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "edebb029daa84d5922d5f5ed253a1163dc281fa6db9c5ca599e106e617ba5628",
+      "tags": [
+        "Employees.Salary"
+      ]
+    },
+    "POST /api/employees/v1/salary/list": {
+      "connection": "ListEmployeesSalariesV1",
+      "deprecated": false,
+      "go": "EmployeesV1SalaryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "5b55d20f87913d9c0db8edac5b57472a57bc297172b56498b6f5e0d2c0f65f21",
+      "tags": [
+        "Employees.Salary"
+      ]
+    },
+    "POST /api/employees/v1/salary/set": {
+      "connection": "SetEmployeesSalaryV1",
+      "deprecated": false,
+      "go": "EmployeesV1SalarySet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "404",
+        "409",
+        "422",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "c0d6642209025666cb647b37a2a66209b8571803c89959191aac4b04d00ee0f9",
+      "tags": [
+        "Employees.Salary"
       ]
     },
     "POST /api/employees/v1/schedule/create": {
@@ -3439,11 +3568,12 @@
         "400",
         "401",
         "403",
+        "409",
         "429",
         "500",
         "502"
       ],
-      "sha256": "ad27f670e37deff1de95833c300b259e068eab814c35d7844566f3675b77f198",
+      "sha256": "1a878cebaf22680120b3a8f105473ceff056986bb54ca614da6f644a5a964524",
       "tags": [
         "Inventory.DisassembleDocument"
       ]
@@ -3559,10 +3689,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "d84ce8c7a8814fb2716d9402ea447cb862edd9e66018324ac1ea7e1e953e917b",
+      "sha256": "961d09c69b33112c6b8936ce48a403774c79f50b2a0da6ee27295aa4da8ae41c",
       "tags": [
         "Inventory.IncomingInventory"
       ]
@@ -3709,10 +3840,11 @@
         "200",
         "400",
         "401",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "8c1ffaf1696506e6468202a2a0ee1aaf9e2a46b41835a9fd18a98d62973ff819",
+      "sha256": "53078c238c42fc2c5bfe5bf4400f4086f534df7b1b0a60762c49165c1423e3bb",
       "tags": [
         "Inventory.IncomingInvoices"
       ]
@@ -3822,11 +3954,12 @@
         "400",
         "401",
         "403",
+        "409",
         "429",
         "500",
         "502"
       ],
-      "sha256": "dc1f1dfa61099c89cc842384e2fb023ee1e5fb054750173ac1f3dc906c5b2d08",
+      "sha256": "2d45a35e13f0d5c2cb4b5b25aebdcc444756f7c1b7762ebeaf27249fe33f14e6",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
       ]
@@ -4026,10 +4159,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "1a325c1e491f375fdf21255a6f21b95dbdf7e070e82910cbf4a467738f24ecb4",
+      "sha256": "0879220c78e1e2e0ca85b07ff91d9f508c3b1dcdcbcc5f0c6dcbdca3fd2eff62",
       "tags": [
         "Inventory.InternalTransfer"
       ]
@@ -4243,10 +4377,11 @@
         "400",
         "401",
         "403",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "0478d40c5aebfac7f5af969cbe7135b0701bba8c1259cc0c562ef5563376f786",
+      "sha256": "f8320e4f02da0e76d5ee8a79cd55198b2189d570d21e1b63d37c524ff8fff2d2",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -4282,6 +4417,26 @@
       "sha256": "db08bc685ccfc44007dfce28ad4c1685876273e37cc93c75b15a68dcedccc41e",
       "tags": [
         "Inventory.Catalogs"
+      ]
+    },
+    "POST /api/inventory/v1/price-list/list": {
+      "connection": "ListInventoryPriceListsV1",
+      "deprecated": false,
+      "go": "InventoryV1PriceListList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
+      "sha256": "35f20d16bdab9eff2b632f6a87d0e4cb85651265cf715fdc889b29543b5d229c",
+      "tags": [
+        "Inventory.PriceList"
       ]
     },
     "POST /api/inventory/v1/production_document/cancel": {
@@ -4395,10 +4550,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "20b56130c90a98e7cf81f24e53cfad8fd321ce3d7afee6f3908a33588cbb806e",
+      "sha256": "feb77849b90f6562491232873bc30dd1386ef2c42a75dd33fb1f3168cc341e52",
       "tags": [
         "Inventory.ProductionDocument"
       ]
@@ -4508,11 +4664,12 @@
         "400",
         "401",
         "403",
+        "409",
         "429",
         "500",
         "502"
       ],
-      "sha256": "bec2df3bbc28f26a5d0e7bde9c856df59b4e23d19ece00d029a998dbae62e200",
+      "sha256": "104ec17ec29f38849bbe07cb97b70d4e3d370f5faf999c4f9f00cb82f1814c6a",
       "tags": [
         "Inventory.ReturnedInvoice"
       ]
@@ -4628,11 +4785,12 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500",
         "502"
       ],
-      "sha256": "9592ab611e9a58b9b986729db29d3b5873c987370c701dd281e0a2a6c482f035",
+      "sha256": "c310990446c9d14deac2e818b753f497c3e50d920fd124e4e86b3fea2428a3f3",
       "tags": [
         "Inventory.SalesDocument"
       ]
@@ -4802,10 +4960,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "df36cacb20f65422c63db7362fc9fa76e42281bdf65edae3761677837a305b3c",
+      "sha256": "13f129229e1e0e14285a7a25f20737f30fb024597080e35993e6ac819a5d9540",
       "tags": [
         "Inventory.TransformationDocument"
       ]
@@ -4925,10 +5084,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "35659e214f8636e45de117eaeb5add8543d522d515bf634f358da3a530054926",
+      "sha256": "4158908d4fea37dac8bd31445b9a243c6cb1387c3f951e56b3ee9ba7d4f1c137",
       "tags": [
         "Inventory.WriteoffDocument"
       ]
@@ -5015,6 +5175,23 @@
         "Inventory.DisassembleDocument"
       ]
     },
+    "POST /api/inventory/v2/disassemble_document/restore": {
+      "connection": "RestoreInventoryDisassembleDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2DisassembleDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "14147d99002f38a7740cacd47b5bb42cebbc90080c69b43aa428e4ba013f2275",
+      "tags": [
+        "Inventory.DisassembleDocument"
+      ]
+    },
     "POST /api/inventory/v2/disassemble_document/update": {
       "connection": "UpdateInventoryDisassembleDocumentV2",
       "deprecated": false,
@@ -5023,12 +5200,30 @@
         "200",
         "400",
         "401",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "c67c7bf21adbc833762df26c51666705079451ee632cf56e6ed94d28a2fa5100",
+      "sha256": "ec5adab9aef4700637f0e21a1ab0c8ee0715566db4ee046aab9eba412d2cbf8f",
       "tags": [
         "Inventory.DisassembleDocument"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_inventory/create": {
+      "connection": "CreateInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "7ac6022be5ed426241087c7bf569bd780b76e17b15874661f5b586ed777fa4fc",
+      "tags": [
+        "Inventory.IncomingInventory"
       ]
     },
     "POST /api/inventory/v2/incoming_inventory/delete": {
@@ -5044,6 +5239,23 @@
         "500"
       ],
       "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
+      "tags": [
+        "Inventory.IncomingInventory"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_inventory/get": {
+      "connection": "GetInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "01ffdc40844ce99fbcb399f3d6ba42a782e115a99bf6b0d51dd3bd1ab2cbd8fa",
       "tags": [
         "Inventory.IncomingInventory"
       ]
@@ -5064,6 +5276,91 @@
         "Inventory.IncomingInventory"
       ]
     },
+    "POST /api/inventory/v2/incoming_inventory/post": {
+      "connection": "PostInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
+      "tags": [
+        "Inventory.IncomingInventory"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_inventory/restore": {
+      "connection": "RestoreInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
+      "tags": [
+        "Inventory.IncomingInventory"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_inventory/unpost": {
+      "connection": "UnpostInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "bcc7da60adaae7d11aed95b9d3ad7e319092c8cfe899b07675e8fb275e48ffa9",
+      "tags": [
+        "Inventory.IncomingInventory"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_inventory/update": {
+      "connection": "UpdateInventoryIncomingInventoryV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInventoryUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "961d09c69b33112c6b8936ce48a403774c79f50b2a0da6ee27295aa4da8ae41c",
+      "tags": [
+        "Inventory.IncomingInventory"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/create": {
+      "connection": "CreateInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
+      "sha256": "d96fede503c5965e9293200b06a9a9d825e17b84305937f1d109e8cf2bf34100",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
     "POST /api/inventory/v2/incoming_invoice/delete": {
       "connection": "DeleteInventoryIncomingInvoiceV2",
       "deprecated": false,
@@ -5081,6 +5378,159 @@
         "Inventory.IncomingInvoices"
       ]
     },
+    "POST /api/inventory/v2/incoming_invoice/get": {
+      "connection": "GetInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
+      "sha256": "592874d08ea6dbaf0267af6bb157827fc88aa63ec8269fc47dd5a0263bcfba50",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/list": {
+      "connection": "ListInventoryIncomingInvoicesV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
+      "sha256": "25267db98e0df431ea2c3dd407e38e4dde2de2beb8896a9a852011116e0aa509",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/modify/add_payment": {
+      "connection": "AddInventoryIncomingInvoiceModifyPaymentV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "f49f203b08d88fde6a104829d6bdd72c5be4a9975133fc86ebd4f1d217cdf145",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/patch/set_payment_date": {
+      "connection": "SetInventoryIncomingInvoicePatchPaymentDateV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "96541427b9c0f71fc7c7176bd3dafe9c6351de31c241e90e3b3bb22c5a1d076c",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/post": {
+      "connection": "PostInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/restore": {
+      "connection": "RestoreInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/unpost": {
+      "connection": "UnpostInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4b7cdcb78fcc3df2ca273f5d38df43da29805207e7f59b7eac0ca578d21420a3",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/update": {
+      "connection": "UpdateInventoryIncomingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "53078c238c42fc2c5bfe5bf4400f4086f534df7b1b0a60762c49165c1423e3bb",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/create": {
+      "connection": "CreateInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "6de17b37d69aa823b111b3a67173b7022e5cef29fe4fdbf3dfcb8ac64c616aa9",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
     "POST /api/inventory/v2/incoming_returned_invoice/delete": {
       "connection": "DeleteInventoryIncomingReturnedInvoiceV2",
       "deprecated": false,
@@ -5094,6 +5544,103 @@
         "500"
       ],
       "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/get": {
+      "connection": "GetInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
+      "sha256": "46d916eb056f04b40fadf7aa80b3e6aa6fde5b356c224b4047fc8d216cf26758",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/list": {
+      "connection": "ListInventoryIncomingReturnedInvoicesV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
+      "sha256": "ad6ff592097afbcda276472e3b28f00472ec6551becedc1dbbdb2a89badaa8ea",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/post": {
+      "connection": "PostInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/restore": {
+      "connection": "RestoreInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/unpost": {
+      "connection": "UnpostInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "4f208b202c036c3c8beebdbe603105eefa235885518df7a43ef638194f5540ea",
+      "tags": [
+        "Inventory.IncomingReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_returned_invoice/update": {
+      "connection": "UpdateInventoryIncomingReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "2d45a35e13f0d5c2cb4b5b25aebdcc444756f7c1b7762ebeaf27249fe33f14e6",
       "tags": [
         "Inventory.IncomingReturnedInvoice"
       ]
@@ -5163,6 +5710,23 @@
         "Inventory.InternalTransfer"
       ]
     },
+    "POST /api/inventory/v2/internal_transfer/restore": {
+      "connection": "RestoreInventoryInternalTransferV2",
+      "deprecated": false,
+      "go": "InventoryV2InternalTransferRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "0930726ee3811fdc0ab0a7c694ffb6135868b9169bca9ba3406327a57d088e89",
+      "tags": [
+        "Inventory.InternalTransfer"
+      ]
+    },
     "POST /api/inventory/v2/internal_transfer/update": {
       "connection": "UpdateInventoryInternalTransferV2",
       "deprecated": false,
@@ -5171,10 +5735,11 @@
         "200",
         "400",
         "401",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "209a61f80ac22e37606b8b75a036b304755fdba2a10c3339b1f96cbb0d335e2b",
+      "sha256": "ae999bf00a39a87d4f69bf92c88ecdc81214fe81841403b7ea9b370d64e22b15",
       "tags": [
         "Inventory.InternalTransfer"
       ]
@@ -5195,6 +5760,23 @@
         "Inventory.Organizations"
       ]
     },
+    "POST /api/inventory/v2/outgoing_invoice/create": {
+      "connection": "CreateInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
+      "sha256": "f01dda632662ef76f8f2c816fb6459e9ec2312f7d2323a4f9ea7ed1c27d779d3",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
     "POST /api/inventory/v2/outgoing_invoice/delete": {
       "connection": "DeleteInventoryOutgoingInvoiceV2",
       "deprecated": false,
@@ -5208,6 +5790,142 @@
         "500"
       ],
       "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/get": {
+      "connection": "GetInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
+      "sha256": "612ee19d7d0d51e0f60a4285d63474532ebc141a8e169034f638edaac1631ccf",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/list": {
+      "connection": "ListInventoryOutgoingInvoicesV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
+      "sha256": "340ab3514a856cf5a5c8cee1988024fb58dd14a3b307e6fa7bdec6419a989136",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/modify/add_payment": {
+      "connection": "AddInventoryOutgoingInvoiceModifyPaymentV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceModifyAddPayment",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "3eb0b412c64c0ca3902c52c731194c060438aef714ccffffadd0a3c116d13a2d",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date": {
+      "connection": "SetInventoryOutgoingInvoicePatchPaymentDateV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoicePatchSetPaymentDate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "9200a7a32b542113c31c68ef3f0929ecd470c037016b8150729e8d67cc4dbc2e",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/post": {
+      "connection": "PostInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/restore": {
+      "connection": "RestoreInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/unpost": {
+      "connection": "UnpostInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "e8d909a151baf616c726baa1b999ad5f9b03dd0784d50922d78f8b943addebd4",
+      "tags": [
+        "Inventory.OutgoingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/outgoing_invoice/update": {
+      "connection": "UpdateInventoryOutgoingInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2OutgoingInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "f8320e4f02da0e76d5ee8a79cd55198b2189d570d21e1b63d37c524ff8fff2d2",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -5277,6 +5995,23 @@
         "Inventory.ProductionDocument"
       ]
     },
+    "POST /api/inventory/v2/production_document/restore": {
+      "connection": "RestoreInventoryProductionDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2ProductionDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "666661caec57881f470edf774738cd19fe2b54e76a5139388dd06cdae5418a28",
+      "tags": [
+        "Inventory.ProductionDocument"
+      ]
+    },
     "POST /api/inventory/v2/production_document/update": {
       "connection": "UpdateInventoryProductionDocumentV2",
       "deprecated": false,
@@ -5285,12 +6020,31 @@
         "200",
         "400",
         "401",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "49a60574b8631a74fa7929350ee4f0b84651b4552fa3077b333ed4566d4b6f7f",
+      "sha256": "5fb82519993560a738f8595ff91443d0ebee53860f59513ad846275245428829",
       "tags": [
         "Inventory.ProductionDocument"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/create": {
+      "connection": "CreateInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "a72dba230195257c74ad7705b027c6a29c27b0df0d1f509ad5c9abfc45e48a75",
+      "tags": [
+        "Inventory.ReturnedInvoice"
       ]
     },
     "POST /api/inventory/v2/returned_invoice/delete": {
@@ -5310,6 +6064,121 @@
         "Inventory.ReturnedInvoice"
       ]
     },
+    "POST /api/inventory/v2/returned_invoice/get": {
+      "connection": "GetInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceGet",
+      "responses": [
+        "200",
+        "400",
+        "404"
+      ],
+      "sha256": "ba7189896461281a86d830333669eb3e867f447e7ec4429bc8796e2ec1373d50",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/list": {
+      "connection": "ListInventoryReturnedInvoicesV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceList",
+      "responses": [
+        "200",
+        "400"
+      ],
+      "sha256": "c28abfa4eea21b5aa6c7c95575ea3412f2b4d04b5c29394968701ce60a0e0aa9",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/post": {
+      "connection": "PostInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoicePost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/restore": {
+      "connection": "RestoreInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/unpost": {
+      "connection": "UnpostInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "ca1b1794ba99624896b2b580e3cb96eed2c5ab1142253bde5854638fdc2598c6",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/returned_invoice/update": {
+      "connection": "UpdateInventoryReturnedInvoiceV2",
+      "deprecated": false,
+      "go": "InventoryV2ReturnedInvoiceUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "104ec17ec29f38849bbe07cb97b70d4e3d370f5faf999c4f9f00cb82f1814c6a",
+      "tags": [
+        "Inventory.ReturnedInvoice"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/create": {
+      "connection": "CreateInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentCreate",
+      "responses": [
+        "201",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "bee584db910cba55c58778bafc34e6b94331385cb86007e6f4678e723696ba0c",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
     "POST /api/inventory/v2/sales_document/delete": {
       "connection": "DeleteInventorySalesDocumentV2",
       "deprecated": false,
@@ -5323,6 +6192,109 @@
         "500"
       ],
       "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/get": {
+      "connection": "GetInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "404",
+        "429",
+        "500"
+      ],
+      "sha256": "da7c05c0efc17897c986adf00a87b00cb28b8959325d5249874fea379096608e",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/list": {
+      "connection": "ListInventorySalesDocumentsV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "429",
+        "500"
+      ],
+      "sha256": "3b6e2bc5c003a4e2f967d55bd7cb78c6bd679191660928d18f4cab6293acd8a5",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/post": {
+      "connection": "PostInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentPost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/restore": {
+      "connection": "RestoreInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/unpost": {
+      "connection": "UnpostInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentUnpost",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "0a9d8363d2bf84d5ad864545e8d02a9c11c9a4c3e8fbb0f7d25547470ed4e787",
+      "tags": [
+        "Inventory.SalesDocument"
+      ]
+    },
+    "POST /api/inventory/v2/sales_document/update": {
+      "connection": "UpdateInventorySalesDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2SalesDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500",
+        "502"
+      ],
+      "sha256": "c310990446c9d14deac2e818b753f497c3e50d920fd124e4e86b3fea2428a3f3",
       "tags": [
         "Inventory.SalesDocument"
       ]
@@ -5343,10 +6315,10 @@
         "Inventory.Storages"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/create": {
-      "connection": "CreateInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/create": {
+      "connection": "CreateInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordCreate",
+      "go": "InventoryV2TransformationDocumentCreate",
       "responses": [
         "201",
         "400",
@@ -5355,15 +6327,15 @@
         "429",
         "500"
       ],
-      "sha256": "61d016972705ddf356f6ac52dabb6587364b8d1cf52450230142f2ba70d2a6c8",
+      "sha256": "8d33e6ea32c60e6aa1bf8db88af3645db84caeed598b9753292a8f81a1325ec6",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/delete": {
-      "connection": "DeleteInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/delete": {
+      "connection": "DeleteInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordDelete",
+      "go": "InventoryV2TransformationDocumentDelete",
       "responses": [
         "200",
         "400",
@@ -5372,15 +6344,15 @@
         "429",
         "500"
       ],
-      "sha256": "dfeb17a4832131fe122d277a84b85ae291f1c5d7449a55183be36a9df3953e95",
+      "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/get": {
-      "connection": "GetInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/get": {
+      "connection": "GetInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordGet",
+      "go": "InventoryV2TransformationDocumentGet",
       "responses": [
         "200",
         "400",
@@ -5389,15 +6361,15 @@
         "429",
         "500"
       ],
-      "sha256": "2f9329a7ebbd51d162be010910bcb85e0f962564ae86b9827580a11b5ac8f385",
+      "sha256": "0cf81d190a4ed4f77f23cd142d9e2766770c35be247408a84832691fb73aa4db",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/list": {
-      "connection": "ListInventorySubstitutionRecordsV2",
+    "POST /api/inventory/v2/transformation_document/list": {
+      "connection": "ListInventoryTransformationDocumentsV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordList",
+      "go": "InventoryV2TransformationDocumentList",
       "responses": [
         "200",
         "400",
@@ -5406,15 +6378,15 @@
         "429",
         "500"
       ],
-      "sha256": "1a533cd95eea21df648cecf1540c555316a78f31b2cbfc37a8efa72bcc38ffcb",
+      "sha256": "ec532674ba4fb00f414ee923b900a30c923f694b5d93ca316b4fa2e177da771b",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/post": {
-      "connection": "PostInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/post": {
+      "connection": "PostInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordPost",
+      "go": "InventoryV2TransformationDocumentPost",
       "responses": [
         "200",
         "400",
@@ -5423,15 +6395,15 @@
         "429",
         "500"
       ],
-      "sha256": "dfeb17a4832131fe122d277a84b85ae291f1c5d7449a55183be36a9df3953e95",
+      "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/unpost": {
-      "connection": "UnpostInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/restore": {
+      "connection": "RestoreInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordUnpost",
+      "go": "InventoryV2TransformationDocumentRestore",
       "responses": [
         "200",
         "400",
@@ -5440,15 +6412,15 @@
         "429",
         "500"
       ],
-      "sha256": "dfeb17a4832131fe122d277a84b85ae291f1c5d7449a55183be36a9df3953e95",
+      "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
       ]
     },
-    "POST /api/inventory/v2/substitution_record/update": {
-      "connection": "UpdateInventorySubstitutionRecordV2",
+    "POST /api/inventory/v2/transformation_document/unpost": {
+      "connection": "UnpostInventoryTransformationDocumentV2",
       "deprecated": false,
-      "go": "InventoryV2SubstitutionRecordUpdate",
+      "go": "InventoryV2TransformationDocumentUnpost",
       "responses": [
         "200",
         "400",
@@ -5457,9 +6429,27 @@
         "429",
         "500"
       ],
-      "sha256": "71f56b88caf13a0e97d8607f9da0b31e66662e72b6de165cc427f181284c1902",
+      "sha256": "acb1a99dba15af7fa6b4abad557fdca3469280c8a933b3fbd348f84a514e0751",
       "tags": [
-        "Inventory.SubstitutionRecords"
+        "Inventory.TransformationDocument"
+      ]
+    },
+    "POST /api/inventory/v2/transformation_document/update": {
+      "connection": "UpdateInventoryTransformationDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2TransformationDocumentUpdate",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "518759438b3ec192b6ab8a1b32079f155c04401ff780994d9ab378c1aa22c4bb",
+      "tags": [
+        "Inventory.TransformationDocument"
       ]
     },
     "POST /api/inventory/v2/writeoff_document/create": {
@@ -5527,6 +6517,23 @@
         "Inventory.WriteoffDocument"
       ]
     },
+    "POST /api/inventory/v2/writeoff_document/restore": {
+      "connection": "RestoreInventoryWriteoffDocumentV2",
+      "deprecated": false,
+      "go": "InventoryV2WriteoffDocumentRestore",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "429",
+        "500"
+      ],
+      "sha256": "aa7e4fa529d2ed359a09df01626171dc1421d64b6cd6fa55f0c4ef57749bb0ef",
+      "tags": [
+        "Inventory.WriteoffDocument"
+      ]
+    },
     "POST /api/inventory/v2/writeoff_document/update": {
       "connection": "UpdateInventoryWriteoffDocumentV2",
       "deprecated": false,
@@ -5535,10 +6542,11 @@
         "200",
         "400",
         "401",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "c2ce0e796531b1d3c75b9ca0ed9abc9283d3577fff209c18f24a59352d7a65a0",
+      "sha256": "dad4dbdb85d21942b3038fbe28a541f8aeed974f8584f7ae97d1e33515c807d1",
       "tags": [
         "Inventory.WriteoffDocument"
       ]
@@ -6827,26 +7835,6 @@
         "Platform.Events"
       ]
     },
-    "POST /api/pricing/v1/price-list/list": {
-      "connection": "ListPricingPriceListsV1",
-      "deprecated": false,
-      "go": "PricingV1PriceListList",
-      "responses": [
-        "200",
-        "400",
-        "401",
-        "403",
-        "405",
-        "429",
-        "500",
-        "502",
-        "504"
-      ],
-      "sha256": "2647f0d12365295dc571daa8686897f45da45a809251b023c5eefc8337fed098",
-      "tags": [
-        "Pricing.PriceList"
-      ]
-    },
     "POST /api/purchasing/v1/orders/create": {
       "connection": "CreatePurchasingOrdersV1",
       "deprecated": false,
@@ -7522,6 +8510,22 @@
       "maximum": 1000,
       "minimum": 1
     },
+    "schemas/internal_salary.SalaryListRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_salary.SalaryListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/internal_salary.SalaryListResponse/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/internal_salary.SalaryListResponse/properties/offset": {
+      "minimum": 0
+    },
     "schemas/internal_schedule.ScheduleListRequest/properties/limit": {
       "maximum": 1000,
       "minimum": 1
@@ -7658,7 +8662,7 @@
     "ExternalMenuV4": "e88376e043c2b1a7cd99382f63cc41a78ec1f7578c41767f904fe49677b82f03",
     "FilterCondition": "04df48cf278c124509eb439adfbb6a0e7e7b52e0c1a76f232926f56e14f2eec7",
     "FilterConditionV1": "04df48cf278c124509eb439adfbb6a0e7e7b52e0c1a76f232926f56e14f2eec7",
-    "GetByIDRequest": "d33a370d3102831d5f52cbb8b267daae6ad7090e7161d1160c37e2282de02381",
+    "GetByIDRequest": "f612f82c6dd7d45b9c536077450a1847fca29211eac25d06e863640242405667",
     "GetCostPricesRequest": "2a8efd42d265613451d7f76ddccc47f47ad8788111618f40b3b33bc9b3784b51",
     "GetCostPricesRequestV2": "3878785253c533e987fcd23c6d616e51ff05686e4ed743f513c85f4f091ec7e2",
     "GetCostPricesResponse": "78de22e3118c4ba50178e651c457b4ab47726e50aa039fc32ed588d332e855de",
@@ -7740,7 +8744,7 @@
     "LegalAddress": "6442b77b79315fadf32cb763c73f738ab915a3f209f5ef32b3eef3d838dbf5a1",
     "ListPositionsRequest": "16e9de05d81fec2e7e37a9c6986626c7d39cf73416483df8076fe2966bd9011d",
     "ListPositionsResponse": "dd52427402cebff309f631042dd39608c088fc10254d6bc2ba202e16c8422367",
-    "ListRequest": "704aff0f7481a62c07117582978711ca4ec043cc3ddebb0826da4c7f14cee830",
+    "ListRequest": "ce2581a08d3579f03b03bf6e61bdcf97d2a397c286c7a01ca0c84a880b93ca03",
     "ListResponse": "56f0c2c2583546a33a2cef76291e6386f88554d4c1fd6e7729f45aae6f112557",
     "MeasureUnit": "24c0488e45fe1c904369c16be4919f21a5005b1528c67a202db5a92d1c5796a2",
     "MeasureUnitGetByIDRequest": "e36382ec6abef464816fd2d62cfb88a3995907a5e91763b95fe4cbed24380252",
@@ -7910,8 +8914,9 @@
     "ReturnedInvoiceUpdateRequest": "eada9ce34afe94329487a1834af19dfb691e287221049b7769b9f911e774eabd",
     "SalesDocumentCreateItem": "57cd57e3a9ee774a4510400fb77013178b97ae104a12f94dbe240ed54d7ae97d",
     "SalesDocumentCreateRequest": "9cae053282f62f696ce8195dae2bacb37e37a80ff49344c6640ef7613556faa9",
-    "SalesDocumentGetItem": "74f9285f7f2671e23bbdae68fc49ecf61fcc29c4bfef0f533583d37650d48266",
+    "SalesDocumentGetItem": "fb091d976c827870f013cdacec2b722d1aaa9b255b4c92079aa6e62abd4e783d",
     "SalesDocumentGetResponse": "c396f70f17f8a74fa378acc39ff2cbd487d6ab4a0f4a3e1bfc25446d48e2fd9e",
+    "SalesDocumentIngredient": "d3335b2093887fd8d6a5df3d76c50cf0ee971cd2f576c04efc72d91dc2e6008d",
     "SalesDocumentListItem": "96a57f77f366a3d362e9bef49da6728e619cc294d48d03e68e8276b35d9ae8d8",
     "SalesDocumentSaveResponse": "8061b189acb67abab408794d915a6ba5ada25416ac16c661e78588983c8b88e0",
     "SalesDocumentUpdateRequest": "835214ec0445174a1d30222d28846921e2f04eee4f865f1bccbbb57ec3c4e8f1",
@@ -8092,11 +9097,11 @@
     "iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsCouponReportItem": "5aba7876f0087411a723d622686b4a65f7d95f3bcf9bc4e44d86a1fbbdb5e9d3",
     "iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsReportItem": "888d1e1581c61f556c34e15d218e99a6324b68df4f01e4bbeea9afa46c1f61e0",
     "iikoTransport.PublicApi.Contracts.Address.CitiesRequest": "7d18f89befe465c20a047d6b85f2236a4449a74a799aae4140678a95c2953d57",
-    "iikoTransport.PublicApi.Contracts.Address.CitiesResponse": "71a46a00f72a081cbb659b1262e1074f72b24bb7cdfdd9583c95dc3dee6e4b76",
+    "iikoTransport.PublicApi.Contracts.Address.CitiesResponse": "97f6f6303f56c080e663b3e10af94fd676fb4acb171bf6762bc21493f53f61f9",
     "iikoTransport.PublicApi.Contracts.Address.City": "24fd649062c7b1cc4d546599c83470e253837cc9fd19817338eae28928a5d2fb",
     "iikoTransport.PublicApi.Contracts.Address.Region": "b32f1c2604860f99b47b69508c531d2da5bb7454da958e5e1999af6b6447070d",
     "iikoTransport.PublicApi.Contracts.Address.RegionsRequest": "327bc11ff6b3963086c2d67778f914e2775a4b6118e00cca8006def926fed416",
-    "iikoTransport.PublicApi.Contracts.Address.RegionsResponse": "bd7b5a712f0f81fd0d417d97f4a448d88b46830bd97593fe875971c39d42e147",
+    "iikoTransport.PublicApi.Contracts.Address.RegionsResponse": "35267107a752f8f7ab2b17c60d3ed77a47e346c3e9f2e9b84241952fbb025d1b",
     "iikoTransport.PublicApi.Contracts.Address.Street": "ee1ee7d1f5369d28941ba64b6ee56ed845459c17b40f1a6f980b4c1ee331dadc",
     "iikoTransport.PublicApi.Contracts.Address.StreetById": "f7cb8a2dd9bba741b0aa584d8145a9411b285c8c2aa9c628fd46f0f2ea5071a0",
     "iikoTransport.PublicApi.Contracts.Address.StreetsByCityRequest": "a299bd31d15f40cdcd2e7d3363d44c77181e9c5d5b8f09b4e4494c17f8ed91c7",
@@ -8119,16 +9124,16 @@
     "iikoTransport.PublicApi.Contracts.Common.CorrelationIdResponse": "d0685f4b5d495a96d0b0cfae4e280262c9a55695d37824aff0b6d9cdc377dcbf",
     "iikoTransport.PublicApi.Contracts.Common.ExternalData": "9f5b246881c61862d6112eed368e1e427444a31a7e9b2ee6ea8d19d8801213ad",
     "iikoTransport.PublicApi.Contracts.Common.PriceCategory": "591a63fc8edded7ad57326fb8e96221e1cc8a10f67e19cfe9e79d545a1898503",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "de18628e174b2601b97888c8d214edbc69ee84048bad163ac6ff705fc0b39507",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "e38b7cdd4d40730f4562f1f813cabeb5e6ba7ab0f64e22a0190f62af9b8f182f",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "20b1041c1efb5b9b649ef72b6be7efa249f6f34e7062111fe1a34abc6f543625",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "6913a0bace3a46b70e86ec4cb1d0dbb23460ce622527539199405a466398be4e",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "5b530094ed474494255e4336ccf8def2d4ce1320256223be3c3e07da9fc50b2b",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "3b2ecb1b56c83ccf817e05514e8dc9945c92e18abf70e2ec2c11a2b5785e8e78",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "eb56337b4a0bed560967fc57fd39d1a821f9bfecee6482ba091fd0e8bc6b5ca5",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "f85b778ef032905ec2f551937ded4151682f4121d7914d21eb0fc7760d6eadd8",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "559cf44a08ec590eb9d02e1978728be36d740925af8bd8143669276ad16758d2",
-    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.4.2, Culture=neutral, PublicKeyToken=null]]": "15bac4b970fd348e38390b6c5ad073c5bff5f68eb76abcd1bd12baa23e0b9a18",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "de18628e174b2601b97888c8d214edbc69ee84048bad163ac6ff705fc0b39507",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "e38b7cdd4d40730f4562f1f813cabeb5e6ba7ab0f64e22a0190f62af9b8f182f",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "20b1041c1efb5b9b649ef72b6be7efa249f6f34e7062111fe1a34abc6f543625",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "6913a0bace3a46b70e86ec4cb1d0dbb23460ce622527539199405a466398be4e",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "5b530094ed474494255e4336ccf8def2d4ce1320256223be3c3e07da9fc50b2b",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "3b2ecb1b56c83ccf817e05514e8dc9945c92e18abf70e2ec2c11a2b5785e8e78",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "eb56337b4a0bed560967fc57fd39d1a821f9bfecee6482ba091fd0e8bc6b5ca5",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "f85b778ef032905ec2f551937ded4151682f4121d7914d21eb0fc7760d6eadd8",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "559cf44a08ec590eb9d02e1978728be36d740925af8bd8143669276ad16758d2",
+    "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]": "15bac4b970fd348e38390b6c5ad073c5bff5f68eb76abcd1bd12baa23e0b9a18",
     "iikoTransport.PublicApi.Contracts.Common.SortDirection": "39e6968e48036863c4dc19002218c1ce82ad6c4a5f8fd484a9ee3b563d9438c9",
     "iikoTransport.PublicApi.Contracts.Deliveries.Common.CardPaymentAdditionalData": "a33f65b91a4f7220eadb222f5e4620ff4410ea7923da932396d510be9519184a",
     "iikoTransport.PublicApi.Contracts.Deliveries.Common.ChequeAdditionalInfo": "b10056f23fa4b83d0ca71b347fe1903e5f4b2aaa72ee4c9d2a45c39a60d1be6d",
@@ -8162,9 +9167,9 @@
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.ChangeDriverInfoRequest": "d84c620ff9b9a025aa0b27d19a0714bc4e99f9791d480fc36e023d0917e5edef",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseDeliveryOrderRequest": "488239b5afe68b377fedae63104a44d2ec004b25095edc30c78b3b2df6ef7f4b",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CloseTableOrderRequest": "260da784722cb4bbba4b3f6d0b91a8737b25f9f0fa0df2f894989a035bcfca99",
-    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Address": "6dc8230626aee2e16bb99ab51fb006979c0437e1c290ff39a630a6d0c02e9159",
-    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressCity": "ea93db4689c9630749fd0a5b08ce788634151d7306cc8878568065cede201710",
-    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressLegacy": "ca08bd93d868f00f8897a748fd86970fe24cccbfd0a1a2c7a7ed6e241826350e",
+    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Address": "d5c7b9c892670df729f8c8e7f923d188cda2d846c3151377a5c1a0c8973de246",
+    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressCity": "639d16f98aaabe78e94e93c44c8aba822bed1f15ee89ac16f969d9691d8e8727",
+    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AddressLegacy": "b723ef844929777f0fab3058e45d48b2b0ef8f9513ddc00fe010cccdfd305732",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.AnonymousCustomer": "531c4b3cf97550bea7efedb23fdd6123faa6af4cbabcf1b51426f9eb00e1f71d",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardPayment": "591b335bda202ef92af6dcd6f499203a7a0b710c09803851950e154da6988c8f",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.CardTipsPayment": "b9393b988ce3b7859d0d61395f1e7d721bacff7a322d0a3c1baa4fbf031bedf5",
@@ -8190,7 +9195,7 @@
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.IikoCardDiscountItem": "95e34495a9bf1b0ac56c1cb3720971e4b8a83ab3354eab6945d93a49ae6fe0b8",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyCardPayment": "e794aae7fa398edb1ffde357aea6e82ff53c1a2686b2e23810cec5385b2362e9",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.LoyaltyInfo": "894c8ee3ec08133306fa5f0cea68e70f5b7b71289f397882eef4858e11dd3148",
-    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Modifier": "5afc054fda64d66e8d848dfaffee6cafb502fb85cc933717b09e0d52e7c0a6a7",
+    "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Modifier": "415acdb066367947582bed35fc859b48419b13e86cda264d10dd20cb9b3b9157",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.Order": "fc042aa902939bf71298fb8e6c995baf2e95fc6b9ab29246f796f8f28d8aba20",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderItem": "d76076b17ff87930d2e773bbcc392fc374c96a2bec6edb7253e60e9ca2625720",
     "iikoTransport.PublicApi.Contracts.Deliveries.Request.CreateOrder.OrderServiceType": "4555a0ce920e139ced73f401692e26870c7c048c19154d3e9e4b2d79d6b1a1da",
@@ -8258,7 +9263,7 @@
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderInfo": "8d426ea0e2f10c449af545529ce42d11d9c274379787760f28721243c297afe1",
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItem": "6e4c45f08d9825deb66113851cc77b5931bccbf9e8bf6de5a3f044ca903d4a43",
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemIdentifierCode": "a54c09c96987aed401f79841bdc27f5a51d112c0b6167d1f33e899d757547643",
-    "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemModifier": "fd3683572786f4e78a2f9691a2d3ed345b97194aa8ac843b70a47561239f01ce",
+    "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemModifier": "0a48800e2325de71f1cd3e5e60acab79f355c9e5a506b7f687adb50bad5f01c9",
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderItemStatus": "75b6c80f98b3d0d3098d0e2d4a55cb04a239d014e3875c9be293305198c7b636",
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderStatus": "a8f26487403cd163ac964d3500c15aba45ecfe17aa883d0270facf21033792be",
     "iikoTransport.PublicApi.Contracts.Deliveries.Response.Order.OrderType": "ad8478b09576418d1c98efb067e415fb52800345f1ee0c3bbf6fe74cde1959aa",
@@ -8306,17 +9311,17 @@
     "iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode": "b8ed875d0bd749b008229691fea55116a8eb1f180eafec1a7a86b781a2081d89",
     "iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo": "98df91df6cb7f099064a5d2127a4fec4437ffe4ebe54e4351d5bafe690400fc9",
     "iikoTransport.PublicApi.Contracts.Discounts.DiscountsRequest": "327bc11ff6b3963086c2d67778f914e2775a4b6118e00cca8006def926fed416",
-    "iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse": "d08f63a64e492aece4642527cc83e5f88fe3bfe8ca56c10e6b27f8f829686044",
+    "iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse": "0b2a9d407a136a57fcafb4ea3141608f65a0fc50033b981dfbe6daf87e34386b",
     "iikoTransport.PublicApi.Contracts.Discounts.ProductCategoryDiscount": "715b29688fcbb94edb4031984e3b9daf72d9ab105134e4d7e569c4a33f998fb4",
     "iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation": "9de3ec0d0cf8acd9d0718dd79c1b30eba260725b00e469d7b65bbab2ac6bdf21",
     "iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTerminalGroupRequest": "a78b9d29c4482bc44a8b2dffe8b2dfa57efe3a0c9331322e2fdd59a318ac8800",
-    "iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse": "7a837442ead18ac1e7760781d8bae66eedd01e4eebe68ad40007cc871babfa55",
+    "iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse": "b85ce6addbf4113a20ce904795dea94e191a538603c43d236ee4fd93bd56077b",
     "iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionResponse": "d4a8fc80f364d6f1a95d6cc8e7bb50e178cfa7c626c5eb3fad44b890b9b490b0",
     "iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest": "a8df95d79ddc67bdb5e68c2dd3749ae45461dd7e28e85b6f592dca2dc2648d0a",
     "iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo": "575990bd233e2d32e37ade8f344f04a1e6f99b6f98996114df71319d6d83f36a",
     "iikoTransport.PublicApi.Contracts.Employees.CourierLocations": "08c38d862645f3f4f9770cb283b7ecc37a2790c531db057267c3c9a605f5c101",
     "iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetRequest": "09fd6e11e10ff66d8dfb5251d92d787229decb16d075c43d21ce98e5d9f21e9c",
-    "iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse": "399c6f3c94c16c5f7ad5ed4774c21ce35a3b2b16e0e97faf9e710925a0ad1c21",
+    "iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse": "ade583f9e79dad30e777df6b56dedfdab3315e1484b89a378ccb2cd27e9a253f",
     "iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest": "1190df65a4354a5569276a8068473d89abc4002b83ad8323e7a4825a263fc11e",
     "iikoTransport.PublicApi.Contracts.Employees.CouriersRequest": "327bc11ff6b3963086c2d67778f914e2775a4b6118e00cca8006def926fed416",
     "iikoTransport.PublicApi.Contracts.Employees.Employee": "16586b8cd6ceb8788fc831099fada50971a7809bd2f08e4b0126b4a0c4515084",
@@ -8324,8 +9329,8 @@
     "iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest": "c675e0cfc2eed1b650734e4ceee34630cfab7b71c9443c946219f4f517cbccea",
     "iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse": "3f7b097595b0521f03b6914a0fcbe5b5cd7a80a3272b863db7350f095b26d9db",
     "iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole": "c37d0b2ad06d3e869ff1347c58e29eb0f3a5c1a3eb3d85dd34100165a67cdd88",
-    "iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse": "750961269ff677324fa335ae9dc2aa36ec8a1a1f891800fe4bcd3b3bdfac7a43",
-    "iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse": "edbebff9754f705f34a51c17314108b241c30a4e851d3f7ab5fb2eeee74e6364",
+    "iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse": "03a9473f3b8654d4eda590064663b3d0048b3534462eb0697ce9d746e6f9f8eb",
+    "iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse": "75cc62a1d96cedb2151c3e7f01f8cf2ee37e6147f994c80ce5af5b083c7ab48f",
     "iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRequest": "a8df95d79ddc67bdb5e68c2dd3749ae45461dd7e28e85b6f592dca2dc2648d0a",
     "iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse": "5abaa593e0ecd5a063dde2ac01ad3f06f3e5ca3a30406c02385a3b66e0706b16",
     "iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest": "5718e6da03feea0bc4204fdfd1989f043f7026c4868f493c215cd6d69d0570f7",
@@ -8333,9 +9338,32 @@
     "iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest": "58d731ad2dd26f9a5fe2165894b0087df8391b9e542736b140c72dc6a6c85811",
     "iikoTransport.PublicApi.Contracts.Employees.PersonalShift": "d76e32cf74bb64600715ea5c5ca872754260cd3b6166ce2fb5be0f5ea8d0c859",
     "iikoTransport.PublicApi.Contracts.Employees.RoleCheckResult": "ab143aa4ad419cc13e2535379e9e9aa58dc985cc1b1be07c5713610f7699e901",
-    "iikoTransport.PublicApi.Contracts.Errors.ErrorCode": "9400c644c35958610193afa0a86253314b9c63ada0904dc211c1366a07971add",
+    "iikoTransport.PublicApi.Contracts.Errors.ErrorCode": "b840489ee0f3f65187f09f413529f93fbfac34fdbcc77fc9c5f6ffd93329b1d8",
     "iikoTransport.PublicApi.Contracts.Errors.ErrorInfo": "729040a9d8f48901b9b0cb3acb42c546479ef2597a1ea282f53a2f7c4a23f08f",
     "iikoTransport.PublicApi.Contracts.Errors.ErrorResponse": "1c3fcfe42999074ec2afcce6870229859e49beda759eca2bd05feb0b4096753e",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AddressV2": "7ffb1975e2ca1c04ae42e0fabff214fa927a48e82fa55918a3f6c48b20362ea3",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AllowedItemV2": "f6d188faa1491cfe134fb4f3d94229ecddb3019eaa588d9ddad50923f020019a",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.DeliveryPointV2": "928b9bcd67bdf819a386e3e008666ca75479f60cbc48ec07e56e400924005c46",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Request": "bf2f27683b846a18fa73f4c06a730e7d3bb474bb3f9bfc466540740393d178ec",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.GetAllowedRestrictionsV2Response": "70478816fe75995caf11ea32496063cf924fd5fc6e289f6c1fced64c20c6f84f",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.OrderServiceTypeV2": "4555a0ce920e139ced73f401692e26870c7c048c19154d3e9e4b2d79d6b1a1da",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCauseV2": "a16a8ea75a3697d997994a3ef88ec5ca4fdab86bc521259aab0773e648275951",
+    "iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.RejectCodeV2": "e7a9d7e78def680bc707bb7094738574f55d6ea2a19d681f3bf8a10c60a4a864",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule": "ab43e74c7a0f8827bf7ade9945d00be56b2730a179a5769801078efc24de92f0",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryService": "755f27c5660156172597cc64242387f8b75bbc0e0f7236e90e78b2a7321d6155",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZone": "15d019495ad78f230d26bc5030dc0a928432d533470488721889089f6615b792",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZonePoint": "98f6414f2b65ca8b38b314729c347004fe8294ab614d9cbc895947f1fd2e1fa1",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.DeliveryZoneSettings": "3a673c2d27dc02b95f920cf3ecb6319644f77ee86cfef0022f5426405be7c8dd",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Request": "4e473e2142a6a3643db9740bc4893f39fef3614cec3cb4af71406ad64aac483d",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.GetDeliveryRestrictionsV2Response": "66509e48ebfd3d40e2a8830cffd4a84c2b6b09c3ca94c3964a3258830a801279",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgDeliverySettings": "e8ba501e2e843e8b3720c0624d8b0d150c6a2643a26b096ec82e01b1db88f968",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.OrganizationTgSettings": "26b74dbf6c746e7e5d61f4fbedd2625da3bf76d57efec070c21dfb31f08f5cde",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.SettingsV2": "268f5b90f60f9709e415a2b8bc8e87c6c083130819f08dbf8afc517ab2940ddf",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.TaxCategory": "0bbbe2e5ec24c9ce9f7de91c16a0cb0c821d05ee922b669868bc6d64856a17d1",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WeekDay": "9ebab90a5734a7520fc5ee47264b9c6ad64dfca90ce731b446ea5b5916c47e94",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.WorkInterval": "6eca6e3a2a83d46a327d83f8955077e661e7e346c68488d1202ec4d41d7070e0",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneProperties": "1293b5f568a11a00feb81c24ae581c276d4fc61ded9f6a9cc74378376a5f3944",
+    "iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.ZoneSettings": "ffe20f9c280d2e944ae1b315e03b60db72cc6cf4f50562e9cb8fab115a9b1837",
     "iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.DeliveryOrderWebHooksFilter": "b2104622b75790767ece20afa6d58aceeefdd77ad5c006f028ff9297f3510262",
     "iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.ReserveWebHookFilter": "7ba0aa2c1063590f09f1a2dc523a64681924eb68a0ad7318f9050a731969874a",
     "iikoTransport.PublicApi.Contracts.Integration.WebHooksFilters.TableOrderWebHookFilter": "1cfa999ea6d9bc2bbec8bbcd2a59a790f382cf81ec42237677d306f01efa2ced",
@@ -8408,7 +9436,7 @@
     "iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType": "f666a07fe91dc1cdd7ea56ad42f8054cff5543230bc40ddde3df0281e7b7fed1",
     "iikoTransport.PublicApi.Contracts.OrderTypes.OrderType": "987f3d6e8c710c413d63d22d31adf42861de9a1a0330f3e9b14dac8807a995ae",
     "iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest": "327bc11ff6b3963086c2d67778f914e2775a4b6118e00cca8006def926fed416",
-    "iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse": "caa866540d85233dddfcc9e774628ed4e38139662ba40e39c2c386c095d02969",
+    "iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse": "a43dd05c8f87b1761fd57fe4941cde8960caf50323dbda862e233dfe43c68b35",
     "iikoTransport.PublicApi.Contracts.Orders.Common.AddOrderPaymentsRequest": "df279504a4af55d6f8b819517848f4e65b3901b5f2a8cccce85f2cb105663d6a",
     "iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettings": "b3c796e517ba74d3f5ebf43904afb5ebcc44de9aeea2e317766881bb2b472167",
     "iikoTransport.PublicApi.Contracts.Orders.Common.CreateOrderSettingsBase": "b3c796e517ba74d3f5ebf43904afb5ebcc44de9aeea2e317766881bb2b472167",
@@ -8477,7 +9505,7 @@
     "iikoTransport.PublicApi.Contracts.StopLists.RemoveProductsFromStopListRequest": "ca96cbe44e5163e7a0e82ae29de3319a09f06dcfa7f96580089dd36342bf6aab",
     "iikoTransport.PublicApi.Contracts.StopLists.StopListItem": "9a2b2634b7e5b3c3cc2d9e49d0a7a2955382018c7b94b1d0768d4cebc135c7e1",
     "iikoTransport.PublicApi.Contracts.StopLists.StopListsRequest": "514f5073839c5f50d785335df8db7e12ffb313ebb0a9bae4cfc2eb44d8888734",
-    "iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse": "89127949f36793c82be4dfd5a521b999644b0b7484ef80d8a68a33831710dd44",
+    "iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse": "63d7fafbd69a92db22b03400654c1251ddf2f8f5358ccdba0ea1cd98bcd7c3ce",
     "iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList": "ffa876226b43615be57776df41846c0b203f67e589addad5106fe53e92a981a8",
     "iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopListUpdate": "e7bcefb302d2f0f12526bd4858ce0169462bef5fed16d15b365091e42979706a",
     "iikoTransport.PublicApi.Contracts.StopLists.WebHookOnStopListChangeData": "e26d098d46247027200fc98e4aeed03470b4e2880b4a93eb8a2c9a5ba2bf2cd7",
@@ -8506,7 +9534,7 @@
     "iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveRequest": "aa08f1821592cc7f8a8f3010327cd1f3227516b5cc71ebb7ca8317d7c9f984e1",
     "iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveResponse": "e745d5979385d2534e7d576211aab5133846d609715ea0d0e9f8b1ae63cdc577",
     "iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsRequest": "40126a20b407e5733ea08cddad43a6910009bdfe3ed6872462a2171762920b5e",
-    "iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse": "e7f188487ba6f1b7bc0556ee255a2f87f898ebcc3eb0e8928a85ff9aefd1d799",
+    "iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse": "bf4a69ec1546dc84dd173b20da2fc69697854ce9394cdd870e6df9a699b4fac5",
     "iikoTransport.PublicApi.Contracts.TipsTypes.TipsType": "cd3e15ac98fa4def38b68255fbb75321fc1cb4dbe131b09112bc96501448d059",
     "iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse": "ec3b8526346b5e58c8b35572158d760a1c0f0e5be98a6fa184a122f56a1bf9ab",
     "iikoTransport.PublicApi.Contracts.WebHooks.DeliveryOrderErrorWebHookEventInfo": "2ae63612e57fc0e8ab952b4b80c8e71748796c6c165835cc75140706a967e67c",
@@ -8614,16 +9642,28 @@
     "internal_orders.OrderUnitsSelectUnit": "bba358aafa58885f453c978ea6c8c3a6d670976c8829140edc062d90f36d3c27",
     "internal_orders.TaskStatusRequest": "b7cd9976b20ab81a6032c8aa16db8a795685fe0a904f2676ad5b649be81d7673",
     "internal_orders.TaskStatusResponse": "53e2a57d4f824dee33de4eef002a7e0119b63c4b99a140d73c8c0c3115bb6637",
-    "internal_schedule.ScheduleCreateRequest": "92e70e45d9b548530983863a59b34c01abfe402cf44df25b11e338783adc6920",
+    "internal_reports.EmployeeTransaction": "c0e192b25ea291a4236a4a39ba6d3fadef87d223748591377a227311f1fa0ca5",
+    "internal_reports.PersonalReportRequest": "5d17204204a04f9ba2ffbcbf797be530c2148eba9cabac916c6cf9eba198019d",
+    "internal_reports.PersonalReportResponse": "7391a84b65ccac9f4db04774849ac0cae1611ea724599ce1a3b80bbf4773a577",
+    "internal_reports.PersonalReportRow": "b3a3e18bd8d5d45be09f126815f30b1ffb6a8f6222e0125767bd3d2112d2c013",
+    "internal_reports.PersonalReportTotals": "39e2a7fc6fde012ddab2573e09f5cb11d9cbed949ca53c95db9e036042571196",
+    "internal_reports.TransactionTotalsRequest": "ec505700ffa957582a4e9b17f9d4722f558a40464438344d5298b04a9e9f69ec",
+    "internal_reports.TransactionTotalsResponse": "73c1120aa37d2d28a84713961b04376374b04fc98246656be241f2cfd031c2de",
+    "internal_salary.SalaryGetRequest": "c4ce1b50f0a4f0095f2b737da28e68ed10a12dde9940161dfd0d2baba12d16d9",
+    "internal_salary.SalaryListRequest": "a9e4dec08554a6325792398fa118c1d4b14ef98793fbef31df2a22e7e61c8bac",
+    "internal_salary.SalaryListResponse": "97d665cb2af593e01d725165a393094076fcd6b7ea433765c3d2580f73ad135d",
+    "internal_salary.SalaryResponse": "7806828bbee6399b7b16fb31266a27af4470199b62bd09fbbb781c0358c15a12",
+    "internal_salary.SalarySetRequest": "b5315641b9f8a333a2d8a7dcb915e3f124f7e5c80736e52acce30bf197ffd0f6",
+    "internal_schedule.ScheduleCreateRequest": "fab86282258db83c292c8236c0cc74590209ffc0102fa800090db3494fad00f3",
     "internal_schedule.ScheduleDeleteRequest": "530ce64b9fe1c279f0bada4528e492898a2b9c9833bdf9537c5e92b062a74414",
     "internal_schedule.ScheduleDeleteResponse": "34ac02b5e2b51a90c58fbf659cc82f395b8d3c352fc8000b15ca0a40d73b6107",
     "internal_schedule.ScheduleListRequest": "986bf147546f8b3db17abb7f57c5f2bb6cdf8a6dda32124dbaf9a20a57e3155d",
     "internal_schedule.ScheduleListResponse": "ff8306345fd49fc34120626619555e413e05c14856beaae3b416d9756cbe0a6d",
-    "internal_schedule.SchedulePaymentDetails": "2b94890ca4854d3acd8c37b40713c173c2921a4cc65b0789f05dca39425bc1f2",
-    "internal_schedule.ScheduleResponse": "4759d4df1ccf3a25e1a935fb0d8fd1d41ce9fe1091d7abf06c7ad9e0068e1a18",
+    "internal_schedule.SchedulePaymentDetails": "9f9833c983b0cce1f0effadc34182f8a93068dd164b65d4223c9cf2d120eaa00",
+    "internal_schedule.ScheduleResponse": "7f1da6781355eb41a188f43c6f975923367302ac54a8d3ff2dffae86e7c8ab71",
     "internal_schedule.ScheduleTypeListRequest": "1deac699db9bb8c11ec3979a4c6e5c964521b6d3ae3a47d68d6712d952cf57bb",
     "internal_schedule.ScheduleTypeListResponse": "de9b0380b8fcddb2eec82ee4bb502634b346906a8e7c8dea1d3be645c61abac7",
-    "internal_schedule.ScheduleTypeResponse": "d2fcaf6a98790be28d28d467f0d5c5dd3089bea1f4f055205aee8574fe4f4735",
+    "internal_schedule.ScheduleTypeResponse": "ee72ba6dc0735f9fd1f90df77f2eeecb2f610e6d7e21474c048615d2e3557906",
     "internal_schedule.ScheduleUpdateRequest": "2db649117c20a6c417f3fd37d4f12e4d908df57001cbfa0e4fa4192ca9aebbbd",
     "internal_workflow.WorkflowGetRequest": "96111275b2e08fc03d87815750cc31a16c0b567dba7eae76737caf0850686c9a",
     "internal_workflow.WorkflowListRequest": "b59502778f22f784d5a6fdbce4879d6bec04c2693f8b8c62b4922abdeac01626",

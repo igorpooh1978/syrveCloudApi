@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocation
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go [`ContractsEmployeesActiveCourierLocation`](../../models.gen.go#L690).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go [`ContractsEmployeesActiveCourierLocation`](../../models.gen.go#L696).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation`. Go 
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocationsbyterminalgrouprequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTerminalGroupRequest`. Go [`ContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](../../models.gen.go#L696).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsByTerminalGroupRequest`. Go [`ContractsEmployeesActiveCourierLocationsByTerminalGroupRequest`](../../models.gen.go#L702).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,11 +30,11 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-activecourierlocationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse`. Go [`ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L699).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocationsResponse`. Go [`ContractsEmployeesActiveCourierLocationsResponse`](../../models.gen.go#L705).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `activeCourierLocations` | List of active / courier / `locations`. | array of [`ContractsEmployeesActiveCourierLocationItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 Used by
@@ -44,7 +44,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-changepersonalsessionresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionResponse`. Go [`ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L702).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ChangePersonalSessionResponse`. Go [`ContractsEmployeesChangePersonalSessionResponse`](../../models.gen.go#L708).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-closepersonalsessionrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest`. Go [`ContractsEmployeesClosePersonalSessionRequest`](../../models.gen.go#L705).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.ClosePersonalSessionRequest`. Go [`ContractsEmployeesClosePersonalSessionRequest`](../../models.gen.go#L711).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-coordinateinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`ContractsEmployeesCoordinateInfo`](../../models.gen.go#L708).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`ContractsEmployeesCoordinateInfo`](../../models.gen.go#L714).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CoordinateInfo`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-employees-courierlocations
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocations`. Go [`ContractsEmployeesCourierLocations`](../../models.gen.go#L711).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocations`. Go [`ContractsEmployeesCourierLocations`](../../models.gen.go#L717).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocations`. Go [`Con
 
 ## iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetRequest`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetRequest`](../../models.gen.go#L714).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetRequest`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetRequest`](../../models.gen.go#L720).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,12 +104,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-courierlocationsbytimeoffsetresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L717).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CourierLocationsByTimeOffsetResponse`. Go [`ContractsEmployeesCourierLocationsByTimeOffsetResponse`](../../models.gen.go#L723).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `courierLocations` | List of courier / `locations`. | array of [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `courierLocations` | List of courier / `locations`. | array of [`ContractsEmployeesCourierLocationsItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -117,7 +117,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-couriersandcheckrolerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest`. Go [`ContractsEmployeesCouriersAndCheckRoleRequest`](../../models.gen.go#L723).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersAndCheckRoleRequest`. Go [`ContractsEmployeesCouriersAndCheckRoleRequest`](../../models.gen.go#L729).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-couriersrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`ContractsEmployeesCouriersRequest`](../../models.gen.go#L726).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.CouriersRequest`. Go [`ContractsEmployeesCouriersRequest`](../../models.gen.go#L732).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -143,7 +143,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-employee
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`ContractsEmployeesEmployee`](../../models.gen.go#L729).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`ContractsEmployeesEmployee`](../../models.gen.go#L735).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.Employee`. Go [`ContractsEm
 
 ## iikotransport-publicapi-contracts-employees-employeeinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`ContractsEmployeesEmployeeInfo`](../../models.gen.go#L732).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`ContractsEmployeesEmployeeInfo`](../../models.gen.go#L738).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfo`. Go [`Contrac
 
 ## iikotransport-publicapi-contracts-employees-employeeinforequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`ContractsEmployeesEmployeeInfoRequest`](../../models.gen.go#L735).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoRequest`. Go [`ContractsEmployeesEmployeeInfoRequest`](../../models.gen.go#L741).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-employeeinforesponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [`ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L738).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeInfoResponse`. Go [`ContractsEmployeesEmployeeInfoResponse`](../../models.gen.go#L744).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -198,12 +198,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-employeesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`ContractsEmployeesEmployeesResponse`](../../models.gen.go#L750).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesResponse`. Go [`ContractsEmployeesEmployeesResponse`](../../models.gen.go#L756).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `employees` | See the OpenAPI schema description for details. | array of [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `employees` | See the OpenAPI schema description for details. | array of [`ContractsEmployeesEmployeeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -211,12 +211,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-employeeswithrolesignresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse`. Go [`ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L753).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeesWithRoleSignResponse`. Go [`ContractsEmployeesEmployeesWithRoleSignResponse`](../../models.gen.go#L759).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `employeesWithCheckRoles` | List of `employees` / `with` / check / `roles`. | array of [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `employeesWithCheckRoles` | List of `employees` / `with` / check / `roles`. | array of [`ContractsEmployeesEmployeeWithCheckedRoleItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
@@ -224,7 +224,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-employeewithcheckedrole
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. Go [`ContractsEmployeesEmployeeWithCheckedRole`](../../models.gen.go#L744).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. Go [`ContractsEmployeesEmployeeWithCheckedRole`](../../models.gen.go#L750).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -239,7 +239,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole`. G
 
 ## iikotransport-publicapi-contracts-employees-getpersonalsessioninforequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRequest`. Go [`ContractsEmployeesGetPersonalSessionInfoRequest`](../../models.gen.go#L756).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoRequest`. Go [`ContractsEmployeesGetPersonalSessionInfoRequest`](../../models.gen.go#L762).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -253,7 +253,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-getpersonalsessioninforesponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse`. Go [`ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L759).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetPersonalSessionInfoResponse`. Go [`ContractsEmployeesGetPersonalSessionInfoResponse`](../../models.gen.go#L765).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -267,7 +267,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeerequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](../../models.gen.go#L762).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeRequest`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeRequest`](../../models.gen.go#L768).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -279,7 +279,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-getterminalgroupsofemployeeresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeResponse`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L765).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.GetTerminalGroupsOfEmployeeResponse`. Go [`ContractsEmployeesGetTerminalGroupsOfEmployeeResponse`](../../models.gen.go#L771).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-openpersonalsessionrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`. Go [`ContractsEmployeesOpenPersonalSessionRequest`](../../models.gen.go#L768).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.OpenPersonalSessionRequest`. Go [`ContractsEmployeesOpenPersonalSessionRequest`](../../models.gen.go#L774).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -306,7 +306,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-employees-personalshift
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`ContractsEmployeesPersonalShift`](../../models.gen.go#L771).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`ContractsEmployeesPersonalShift`](../../models.gen.go#L777).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -317,7 +317,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Employees.PersonalShift`. Go [`Contra
 
 ## iikotransport-publicapi-contracts-employees-rolecheckresult
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Employees.RoleCheckResult`. Go [`ContractsEmployeesRoleCheckResult`](../../models.gen.go#L774).
+OpenAPI `iikoTransport.PublicApi.Contracts.Employees.RoleCheckResult`. Go [`ContractsEmployeesRoleCheckResult`](../../models.gen.go#L780).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

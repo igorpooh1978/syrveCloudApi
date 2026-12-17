@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-metrics-actiontype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.ActionType`. Go [`ContractsMetricsActionType`](../../models.gen.go#L822).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.ActionType`. Go [`ContractsMetricsActionType`](../../models.gen.go#L897).
 
 JSON type is `integer` (`int32`).
 
@@ -14,7 +14,7 @@ Allowed values `1`, `2`, `3`, `4`.
 
 ## iikotransport-publicapi-contracts-metrics-callcenteraction
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterAction`. Go [`ContractsMetricsCallCenterAction`](../../models.gen.go#L825).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterAction`. Go [`ContractsMetricsCallCenterAction`](../../models.gen.go#L900).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterAction`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-metrics-callcentertelemetry
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterTelemetry`. Go [`ContractsMetricsCallCenterTelemetry`](../../models.gen.go#L828).
+OpenAPI `iikoTransport.PublicApi.Contracts.Metrics.CallCenterTelemetry`. Go [`ContractsMetricsCallCenterTelemetry`](../../models.gen.go#L903).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

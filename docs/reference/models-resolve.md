@@ -6,7 +6,7 @@
 
 ## resolverequestv3
 
-OpenAPI `ResolveRequestV3`. Go [`ResolveRequestV3`](../../api.gen.go#L11781).
+OpenAPI `ResolveRequestV3`. Go [`ResolveRequestV3`](../../api.gen.go#L11889).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## resolveresponsev3
 
-OpenAPI `ResolveResponseV3`. Go [`ResolveResponseV3`](../../api.gen.go#L11796).
+OpenAPI `ResolveResponseV3`. Go [`ResolveResponseV3`](../../api.gen.go#L11904).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

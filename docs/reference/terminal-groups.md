@@ -32,7 +32,7 @@ GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsRequest, timeo
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsRequest`](../../models.gen.go#L3183) as `request`.
+Pass a [`*V1TerminalGroupsRequest`](../../models.gen.go#L3459) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -74,7 +74,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getterminalgroupsv1-http-200) | Fields `terminalGroups`, `terminalGroupsInSleep` | [`ContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [`*ContractsTerminalsTerminalGroupsResponse`](../../models.gen.go#L1305) |
+| [200 OK](#getterminalgroupsv1-http-200) | Fields `terminalGroups`, `terminalGroupsInSleep` | [`ContractsTerminalsTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsresponse) | [`*ContractsTerminalsTerminalGroupsResponse`](../../models.gen.go#L1380) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -90,8 +90,8 @@ Fields `terminalGroups`, `terminalGroupsInSleep`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
-| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -149,7 +149,7 @@ AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeRequest
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsAwakeRequest`](../../models.gen.go#L3177) as `request`.
+Pass a [`*V1TerminalGroupsAwakeRequest`](../../models.gen.go#L3453) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -193,7 +193,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#awaketerminalgroupsv1-http-200) | Fields `failedProcessed`, `successfullyProcessed` | [`ContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [`*ContractsTerminalsAwakeTerminalGroupsResponse`](../../models.gen.go#L1281) |
+| [200 OK](#awaketerminalgroupsv1-http-200) | Fields `failedProcessed`, `successfullyProcessed` | [`ContractsTerminalsAwakeTerminalGroupsResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse) | [`*ContractsTerminalsAwakeTerminalGroupsResponse`](../../models.gen.go#L1356) |
 | [400 Bad Request](../errors.md#http-400) | <a name="awaketerminalgroupsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="awaketerminalgroupsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="awaketerminalgroupsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -237,7 +237,7 @@ GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAlive
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsIsAliveRequest`](../../models.gen.go#L3180) as `request`.
+Pass a [`*V1TerminalGroupsIsAliveRequest`](../../models.gen.go#L3456) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -282,7 +282,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getterminalgroupsisalivev1-http-200) | List in `isAliveStatus` | [`ContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [`*ContractsTerminalsTerminalGroupsIsAliveResponse`](../../models.gen.go#L1299) |
+| [200 OK](#getterminalgroupsisalivev1-http-200) | List in `isAliveStatus` | [`ContractsTerminalsTerminalGroupsIsAliveResponse`](models-terminals.md#iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse) | [`*ContractsTerminalsTerminalGroupsIsAliveResponse`](../../models.gen.go#L1374) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getterminalgroupsisalivev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getterminalgroupsisalivev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getterminalgroupsisalivev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

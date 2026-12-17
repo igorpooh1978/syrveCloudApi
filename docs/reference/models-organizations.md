@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-organizations-addressformattype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.AddressFormatType`. Go [`ContractsOrganizationsAddressFormatType`](../../models.gen.go#L1020).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.AddressFormatType`. Go [`ContractsOrganizationsAddressFormatType`](../../models.gen.go#L1095).
 
 JSON type is `string`.
 
@@ -14,7 +14,7 @@ Allowed values `Legacy`, `City`, `International`, `IntNoPostcode`.
 
 ## iikotransport-publicapi-contracts-organizations-deliveryorderpaymentsettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliveryOrderPaymentSettings`. Go [`ContractsOrganizationsDeliveryOrderPaymentSettings`](../../models.gen.go#L1023).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliveryOrderPaymentSettings`. Go [`ContractsOrganizationsDeliveryOrderPaymentSettings`](../../models.gen.go#L1098).
 
 JSON type is `string`.
 
@@ -22,7 +22,7 @@ Allowed values `WhenOrderOnTheWay`, `WhenOrderClosed`.
 
 ## iikotransport-publicapi-contracts-organizations-deliverysettingsservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliverySettingsServiceType`. Go [`ContractsOrganizationsDeliverySettingsServiceType`](../../models.gen.go#L1026).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.DeliverySettingsServiceType`. Go [`ContractsOrganizationsDeliverySettingsServiceType`](../../models.gen.go#L1101).
 
 JSON type is `string`.
 
@@ -30,7 +30,7 @@ Allowed values `CourierOnly`, `SelfServiceOnly`, `CourierAndSelfService`.
 
 ## iikotransport-publicapi-contracts-organizations-extendedorganizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInfo`. Go [`ContractsOrganizationsExtendedOrganizationInfo`](../../models.gen.go#L1029).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInfo`. Go [`ContractsOrganizationsExtendedOrganizationInfo`](../../models.gen.go#L1104).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.ExtendedOrganizationInf
 
 ## iikotransport-publicapi-contracts-organizations-getorganizationsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest`. Go [`ContractsOrganizationsGetOrganizationsRequest`](../../models.gen.go#L1032).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsRequest`. Go [`ContractsOrganizationsGetOrganizationsRequest`](../../models.gen.go#L1107).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-organizations-getorganizationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsResponse`. Go [`ContractsOrganizationsGetOrganizationsResponse`](../../models.gen.go#L1035).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetOrganizationsResponse`. Go [`ContractsOrganizationsGetOrganizationsResponse`](../../models.gen.go#L1110).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-organizations-getsimpleorganizationsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsResponse`. Go [`ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1038).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.GetSimpleOrganizationsResponse`. Go [`ContractsOrganizationsGetSimpleOrganizationsResponse`](../../models.gen.go#L1113).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-organizations-organizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationInfo`. Go [`ContractsOrganizationsOrganizationInfo`](../../models.gen.go#L1041).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationInfo`. Go [`ContractsOrganizationsOrganizationInfo`](../../models.gen.go#L1116).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationInfo`. Go [
 
 ## iikotransport-publicapi-contracts-organizations-organizationsettings
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. Go [`ContractsOrganizationsOrganizationSettings`](../../models.gen.go#L1044).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. Go [`ContractsOrganizationsOrganizationSettings`](../../models.gen.go#L1119).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -153,7 +153,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettings`. 
 
 ## iikotransport-publicapi-contracts-organizations-organizationsettingsparameters
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettingsParameters`. Go [`ContractsOrganizationsOrganizationSettingsParameters`](../../models.gen.go#L1047).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationSettingsParameters`. Go [`ContractsOrganizationsOrganizationSettingsParameters`](../../models.gen.go#L1122).
 
 JSON type is `string`.
 
@@ -161,7 +161,7 @@ Allowed values `PricesVatInclusive`, `LoyaltyDiscountAffectsVat`, `Version`, `Ad
 
 ## iikotransport-publicapi-contracts-organizations-organizationssettingsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRequest`. Go [`ContractsOrganizationsOrganizationsSettingsRequest`](../../models.gen.go#L1050).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsRequest`. Go [`ContractsOrganizationsOrganizationsSettingsRequest`](../../models.gen.go#L1125).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-organizations-organizationssettingsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsResponse`. Go [`ContractsOrganizationsOrganizationsSettingsResponse`](../../models.gen.go#L1053).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.OrganizationsSettingsResponse`. Go [`ContractsOrganizationsOrganizationsSettingsResponse`](../../models.gen.go#L1128).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-organizations-simpleorganizationinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.SimpleOrganizationInfo`. Go [`ContractsOrganizationsSimpleOrganizationInfo`](../../models.gen.go#L1056).
+OpenAPI `iikoTransport.PublicApi.Contracts.Organizations.SimpleOrganizationInfo`. Go [`ContractsOrganizationsSimpleOrganizationInfo`](../../models.gen.go#L1131).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

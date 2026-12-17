@@ -35,7 +35,7 @@ CreateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeCreate
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeCreateRequest`](../../models.gen.go#L1401) as `request`.
+Pass a [`EmployeesV1EmployeeCreateRequest`](../../models.gen.go#L1476) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -91,7 +91,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createemployeesemployeev1-http-201) | Resource created with fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [201 Created](#createemployeesemployeev1-http-201) | Resource created with fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1440) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -160,7 +160,7 @@ FireEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeFireRequ
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeFireRequest`](../../models.gen.go#L1404) as `request`.
+Pass a [`EmployeesV1EmployeeFireRequest`](../../models.gen.go#L1479) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -200,7 +200,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#fireemployeesemployeev1-http-200) | List in `firedIds` | [`EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*EmployeesEmployeeFireResponse`](../../models.gen.go#L1356) |
+| [200 OK](#fireemployeesemployeev1-http-200) | List in `firedIds` | [`EmployeesEmployeeFireResponse`](models-internal-employees.md#internal-employees-employeefireresponse) | [`*EmployeesEmployeeFireResponse`](../../models.gen.go#L1431) |
 | [400 Bad Request](../errors.md#http-400) | <a name="fireemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="fireemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="fireemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -246,7 +246,7 @@ GetEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeGetReques
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeGetRequest`](../../models.gen.go#L1407) as `request`.
+Pass a [`EmployeesV1EmployeeGetRequest`](../../models.gen.go#L1482) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -284,7 +284,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [200 OK](#getemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1440) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -351,7 +351,7 @@ ListEmployeesEmployeesV1(ctx context.Context, request EmployeesV1EmployeeListReq
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeListRequest`](../../models.gen.go#L1410) as `request`.
+Pass a [`EmployeesV1EmployeeListRequest`](../../models.gen.go#L1485) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -432,7 +432,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesemployeesv1-http-200) | List in `items` | [`EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1380) |
+| [200 OK](#listemployeesemployeesv1-http-200) | List in `items` | [`EmployeesSwaggerEmployeeListResponse`](models-internal-employees.md#internal-employees-swaggeremployeelistresponse) | [`*EmployeesSwaggerEmployeeListResponse`](../../models.gen.go#L1455) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesemployeesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesemployeesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesemployeesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -489,7 +489,7 @@ RestoreEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeResto
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeRestoreRequest`](../../models.gen.go#L1413) as `request`.
+Pass a [`EmployeesV1EmployeeRestoreRequest`](../../models.gen.go#L1488) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -527,7 +527,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restoreemployeesemployeev1-http-200) | List in `restoredIds` | [`EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1371) |
+| [200 OK](#restoreemployeesemployeev1-http-200) | List in `restoredIds` | [`EmployeesEmployeeRestoreResponse`](models-internal-employees.md#internal-employees-employeerestoreresponse) | [`*EmployeesEmployeeRestoreResponse`](../../models.gen.go#L1446) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restoreemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restoreemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restoreemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -573,7 +573,7 @@ UpdateEmployeesEmployeeV1(ctx context.Context, request EmployeesV1EmployeeUpdate
 
 ### Request body
 
-Pass a [`EmployeesV1EmployeeUpdateRequest`](../../models.gen.go#L1416) as `request`.
+Pass a [`EmployeesV1EmployeeUpdateRequest`](../../models.gen.go#L1491) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -628,7 +628,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1365) |
+| [200 OK](#updateemployeesemployeev1-http-200) | Fields `cardNumber`, `code`, `email` and 16 more | [`EmployeesEmployeeResponse`](models-internal-employees.md#internal-employees-employeeresponse) | [`*EmployeesEmployeeResponse`](../../models.gen.go#L1440) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesemployeev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesemployeev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesemployeev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

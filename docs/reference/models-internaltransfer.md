@@ -6,7 +6,7 @@
 
 ## internaltransfercreateitem
 
-OpenAPI `InternalTransferCreateItem`. Go [`TransferCreateItem`](../../models.gen.go#L2778).
+OpenAPI `InternalTransferCreateItem`. Go [`TransferCreateItem`](../../models.gen.go#L3054).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `InternalTransferCreateItem`. Go [`TransferCreateItem`](../../models.gen
 
 ## internaltransfercreaterequest
 
-OpenAPI `InternalTransferCreateRequest`. Go [`TransferCreateRequest`](../../models.gen.go#L2781).
+OpenAPI `InternalTransferCreateRequest`. Go [`TransferCreateRequest`](../../models.gen.go#L3057).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Used by
 
 ## internaltransfercreaterequestv2
 
-OpenAPI `InternalTransferCreateRequestV2`. Go [`TransferCreateRequestV2`](../../models.gen.go#L2784).
+OpenAPI `InternalTransferCreateRequestV2`. Go [`TransferCreateRequestV2`](../../models.gen.go#L3060).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -62,7 +62,7 @@ Used by
 
 ## internaltransfergetitem
 
-OpenAPI `InternalTransferGetItem`. Go [`TransferGetItem`](../../models.gen.go#L2787).
+OpenAPI `InternalTransferGetItem`. Go [`TransferGetItem`](../../models.gen.go#L3063).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -74,7 +74,7 @@ OpenAPI `InternalTransferGetItem`. Go [`TransferGetItem`](../../models.gen.go#L2
 
 ## internaltransfergetresponse
 
-OpenAPI `InternalTransferGetResponse`. Go [`TransferGetResponse`](../../models.gen.go#L2790).
+OpenAPI `InternalTransferGetResponse`. Go [`TransferGetResponse`](../../models.gen.go#L3066).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ Used by
 
 ## internaltransfergetresponsev2
 
-OpenAPI `InternalTransferGetResponseV2`. Go [`TransferGetResponseV2`](../../models.gen.go#L2793).
+OpenAPI `InternalTransferGetResponseV2`. Go [`TransferGetResponseV2`](../../models.gen.go#L3069).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -128,7 +128,7 @@ Used by
 
 ## internaltransferlistitem
 
-OpenAPI `InternalTransferListItem`. Go [`TransferListItem`](../../models.gen.go#L2796).
+OpenAPI `InternalTransferListItem`. Go [`TransferListItem`](../../models.gen.go#L3072).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ Used by
 
 ## internaltransferlistitemv2
 
-OpenAPI `InternalTransferListItemV2`. Go [`TransferListItemV2`](../../models.gen.go#L2799).
+OpenAPI `InternalTransferListItemV2`. Go [`TransferListItemV2`](../../models.gen.go#L3075).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ Used by
 
 ## internaltransfersaveresponse
 
-OpenAPI `InternalTransferSaveResponse`. Go [`TransferSaveResponse`](../../models.gen.go#L2802).
+OpenAPI `InternalTransferSaveResponse`. Go [`TransferSaveResponse`](../../models.gen.go#L3078).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -203,11 +203,12 @@ Used by
 - [`UpdateInventoryInternalTransferV1` HTTP 200](inventory-internaltransfer.md#updateinventoryinternaltransferv1-http-200)
 - [`CreateInventoryInternalTransferV2` HTTP 201](inventory-internaltransfer.md#createinventoryinternaltransferv2-http-201)
 - [`DeleteInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#deleteinventoryinternaltransferv2-http-200)
+- [`RestoreInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#restoreinventoryinternaltransferv2-http-200)
 - [`UpdateInventoryInternalTransferV2` HTTP 200](inventory-internaltransfer.md#updateinventoryinternaltransferv2-http-200)
 
 ## internaltransferupdaterequest
 
-OpenAPI `InternalTransferUpdateRequest`. Go [`TransferUpdateRequest`](../../models.gen.go#L2805).
+OpenAPI `InternalTransferUpdateRequest`. Go [`TransferUpdateRequest`](../../models.gen.go#L3081).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -229,7 +230,7 @@ Used by
 
 ## internaltransferupdaterequestv2
 
-OpenAPI `InternalTransferUpdateRequestV2`. Go [`TransferUpdateRequestV2`](../../models.gen.go#L2808).
+OpenAPI `InternalTransferUpdateRequestV2`. Go [`TransferUpdateRequestV2`](../../models.gen.go#L3084).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

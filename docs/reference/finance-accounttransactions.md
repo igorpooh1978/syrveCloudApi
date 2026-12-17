@@ -30,7 +30,7 @@ ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTr
 
 ### Request body
 
-Pass a [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1599) as `request`.
+Pass a [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1689) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -74,7 +74,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Fields `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2284) |
+| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Fields `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) |
 
 The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
 [Handling errors and unexpected responses](../errors.md#handling-results).

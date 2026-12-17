@@ -35,7 +35,7 @@ ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1Attendanc
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceTypeListRequest`](../../models.gen.go#L1395) as `request`.
+Pass a [`EmployeesV1AttendanceTypeListRequest`](../../models.gen.go#L1470) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -170,7 +170,7 @@ ListEmployeesAttendanceAvailabilitiesV1(ctx context.Context, request EmployeesV1
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceAvailabilityListRequest`](../../models.gen.go#L1383) as `request`.
+Pass a [`EmployeesV1AttendanceAvailabilityListRequest`](../../models.gen.go#L1458) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -267,7 +267,7 @@ CreateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceCr
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceCreateRequest`](../../models.gen.go#L1386) as `request`.
+Pass a [`EmployeesV1AttendanceCreateRequest`](../../models.gen.go#L1461) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -366,7 +366,7 @@ DeleteEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceDe
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceDeleteRequest`](../../models.gen.go#L1389) as `request`.
+Pass a [`EmployeesV1AttendanceDeleteRequest`](../../models.gen.go#L1464) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -456,7 +456,7 @@ ListEmployeesAttendancesV1(ctx context.Context, request EmployeesV1AttendanceLis
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceListRequest`](../../models.gen.go#L1392) as `request`.
+Pass a [`EmployeesV1AttendanceListRequest`](../../models.gen.go#L1467) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -599,7 +599,7 @@ UpdateEmployeesAttendanceV1(ctx context.Context, request EmployeesV1AttendanceUp
 
 ### Request body
 
-Pass a [`EmployeesV1AttendanceUpdateRequest`](../../models.gen.go#L1398) as `request`.
+Pass a [`EmployeesV1AttendanceUpdateRequest`](../../models.gen.go#L1473) as `request`.
 
 OpenAPI requires a JSON body.
 

@@ -6,7 +6,7 @@
 
 ## supplierpricelistcreaterequest
 
-OpenAPI `SupplierPriceListCreateRequest`. Go [`SupplierPriceListCreateRequest`](../../api.gen.go#L13210).
+OpenAPI `SupplierPriceListCreateRequest`. Go [`SupplierPriceListCreateRequest`](../../api.gen.go#L13336).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Used by
 
 ## supplierpricelistdeleterequest
 
-OpenAPI `SupplierPriceListDeleteRequest`. Go [`SupplierPriceListDeleteRequest`](../../api.gen.go#L13234).
+OpenAPI `SupplierPriceListDeleteRequest`. Go [`SupplierPriceListDeleteRequest`](../../api.gen.go#L13360).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Used by
 
 ## supplierpricelistdeleteresponse
 
-OpenAPI `SupplierPriceListDeleteResponse`. Go [`SupplierPriceListDeleteResponse`](../../api.gen.go#L13243).
+OpenAPI `SupplierPriceListDeleteResponse`. Go [`SupplierPriceListDeleteResponse`](../../api.gen.go#L13369).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## supplierpricelistitemrequest
 
-OpenAPI `SupplierPriceListItemRequest`. Go [`SupplierPriceListItemRequest`](../../api.gen.go#L13249).
+OpenAPI `SupplierPriceListItemRequest`. Go [`SupplierPriceListItemRequest`](../../api.gen.go#L13375).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ OpenAPI `SupplierPriceListItemRequest`. Go [`SupplierPriceListItemRequest`](../.
 
 ## supplierpricelistsaveresponse
 
-OpenAPI `SupplierPriceListSaveResponse`. Go [`SupplierPriceListSaveResponse`](../../api.gen.go#L13267).
+OpenAPI `SupplierPriceListSaveResponse`. Go [`SupplierPriceListSaveResponse`](../../api.gen.go#L13393).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -75,7 +75,7 @@ Used by
 
 ## supplierpricelistupdaterequest
 
-OpenAPI `SupplierPriceListUpdateRequest`. Go [`SupplierPriceListUpdateRequest`](../../api.gen.go#L13276).
+OpenAPI `SupplierPriceListUpdateRequest`. Go [`SupplierPriceListUpdateRequest`](../../api.gen.go#L13402).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

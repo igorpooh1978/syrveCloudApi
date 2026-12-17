@@ -6,11 +6,12 @@
 
 ## getbyidrequest
 
-OpenAPI `GetByIDRequest`. Go [`GetByIDRequest`](../../api.gen.go#L5370).
+OpenAPI `GetByIDRequest`. Go [`GetByIDRequest`](../../api.gen.go#L5472).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 Used by
@@ -69,26 +70,55 @@ Used by
 - [`UnpostInventoryWriteoffDocumentV1` Request](inventory-writeoffdocument.md#unpostinventorywriteoffdocumentv1-request)
 - [`DeleteInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#deleteinventorydisassembledocumentv2-request)
 - [`GetInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#getinventorydisassembledocumentv2-request)
+- [`RestoreInventoryDisassembleDocumentV2` Request](inventory-disassembledocument.md#restoreinventorydisassembledocumentv2-request)
 - [`DeleteInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#deleteinventoryincominginventoryv2-request)
+- [`GetInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#getinventoryincominginventoryv2-request)
+- [`PostInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#postinventoryincominginventoryv2-request)
+- [`RestoreInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#restoreinventoryincominginventoryv2-request)
+- [`UnpostInventoryIncomingInventoryV2` Request](inventory-incominginventory.md#unpostinventoryincominginventoryv2-request)
 - [`DeleteInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#deleteinventoryincominginvoicev2-request)
+- [`GetInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#getinventoryincominginvoicev2-request)
+- [`PostInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#postinventoryincominginvoicev2-request)
+- [`RestoreInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#restoreinventoryincominginvoicev2-request)
+- [`UnpostInventoryIncomingInvoiceV2` Request](inventory-incominginvoices.md#unpostinventoryincominginvoicev2-request)
 - [`DeleteInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#deleteinventoryincomingreturnedinvoicev2-request)
+- [`GetInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#getinventoryincomingreturnedinvoicev2-request)
+- [`PostInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#postinventoryincomingreturnedinvoicev2-request)
+- [`RestoreInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#restoreinventoryincomingreturnedinvoicev2-request)
+- [`UnpostInventoryIncomingReturnedInvoiceV2` Request](inventory-incomingreturnedinvoice.md#unpostinventoryincomingreturnedinvoicev2-request)
 - [`DeleteInventoryInternalTransferV2` Request](inventory-internaltransfer.md#deleteinventoryinternaltransferv2-request)
 - [`GetInventoryInternalTransferV2` Request](inventory-internaltransfer.md#getinventoryinternaltransferv2-request)
+- [`RestoreInventoryInternalTransferV2` Request](inventory-internaltransfer.md#restoreinventoryinternaltransferv2-request)
 - [`DeleteInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#deleteinventoryoutgoinginvoicev2-request)
+- [`GetInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#getinventoryoutgoinginvoicev2-request)
+- [`PostInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#postinventoryoutgoinginvoicev2-request)
+- [`RestoreInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#restoreinventoryoutgoinginvoicev2-request)
+- [`UnpostInventoryOutgoingInvoiceV2` Request](inventory-outgoinginvoices.md#unpostinventoryoutgoinginvoicev2-request)
 - [`DeleteInventoryProductionDocumentV2` Request](inventory-productiondocument.md#deleteinventoryproductiondocumentv2-request)
 - [`GetInventoryProductionDocumentV2` Request](inventory-productiondocument.md#getinventoryproductiondocumentv2-request)
+- [`RestoreInventoryProductionDocumentV2` Request](inventory-productiondocument.md#restoreinventoryproductiondocumentv2-request)
 - [`DeleteInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#deleteinventoryreturnedinvoicev2-request)
+- [`GetInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#getinventoryreturnedinvoicev2-request)
+- [`PostInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#postinventoryreturnedinvoicev2-request)
+- [`RestoreInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#restoreinventoryreturnedinvoicev2-request)
+- [`UnpostInventoryReturnedInvoiceV2` Request](inventory-returnedinvoice.md#unpostinventoryreturnedinvoicev2-request)
 - [`DeleteInventorySalesDocumentV2` Request](inventory-salesdocument.md#deleteinventorysalesdocumentv2-request)
-- [`DeleteInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#deleteinventorysubstitutionrecordv2-request)
-- [`GetInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#getinventorysubstitutionrecordv2-request)
-- [`PostInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#postinventorysubstitutionrecordv2-request)
-- [`UnpostInventorySubstitutionRecordV2` Request](inventory-substitutionrecords.md#unpostinventorysubstitutionrecordv2-request)
+- [`GetInventorySalesDocumentV2` Request](inventory-salesdocument.md#getinventorysalesdocumentv2-request)
+- [`PostInventorySalesDocumentV2` Request](inventory-salesdocument.md#postinventorysalesdocumentv2-request)
+- [`RestoreInventorySalesDocumentV2` Request](inventory-salesdocument.md#restoreinventorysalesdocumentv2-request)
+- [`UnpostInventorySalesDocumentV2` Request](inventory-salesdocument.md#unpostinventorysalesdocumentv2-request)
+- [`DeleteInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#deleteinventorytransformationdocumentv2-request)
+- [`GetInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#getinventorytransformationdocumentv2-request)
+- [`PostInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#postinventorytransformationdocumentv2-request)
+- [`RestoreInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#restoreinventorytransformationdocumentv2-request)
+- [`UnpostInventoryTransformationDocumentV2` Request](inventory-transformationdocument.md#unpostinventorytransformationdocumentv2-request)
 - [`DeleteInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#deleteinventorywriteoffdocumentv2-request)
 - [`GetInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#getinventorywriteoffdocumentv2-request)
+- [`RestoreInventoryWriteoffDocumentV2` Request](inventory-writeoffdocument.md#restoreinventorywriteoffdocumentv2-request)
 
 ## getcostpricesrequest
 
-OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L5379).
+OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L5484).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -102,7 +132,7 @@ Used by
 
 ## getcostpricesrequestv2
 
-OpenAPI `GetCostPricesRequestV2`. Go [`GetCostPricesRequestV2`](../../api.gen.go#L5391).
+OpenAPI `GetCostPricesRequestV2`. Go [`GetCostPricesRequestV2`](../../api.gen.go#L5496).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -116,7 +146,7 @@ Used by
 
 ## getcostpricesresponse
 
-OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L5403).
+OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L5508).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -129,7 +159,7 @@ Used by
 
 ## getcostpricesresponsev2
 
-OpenAPI `GetCostPricesResponseV2`. Go [`GetCostPricesResponseV2`](../../api.gen.go#L5412).
+OpenAPI `GetCostPricesResponseV2`. Go [`GetCostPricesResponseV2`](../../api.gen.go#L5517).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -142,7 +172,7 @@ Used by
 
 ## getcounteragentrequest
 
-OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go#L5421).
+OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go#L5526).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -155,7 +185,7 @@ Used by
 
 ## getcounteragentsrequest
 
-OpenAPI `GetCounteragentsRequest`. Go [`GetCounteragentsRequest`](../../api.gen.go#L5430).
+OpenAPI `GetCounteragentsRequest`. Go [`GetCounteragentsRequest`](../../api.gen.go#L5535).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -171,7 +201,7 @@ Used by
 
 ## getcounteragentsresponse
 
-OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.gen.go#L5448).
+OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.gen.go#L5553).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -184,7 +214,7 @@ Used by
 
 ## getincomeplanrequest
 
-OpenAPI `GetIncomePlanRequest`. Go [`GetIncomePlanRequest`](../../api.gen.go#L5457).
+OpenAPI `GetIncomePlanRequest`. Go [`GetIncomePlanRequest`](../../api.gen.go#L5562).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -198,7 +228,7 @@ Used by
 
 ## getincomeplanresponse
 
-OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L5469).
+OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L5574).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -210,7 +240,7 @@ Used by
 
 ## getolapcolumnsrequest
 
-OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L5475).
+OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L5580).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -222,7 +252,7 @@ Used by
 
 ## getolapreportrequest
 
-OpenAPI `GetOlapReportRequest`. Go [`GetOlapReportRequest`](../../api.gen.go#L5481).
+OpenAPI `GetOlapReportRequest`. Go [`GetOlapReportRequest`](../../api.gen.go#L5586).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -239,7 +269,7 @@ Used by
 
 ## getolapreportresponse
 
-OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L5502).
+OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L5607).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -253,7 +283,7 @@ Used by
 
 ## getpositionrequest
 
-OpenAPI `GetPositionRequest`. Go [`GetPositionRequest`](../../api.gen.go#L5511).
+OpenAPI `GetPositionRequest`. Go [`GetPositionRequest`](../../api.gen.go#L5616).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -266,7 +296,7 @@ Used by
 
 ## getpricelistrequest
 
-OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5520).
+OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5625).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -278,7 +308,7 @@ Used by
 
 ## getpricelistresponse
 
-OpenAPI `GetPriceListResponse`. Go [`GetPriceListResponse`](../../api.gen.go#L5526).
+OpenAPI `GetPriceListResponse`. Go [`GetPriceListResponse`](../../api.gen.go#L5631).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -290,7 +320,7 @@ Used by
 
 ## getrequest
 
-OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5532).
+OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5637).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -303,7 +333,7 @@ Used by
 
 ## getrequestv3
 
-OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5538).
+OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5643).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

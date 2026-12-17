@@ -6,7 +6,7 @@
 
 ## customertaggroup
 
-OpenAPI `CustomerTagGroup`. Go [`CustomerTagGroup`](../../api.gen.go#L3758).
+OpenAPI `CustomerTagGroup`. Go [`CustomerTagGroup`](../../api.gen.go#L3860).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `CustomerTagGroup`. Go [`CustomerTagGroup`](../../api.gen.go#L3758).
 
 ## customertagitem
 
-OpenAPI `CustomerTagItem`. Go [`CustomerTagItem`](../../api.gen.go#L3773).
+OpenAPI `CustomerTagItem`. Go [`CustomerTagItem`](../../api.gen.go#L3875).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

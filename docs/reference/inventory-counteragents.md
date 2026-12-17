@@ -37,7 +37,7 @@ CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsCreateRequest`](../../models.gen.go#L2004) as `request`.
+Pass a [`InventoryV1CounteragentsCreateRequest`](../../models.gen.go#L2094) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -112,7 +112,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorycounteragentsv1-http-201) | Resource created with fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
+| [201 Created](#createinventorycounteragentsv1-http-201) | Resource created with fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -159,7 +159,7 @@ GetInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragent
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsGetRequest`](../../models.gen.go#L2007) as `request`.
+Pass a [`InventoryV1CounteragentsGetRequest`](../../models.gen.go#L2097) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -199,7 +199,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorycounteragentsv1-http-200) | Fields `cardNumber`, `cellPhone`, `client` and 14 more | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3431) |
+| [200 OK](#getinventorycounteragentsv1-http-200) | Fields `cardNumber`, `cellPhone`, `client` and 14 more | [`Counteragent`](models-counteragent.md#counteragent) | [`*Counteragent`](../../api.gen.go#L3533) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -265,7 +265,7 @@ ListInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counteragen
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsListRequest`](../../models.gen.go#L2010) as `request`.
+Pass a [`InventoryV1CounteragentsListRequest`](../../models.gen.go#L2100) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -344,7 +344,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorycounteragentsv1-http-200) | List in `counteragents` | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5448) |
+| [200 OK](#listinventorycounteragentsv1-http-200) | List in `counteragents` | [`GetCounteragentsResponse`](models-get.md#getcounteragentsresponse) | [`*GetCounteragentsResponse`](../../api.gen.go#L5553) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -392,7 +392,7 @@ CreateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsPricelistCreateRequest`](../../models.gen.go#L2013) as `request`.
+Pass a [`InventoryV1CounteragentsPricelistCreateRequest`](../../models.gen.go#L2103) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -436,7 +436,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
+| [200 OK](#createinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -485,7 +485,7 @@ DeleteInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsPricelistDeleteRequest`](../../models.gen.go#L2016) as `request`.
+Pass a [`InventoryV1CounteragentsPricelistDeleteRequest`](../../models.gen.go#L2106) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -524,7 +524,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorycounteragentspricelistv1-http-200) | Fields `priceListId` | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13243) |
+| [200 OK](#deleteinventorycounteragentspricelistv1-http-200) | Fields `priceListId` | [`SupplierPriceListDeleteResponse`](models-supplier.md#supplierpricelistdeleteresponse) | [`*SupplierPriceListDeleteResponse`](../../api.gen.go#L13369) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deleteinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -572,7 +572,7 @@ ListInventoryCounteragentsPricelistsV1(ctx context.Context, request InventoryV1C
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsPricelistListRequest`](../../models.gen.go#L2019) as `request`.
+Pass a [`InventoryV1CounteragentsPricelistListRequest`](../../models.gen.go#L2109) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -610,7 +610,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorycounteragentspricelistsv1-http-200) | List in `items` | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5526) |
+| [200 OK](#listinventorycounteragentspricelistsv1-http-200) | List in `items` | [`GetPriceListResponse`](models-get.md#getpricelistresponse) | [`*GetPriceListResponse`](../../api.gen.go#L5631) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorycounteragentspricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycounteragentspricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listinventorycounteragentspricelistsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -660,7 +660,7 @@ UpdateInventoryCounteragentsPricelistV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsPricelistUpdateRequest`](../../models.gen.go#L2022) as `request`.
+Pass a [`InventoryV1CounteragentsPricelistUpdateRequest`](../../models.gen.go#L2112) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -704,7 +704,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13267) |
+| [200 OK](#updateinventorycounteragentspricelistv1-http-200) | Fields `messages`, `priceListId` | [`SupplierPriceListSaveResponse`](models-supplier.md#supplierpricelistsaveresponse) | [`*SupplierPriceListSaveResponse`](../../api.gen.go#L13393) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentspricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentspricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentspricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -753,7 +753,7 @@ UpdateInventoryCounteragentsV1(ctx context.Context, request InventoryV1Counterag
 
 ### Request body
 
-Pass a [`InventoryV1CounteragentsUpdateRequest`](../../models.gen.go#L2025) as `request`.
+Pass a [`InventoryV1CounteragentsUpdateRequest`](../../models.gen.go#L2115) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -830,7 +830,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorycounteragentsv1-http-200) | Fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12430) |
+| [200 OK](#updateinventorycounteragentsv1-http-200) | Fields `counteragentId` | [`SaveCounteragentResponse`](models-save.md#savecounteragentresponse) | [`*SaveCounteragentResponse`](../../api.gen.go#L12556) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorycounteragentsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorycounteragentsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventorycounteragentsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

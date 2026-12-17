@@ -6,7 +6,7 @@
 
 ## independentpricelistcreaterequest
 
-OpenAPI `IndependentPriceListCreateRequest`. Go [`IndependentPriceListCreateRequest`](../../api.gen.go#L6945).
+OpenAPI `IndependentPriceListCreateRequest`. Go [`IndependentPriceListCreateRequest`](../../api.gen.go#L7050).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Used by
 
 ## independentpricelistdeleterequest
 
-OpenAPI `IndependentPriceListDeleteRequest`. Go [`IndependentPriceListDeleteRequest`](../../api.gen.go#L6972).
+OpenAPI `IndependentPriceListDeleteRequest`. Go [`IndependentPriceListDeleteRequest`](../../api.gen.go#L7077).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Used by
 
 ## independentpricelistdeleteresponse
 
-OpenAPI `IndependentPriceListDeleteResponse`. Go [`IndependentPriceListDeleteResponse`](../../api.gen.go#L6981).
+OpenAPI `IndependentPriceListDeleteResponse`. Go [`IndependentPriceListDeleteResponse`](../../api.gen.go#L7086).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## independentpricelistitem
 
-OpenAPI `IndependentPriceListItem`. Go [`IndependentPriceListItem`](../../api.gen.go#L6987).
+OpenAPI `IndependentPriceListItem`. Go [`IndependentPriceListItem`](../../api.gen.go#L7092).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ OpenAPI `IndependentPriceListItem`. Go [`IndependentPriceListItem`](../../api.ge
 
 ## independentpricelistitemrequest
 
-OpenAPI `IndependentPriceListItemRequest`. Go [`IndependentPriceListItemRequest`](../../api.gen.go#L7002).
+OpenAPI `IndependentPriceListItemRequest`. Go [`IndependentPriceListItemRequest`](../../api.gen.go#L7107).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -71,7 +71,7 @@ OpenAPI `IndependentPriceListItemRequest`. Go [`IndependentPriceListItemRequest`
 
 ## independentpricelistlistrequest
 
-OpenAPI `IndependentPriceListListRequest`. Go [`IndependentPriceListListRequest`](../../api.gen.go#L7017).
+OpenAPI `IndependentPriceListListRequest`. Go [`IndependentPriceListListRequest`](../../api.gen.go#L7122).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -86,7 +86,7 @@ Used by
 
 ## independentpricelistlistresponse
 
-OpenAPI `IndependentPriceListListResponse`. Go [`IndependentPriceListListResponse`](../../api.gen.go#L7032).
+OpenAPI `IndependentPriceListListResponse`. Go [`IndependentPriceListListResponse`](../../api.gen.go#L7137).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ Used by
 
 ## independentpricelistsaveresponse
 
-OpenAPI `IndependentPriceListSaveResponse`. Go [`IndependentPriceListSaveResponse`](../../api.gen.go#L7062).
+OpenAPI `IndependentPriceListSaveResponse`. Go [`IndependentPriceListSaveResponse`](../../api.gen.go#L7167).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -120,7 +120,7 @@ Used by
 
 ## independentpricelistupdaterequest
 
-OpenAPI `IndependentPriceListUpdateRequest`. Go [`IndependentPriceListUpdateRequest`](../../api.gen.go#L7071).
+OpenAPI `IndependentPriceListUpdateRequest`. Go [`IndependentPriceListUpdateRequest`](../../api.gen.go#L7176).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

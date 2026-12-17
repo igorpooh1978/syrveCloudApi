@@ -36,7 +36,7 @@ CancelFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceCancelRequest`](../../models.gen.go#L1635) as `request`.
+Pass a [`FinanceV1IncomingServiceCancelRequest`](../../models.gen.go#L1725) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -45,6 +45,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -76,7 +77,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [200 OK](#cancelfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -124,7 +125,7 @@ CreateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceCreateRequest`](../../models.gen.go#L1638) as `request`.
+Pass a [`FinanceV1IncomingServiceCreateRequest`](../../models.gen.go#L1728) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -190,7 +191,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceincomingservicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [201 Created](#createfinanceincomingservicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinanceincomingservicev1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -238,7 +239,7 @@ GetFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServic
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceGetRequest`](../../models.gen.go#L1641) as `request`.
+Pass a [`FinanceV1IncomingServiceGetRequest`](../../models.gen.go#L1731) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -247,6 +248,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -278,7 +280,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceincomingservicev1-http-200) | Fields `comment`, `conception`, `contractDate` and 21 more | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6747) |
+| [200 OK](#getfinanceincomingservicev1-http-200) | Fields `comment`, `conception`, `contractDate` and 21 more | [`IncomingServiceGetResponse`](models-incoming.md#incomingservicegetresponse) | [`*IncomingServiceGetResponse`](../../api.gen.go#L6852) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="getfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -349,7 +351,7 @@ ListFinanceIncomingServicesV1(ctx context.Context, request FinanceV1IncomingServ
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceListRequest`](../../models.gen.go#L1644) as `request`.
+Pass a [`FinanceV1IncomingServiceListRequest`](../../models.gen.go#L1734) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -358,6 +360,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -436,7 +439,7 @@ PostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingServi
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServicePostRequest`](../../models.gen.go#L1647) as `request`.
+Pass a [`FinanceV1IncomingServicePostRequest`](../../models.gen.go#L1737) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -445,6 +448,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -476,7 +480,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [200 OK](#postfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -524,7 +528,7 @@ UnpostFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceUnpostRequest`](../../models.gen.go#L1650) as `request`.
+Pass a [`FinanceV1IncomingServiceUnpostRequest`](../../models.gen.go#L1740) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -533,6 +537,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -564,7 +569,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [200 OK](#unpostfinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostfinanceincomingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostfinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostfinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -612,7 +617,7 @@ UpdateFinanceIncomingServiceV1(ctx context.Context, request FinanceV1IncomingSer
 
 ### Request body
 
-Pass a [`FinanceV1IncomingServiceUpdateRequest`](../../models.gen.go#L1653) as `request`.
+Pass a [`FinanceV1IncomingServiceUpdateRequest`](../../models.gen.go#L1743) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -680,7 +685,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6876) |
+| [200 OK](#updatefinanceincomingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingServiceSaveResponse`](models-incoming.md#incomingservicesaveresponse) | [`*IncomingServiceSaveResponse`](../../api.gen.go#L6981) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceincomingservicev1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceincomingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updatefinanceincomingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

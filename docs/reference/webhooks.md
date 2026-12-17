@@ -31,7 +31,7 @@ GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsRequest, t
 
 ### Request body
 
-Pass a [`*V1WebhooksSettingsRequest`](../../models.gen.go#L3186) as `request`.
+Pass a [`*V1WebhooksSettingsRequest`](../../models.gen.go#L3462) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -69,7 +69,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getwebhookssettingsv1-http-200) | Fields `apiLoginName`, `authToken`, `webHooksFilter` and 1 more | [`ContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [`*ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1323) |
+| [200 OK](#getwebhookssettingsv1-http-200) | Fields `apiLoginName`, `authToken`, `webHooksFilter` and 1 more | [`ContractsWebHooksGetWebHookSettingsResponse`](models-webhooks.md#iikotransport-publicapi-contracts-webhooks-getwebhooksettingsresponse) | [`*ContractsWebHooksGetWebHookSettingsResponse`](../../models.gen.go#L1398) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getwebhookssettingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getwebhookssettingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getwebhookssettingsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -120,7 +120,7 @@ UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsR
 
 ### Request body
 
-Pass a [`*V1WebhooksUpdateSettingsRequest`](../../models.gen.go#L3189) as `request`.
+Pass a [`*V1WebhooksUpdateSettingsRequest`](../../models.gen.go#L3465) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -162,7 +162,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatewebhookssettingsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#updatewebhookssettingsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatewebhookssettingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatewebhookssettingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="updatewebhookssettingsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

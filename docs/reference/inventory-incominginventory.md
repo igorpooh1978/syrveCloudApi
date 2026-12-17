@@ -14,9 +14,15 @@
 | <a name="index-listinventoryincominginventoriesv1"></a> `POST /api/inventory/v1/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV1`](#listinventoryincominginventoriesv1) · deprecated | [`InventoryV1IncomingInventoryListRequest`](models-list.md#listrequest) | [`*[]IncomingInventoryListItem`](models-incoming.md#incominginventorylistitem) | [200](#listinventoryincominginventoriesv1-http-200) — Array of `IncomingInventoryListItem` items | [400](#listinventoryincominginventoriesv1-http-400), [401](#listinventoryincominginventoriesv1-http-401), [405](#listinventoryincominginventoriesv1-http-405), [429](#listinventoryincominginventoriesv1-http-429), [500](#listinventoryincominginventoriesv1-http-500) |
 | <a name="index-postinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/post` | [`PostInventoryIncomingInventoryV1`](#postinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryPostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv1-http-400), [401](#postinventoryincominginventoryv1-http-401), [405](#postinventoryincominginventoryv1-http-405), [429](#postinventoryincominginventoryv1-http-429), [500](#postinventoryincominginventoryv1-http-500) |
 | <a name="index-unpostinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV1`](#unpostinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv1-http-400), [401](#unpostinventoryincominginventoryv1-http-401), [405](#unpostinventoryincominginventoryv1-http-405), [429](#unpostinventoryincominginventoryv1-http-429), [500](#unpostinventoryincominginventoryv1-http-500) |
-| <a name="index-updateinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV1`](#updateinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv1-http-400), [401](#updateinventoryincominginventoryv1-http-401), [405](#updateinventoryincominginventoryv1-http-405), [429](#updateinventoryincominginventoryv1-http-429), [500](#updateinventoryincominginventoryv1-http-500) |
+| <a name="index-updateinventoryincominginventoryv1"></a> `POST /api/inventory/v1/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV1`](#updateinventoryincominginventoryv1) | [`InventoryV1IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv1-http-400), [401](#updateinventoryincominginventoryv1-http-401), [405](#updateinventoryincominginventoryv1-http-405), [409](#updateinventoryincominginventoryv1-http-409), [429](#updateinventoryincominginventoryv1-http-429), [500](#updateinventoryincominginventoryv1-http-500) |
+| <a name="index-createinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/create` | [`CreateInventoryIncomingInventoryV2`](#createinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryCreateRequest`](models-incoming.md#incominginventorycreaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [201](#createinventoryincominginventoryv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventoryincominginventoryv2-http-400), [401](#createinventoryincominginventoryv2-http-401), [405](#createinventoryincominginventoryv2-http-405), [429](#createinventoryincominginventoryv2-http-429), [500](#createinventoryincominginventoryv2-http-500) |
 | <a name="index-deleteinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/delete` | [`DeleteInventoryIncomingInventoryV2`](#deleteinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryDeleteRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#deleteinventoryincominginventoryv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventoryincominginventoryv2-http-400), [401](#deleteinventoryincominginventoryv2-http-401), [405](#deleteinventoryincominginventoryv2-http-405), [429](#deleteinventoryincominginventoryv2-http-429), [500](#deleteinventoryincominginventoryv2-http-500) |
+| <a name="index-getinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/get` | [`GetInventoryIncomingInventoryV2`](#getinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryGetRequest`](models-get.md#getbyidrequest) | [`*IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [200](#getinventoryincominginventoryv2-http-200) — Fields `accountShortage`, `accountSurplus`, `comment` and 16 more | [400](#getinventoryincominginventoryv2-http-400), [401](#getinventoryincominginventoryv2-http-401), [405](#getinventoryincominginventoryv2-http-405), [429](#getinventoryincominginventoryv2-http-429), [500](#getinventoryincominginventoryv2-http-500) |
 | <a name="index-listinventoryincominginventoriesv2"></a> `POST /api/inventory/v2/incoming_inventory/list` | [`ListInventoryIncomingInventoriesV2`](#listinventoryincominginventoriesv2) | [`InventoryV2IncomingInventoryListRequest`](models-list.md#listrequest) | [`*[]IncomingInventoryListItemV2`](models-incoming.md#incominginventorylistitemv2) | [200](#listinventoryincominginventoriesv2-http-200) — Array of `IncomingInventoryListItemV2` items | [400](#listinventoryincominginventoriesv2-http-400), [401](#listinventoryincominginventoriesv2-http-401), [429](#listinventoryincominginventoriesv2-http-429), [500](#listinventoryincominginventoriesv2-http-500) |
+| <a name="index-postinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/post` | [`PostInventoryIncomingInventoryV2`](#postinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryPostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#postinventoryincominginventoryv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventoryincominginventoryv2-http-400), [401](#postinventoryincominginventoryv2-http-401), [405](#postinventoryincominginventoryv2-http-405), [429](#postinventoryincominginventoryv2-http-429), [500](#postinventoryincominginventoryv2-http-500) |
+| <a name="index-restoreinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/restore` | [`RestoreInventoryIncomingInventoryV2`](#restoreinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryRestoreRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#restoreinventoryincominginventoryv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#restoreinventoryincominginventoryv2-http-400), [401](#restoreinventoryincominginventoryv2-http-401), [405](#restoreinventoryincominginventoryv2-http-405), [429](#restoreinventoryincominginventoryv2-http-429), [500](#restoreinventoryincominginventoryv2-http-500) |
+| <a name="index-unpostinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/unpost` | [`UnpostInventoryIncomingInventoryV2`](#unpostinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUnpostRequest`](models-get.md#getbyidrequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#unpostinventoryincominginventoryv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventoryincominginventoryv2-http-400), [401](#unpostinventoryincominginventoryv2-http-401), [405](#unpostinventoryincominginventoryv2-http-405), [429](#unpostinventoryincominginventoryv2-http-429), [500](#unpostinventoryincominginventoryv2-http-500) |
+| <a name="index-updateinventoryincominginventoryv2"></a> `POST /api/inventory/v2/incoming_inventory/update` | [`UpdateInventoryIncomingInventoryV2`](#updateinventoryincominginventoryv2) | [`InventoryV2IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest) | [`*IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [200](#updateinventoryincominginventoryv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventoryincominginventoryv2-http-400), [401](#updateinventoryincominginventoryv2-http-401), [405](#updateinventoryincominginventoryv2-http-405), [409](#updateinventoryincominginventoryv2-http-409), [429](#updateinventoryincominginventoryv2-http-429), [500](#updateinventoryincominginventoryv2-http-500) |
 
 ## CancelInventoryIncomingInventoryV1
 
@@ -40,7 +46,7 @@ CancelInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryCancelRequest`](../../models.gen.go#L2049) as `request`.
+Pass a [`InventoryV1IncomingInventoryCancelRequest`](../../models.gen.go#L2139) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -49,6 +55,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -80,7 +87,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [200 OK](#cancelinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryincominginventoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -128,7 +135,7 @@ CreateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryCreateRequest`](../../models.gen.go#L2052) as `request`.
+Pass a [`InventoryV1IncomingInventoryCreateRequest`](../../models.gen.go#L2142) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -194,7 +201,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryincominginventoryv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [201 Created](#createinventoryincominginventoryv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryincominginventoryv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -242,7 +249,7 @@ GetInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incoming
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryGetRequest`](../../models.gen.go#L2055) as `request`.
+Pass a [`InventoryV1IncomingInventoryGetRequest`](../../models.gen.go#L2145) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -251,6 +258,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -282,7 +290,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryincominginventoryv1-http-200) | Fields `accountShortage`, `accountSurplus`, `comment` and 16 more | [`IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [`*IncomingInventoryGetResponse`](../../api.gen.go#L5721) |
+| [200 OK](#getinventoryincominginventoryv1-http-200) | Fields `accountShortage`, `accountSurplus`, `comment` and 16 more | [`IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [`*IncomingInventoryGetResponse`](../../api.gen.go#L5826) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryincominginventoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -351,7 +359,7 @@ ListInventoryIncomingInventoriesV1(ctx context.Context, request InventoryV1Incom
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryListRequest`](../../models.gen.go#L2058) as `request`.
+Pass a [`InventoryV1IncomingInventoryListRequest`](../../models.gen.go#L2148) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -360,6 +368,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -442,7 +451,7 @@ PostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incomin
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryPostRequest`](../../models.gen.go#L2061) as `request`.
+Pass a [`InventoryV1IncomingInventoryPostRequest`](../../models.gen.go#L2151) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -451,6 +460,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -482,7 +492,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [200 OK](#postinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventoryincominginventoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -530,7 +540,7 @@ UnpostInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryUnpostRequest`](../../models.gen.go#L2064) as `request`.
+Pass a [`InventoryV1IncomingInventoryUnpostRequest`](../../models.gen.go#L2154) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -539,6 +549,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -570,7 +581,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [200 OK](#unpostinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryincominginventoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -618,7 +629,7 @@ UpdateInventoryIncomingInventoryV1(ctx context.Context, request InventoryV1Incom
 
 ### Request body
 
-Pass a [`InventoryV1IncomingInventoryUpdateRequest`](../../models.gen.go#L2067) as `request`.
+Pass a [`InventoryV1IncomingInventoryUpdateRequest`](../../models.gen.go#L2157) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -686,10 +697,11 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [200 OK](#updateinventoryincominginventoryv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryincominginventoryv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryincominginventoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryincominginventoryv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryincominginventoryv1-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryincominginventoryv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryincominginventoryv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
@@ -699,6 +711,120 @@ The table covers statuses listed for this route in OpenAPI. `Connection` returns
 #### UpdateInventoryIncomingInventoryV1 HTTP 200
 
 Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
+## CreateInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-createinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/create`
+
+Creates the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="createinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryCreateRequest`](../../models.gen.go#L2424) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`IncomingInventoryCreateRequest`](models-incoming.md#incominginventorycreaterequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `accountShortage` | Data for account / `shortage`. | `string` | optional | — |
+| `accountSurplus` | Data for account / `surplus`. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingInventoryCreateItem`](models-incoming.md#incominginventorycreateitem) | required | — |
+| `itemsFirstStep` | Items associated with the first step of the operation. | array of [`IncomingInventoryCreateFirstStepItem`](models-incoming.md#incominginventorycreatefirststepitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `store` | Storage location associated with the record. | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "date": "example",
+  "items": [
+    {
+      "amount": 1,
+      "num": 1,
+      "product": "example"
+    }
+  ],
+  "itemsFirstStep": [
+    {
+      "amount": 1,
+      "num": 1,
+      "product": "example"
+    }
+  ],
+  "organizationId": "example",
+  "store": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryCreateRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.CreateInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [201 Created](#createinventoryincominginventoryv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
+| [400 Bad Request](../errors.md#http-400) | <a name="createinventoryincominginventoryv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="createinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="createinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### CreateInventoryIncomingInventoryV2 HTTP 201
+
+Resource created with fields `documentId`, `documentNumber`, `message`.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -734,7 +860,7 @@ DeleteInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2Incom
 
 ### Request body
 
-Pass a [`InventoryV2IncomingInventoryDeleteRequest`](../../models.gen.go#L2328) as `request`.
+Pass a [`InventoryV2IncomingInventoryDeleteRequest`](../../models.gen.go#L2427) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -743,6 +869,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -774,7 +901,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L5916) |
+| [200 OK](#deleteinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryincominginventoryv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -802,6 +929,114 @@ The following JSON uses example values.
 }
 ```
 
+## GetInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-getinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/get`
+
+Reads the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="getinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryGetRequest`](../../models.gen.go#L2430) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryGetRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.GetInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#getinventoryincominginventoryv2-http-200) | Fields `accountShortage`, `accountSurplus`, `comment` and 16 more | [`IncomingInventoryGetResponse`](models-incoming.md#incominginventorygetresponse) | [`*IncomingInventoryGetResponse`](../../api.gen.go#L5826) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryincominginventoryv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### GetInventoryIncomingInventoryV2 HTTP 200
+
+Fields `accountShortage`, `accountSurplus`, `comment` and 16 more.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `accountShortage` | Data for account / `shortage`. | `string` | optional | — |
+| `accountSurplus` | Data for account / `surplus`. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `currentStep` | See the OpenAPI schema description for details. | `integer` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | optional | — |
+| `dateCreated` | When the record was created. | `string` | optional | — |
+| `dateModified` | When the record was last modified. | `string` | optional | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingInventoryGetItem`](models-incoming.md#incominginventorygetitem) | optional | — |
+| `itemsFirstStep` | Items associated with the first step of the operation. | array of [`IncomingInventoryGetFirstItem`](models-incoming.md#incominginventorygetfirstitem) | optional | — |
+| `number` | Number assigned to the record or document. | `string` | optional | — |
+| `registerTurnover` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+| `status` | Current state of the record or operation. | `string` | optional | — |
+| `store` | Storage location associated with the record. | `string` | optional | — |
+| `userCreated` | User who created the record. | `string` | optional | — |
+| `userModified` | User who last modified the record. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "items": [
+    {}
+  ]
+}
+```
+
 ## ListInventoryIncomingInventoriesV2
 
 [Back to the operation table](#index-listinventoryincominginventoriesv2)
@@ -822,7 +1057,7 @@ ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2Incom
 
 ### Request body
 
-Pass a [`InventoryV2IncomingInventoryListRequest`](../../models.gen.go#L2331) as `request`.
+Pass a [`InventoryV2IncomingInventoryListRequest`](../../models.gen.go#L2433) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -831,6 +1066,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -890,4 +1126,388 @@ The following JSON uses example values.
     ]
   }
 ]
+```
+
+## PostInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-postinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/post`
+
+Posts the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="postinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryPostRequest`](../../models.gen.go#L2436) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryPostRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.PostInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#postinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
+| [400 Bad Request](../errors.md#http-400) | <a name="postinventoryincominginventoryv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="postinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="postinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### PostInventoryIncomingInventoryV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
+## RestoreInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-restoreinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/restore`
+
+Restores the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="restoreinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryRestoreRequest`](../../models.gen.go#L2439) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryRestoreRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.RestoreInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#restoreinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryincominginventoryv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### RestoreInventoryIncomingInventoryV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
+## UnpostInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-unpostinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/unpost`
+
+Reverses posting for the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="unpostinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryUnpostRequest`](../../models.gen.go#L2442) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryUnpostRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.UnpostInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#unpostinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
+| [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryincominginventoryv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="unpostinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="unpostinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### UnpostInventoryIncomingInventoryV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
+## UpdateInventoryIncomingInventoryV2
+
+[Back to the operation table](#index-updateinventoryincominginventoryv2)
+
+`POST /api/inventory/v2/incoming_inventory/update`
+
+Updates the `incoming_inventory` resource in Inventory.IncomingInventory.
+
+```go
+UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="updateinventoryincominginventoryv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2IncomingInventoryUpdateRequest`](../../models.gen.go#L2445) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`IncomingInventoryUpdateRequest`](models-incoming.md#incominginventoryupdaterequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `accountShortage` | Data for account / `shortage`. | `string` | optional | — |
+| `accountSurplus` | Data for account / `surplus`. | `string` | optional | — |
+| `comment` | Free-form note for the record or operation. | `string` | optional | — |
+| `conception` | Restaurant concept assigned to the record. | `string` | optional | — |
+| `date` | Date associated with the record or operation. | `string` | required | — |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `isAutomatic` | Whether the record or action is generated automatically. | `boolean` | optional | — |
+| `isEditable` | Whether the record can be edited. | `boolean` | optional | — |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`IncomingInventoryCreateItem`](models-incoming.md#incominginventorycreateitem) | required | — |
+| `itemsFirstStep` | Items associated with the first step of the operation. | array of [`IncomingInventoryCreateFirstStepItem`](models-incoming.md#incominginventorycreatefirststepitem) | required | — |
+| `number` | Number assigned to the record or document. | `string` | required | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `store` | Storage location associated with the record. | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "date": "example",
+  "documentId": "example",
+  "items": [
+    {
+      "amount": 1,
+      "num": 1,
+      "product": "example"
+    }
+  ],
+  "itemsFirstStep": [
+    {
+      "amount": 1,
+      "num": 1,
+      "product": "example"
+    }
+  ],
+  "number": "example",
+  "organizationId": "example",
+  "store": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2IncomingInventoryUpdateRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.UpdateInventoryIncomingInventoryV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#updateinventoryincominginventoryv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`IncomingInventorySaveResponse`](models-incoming.md#incominginventorysaveresponse) | [`*IncomingInventorySaveResponse`](../../api.gen.go#L6021) |
+| [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryincominginventoryv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryincominginventoryv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventoryincominginventoryv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventoryincominginventoryv2-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventoryincominginventoryv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventoryincominginventoryv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### UpdateInventoryIncomingInventoryV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
 ```

@@ -6,7 +6,7 @@
 
 ## attendancetypelistrequest
 
-OpenAPI `AttendanceTypeListRequest`. Go [`AttendanceTypeListRequest`](../../api.gen.go#L2926).
+OpenAPI `AttendanceTypeListRequest`. Go [`AttendanceTypeListRequest`](../../api.gen.go#L3028).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Used by
 
 ## attendanceupdaterequest
 
-OpenAPI `AttendanceUpdateRequest`. Go [`AttendanceUpdateRequest`](../../api.gen.go#L2938).
+OpenAPI `AttendanceUpdateRequest`. Go [`AttendanceUpdateRequest`](../../api.gen.go#L3040).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

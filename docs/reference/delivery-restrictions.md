@@ -10,6 +10,8 @@
 | --- | --- | --- | --- | --- | --- |
 | <a name="index-getdeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions` | [`GetDeliveryRestrictionsV1`](#getdeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [200](#getdeliveryrestrictionsv1-http-200) — List in `deliveryRestrictions` | [400](#getdeliveryrestrictionsv1-http-400), [401](#getdeliveryrestrictionsv1-http-401), [408](#getdeliveryrestrictionsv1-http-408), [500](#getdeliveryrestrictionsv1-http-500) |
 | <a name="index-alloweddeliveryrestrictionsv1"></a> `POST /api/1/delivery_restrictions/allowed` | [`AllowedDeliveryRestrictionsV1`](#alloweddeliveryrestrictionsv1) | [`*V1DeliveryRestrictionsAllowedRequest`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsrequest) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [200](#alloweddeliveryrestrictionsv1-http-200) — Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more | [400](#alloweddeliveryrestrictionsv1-http-400), [401](#alloweddeliveryrestrictionsv1-http-401), [408](#alloweddeliveryrestrictionsv1-http-408), [500](#alloweddeliveryrestrictionsv1-http-500) |
+| <a name="index-allowedbusinesshoursandmappingv2"></a> `POST /api/business_hours_and_mapping/v2/allowed` | [`AllowedBusinessHoursAndMappingV2`](#allowedbusinesshoursandmappingv2) | [`*BusinessHoursAndMappingV2AllowedRequest`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2request) | [`*ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [200](#allowedbusinesshoursandmappingv2-http-200) — Fields `allowedItems`, `orderLocation`, `rejectCauses` | [400](#allowedbusinesshoursandmappingv2-http-400), [401](#allowedbusinesshoursandmappingv2-http-401), [408](#allowedbusinesshoursandmappingv2-http-408), [500](#allowedbusinesshoursandmappingv2-http-500) |
+| <a name="index-listbusinesshoursandmappingsv2"></a> `POST /api/business_hours_and_mapping/v2/list` | [`ListBusinessHoursAndMappingsV2`](#listbusinesshoursandmappingsv2) | [`*BusinessHoursAndMappingV2ListRequest`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2request) | [`*ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [200](#listbusinesshoursandmappingsv2-http-200) — Fields `deliveryZoneType`, `enabled`, `organizationSettings` | [400](#listbusinesshoursandmappingsv2-http-400), [401](#listbusinesshoursandmappingsv2-http-401), [408](#listbusinesshoursandmappingsv2-http-408), [500](#listbusinesshoursandmappingsv2-http-500) |
 
 ## GetDeliveryRestrictionsV1
 
@@ -31,7 +33,7 @@ GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsRe
 
 ### Request body
 
-Pass a [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L2940) as `request`.
+Pass a [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L3216) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -71,7 +73,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getdeliveryrestrictionsv1-http-200) | List in `deliveryRestrictions` | [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L645) |
+| [200 OK](#getdeliveryrestrictionsv1-http-200) | List in `deliveryRestrictions` | [`ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-getdeliveryrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetDeliveryRestrictionsResponse`](../../models.gen.go#L651) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getdeliveryrestrictionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getdeliveryrestrictionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getdeliveryrestrictionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -184,7 +186,7 @@ AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictio
 
 ### Request body
 
-Pass a [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L2937) as `request`.
+Pass a [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L3213) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -233,7 +235,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more | [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L639) |
+| [200 OK](#alloweddeliveryrestrictionsv1-http-200) | Fields `addressExternalId`, `allowedItems`, `isAllowed` and 3 more | [`ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](models-deliveryrestrictions.md#iikotransport-publicapi-contracts-deliveryrestrictions-allowedrestrictions-getallowedrestrictionsresponse) | [`*ContractsDeliveryRestrictionsGetAllowedRestrictionsResponse`](../../models.gen.go#L645) |
 | [400 Bad Request](../errors.md#http-400) | <a name="alloweddeliveryrestrictionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="alloweddeliveryrestrictionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="alloweddeliveryrestrictionsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -283,6 +285,215 @@ The following JSON uses example values.
       "rejectCode": "Undefined",
       "rejectHint": "example",
       "terminalGroupId": "00000000-0000-4000-8000-000000000001"
+    }
+  ]
+}
+```
+
+## AllowedBusinessHoursAndMappingV2
+
+[Back to the operation table](#index-allowedbusinesshoursandmappingv2)
+
+`POST /api/business_hours_and_mapping/v2/allowed`
+
+Reads `business_hours_and_mapping/allowed` data in Delivery restrictions.
+
+```go
+AllowedBusinessHoursAndMappingV2(ctx context.Context, request *BusinessHoursAndMappingV2AllowedRequest, timeoutSeconds *int) (*ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="allowedbusinesshoursandmappingv2-request"></a>
+
+### Request body
+
+Pass a [`*BusinessHoursAndMappingV2AllowedRequest`](../../models.gen.go#L60) as `request`.
+
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
+
+The JSON model is [`ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Request`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2request).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `deliveryPoint` | Data for delivery / point. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsDeliveryPointV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-deliverypointv2)) | optional, nullable | — |
+| `orderServiceType` | Type of order / `service`. | `allOf` ([`ContractsIikoWebAllowedDeliveryRestrictionsOrderServiceTypeV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-orderservicetypev2)) | required | — |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional, nullable | — |
+
+### Example body
+
+```json
+{
+  "orderServiceType": "DeliveryByCourier",
+  "organizationIds": [
+    "00000000-0000-4000-8000-000000000001"
+  ]
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.BusinessHoursAndMappingV2AllowedRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.AllowedBusinessHoursAndMappingV2(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#allowedbusinesshoursandmappingv2-http-200) | Fields `allowedItems`, `orderLocation`, `rejectCauses` | [`ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-getallowedrestrictionsv2response) | [`*ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response`](../../models.gen.go#L804) |
+| [400 Bad Request](../errors.md#http-400) | <a name="allowedbusinesshoursandmappingv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="allowedbusinesshoursandmappingv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="allowedbusinesshoursandmappingv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="allowedbusinesshoursandmappingv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### AllowedBusinessHoursAndMappingV2 HTTP 200
+
+Fields `allowedItems`, `orderLocation`, `rejectCauses`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `allowedItems` | See the OpenAPI schema description for details. | array of [`ContractsIikoWebAllowedDeliveryRestrictionsAllowedItemV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-alloweditemv2) | required | — |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `orderLocation` | Data for order / `location`. | `allOf` ([`ContractsDeliveriesCommonCoordinates`](models-deliveries.md#iikotransport-publicapi-contracts-deliveries-common-coordinates)) | optional, nullable | — |
+| `rejectCauses` | See the OpenAPI schema description for details. | array of [`ContractsIikoWebAllowedDeliveryRestrictionsRejectCauseV2`](models-iikoweballoweddeliveryrestrictions.md#iikotransport-publicapi-contracts-iikoweballoweddeliveryrestrictions-rejectcausev2) | required | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "allowedItems": [
+    {
+      "organizationId": "00000000-0000-4000-8000-000000000001",
+      "terminalGroupId": "00000000-0000-4000-8000-000000000001",
+      "zoneSettings": {
+        "id": 1,
+        "type": "example"
+      }
+    }
+  ],
+  "correlationId": "00000000-0000-4000-8000-000000000001",
+  "rejectCauses": [
+    {
+      "rejectCode": "NoServiceConfiguration"
+    }
+  ]
+}
+```
+
+## ListBusinessHoursAndMappingsV2
+
+[Back to the operation table](#index-listbusinesshoursandmappingsv2)
+
+`POST /api/business_hours_and_mapping/v2/list`
+
+Lists the `business_hours_and_mapping` resource in Delivery restrictions.
+
+```go
+ListBusinessHoursAndMappingsV2(ctx context.Context, request *BusinessHoursAndMappingV2ListRequest, timeoutSeconds *int) (*ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="listbusinesshoursandmappingsv2-request"></a>
+
+### Request body
+
+Pass a [`*BusinessHoursAndMappingV2ListRequest`](../../models.gen.go#L63) as `request`.
+
+Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
+
+The JSON model is [`ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Request`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2request).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `organizationIds` | IDs of the organizations to query. See [GetOrganizations](organizations.md#getorganizations). | array of `string` (`uuid`) | optional, nullable | — |
+
+### Example body
+
+```json
+{
+  "organizationIds": [
+    "00000000-0000-4000-8000-000000000001"
+  ]
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.BusinessHoursAndMappingV2ListRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.ListBusinessHoursAndMappingsV2(ctx, &request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#listbusinesshoursandmappingsv2-http-200) | Fields `deliveryZoneType`, `enabled`, `organizationSettings` | [`ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-getdeliveryrestrictionsv2response) | [`*ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response`](../../models.gen.go#L834) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listbusinesshoursandmappingsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listbusinesshoursandmappingsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [408 Request Timeout](../errors.md#http-408) | <a name="listbusinesshoursandmappingsv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listbusinesshoursandmappingsv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### ListBusinessHoursAndMappingsV2 HTTP 200
+
+Fields `deliveryZoneType`, `enabled`, `organizationSettings`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
+| `deliveryZoneType` | Type of delivery / zone. | `string` | optional, nullable | — |
+| `enabled` | Flag for enabled. | `boolean` | required | — |
+| `organizationSettings` | List of organization / settings. | array of [`ContractsIikoWebDeliveryRestrictionsSettingsV2`](models-iikowebdeliveryrestrictions.md#iikotransport-publicapi-contracts-iikowebdeliveryrestrictions-settingsv2) | required | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "correlationId": "00000000-0000-4000-8000-000000000001",
+  "enabled": true,
+  "organizationSettings": [
+    {
+      "delivery": {
+        "enabled": true
+      },
+      "eatin": {
+        "enabled": true
+      },
+      "organizationId": "00000000-0000-4000-8000-000000000001",
+      "pickup": {
+        "enabled": true
+      }
     }
   ]
 }

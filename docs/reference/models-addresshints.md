@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-addresshints-addresshintsservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.AddressHints.AddressHintsServiceType`. Go [`ContractsAddressHintsAddressHintsServiceType`](../../models.gen.go#L72).
+OpenAPI `iikoTransport.PublicApi.Contracts.AddressHints.AddressHintsServiceType`. Go [`ContractsAddressHintsAddressHintsServiceType`](../../models.gen.go#L78).
 
 JSON type is `string`.
 

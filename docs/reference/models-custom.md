@@ -6,7 +6,7 @@
 
 ## customcategory
 
-OpenAPI `CustomCategory`. Go [`CustomCategory`](../../api.gen.go#L3719).
+OpenAPI `CustomCategory`. Go [`CustomCategory`](../../api.gen.go#L3821).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `CustomCategory`. Go [`CustomCategory`](../../api.gen.go#L3719).
 
 ## customcategorylistrequest
 
-OpenAPI `CustomCategoryListRequest`. Go [`CustomCategoryListRequest`](../../api.gen.go#L3731).
+OpenAPI `CustomCategoryListRequest`. Go [`CustomCategoryListRequest`](../../api.gen.go#L3833).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Used by
 
 ## customcategorylistresponse
 
-OpenAPI `CustomCategoryListResponse`. Go [`CustomCategoryListResponse`](../../api.gen.go#L3743).
+OpenAPI `CustomCategoryListResponse`. Go [`CustomCategoryListResponse`](../../api.gen.go#L3845).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

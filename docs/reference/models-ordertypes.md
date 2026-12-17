@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-ordertypes-orderservicetype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType`. Go [`ContractsOrderTypesOrderServiceType`](../../models.gen.go#L993).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderServiceType`. Go [`ContractsOrderTypesOrderServiceType`](../../models.gen.go#L1068).
 
 JSON type is `string`.
 
@@ -14,7 +14,7 @@ Allowed values `Common`, `DeliveryByCourier`, `DeliveryPickUp`.
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`ContractsOrderTypesOrderType`](../../models.gen.go#L996).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`ContractsOrderTypesOrderType`](../../models.gen.go#L1071).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderType`. Go [`Contracts
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`ContractsOrderTypesOrderTypesRequest`](../../models.gen.go#L1002).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesRequest`. Go [`ContractsOrderTypesOrderTypesRequest`](../../models.gen.go#L1077).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -39,12 +39,12 @@ Used by
 
 ## iikotransport-publicapi-contracts-ordertypes-ordertypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`ContractsOrderTypesOrderTypesResponse`](../../models.gen.go#L1005).
+OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`ContractsOrderTypesOrderTypesResponse`](../../models.gen.go#L1080).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 

@@ -30,7 +30,7 @@ ListInventoryStoragesV2(ctx context.Context, request InventoryV2StoragesListRequ
 
 ### Request body
 
-Pass a [`InventoryV2StoragesListRequest`](../../models.gen.go#L2382) as `request`.
+Pass a [`InventoryV2StoragesListRequest`](../../models.gen.go#L2619) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -108,7 +108,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystoragesv2-http-200) | List in `stores` | [`StorageListResponse`](models-storage.md#storagelistresponse) | [`*StorageListResponse`](../../api.gen.go#L12838) |
+| [200 OK](#listinventorystoragesv2-http-200) | List in `stores` | [`StorageListResponse`](models-storage.md#storagelistresponse) | [`*StorageListResponse`](../../api.gen.go#L12964) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorystoragesv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystoragesv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystoragesv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -6,7 +6,7 @@
 
 ## documenttransactionitem
 
-OpenAPI `DocumentTransactionItem`. Go [`DocumentTransactionItem`](../../api.gen.go#L4313).
+OpenAPI `DocumentTransactionItem`. Go [`DocumentTransactionItem`](../../api.gen.go#L4415).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ Used by
 
 ## documenttransactionslistrequest
 
-OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`](../../api.gen.go#L4370).
+OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`](../../api.gen.go#L4472).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

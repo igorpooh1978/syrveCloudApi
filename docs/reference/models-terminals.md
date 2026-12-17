@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-terminals-awaketerminalgroupsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsRequest`. Go [`ContractsTerminalsAwakeTerminalGroupsRequest`](../../models.gen.go#L1278).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsRequest`. Go [`ContractsTerminalsAwakeTerminalGroupsRequest`](../../models.gen.go#L1353).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-awaketerminalgroupsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsResponse`. Go [`ContractsTerminalsAwakeTerminalGroupsResponse`](../../models.gen.go#L1281).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.AwakeTerminalGroupsResponse`. Go [`ContractsTerminalsAwakeTerminalGroupsResponse`](../../models.gen.go#L1356).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-getterminalgroupsbyorganizationsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.GetTerminalGroupsByOrganizationsRequest`. Go [`ContractsTerminalsGetTerminalGroupsByOrganizationsRequest`](../../models.gen.go#L1284).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.GetTerminalGroupsByOrganizationsRequest`. Go [`ContractsTerminalsGetTerminalGroupsByOrganizationsRequest`](../../models.gen.go#L1359).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroup
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup`. Go [`ContractsTerminalsTerminalGroup`](../../models.gen.go#L1287).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup`. Go [`ContractsTerminalsTerminalGroup`](../../models.gen.go#L1362).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -58,7 +58,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup`. Go [`Contra
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupaliveinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupAliveInfo`. Go [`ContractsTerminalsTerminalGroupAliveInfo`](../../models.gen.go#L1290).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupAliveInfo`. Go [`ContractsTerminalsTerminalGroupAliveInfo`](../../models.gen.go#L1365).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -68,7 +68,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupAliveInfo`. Go
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsisaliverequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveRequest`. Go [`ContractsTerminalsTerminalGroupsIsAliveRequest`](../../models.gen.go#L1296).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveRequest`. Go [`ContractsTerminalsTerminalGroupsIsAliveRequest`](../../models.gen.go#L1371).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -82,7 +82,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsisaliveresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveResponse`. Go [`ContractsTerminalsTerminalGroupsIsAliveResponse`](../../models.gen.go#L1299).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsIsAliveResponse`. Go [`ContractsTerminalsTerminalGroupsIsAliveResponse`](../../models.gen.go#L1374).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsRequest`. Go [`ContractsTerminalsTerminalGroupsRequest`](../../models.gen.go#L1302).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsRequest`. Go [`ContractsTerminalsTerminalGroupsRequest`](../../models.gen.go#L1377).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -109,13 +109,13 @@ Used by
 
 ## iikotransport-publicapi-contracts-terminals-terminalgroupsresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse`. Go [`ContractsTerminalsTerminalGroupsResponse`](../../models.gen.go#L1305).
+OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse`. Go [`ContractsTerminalsTerminalGroupsResponse`](../../models.gen.go#L1380).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
-| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 

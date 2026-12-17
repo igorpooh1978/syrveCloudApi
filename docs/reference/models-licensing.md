@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-licensing-getlicenselistrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go [`ContractsLicensingGetLicenseListRequest`](../../models.gen.go#L801).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListRequest`. Go [`ContractsLicensingGetLicenseListRequest`](../../models.gen.go#L876).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-licensing-getlicenselistresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go [`ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L804).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.GetLicenseListResponse`. Go [`ContractsLicensingGetLicenseListResponse`](../../models.gen.go#L879).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-licensing-licenseitem
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`ContractsLicensingLicenseItem`](../../models.gen.go#L807).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`ContractsLicensingLicenseItem`](../../models.gen.go#L882).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.LicenseItem`. Go [`Contract
 
 ## iikotransport-publicapi-contracts-licensing-organizationlicenseinfo
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.OrganizationLicenseInfo`. Go [`ContractsLicensingOrganizationLicenseInfo`](../../models.gen.go#L810).
+OpenAPI `iikoTransport.PublicApi.Contracts.Licensing.OrganizationLicenseInfo`. Go [`ContractsLicensingOrganizationLicenseInfo`](../../models.gen.go#L885).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

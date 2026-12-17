@@ -6,7 +6,7 @@
 
 ## productcategorydto
 
-OpenAPI `ProductCategoryDto`. Go [`ProductCategoryDto`](../../api.gen.go#L11157).
+OpenAPI `ProductCategoryDto`. Go [`ProductCategoryDto`](../../api.gen.go#L11265).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `ProductCategoryDto`. Go [`ProductCategoryDto`](../../api.gen.go#L11157)
 
 ## productscalelistresponse
 
-OpenAPI `ProductScaleListResponse`. Go [`ProductScaleListResponse`](../../api.gen.go#L11169).
+OpenAPI `ProductScaleListResponse`. Go [`ProductScaleListResponse`](../../api.gen.go#L11277).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## productscaleresponse
 
-OpenAPI `ProductScaleResponse`. Go [`ProductScaleResponse`](../../api.gen.go#L11184).
+OpenAPI `ProductScaleResponse`. Go [`ProductScaleResponse`](../../api.gen.go#L11292).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## productsize
 
-OpenAPI `ProductSize`. Go [`ProductSize`](../../api.gen.go#L11199).
+OpenAPI `ProductSize`. Go [`ProductSize`](../../api.gen.go#L11307).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ OpenAPI `ProductSize`. Go [`ProductSize`](../../api.gen.go#L11199).
 
 ## productsizecreatefields
 
-OpenAPI `ProductSizeCreateFields`. Go [`ProductSizeCreateFields`](../../api.gen.go#L11211).
+OpenAPI `ProductSizeCreateFields`. Go [`ProductSizeCreateFields`](../../api.gen.go#L11319).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -70,7 +70,7 @@ OpenAPI `ProductSizeCreateFields`. Go [`ProductSizeCreateFields`](../../api.gen.
 
 ## productsizecreaterequest
 
-OpenAPI `ProductSizeCreateRequest`. Go [`ProductSizeCreateRequest`](../../api.gen.go#L11226).
+OpenAPI `ProductSizeCreateRequest`. Go [`ProductSizeCreateRequest`](../../api.gen.go#L11334).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ Used by
 
 ## productsizedeleterequest
 
-OpenAPI `ProductSizeDeleteRequest`. Go [`ProductSizeDeleteRequest`](../../api.gen.go#L11235).
+OpenAPI `ProductSizeDeleteRequest`. Go [`ProductSizeDeleteRequest`](../../api.gen.go#L11343).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -95,7 +95,7 @@ Used by
 
 ## productsizegetrequest
 
-OpenAPI `ProductSizeGetRequest`. Go [`ProductSizeGetRequest`](../../api.gen.go#L11241).
+OpenAPI `ProductSizeGetRequest`. Go [`ProductSizeGetRequest`](../../api.gen.go#L11349).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -107,7 +107,7 @@ Used by
 
 ## productsizelistrequest
 
-OpenAPI `ProductSizeListRequest`. Go [`ProductSizeListRequest`](../../api.gen.go#L11247).
+OpenAPI `ProductSizeListRequest`. Go [`ProductSizeListRequest`](../../api.gen.go#L11355).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -122,7 +122,7 @@ Used by
 
 ## productsizelistresponse
 
-OpenAPI `ProductSizeListResponse`. Go [`ProductSizeListResponse`](../../api.gen.go#L11259).
+OpenAPI `ProductSizeListResponse`. Go [`ProductSizeListResponse`](../../api.gen.go#L11367).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -137,7 +137,7 @@ Used by
 
 ## productsizeresponse
 
-OpenAPI `ProductSizeResponse`. Go [`ProductSizeResponse`](../../api.gen.go#L11274).
+OpenAPI `ProductSizeResponse`. Go [`ProductSizeResponse`](../../api.gen.go#L11382).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -150,7 +150,7 @@ OpenAPI `ProductSizeResponse`. Go [`ProductSizeResponse`](../../api.gen.go#L1127
 
 ## productsizeupdatefields
 
-OpenAPI `ProductSizeUpdateFields`. Go [`ProductSizeUpdateFields`](../../api.gen.go#L11295).
+OpenAPI `ProductSizeUpdateFields`. Go [`ProductSizeUpdateFields`](../../api.gen.go#L11403).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -162,7 +162,7 @@ OpenAPI `ProductSizeUpdateFields`. Go [`ProductSizeUpdateFields`](../../api.gen.
 
 ## productsizeupdaterequest
 
-OpenAPI `ProductSizeUpdateRequest`. Go [`ProductSizeUpdateRequest`](../../api.gen.go#L11313).
+OpenAPI `ProductSizeUpdateRequest`. Go [`ProductSizeUpdateRequest`](../../api.gen.go#L11421).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -176,7 +176,7 @@ Used by
 
 ## producttag
 
-OpenAPI `ProductTag`. Go [`ProductTag`](../../api.gen.go#L11325).
+OpenAPI `ProductTag`. Go [`ProductTag`](../../api.gen.go#L11433).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -186,7 +186,7 @@ OpenAPI `ProductTag`. Go [`ProductTag`](../../api.gen.go#L11325).
 
 ## producttaglistrequest
 
-OpenAPI `ProductTagListRequest`. Go [`ProductTagListRequest`](../../api.gen.go#L11337).
+OpenAPI `ProductTagListRequest`. Go [`ProductTagListRequest`](../../api.gen.go#L11445).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -200,7 +200,7 @@ Used by
 
 ## producttaglistresponse
 
-OpenAPI `ProductTagListResponse`. Go [`ProductTagListResponse`](../../api.gen.go#L11349).
+OpenAPI `ProductTagListResponse`. Go [`ProductTagListResponse`](../../api.gen.go#L11457).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## internal-finance-accountposting-accountpostinglistrequest
 
-OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`FinanceAccountpostingAccountPostingListRequest`](../../models.gen.go#L1485).
+OpenAPI `internal_finance_accountposting.AccountPostingListRequest`. Go [`FinanceAccountpostingAccountPostingListRequest`](../../models.gen.go#L1575).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Used by
 
 ## internal-finance-accountposting-accountpostinglistresponse
 
-OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1488).
+OpenAPI `internal_finance_accountposting.AccountPostingListResponse`. Go [`FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1578).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Used by
 
 ## internal-finance-accountposting-posting
 
-OpenAPI `internal_finance_accountposting.Posting`. Go [`FinanceAccountpostingPosting`](../../models.gen.go#L1491).
+OpenAPI `internal_finance_accountposting.Posting`. Go [`FinanceAccountpostingPosting`](../../models.gen.go#L1581).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

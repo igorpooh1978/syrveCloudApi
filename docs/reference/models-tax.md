@@ -6,7 +6,7 @@
 
 ## taxcategory
 
-OpenAPI `TaxCategory`. Go [`TaxCategory`](../../api.gen.go#L13309).
+OpenAPI `TaxCategory`. Go [`TaxCategory`](../../api.gen.go#L13435).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `TaxCategory`. Go [`TaxCategory`](../../api.gen.go#L13309).
 
 ## taxcategorydto
 
-OpenAPI `TaxCategoryDto`. Go [`TaxCategoryDto`](../../api.gen.go#L13321).
+OpenAPI `TaxCategoryDto`. Go [`TaxCategoryDto`](../../api.gen.go#L13447).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ OpenAPI `TaxCategoryDto`. Go [`TaxCategoryDto`](../../api.gen.go#L13321).
 
 ## taxcategorylistrequest
 
-OpenAPI `TaxCategoryListRequest`. Go [`TaxCategoryListRequest`](../../api.gen.go#L13333).
+OpenAPI `TaxCategoryListRequest`. Go [`TaxCategoryListRequest`](../../api.gen.go#L13459).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ Used by
 
 ## taxcategorylistresponse
 
-OpenAPI `TaxCategoryListResponse`. Go [`TaxCategoryListResponse`](../../api.gen.go#L13345).
+OpenAPI `TaxCategoryListResponse`. Go [`TaxCategoryListResponse`](../../api.gen.go#L13471).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

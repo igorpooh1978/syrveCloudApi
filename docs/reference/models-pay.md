@@ -6,7 +6,7 @@
 
 ## payinouttype
 
-OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10668).
+OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10776).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10668).
 
 ## payinouttypelistrequest
 
-OpenAPI `PayInOutTypeListRequest`. Go [`PayInOutTypeListRequest`](../../api.gen.go#L10683).
+OpenAPI `PayInOutTypeListRequest`. Go [`PayInOutTypeListRequest`](../../api.gen.go#L10791).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## payinouttypelistresponse
 
-OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.gen.go#L10695).
+OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.gen.go#L10803).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Used by
 
 ## payoutgoinginvoicerequest
 
-OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.gen.go#L10710).
+OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.gen.go#L10818).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -60,10 +60,11 @@ OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.
 Used by
 
 - [`AddInventoryOutgoingInvoiceModifyPaymentV1` Request](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv1-request)
+- [`AddInventoryOutgoingInvoiceModifyPaymentV2` Request](inventory-outgoinginvoices.md#addinventoryoutgoinginvoicemodifypaymentv2-request)
 
 ## payrequest
 
-OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10731).
+OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10839).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,3 +78,4 @@ OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10731).
 Used by
 
 - [`AddInventoryIncomingInvoiceModifyPaymentV1` Request](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv1-request)
+- [`AddInventoryIncomingInvoiceModifyPaymentV2` Request](inventory-incominginvoices.md#addinventoryincominginvoicemodifypaymentv2-request)

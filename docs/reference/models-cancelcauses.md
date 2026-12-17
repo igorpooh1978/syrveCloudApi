@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcause
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`ContractsCancelCausesCancelCause`](../../models.gen.go#L117).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`ContractsCancelCausesCancelCause`](../../models.gen.go#L123).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcausesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go [`ContractsCancelCausesCancelCausesRequest`](../../models.gen.go#L120).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesRequest`. Go [`ContractsCancelCausesCancelCausesRequest`](../../models.gen.go#L126).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-cancelcauses-cancelcausesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. Go [`ContractsCancelCausesCancelCausesResponse`](../../models.gen.go#L123).
+OpenAPI `iikoTransport.PublicApi.Contracts.CancelCauses.CancelCausesResponse`. Go [`ContractsCancelCausesCancelCausesResponse`](../../models.gen.go#L129).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

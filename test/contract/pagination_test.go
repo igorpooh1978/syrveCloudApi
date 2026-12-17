@@ -130,6 +130,30 @@ func TestCounteragentMaximumUsesRouteLimit(t *testing.T) {
 	}
 }
 
+func TestSalaryPaginationRetriesTheSameOffset(t *testing.T) {
+	var offsets []int
+	conn := paginationConnection(t, "/api/employees/v1/salary/list", func(w http.ResponseWriter, r *http.Request) {
+		var req sdk.EmployeesV1SalaryListRequest
+		if err := json.NewDecoder(r.Body).Decode(&req); err != nil {
+			t.Fatal(err)
+		}
+		if req.Limit == nil || *req.Limit != 50 || req.Offset == nil {
+			t.Fatalf("unexpected page request: %+v", req)
+		}
+		offsets = append(offsets, *req.Offset)
+		if len(offsets) == 2 {
+			w.Header().Set("Retry-After", "0")
+			sendJSON(w, http.StatusTooManyRequests, `{"error":"TOO_MANY_REQUESTS"}`)
+			return
+		}
+		sendJSON(w, http.StatusOK, `{"items":[{}],"totalCount":2}`)
+	})
+	items, err := conn.ListAllEmployeesSalariesV1(t.Context(), sdk.EmployeesV1SalaryListRequest{}, nil)
+	if err != nil || len(items) != 2 || !slices.Equal(offsets, []int{0, 1, 1}) {
+		t.Fatalf("got %d entries, offsets %v, error %v", len(items), offsets, err)
+	}
+}
+
 func TestCountOnlyPaginationKeepsTotal(t *testing.T) {
 	var calls int
 	conn := paginationConnection(t, "/api/inventory/v1/stock-operations/calculate", func(w http.ResponseWriter, r *http.Request) {

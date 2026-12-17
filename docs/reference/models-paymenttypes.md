@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymentprocessingtype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentProcessingType`. Go [`ContractsPaymentTypesPaymentProcessingType`](../../models.gen.go#L1059).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentProcessingType`. Go [`ContractsPaymentTypesPaymentProcessingType`](../../models.gen.go#L1134).
 
 JSON type is `string`.
 
@@ -14,7 +14,7 @@ Allowed values `External`, `Internal`, `Both`.
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`ContractsPaymentTypesPaymentType`](../../models.gen.go#L1062).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`ContractsPaymentTypesPaymentType`](../../models.gen.go#L1137).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentType`. Go [`Contr
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypekind
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypeKind`. Go [`ContractsPaymentTypesPaymentTypeKind`](../../models.gen.go#L1065).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypeKind`. Go [`ContractsPaymentTypesPaymentTypeKind`](../../models.gen.go#L1140).
 
 JSON type is `string`.
 
@@ -41,7 +41,7 @@ Allowed values `Unknown`, `Cash`, `Card`, `Credit`, `Writeoff`, `Voucher`, `Exte
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypesrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go [`ContractsPaymentTypesPaymentTypesRequest`](../../models.gen.go#L1068).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesRequest`. Go [`ContractsPaymentTypesPaymentTypesRequest`](../../models.gen.go#L1143).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Used by
 
 ## iikotransport-publicapi-contracts-paymenttypes-paymenttypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. Go [`ContractsPaymentTypesPaymentTypesResponse`](../../models.gen.go#L1071).
+OpenAPI `iikoTransport.PublicApi.Contracts.PaymentTypes.PaymentTypesResponse`. Go [`ContractsPaymentTypesPaymentTypesResponse`](../../models.gen.go#L1146).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

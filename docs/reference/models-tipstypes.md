@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-tipstypes-tipstype
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsType`. Go [`ContractsTipsTypesTipsType`](../../models.gen.go#L1308).
+OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsType`. Go [`ContractsTipsTypesTipsType`](../../models.gen.go#L1383).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsType`. Go [`ContractsTi
 
 ## iikotransport-publicapi-contracts-tipstypes-tipstypesresponse
 
-OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse`. Go [`ContractsTipsTypesTipsTypesResponse`](../../models.gen.go#L1311).
+OpenAPI `iikoTransport.PublicApi.Contracts.TipsTypes.TipsTypesResponse`. Go [`ContractsTipsTypesTipsTypesResponse`](../../models.gen.go#L1386).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

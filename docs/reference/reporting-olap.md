@@ -33,7 +33,7 @@ GetReportingOLAPColumnsV1(ctx context.Context, request ReportingV1OlapColumnsGet
 
 ### Request body
 
-Pass a [`ReportingV1OlapColumnsGetRequest`](../../models.gen.go#L2727) as `request`.
+Pass a [`ReportingV1OlapColumnsGetRequest`](../../models.gen.go#L2967) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -117,7 +117,7 @@ GetReportingOLAPV1(ctx context.Context, request ReportingV1OlapGetRequest, timeo
 
 ### Request body
 
-Pass a [`ReportingV1OlapGetRequest`](../../models.gen.go#L2730) as `request`.
+Pass a [`ReportingV1OlapGetRequest`](../../models.gen.go#L2970) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -169,7 +169,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getreportingolapv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
+| [200 OK](#getreportingolapv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5607) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getreportingolapv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolapv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getreportingolapv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -216,7 +216,7 @@ GetReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsGet
 
 ### Request body
 
-Pass a [`ReportingV1OlapPresetsGetRequest`](../../models.gen.go#L2733) as `request`.
+Pass a [`ReportingV1OlapPresetsGetRequest`](../../models.gen.go#L2973) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -258,7 +258,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getreportingolappresetsv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5502) |
+| [200 OK](#getreportingolappresetsv1-http-200) | Fields `data`, `summary` | [`GetOlapReportResponse`](models-get.md#getolapreportresponse) | [`*GetOlapReportResponse`](../../api.gen.go#L5607) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getreportingolappresetsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getreportingolappresetsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getreportingolappresetsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -306,7 +306,7 @@ ListReportingOLAPPresetsV1(ctx context.Context, request ReportingV1OlapPresetsLi
 
 ### Request body
 
-Pass a [`ReportingV1OlapPresetsListRequest`](../../models.gen.go#L2736) as `request`.
+Pass a [`ReportingV1OlapPresetsListRequest`](../../models.gen.go#L2976) as `request`.
 
 OpenAPI requires a JSON body.
 

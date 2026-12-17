@@ -6,7 +6,7 @@
 
 ## outereconomicactivitynomenclaturecode
 
-OpenAPI `OuterEconomicActivityNomenclatureCode`. Go [`OuterEconomicActivityNomenclatureCode`](../../api.gen.go#L10062).
+OpenAPI `OuterEconomicActivityNomenclatureCode`. Go [`OuterEconomicActivityNomenclatureCode`](../../api.gen.go#L10170).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## outereconomicactivitynomenclaturecodegetrequest
 
-OpenAPI `OuterEconomicActivityNomenclatureCodeGetRequest`. Go [`OuterEconomicActivityNomenclatureCodeGetRequest`](../../api.gen.go#L10077).
+OpenAPI `OuterEconomicActivityNomenclatureCodeGetRequest`. Go [`OuterEconomicActivityNomenclatureCodeGetRequest`](../../api.gen.go#L10185).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Used by
 
 ## outereconomicactivitynomenclaturecodelistrequest
 
-OpenAPI `OuterEconomicActivityNomenclatureCodeListRequest`. Go [`OuterEconomicActivityNomenclatureCodeListRequest`](../../api.gen.go#L10083).
+OpenAPI `OuterEconomicActivityNomenclatureCodeListRequest`. Go [`OuterEconomicActivityNomenclatureCodeListRequest`](../../api.gen.go#L10191).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ Used by
 
 ## outereconomicactivitynomenclaturecodelistresponse
 
-OpenAPI `OuterEconomicActivityNomenclatureCodeListResponse`. Go [`OuterEconomicActivityNomenclatureCodeListResponse`](../../api.gen.go#L10089).
+OpenAPI `OuterEconomicActivityNomenclatureCodeListResponse`. Go [`OuterEconomicActivityNomenclatureCodeListResponse`](../../api.gen.go#L10197).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

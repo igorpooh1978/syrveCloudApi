@@ -6,7 +6,7 @@
 
 ## labeldto
 
-OpenAPI `LabelDto`. Go [`LabelDto`](../../api.gen.go#L7671).
+OpenAPI `LabelDto`. Go [`LabelDto`](../../api.gen.go#L7776).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

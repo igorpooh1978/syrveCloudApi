@@ -33,7 +33,7 @@ CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCal
 
 ### Request body
 
-Pass a [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2001) as `request`.
+Pass a [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2091) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -81,7 +81,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv1-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5403) |
+| [200 OK](#calculateinventorycostingsv1-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5508) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -132,7 +132,7 @@ CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCal
 
 ### Request body
 
-Pass a [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2310) as `request`.
+Pass a [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2403) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -180,7 +180,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv2-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5412) |
+| [200 OK](#calculateinventorycostingsv2-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5517) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

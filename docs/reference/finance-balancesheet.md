@@ -30,7 +30,7 @@ ListFinanceBalanceSheetsV1(ctx context.Context, request FinanceV1BalanceSheetLis
 
 ### Request body
 
-Pass a [`FinanceV1BalanceSheetListRequest`](../../models.gen.go#L1608) as `request`.
+Pass a [`FinanceV1BalanceSheetListRequest`](../../models.gen.go#L1698) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -71,7 +71,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancebalancesheetsv1-http-200) | Fields `balanceAt`, `balances` | [`FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1536) |
+| [200 OK](#listfinancebalancesheetsv1-http-200) | Fields `balanceAt`, `balances` | [`FinanceBalancesheetBalanceSheetListResponse`](models-internal-finance-balancesheet.md#internal-finance-balancesheet-balancesheetlistresponse) | [`*FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1626) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancebalancesheetsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancebalancesheetsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancebalancesheetsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -14,12 +14,13 @@
 | <a name="index-listinventorywriteoffdocumentsv1"></a> `POST /api/inventory/v1/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV1`](#listinventorywriteoffdocumentsv1) · deprecated | [`InventoryV1WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItem`](models-writeoff.md#writeoffdocumentlistitem) | [200](#listinventorywriteoffdocumentsv1-http-200) — Array of `WriteoffDocumentListItem` items | [400](#listinventorywriteoffdocumentsv1-http-400), [401](#listinventorywriteoffdocumentsv1-http-401), [405](#listinventorywriteoffdocumentsv1-http-405), [429](#listinventorywriteoffdocumentsv1-http-429), [500](#listinventorywriteoffdocumentsv1-http-500) |
 | <a name="index-postinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/post` | [`PostInventoryWriteoffDocumentV1`](#postinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentPostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#postinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#postinventorywriteoffdocumentv1-http-400), [401](#postinventorywriteoffdocumentv1-http-401), [405](#postinventorywriteoffdocumentv1-http-405), [429](#postinventorywriteoffdocumentv1-http-429), [500](#postinventorywriteoffdocumentv1-http-500) |
 | <a name="index-unpostinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/unpost` | [`UnpostInventoryWriteoffDocumentV1`](#unpostinventorywriteoffdocumentv1) | [`InventoryV1WriteoffDocumentUnpostRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#unpostinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#unpostinventorywriteoffdocumentv1-http-400), [401](#unpostinventorywriteoffdocumentv1-http-401), [405](#unpostinventorywriteoffdocumentv1-http-405), [429](#unpostinventorywriteoffdocumentv1-http-429), [500](#unpostinventorywriteoffdocumentv1-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv1"></a> `POST /api/inventory/v1/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV1`](#updateinventorywriteoffdocumentv1) · deprecated | [`InventoryV1WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv1-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv1-http-400), [401](#updateinventorywriteoffdocumentv1-http-401), [405](#updateinventorywriteoffdocumentv1-http-405), [409](#updateinventorywriteoffdocumentv1-http-409), [429](#updateinventorywriteoffdocumentv1-http-429), [500](#updateinventorywriteoffdocumentv1-http-500) |
 | <a name="index-createinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/create` | [`CreateInventoryWriteoffDocumentV2`](#createinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentCreateRequest`](models-writeoff.md#writeoffdocumentcreaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [201](#createinventorywriteoffdocumentv2-http-201) — Resource created with fields `documentId`, `documentNumber`, `message` | [400](#createinventorywriteoffdocumentv2-http-400), [401](#createinventorywriteoffdocumentv2-http-401), [429](#createinventorywriteoffdocumentv2-http-429), [500](#createinventorywriteoffdocumentv2-http-500) |
 | <a name="index-deleteinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/delete` | [`DeleteInventoryWriteoffDocumentV2`](#deleteinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentDeleteRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#deleteinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#deleteinventorywriteoffdocumentv2-http-400), [401](#deleteinventorywriteoffdocumentv2-http-401), [405](#deleteinventorywriteoffdocumentv2-http-405), [429](#deleteinventorywriteoffdocumentv2-http-429), [500](#deleteinventorywriteoffdocumentv2-http-500) |
 | <a name="index-getinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/get` | [`GetInventoryWriteoffDocumentV2`](#getinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentGetRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [200](#getinventorywriteoffdocumentv2-http-200) — Fields `comment`, `conception`, `date` and 12 more | [400](#getinventorywriteoffdocumentv2-http-400), [401](#getinventorywriteoffdocumentv2-http-401), [404](#getinventorywriteoffdocumentv2-http-404), [429](#getinventorywriteoffdocumentv2-http-429), [500](#getinventorywriteoffdocumentv2-http-500) |
 | <a name="index-listinventorywriteoffdocumentsv2"></a> `POST /api/inventory/v2/writeoff_document/list` | [`ListInventoryWriteoffDocumentsV2`](#listinventorywriteoffdocumentsv2) | [`InventoryV2WriteoffDocumentListRequest`](models-list.md#listrequest) | [`*[]WriteoffDocumentListItemV2`](models-writeoff.md#writeoffdocumentlistitemv2) | [200](#listinventorywriteoffdocumentsv2-http-200) — Array of `WriteoffDocumentListItemV2` items | [400](#listinventorywriteoffdocumentsv2-http-400), [429](#listinventorywriteoffdocumentsv2-http-429), [500](#listinventorywriteoffdocumentsv2-http-500) |
-| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
+| <a name="index-restoreinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/restore` | [`RestoreInventoryWriteoffDocumentV2`](#restoreinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentRestoreRequest`](models-get.md#getbyidrequest) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#restoreinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#restoreinventorywriteoffdocumentv2-http-400), [401](#restoreinventorywriteoffdocumentv2-http-401), [405](#restoreinventorywriteoffdocumentv2-http-405), [429](#restoreinventorywriteoffdocumentv2-http-429), [500](#restoreinventorywriteoffdocumentv2-http-500) |
+| <a name="index-updateinventorywriteoffdocumentv2"></a> `POST /api/inventory/v2/writeoff_document/update` | [`UpdateInventoryWriteoffDocumentV2`](#updateinventorywriteoffdocumentv2) | [`InventoryV2WriteoffDocumentUpdateRequest`](models-writeoff.md#writeoffdocumentupdaterequestv2) | [`*WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [200](#updateinventorywriteoffdocumentv2-http-200) — Fields `documentId`, `documentNumber`, `message` | [400](#updateinventorywriteoffdocumentv2-http-400), [401](#updateinventorywriteoffdocumentv2-http-401), [409](#updateinventorywriteoffdocumentv2-http-409), [429](#updateinventorywriteoffdocumentv2-http-429), [500](#updateinventorywriteoffdocumentv2-http-500) |
 
 ## CancelInventoryWriteoffDocumentV1
 
@@ -43,7 +44,7 @@ CancelInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentCancelRequest`](../../models.gen.go#L2289) as `request`.
+Pass a [`InventoryV1WriteoffDocumentCancelRequest`](../../models.gen.go#L2382) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -52,6 +53,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -83,7 +85,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#cancelinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -133,7 +135,7 @@ CreateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentCreateRequest`](../../models.gen.go#L2292) as `request`.
+Pass a [`InventoryV1WriteoffDocumentCreateRequest`](../../models.gen.go#L2385) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -191,7 +193,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorywriteoffdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [201 Created](#createinventorywriteoffdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -242,7 +244,7 @@ GetInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1WriteoffD
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentGetRequest`](../../models.gen.go#L2295) as `request`.
+Pass a [`InventoryV1WriteoffDocumentGetRequest`](../../models.gen.go#L2388) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -251,6 +253,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -282,7 +285,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorywriteoffdocumentv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [`*WriteoffDocumentGetResponse`](../../api.gen.go#L14035) |
+| [200 OK](#getinventorywriteoffdocumentv1-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponse`](models-writeoff.md#writeoffdocumentgetresponse) | [`*WriteoffDocumentGetResponse`](../../api.gen.go#L14161) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getinventorywriteoffdocumentv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -350,7 +353,7 @@ ListInventoryWriteoffDocumentsV1(ctx context.Context, request InventoryV1Writeof
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentListRequest`](../../models.gen.go#L2298) as `request`.
+Pass a [`InventoryV1WriteoffDocumentListRequest`](../../models.gen.go#L2391) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -359,6 +362,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -441,7 +445,7 @@ PostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeoff
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentPostRequest`](../../models.gen.go#L2301) as `request`.
+Pass a [`InventoryV1WriteoffDocumentPostRequest`](../../models.gen.go#L2394) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -450,6 +454,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -481,7 +486,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#postinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -529,7 +534,7 @@ UnpostInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentUnpostRequest`](../../models.gen.go#L2304) as `request`.
+Pass a [`InventoryV1WriteoffDocumentUnpostRequest`](../../models.gen.go#L2397) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -538,6 +543,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -569,7 +575,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#unpostinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorywriteoffdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -619,7 +625,7 @@ UpdateInventoryWriteoffDocumentV1(ctx context.Context, request InventoryV1Writeo
 
 ### Request body
 
-Pass a [`InventoryV1WriteoffDocumentUpdateRequest`](../../models.gen.go#L2307) as `request`.
+Pass a [`InventoryV1WriteoffDocumentUpdateRequest`](../../models.gen.go#L2400) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -679,10 +685,11 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#updateinventorywriteoffdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorywriteoffdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorywriteoffdocumentv1-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
@@ -727,7 +734,7 @@ CreateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Request body
 
-Pass a [`InventoryV2WriteoffDocumentCreateRequest`](../../models.gen.go#L2406) as `request`.
+Pass a [`InventoryV2WriteoffDocumentCreateRequest`](../../models.gen.go#L2646) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -785,7 +792,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorywriteoffdocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [201 Created](#createinventorywriteoffdocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorywriteoffdocumentv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -832,7 +839,7 @@ DeleteInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Request body
 
-Pass a [`InventoryV2WriteoffDocumentDeleteRequest`](../../models.gen.go#L2409) as `request`.
+Pass a [`InventoryV2WriteoffDocumentDeleteRequest`](../../models.gen.go#L2649) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -841,6 +848,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -872,7 +880,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#deleteinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorywriteoffdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorywriteoffdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -920,7 +928,7 @@ GetInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffD
 
 ### Request body
 
-Pass a [`InventoryV2WriteoffDocumentGetRequest`](../../models.gen.go#L2412) as `request`.
+Pass a [`InventoryV2WriteoffDocumentGetRequest`](../../models.gen.go#L2652) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -929,6 +937,7 @@ The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 
 ### Example body
@@ -960,7 +969,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorywriteoffdocumentv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [`*WriteoffDocumentGetResponseV2`](../../api.gen.go#L14086) |
+| [200 OK](#getinventorywriteoffdocumentv2-http-200) | Fields `comment`, `conception`, `date` and 12 more | [`WriteoffDocumentGetResponseV2`](models-writeoff.md#writeoffdocumentgetresponsev2) | [`*WriteoffDocumentGetResponseV2`](../../api.gen.go#L14212) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorywriteoffdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventorywriteoffdocumentv2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1023,7 +1032,7 @@ ListInventoryWriteoffDocumentsV2(ctx context.Context, request InventoryV2Writeof
 
 ### Request body
 
-Pass a [`InventoryV2WriteoffDocumentListRequest`](../../models.gen.go#L2415) as `request`.
+Pass a [`InventoryV2WriteoffDocumentListRequest`](../../models.gen.go#L2655) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1032,6 +1041,7 @@ The JSON model is [`ListRequest`](models-list.md#listrequest).
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `from` | Data for from. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
 | `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
@@ -1092,6 +1102,95 @@ The following JSON uses example values.
 ]
 ```
 
+## RestoreInventoryWriteoffDocumentV2
+
+[Back to the operation table](#index-restoreinventorywriteoffdocumentv2)
+
+`POST /api/inventory/v2/writeoff_document/restore`
+
+Restores the `writeoff_document` resource in Inventory.WriteoffDocument.
+
+```go
+RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="restoreinventorywriteoffdocumentv2-request"></a>
+
+### Request body
+
+Pass a [`InventoryV2WriteoffDocumentRestoreRequest`](../../models.gen.go#L2658) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`GetByIDRequest`](models-get.md#getbyidrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
+| `includeIngredients` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+
+### Example body
+
+```json
+{
+  "documentId": "example",
+  "organizationId": "example"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV2WriteoffDocumentRestoreRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.RestoreInventoryWriteoffDocumentV2(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#restoreinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
+| [400 Bad Request](../errors.md#http-400) | <a name="restoreinventorywriteoffdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventorywriteoffdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="restoreinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="restoreinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### RestoreInventoryWriteoffDocumentV2 HTTP 200
+
+Fields `documentId`, `documentNumber`, `message`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | optional | — |
+| `documentNumber` | Document number used for display and lookup. | `string` | optional | — |
+| `message` | Syrve's explanation of the operation result. | `string` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "message": "example"
+}
+```
+
 ## UpdateInventoryWriteoffDocumentV2
 
 [Back to the operation table](#index-updateinventorywriteoffdocumentv2)
@@ -1112,7 +1211,7 @@ UpdateInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2Writeo
 
 ### Request body
 
-Pass a [`InventoryV2WriteoffDocumentUpdateRequest`](../../models.gen.go#L2418) as `request`.
+Pass a [`InventoryV2WriteoffDocumentUpdateRequest`](../../models.gen.go#L2661) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1172,9 +1271,10 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14251) |
+| [200 OK](#updateinventorywriteoffdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`WriteoffDocumentSaveResponse`](models-writeoff.md#writeoffdocumentsaveresponse) | [`*WriteoffDocumentSaveResponse`](../../api.gen.go#L14377) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorywriteoffdocumentv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorywriteoffdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [409 Conflict](../errors.md#http-409) | <a name="updateinventorywriteoffdocumentv2-http-409"></a> The document is no longer in NEW status. Editing requires a draft. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="updateinventorywriteoffdocumentv2-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="updateinventorywriteoffdocumentv2-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 

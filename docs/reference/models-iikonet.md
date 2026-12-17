@@ -6,7 +6,7 @@
 
 ## iikonet-common-enums-countermetric
 
-OpenAPI `iikoNet.Common.Enums.CounterMetric`. Go [`IikoNetCommonEnumsCounterMetric`](../../api.gen.go#L14335).
+OpenAPI `iikoNet.Common.Enums.CounterMetric`. Go [`IikoNetCommonEnumsCounterMetric`](../../api.gen.go#L14461).
 
 JSON type is `integer` (`int32`).
 
@@ -14,7 +14,7 @@ Allowed values `0`, `1`, `2`, `3`.
 
 ## iikonet-common-enums-counterperiod
 
-OpenAPI `iikoNet.Common.Enums.CounterPeriod`. Go [`IikoNetCommonEnumsCounterPeriod`](../../api.gen.go#L14338).
+OpenAPI `iikoNet.Common.Enums.CounterPeriod`. Go [`IikoNetCommonEnumsCounterPeriod`](../../api.gen.go#L14464).
 
 JSON type is `integer` (`int32`).
 
@@ -22,7 +22,7 @@ Allowed values `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12
 
 ## iikonet-common-enums-refilltype
 
-OpenAPI `iikoNet.Common.Enums.RefillType`. Go [`IikoNetCommonEnumsRefillType`](../../api.gen.go#L14341).
+OpenAPI `iikoNet.Common.Enums.RefillType`. Go [`IikoNetCommonEnumsRefillType`](../../api.gen.go#L14467).
 
 JSON type is `integer` (`int32`).
 
@@ -30,7 +30,7 @@ Allowed values `0`, `1`, `2`, `3`.
 
 ## iikonet-common-enums-templatetype
 
-OpenAPI `iikoNet.Common.Enums.TemplateType`. Go [`IikoNetCommonEnumsTemplateType`](../../api.gen.go#L14344).
+OpenAPI `iikoNet.Common.Enums.TemplateType`. Go [`IikoNetCommonEnumsTemplateType`](../../api.gen.go#L14470).
 
 JSON type is `integer` (`int32`).
 
@@ -38,7 +38,7 @@ Allowed values `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`.
 
 ## iikonet-service-contracts-api-iikotransport-common-getbyorganizationidrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Common.GetByOrganizationIdRequest`. Go [`IikoNetCommonGetByOrganizationIdRequest`](../../models.gen.go#L1683).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Common.GetByOrganizationIdRequest`. Go [`IikoNetCommonGetByOrganizationIdRequest`](../../models.gen.go#L1773).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -50,7 +50,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramRequest`. Go [`IikoNetCustomerAddCustomerToProgramRequest`](../../models.gen.go#L1686).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramRequest`. Go [`IikoNetCustomerAddCustomerToProgramRequest`](../../models.gen.go#L1776).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-addcustomertoprogramresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramResponse`. Go [`IikoNetCustomerAddCustomerToProgramResponse`](../../models.gen.go#L1689).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddCustomerToProgramResponse`. Go [`IikoNetCustomerAddCustomerToProgramResponse`](../../models.gen.go#L1779).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-addmagnetcardrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardRequest`. Go [`IikoNetCustomerAddMagnetCardRequest`](../../models.gen.go#L1692).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardRequest`. Go [`IikoNetCustomerAddMagnetCardRequest`](../../models.gen.go#L1782).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-addmagnetcardresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardResponse`. Go [`IikoNetCustomerAddMagnetCardResponse`](../../models.gen.go#L1695).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.AddMagnetCardResponse`. Go [`IikoNetCustomerAddMagnetCardResponse`](../../models.gen.go#L1785).
 
 JSON type is `object`.
 
@@ -102,7 +102,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyRequest`. Go [`IikoNetCustomerCancelHoldMoneyRequest`](../../models.gen.go#L1698).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyRequest`. Go [`IikoNetCustomerCancelHoldMoneyRequest`](../../models.gen.go#L1788).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -115,7 +115,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-cancelholdmoneyresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyResponse`. Go [`IikoNetCustomerCancelHoldMoneyResponse`](../../models.gen.go#L1701).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CancelHoldMoneyResponse`. Go [`IikoNetCustomerCancelHoldMoneyResponse`](../../models.gen.go#L1791).
 
 JSON type is `object`.
 
@@ -125,7 +125,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForCustomerRequest`. Go [`IikoNetCustomerChangeCategoryForCustomerRequest`](../../models.gen.go#L1704).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForCustomerRequest`. Go [`IikoNetCustomerChangeCategoryForCustomerRequest`](../../models.gen.go#L1794).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-changecategoryforcustomerresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForCustomerResponse`. Go [`IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1707).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeCategoryForCustomerResponse`. Go [`IikoNetCustomerChangeCategoryForCustomerResponse`](../../models.gen.go#L1797).
 
 JSON type is `object`.
 
@@ -151,7 +151,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-changeuserbalancerequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeUserBalanceRequest`. Go [`IikoNetCustomerChangeUserBalanceRequest`](../../models.gen.go#L1710).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.ChangeUserBalanceRequest`. Go [`IikoNetCustomerChangeUserBalanceRequest`](../../models.gen.go#L1800).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCustomerRequest`. Go [`IikoNetCustomerCreateOrUpdateCustomerRequest`](../../models.gen.go#L1713).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCustomerRequest`. Go [`IikoNetCustomerCreateOrUpdateCustomerRequest`](../../models.gen.go#L1803).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -199,7 +199,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-createorupdatecustomerresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCustomerResponse`. Go [`IikoNetCustomerCreateOrUpdateCustomerResponse`](../../models.gen.go#L1716).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.CreateOrUpdateCustomerResponse`. Go [`IikoNetCustomerCreateOrUpdateCustomerResponse`](../../models.gen.go#L1806).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletecustomersrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersRequest`. Go [`IikoNetCustomerDeleteCustomersRequest`](../../models.gen.go#L1719).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersRequest`. Go [`IikoNetCustomerDeleteCustomersRequest`](../../models.gen.go#L1809).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -224,7 +224,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletecustomersresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersResponse`. Go [`IikoNetCustomerDeleteCustomersResponse`](../../models.gen.go#L1722).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteCustomersResponse`. Go [`IikoNetCustomerDeleteCustomersResponse`](../../models.gen.go#L1812).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -238,7 +238,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardRequest`. Go [`IikoNetCustomerDeleteMagnetCardRequest`](../../models.gen.go#L1725).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardRequest`. Go [`IikoNetCustomerDeleteMagnetCardRequest`](../../models.gen.go#L1815).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-deletemagnetcardresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardResponse`. Go [`IikoNetCustomerDeleteMagnetCardResponse`](../../models.gen.go#L1728).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.DeleteMagnetCardResponse`. Go [`IikoNetCustomerDeleteMagnetCardResponse`](../../models.gen.go#L1818).
 
 JSON type is `object`.
 
@@ -262,7 +262,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcategoriesrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesRequest`. Go [`IikoNetCustomerGetCategoriesRequest`](../../models.gen.go#L1731).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesRequest`. Go [`IikoNetCustomerGetCategoriesRequest`](../../models.gen.go#L1821).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -274,7 +274,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcategoriesresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesResponse`. Go [`IikoNetCustomerGetCategoriesResponse`](../../models.gen.go#L1734).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCategoriesResponse`. Go [`IikoNetCustomerGetCategoriesResponse`](../../models.gen.go#L1824).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -286,7 +286,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobycardnumberrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByCardNumberRequest`. Go [`IikoNetCustomerGetCustomerInfoByCardNumberRequest`](../../models.gen.go#L1737).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByCardNumberRequest`. Go [`IikoNetCustomerGetCustomerInfoByCardNumberRequest`](../../models.gen.go#L1827).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByC
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobycardtrackrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByCardTrackRequest`. Go [`IikoNetCustomerGetCustomerInfoByCardTrackRequest`](../../models.gen.go#L1740).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByCardTrackRequest`. Go [`IikoNetCustomerGetCustomerInfoByCardTrackRequest`](../../models.gen.go#L1830).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -306,7 +306,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByC
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobyemailrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByEmailRequest`. Go [`IikoNetCustomerGetCustomerInfoByEmailRequest`](../../models.gen.go#L1743).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByEmailRequest`. Go [`IikoNetCustomerGetCustomerInfoByEmailRequest`](../../models.gen.go#L1833).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -316,7 +316,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByE
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobyidrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByIdRequest`. Go [`IikoNetCustomerGetCustomerInfoByIdRequest`](../../models.gen.go#L1746).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByIdRequest`. Go [`IikoNetCustomerGetCustomerInfoByIdRequest`](../../models.gen.go#L1836).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -326,7 +326,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByI
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinfobyphonerequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByPhoneRequest`. Go [`IikoNetCustomerGetCustomerInfoByPhoneRequest`](../../models.gen.go#L1749).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByPhoneRequest`. Go [`IikoNetCustomerGetCustomerInfoByPhoneRequest`](../../models.gen.go#L1839).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -336,7 +336,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoByP
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinforequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoRequest`. Go [`IikoNetCustomerGetCustomerInfoRequest`](../../models.gen.go#L1752).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoRequest`. Go [`IikoNetCustomerGetCustomerInfoRequest`](../../models.gen.go#L1842).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -349,7 +349,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-getcustomerinforesponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoResponse`. Go [`IikoNetCustomerGetCustomerInfoResponse`](../../models.gen.go#L1755).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GetCustomerInfoResponse`. Go [`IikoNetCustomerGetCustomerInfoResponse`](../../models.gen.go#L1845).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -390,7 +390,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-guestbalanceinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestBalanceInfo`. Go [`IikoNetCustomerGuestBalanceInfo`](../../models.gen.go#L1758).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestBalanceInfo`. Go [`IikoNetCustomerGuestBalanceInfo`](../../models.gen.go#L1848).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -401,7 +401,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestBalanceInfo`.
 
 ## iikonet-service-contracts-api-iikotransport-customer-guestcardinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCardInfo`. Go [`IikoNetCustomerGuestCardInfo`](../../models.gen.go#L1761).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCardInfo`. Go [`IikoNetCustomerGuestCardInfo`](../../models.gen.go#L1851).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -412,7 +412,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCardInfo`. Go
 
 ## iikonet-service-contracts-api-iikotransport-customer-guestcategoryshortinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCategoryShortInfo`. Go [`IikoNetCustomerGuestCategoryShortInfo`](../../models.gen.go#L1764).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCategoryShortInfo`. Go [`IikoNetCustomerGuestCategoryShortInfo`](../../models.gen.go#L1854).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -423,7 +423,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.GuestCategoryShort
 
 ## iikonet-service-contracts-api-iikotransport-customer-holdmoneyrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyRequest`. Go [`IikoNetCustomerHoldMoneyRequest`](../../models.gen.go#L1767).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyRequest`. Go [`IikoNetCustomerHoldMoneyRequest`](../../models.gen.go#L1857).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -440,7 +440,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-holdmoneyresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyResponse`. Go [`IikoNetCustomerHoldMoneyResponse`](../../models.gen.go#L1770).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.HoldMoneyResponse`. Go [`IikoNetCustomerHoldMoneyResponse`](../../models.gen.go#L1860).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -452,7 +452,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-iikonetusersex
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.IikoNetUserSex`. Go [`IikoNetCustomerIikoNetUserSex`](../../models.gen.go#L1773).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.IikoNetUserSex`. Go [`IikoNetCustomerIikoNetUserSex`](../../models.gen.go#L1863).
 
 JSON type is `integer` (`int32`).
 
@@ -460,7 +460,7 @@ Allowed values `0`, `1`, `2`.
 
 ## iikonet-service-contracts-api-iikotransport-customer-personaldataconsentstatus
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.PersonalDataConsentStatus`. Go [`IikoNetCustomerPersonalDataConsentStatus`](../../models.gen.go#L1776).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.PersonalDataConsentStatus`. Go [`IikoNetCustomerPersonalDataConsentStatus`](../../models.gen.go#L1866).
 
 JSON type is `integer` (`int32`).
 
@@ -468,7 +468,7 @@ Allowed values `0`, `1`, `2`.
 
 ## iikonet-service-contracts-api-iikotransport-customer-restorecustomersrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersRequest`. Go [`IikoNetCustomerRestoreCustomersRequest`](../../models.gen.go#L1779).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersRequest`. Go [`IikoNetCustomerRestoreCustomersRequest`](../../models.gen.go#L1869).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -481,7 +481,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-customer-restorecustomersresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersResponse`. Go [`IikoNetCustomerRestoreCustomersResponse`](../../models.gen.go#L1782).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Customer.RestoreCustomersResponse`. Go [`IikoNetCustomerRestoreCustomersResponse`](../../models.gen.go#L1872).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -495,7 +495,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-availablecombo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailableCombo`. Go [`IikoNetLoyaltyResultAvailableCombo`](../../models.gen.go#L1785).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailableCombo`. Go [`IikoNetLoyaltyResultAvailableCombo`](../../models.gen.go#L1875).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -504,7 +504,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailableComb
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-availablepayment
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailablePayment`. Go [`IikoNetLoyaltyResultAvailablePayment`](../../models.gen.go#L1788).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailablePayment`. Go [`IikoNetLoyaltyResultAvailablePayment`](../../models.gen.go#L1878).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -515,7 +515,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.AvailablePaym
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateCheckinRequest`. Go [`IikoNetLoyaltyResultCalculateCheckinRequest`](../../models.gen.go#L1791).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateCheckinRequest`. Go [`IikoNetLoyaltyResultCalculateCheckinRequest`](../../models.gen.go#L1881).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -535,7 +535,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecheckinresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateCheckinResponse`. Go [`IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1794).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateCheckinResponse`. Go [`IikoNetLoyaltyResultCalculateCheckinResponse`](../../models.gen.go#L1884).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -551,7 +551,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopricerequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceRequest`. Go [`IikoNetLoyaltyResultCalculateComboPriceRequest`](../../models.gen.go#L1797).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceRequest`. Go [`IikoNetLoyaltyResultCalculateComboPriceRequest`](../../models.gen.go#L1887).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -564,7 +564,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceResponse`. Go [`IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1800).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CalculateComboPriceResponse`. Go [`IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1890).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -577,7 +577,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combocategory
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboCategory`. Go [`IikoNetLoyaltyResultComboCategory`](../../models.gen.go#L1803).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboCategory`. Go [`IikoNetLoyaltyResultComboCategory`](../../models.gen.go#L1893).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -586,7 +586,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboCategory
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combogroup
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroup`. Go [`IikoNetLoyaltyResultComboGroup`](../../models.gen.go#L1806).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroup`. Go [`IikoNetLoyaltyResultComboGroup`](../../models.gen.go#L1896).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -598,7 +598,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroup`. 
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combogroupmapping
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroupMapping`. Go [`IikoNetLoyaltyResultComboGroupMapping`](../../models.gen.go#L1809).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroupMapping`. Go [`IikoNetLoyaltyResultComboGroupMapping`](../../models.gen.go#L1899).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -607,7 +607,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboGroupMap
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combopricemodificationtype
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboPriceModificationType`. Go [`IikoNetLoyaltyResultComboPriceModificationType`](../../models.gen.go#L1812).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboPriceModificationType`. Go [`IikoNetLoyaltyResultComboPriceModificationType`](../../models.gen.go#L1902).
 
 JSON type is `integer` (`int32`).
 
@@ -615,7 +615,7 @@ Allowed values `0`, `1`, `2`, `3`, `4`, `5`.
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-comboproduct
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboProduct`. Go [`IikoNetLoyaltyResultComboProduct`](../../models.gen.go#L1815).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboProduct`. Go [`IikoNetLoyaltyResultComboProduct`](../../models.gen.go#L1905).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -628,7 +628,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboProduct`
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-combospecification
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboSpecification`. Go [`IikoNetLoyaltyResultComboSpecification`](../../models.gen.go#L1818).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboSpecification`. Go [`IikoNetLoyaltyResultComboSpecification`](../../models.gen.go#L1908).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -647,7 +647,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ComboSpecific
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfo`. Go [`IikoNetLoyaltyResultCouponInfo`](../../models.gen.go#L1821).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfo`. Go [`IikoNetLoyaltyResultCouponInfo`](../../models.gen.go#L1911).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -660,7 +660,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfo`. 
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoRequest`. Go [`IikoNetLoyaltyResultCouponInfoRequest`](../../models.gen.go#L1824).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoRequest`. Go [`IikoNetLoyaltyResultCouponInfoRequest`](../../models.gen.go#L1914).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -674,7 +674,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-couponinforesponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoResponse`. Go [`IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1827).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.CouponInfoResponse`. Go [`IikoNetLoyaltyResultCouponInfoResponse`](../../models.gen.go#L1917).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -686,7 +686,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-discountoperation
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DiscountOperation`. Go [`IikoNetLoyaltyResultDiscountOperation`](../../models.gen.go#L1830).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DiscountOperation`. Go [`IikoNetLoyaltyResultDiscountOperation`](../../models.gen.go#L1920).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -699,7 +699,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DiscountOpera
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-dynamicdiscount
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DynamicDiscount`. Go [`IikoNetLoyaltyResultDynamicDiscount`](../../models.gen.go#L1833).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DynamicDiscount`. Go [`IikoNetLoyaltyResultDynamicDiscount`](../../models.gen.go#L1923).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -708,7 +708,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.DynamicDiscou
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-freeproduct
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProduct`. Go [`IikoNetLoyaltyResultFreeProduct`](../../models.gen.go#L1836).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProduct`. Go [`IikoNetLoyaltyResultFreeProduct`](../../models.gen.go#L1926).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -719,7 +719,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProduct`.
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-freeproductsgroup
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductsGroup`. Go [`IikoNetLoyaltyResultFreeProductsGroup`](../../models.gen.go#L1842).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductsGroup`. Go [`IikoNetLoyaltyResultFreeProductsGroup`](../../models.gen.go#L1932).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -729,7 +729,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductsG
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-freeproductsize
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductSize`. Go [`IikoNetLoyaltyResultFreeProductSize`](../../models.gen.go#L1839).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductSize`. Go [`IikoNetLoyaltyResultFreeProductSize`](../../models.gen.go#L1929).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -738,7 +738,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.FreeProductSi
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfoRequest`. Go [`IikoNetLoyaltyResultGetCombosInfoRequest`](../../models.gen.go#L1845).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfoRequest`. Go [`IikoNetLoyaltyResultGetCombosInfoRequest`](../../models.gen.go#L1935).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -751,7 +751,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfoResponse`. Go [`IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1848).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCombosInfoResponse`. Go [`IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1938).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -765,7 +765,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersRequest`. Go [`IikoNetLoyaltyResultGetCountersRequest`](../../models.gen.go#L1851).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersRequest`. Go [`IikoNetLoyaltyResultGetCountersRequest`](../../models.gen.go#L1941).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -780,7 +780,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getcountersresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersResponse`. Go [`IikoNetLoyaltyResultGetCountersResponse`](../../models.gen.go#L1854).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetCountersResponse`. Go [`IikoNetLoyaltyResultGetCountersResponse`](../../models.gen.go#L1944).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -792,7 +792,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-getmanualconditionsresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetManualConditionsResponse`. Go [`IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1857).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GetManualConditionsResponse`. Go [`IikoNetLoyaltyResultGetManualConditionsResponse`](../../models.gen.go#L1947).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -804,7 +804,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-guestcounter
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GuestCounter`. Go [`IikoNetLoyaltyResultGuestCounter`](../../models.gen.go#L1860).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GuestCounter`. Go [`IikoNetLoyaltyResultGuestCounter`](../../models.gen.go#L1950).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -815,7 +815,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.GuestCounter`
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-loyaltyprogramresult
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.LoyaltyProgramResult`. Go [`IikoNetLoyaltyResultLoyaltyProgramResult`](../../models.gen.go#L1863).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.LoyaltyProgramResult`. Go [`IikoNetLoyaltyResultLoyaltyProgramResult`](../../models.gen.go#L1953).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -830,7 +830,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.LoyaltyProgra
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-manualconditioninfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ManualConditionInfo`. Go [`IikoNetLoyaltyResultManualConditionInfo`](../../models.gen.go#L1866).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ManualConditionInfo`. Go [`IikoNetLoyaltyResultManualConditionInfo`](../../models.gen.go#L1956).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -841,7 +841,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.ManualConditi
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcoupon
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCoupon`. Go [`IikoNetLoyaltyResultNotActivatedCoupon`](../../models.gen.go#L1869).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCoupon`. Go [`IikoNetLoyaltyResultNotActivatedCoupon`](../../models.gen.go#L1959).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -852,7 +852,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedC
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCouponRequest`. Go [`IikoNetLoyaltyResultNotActivatedCouponRequest`](../../models.gen.go#L1872).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCouponRequest`. Go [`IikoNetLoyaltyResultNotActivatedCouponRequest`](../../models.gen.go#L1962).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -867,7 +867,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-notactivatedcouponresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCouponResponse`. Go [`IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1875).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.NotActivatedCouponResponse`. Go [`IikoNetLoyaltyResultNotActivatedCouponResponse`](../../models.gen.go#L1965).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -879,7 +879,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-operationcode
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.OperationCode`. Go [`IikoNetLoyaltyResultOperationCode`](../../models.gen.go#L1878).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.OperationCode`. Go [`IikoNetLoyaltyResultOperationCode`](../../models.gen.go#L1968).
 
 JSON type is `integer` (`int32`).
 
@@ -887,7 +887,7 @@ Allowed values `0`, `1`, `2`, `3`.
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcoupons
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCoupons`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCoupons`](../../models.gen.go#L1881).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCoupons`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCoupons`](../../models.gen.go#L1971).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -896,7 +896,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNot
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCouponsRequest`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsRequest`](../../models.gen.go#L1884).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCouponsRequest`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsRequest`](../../models.gen.go#L1974).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -908,7 +908,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-serieswithnotactivatedcouponsresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCouponsResponse`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1887).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.SeriesWithNotActivatedCouponsResponse`. Go [`IikoNetLoyaltyResultSeriesWithNotActivatedCouponsResponse`](../../models.gen.go#L1977).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -920,7 +920,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-upsale
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.Upsale`. Go [`IikoNetLoyaltyResultUpsale`](../../models.gen.go#L1890).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.Upsale`. Go [`IikoNetLoyaltyResultUpsale`](../../models.gen.go#L1980).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -932,7 +932,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.Upsale`. Go [
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-upsaleproduct
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.UpsaleProduct`. Go [`IikoNetLoyaltyResultUpsaleProduct`](../../models.gen.go#L1893).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.UpsaleProduct`. Go [`IikoNetLoyaltyResultUpsaleProduct`](../../models.gen.go#L1983).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -941,7 +941,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.UpsaleProduct
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-walletinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WalletInfo`. Go [`IikoNetLoyaltyResultWalletInfo`](../../models.gen.go#L1896).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WalletInfo`. Go [`IikoNetLoyaltyResultWalletInfo`](../../models.gen.go#L1986).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -951,7 +951,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WalletInfo`. 
 
 ## iikonet-service-contracts-api-iikotransport-loyaltyresult-warninginfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WarningInfo`. Go [`IikoNetLoyaltyResultWarningInfo`](../../models.gen.go#L1899).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WarningInfo`. Go [`IikoNetLoyaltyResultWarningInfo`](../../models.gen.go#L1989).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -961,7 +961,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.LoyaltyResult.WarningInfo`.
 
 ## iikonet-service-contracts-api-iikotransport-notification-checksmsstatusrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatusRequest`. Go [`IikoNetNotificationCheckSmsStatusRequest`](../../models.gen.go#L1902).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatusRequest`. Go [`IikoNetNotificationCheckSmsStatusRequest`](../../models.gen.go#L1992).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -974,7 +974,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-checksmsstatusresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatusResponse`. Go [`IikoNetNotificationCheckSmsStatusResponse`](../../models.gen.go#L1905).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.CheckSmsStatusResponse`. Go [`IikoNetNotificationCheckSmsStatusResponse`](../../models.gen.go#L1995).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -986,7 +986,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-notificationsendingcapabilitycheckstatus
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.NotificationSendingCapabilityCheckStatus`. Go [`IikoNetNotificationNotificationSendingCapabilityCheckStatus`](../../models.gen.go#L1908).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.NotificationSendingCapabilityCheckStatus`. Go [`IikoNetNotificationNotificationSendingCapabilityCheckStatus`](../../models.gen.go#L1998).
 
 JSON type is `integer` (`int32`).
 
@@ -994,7 +994,7 @@ Allowed values `0`, `1`, `2`, `3`.
 
 ## iikonet-service-contracts-api-iikotransport-notification-sendemailrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailRequest`. Go [`IikoNetNotificationSendEmailRequest`](../../models.gen.go#L1911).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailRequest`. Go [`IikoNetNotificationSendEmailRequest`](../../models.gen.go#L2001).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1009,7 +1009,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-sendemailresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailResponse`. Go [`IikoNetNotificationSendEmailResponse`](../../models.gen.go#L1914).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendEmailResponse`. Go [`IikoNetNotificationSendEmailResponse`](../../models.gen.go#L2004).
 
 JSON type is `object`.
 
@@ -1019,7 +1019,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-sendsmsrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsRequest`. Go [`IikoNetNotificationSendSmsRequest`](../../models.gen.go#L1917).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsRequest`. Go [`IikoNetNotificationSendSmsRequest`](../../models.gen.go#L2007).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1033,7 +1033,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-sendsmsresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsResponse`. Go [`IikoNetNotificationSendSmsResponse`](../../models.gen.go#L1920).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SendSmsResponse`. Go [`IikoNetNotificationSendSmsResponse`](../../models.gen.go#L2010).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1045,7 +1045,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPossibilityRequest`. Go [`IikoNetNotificationSmsSendingPossibilityRequest`](../../models.gen.go#L1923).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPossibilityRequest`. Go [`IikoNetNotificationSmsSendingPossibilityRequest`](../../models.gen.go#L2013).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1057,7 +1057,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingpossibilityresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPossibilityResponse`. Go [`IikoNetNotificationSmsSendingPossibilityResponse`](../../models.gen.go#L1926).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingPossibilityResponse`. Go [`IikoNetNotificationSmsSendingPossibilityResponse`](../../models.gen.go#L2016).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1070,7 +1070,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingstatus
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingStatus`. Go [`IikoNetNotificationSmsSendingStatus`](../../models.gen.go#L1929).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingStatus`. Go [`IikoNetNotificationSmsSendingStatus`](../../models.gen.go#L2019).
 
 JSON type is `integer` (`int32`).
 
@@ -1078,7 +1078,7 @@ Allowed values `0`, `1`, `2`, `3`.
 
 ## iikonet-service-contracts-api-iikotransport-notification-smssendingstatusinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingStatusInfo`. Go [`IikoNetNotificationSmsSendingStatusInfo`](../../models.gen.go#L1932).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingStatusInfo`. Go [`IikoNetNotificationSmsSendingStatusInfo`](../../models.gen.go#L2022).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1088,7 +1088,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Notification.SmsSendingStat
 
 ## iikonet-service-contracts-api-iikotransport-organization-getprogramsrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsRequest`. Go [`IikoNetOrganizationGetProgramsRequest`](../../models.gen.go#L1935).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsRequest`. Go [`IikoNetOrganizationGetProgramsRequest`](../../models.gen.go#L2025).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1101,7 +1101,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-organization-getprogramsresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsResponse`. Go [`IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L1938).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.GetProgramsResponse`. Go [`IikoNetOrganizationGetProgramsResponse`](../../models.gen.go#L2028).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1113,7 +1113,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-organization-loyaltyprogram
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.LoyaltyProgram`. Go [`IikoNetOrganizationLoyaltyProgram`](../../models.gen.go#L1941).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.LoyaltyProgram`. Go [`IikoNetOrganizationLoyaltyProgram`](../../models.gen.go#L2031).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1134,7 +1134,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.LoyaltyProgram
 
 ## iikonet-service-contracts-api-iikotransport-organization-marketingcampaignactionconditionbindinginfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignActionConditionBindingInfo`. Go [`IikoNetOrganizationMarketingCampaignActionConditionBindingInfo`](../../models.gen.go#L1944).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignActionConditionBindingInfo`. Go [`IikoNetOrganizationMarketingCampaignActionConditionBindingInfo`](../../models.gen.go#L2034).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1145,7 +1145,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampa
 
 ## iikonet-service-contracts-api-iikotransport-organization-marketingcampaigninfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignInfo`. Go [`IikoNetOrganizationMarketingCampaignInfo`](../../models.gen.go#L1947).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignInfo`. Go [`IikoNetOrganizationMarketingCampaignInfo`](../../models.gen.go#L2037).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1163,7 +1163,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampa
 
 ## iikonet-service-contracts-api-iikotransport-organization-marketingcampaignsettingsinfo
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignSettingsInfo`. Go [`IikoNetOrganizationMarketingCampaignSettingsInfo`](../../models.gen.go#L1950).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampaignSettingsInfo`. Go [`IikoNetOrganizationMarketingCampaignSettingsInfo`](../../models.gen.go#L2040).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1174,7 +1174,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.MarketingCampa
 
 ## iikonet-service-contracts-api-iikotransport-organization-refilluserbalanceresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.RefillUserBalanceResponse`. Go [`IikoNetOrganizationRefillUserBalanceResponse`](../../models.gen.go#L1953).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.RefillUserBalanceResponse`. Go [`IikoNetOrganizationRefillUserBalanceResponse`](../../models.gen.go#L2043).
 
 JSON type is `object`.
 
@@ -1184,7 +1184,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-organization-withdrawuserbalanceresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.WithdrawUserBalanceResponse`. Go [`IikoNetOrganizationWithdrawUserBalanceResponse`](../../models.gen.go#L1956).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Organization.WithdrawUserBalanceResponse`. Go [`IikoNetOrganizationWithdrawUserBalanceResponse`](../../models.gen.go#L2046).
 
 JSON type is `object`.
 
@@ -1194,7 +1194,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-programtype
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.ProgramType`. Go [`IikoNetProgramType`](../../models.gen.go#L1959).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.ProgramType`. Go [`IikoNetProgramType`](../../models.gen.go#L2049).
 
 JSON type is `integer` (`int32`).
 
@@ -1202,7 +1202,7 @@ Allowed values `0`, `1`, `2`, `3`, `4`.
 
 ## iikonet-service-contracts-api-iikotransport-report-certificatecounteragenttype
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.CertificateCounteragentType`. Go [`IikoNetReportCertificateCounteragentType`](../../models.gen.go#L1962).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.CertificateCounteragentType`. Go [`IikoNetReportCertificateCounteragentType`](../../models.gen.go#L2052).
 
 JSON type is `integer` (`int32`).
 
@@ -1210,7 +1210,7 @@ Allowed values `0`, `1`, `2`.
 
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByPeriodRequest`. Go [`IikoNetReportGetTransactionsReportByPeriodRequest`](../../models.gen.go#L1965).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByPeriodRequest`. Go [`IikoNetReportGetTransactionsReportByPeriodRequest`](../../models.gen.go#L2055).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1227,7 +1227,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyperiodresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByPeriodResponse`. Go [`IikoNetReportGetTransactionsReportByPeriodResponse`](../../models.gen.go#L1968).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByPeriodResponse`. Go [`IikoNetReportGetTransactionsReportByPeriodResponse`](../../models.gen.go#L2058).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1241,7 +1241,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionrequest
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByRevisionRequest`. Go [`IikoNetReportGetTransactionsReportByRevisionRequest`](../../models.gen.go#L1971).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByRevisionRequest`. Go [`IikoNetReportGetTransactionsReportByRevisionRequest`](../../models.gen.go#L2061).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1257,7 +1257,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-report-gettransactionsreportbyrevisionresponse
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByRevisionResponse`. Go [`IikoNetReportGetTransactionsReportByRevisionResponse`](../../models.gen.go#L1974).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.GetTransactionsReportByRevisionResponse`. Go [`IikoNetReportGetTransactionsReportByRevisionResponse`](../../models.gen.go#L2064).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1272,7 +1272,7 @@ Used by
 
 ## iikonet-service-contracts-api-iikotransport-report-transactiontype
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransactionType`. Go [`IikoNetReportTransactionType`](../../models.gen.go#L1977).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransactionType`. Go [`IikoNetReportTransactionType`](../../models.gen.go#L2067).
 
 JSON type is `integer` (`int32`).
 
@@ -1280,7 +1280,7 @@ Allowed values `0`, `1`, `2`, `3`, `4`, `5`, `6`, `7`, `8`, `9`, `10`, `11`, `12
 
 ## iikonet-service-contracts-api-iikotransport-report-transporttransactionscertificatereportitem
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsCertificateReportItem`. Go [`IikoNetReportTransportTransactionsCertificateReportItem`](../../models.gen.go#L1980).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsCertificateReportItem`. Go [`IikoNetReportTransportTransactionsCertificateReportItem`](../../models.gen.go#L2070).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1291,7 +1291,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransaction
 
 ## iikonet-service-contracts-api-iikotransport-report-transporttransactionscouponreportitem
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsCouponReportItem`. Go [`IikoNetReportTransportTransactionsCouponReportItem`](../../models.gen.go#L1983).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsCouponReportItem`. Go [`IikoNetReportTransportTransactionsCouponReportItem`](../../models.gen.go#L2073).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1300,7 +1300,7 @@ OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransaction
 
 ## iikonet-service-contracts-api-iikotransport-report-transporttransactionsreportitem
 
-OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsReportItem`. Go [`IikoNetReportTransportTransactionsReportItem`](../../models.gen.go#L1986).
+OpenAPI `iikoNet.Service.Contracts.Api.iikoTransport.Report.TransportTransactionsReportItem`. Go [`IikoNetReportTransportTransactionsReportItem`](../../models.gen.go#L2076).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

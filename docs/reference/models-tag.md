@@ -6,7 +6,7 @@
 
 ## tagdto
 
-OpenAPI `TagDto`. Go [`TagDto`](../../api.gen.go#L13300).
+OpenAPI `TagDto`. Go [`TagDto`](../../api.gen.go#L13426).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

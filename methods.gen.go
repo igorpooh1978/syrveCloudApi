@@ -3474,6 +3474,60 @@ func (c *Connection) GetExternalMenuByIDV2(ctx context.Context, request *V2MenuB
 	return nil, unexpectedStatus("POST /api/2/menu/by_id", resp.StatusCode())
 }
 
+// AllowedBusinessHoursAndMappingV2 sends POST /api/business_hours_and_mapping/v2/allowed using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+// A nil request omits the HTTP body.
+func (c *Connection) AllowedBusinessHoursAndMappingV2(ctx context.Context, request *BusinessHoursAndMappingV2AllowedRequest, timeoutSeconds *int) (*ContractsIikoWebAllowedDeliveryRestrictionsGetAllowedRestrictionsV2Response, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	var resp *BusinessHoursAndMappingV2AllowedResponse
+	if request == nil {
+		resp, err = c.BusinessHoursAndMappingV2AllowedWithBodyWithResponse(ctx, &BusinessHoursAndMappingV2AllowedParams{Timeout: &seconds}, "application/json", nil)
+	} else {
+		resp, err = c.BusinessHoursAndMappingV2AllowedWithResponse(ctx, &BusinessHoursAndMappingV2AllowedParams{Timeout: &seconds}, *request)
+	}
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/business_hours_and_mapping/v2/allowed", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/business_hours_and_mapping/v2/allowed", resp.StatusCode())
+}
+
+// ListBusinessHoursAndMappingsV2 sends POST /api/business_hours_and_mapping/v2/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+// A nil request omits the HTTP body.
+func (c *Connection) ListBusinessHoursAndMappingsV2(ctx context.Context, request *BusinessHoursAndMappingV2ListRequest, timeoutSeconds *int) (*ContractsIikoWebDeliveryRestrictionsGetDeliveryRestrictionsV2Response, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	var resp *BusinessHoursAndMappingV2ListResponse
+	if request == nil {
+		resp, err = c.BusinessHoursAndMappingV2ListWithBodyWithResponse(ctx, &BusinessHoursAndMappingV2ListParams{Timeout: &seconds}, "application/json", nil)
+	} else {
+		resp, err = c.BusinessHoursAndMappingV2ListWithResponse(ctx, &BusinessHoursAndMappingV2ListParams{Timeout: &seconds}, *request)
+	}
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/business_hours_and_mapping/v2/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/business_hours_and_mapping/v2/list", resp.StatusCode())
+}
+
 // ListEmployeesAttendanceTypesV1 sends POST /api/employees/v1/attendance-type/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) ListEmployeesAttendanceTypesV1(ctx context.Context, request EmployeesV1AttendanceTypeListRequest, timeoutSeconds *int) (*AttendanceAttendanceTypeListResponse, error) {
@@ -3766,6 +3820,111 @@ func (c *Connection) ListEmployeesPositionsV1(ctx context.Context, request Emplo
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/employees/v1/positions/list", resp.StatusCode())
+}
+
+// GetEmployeesReportsPersonalV1 sends POST /api/employees/v1/reports/personal using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetEmployeesReportsPersonalV1(ctx context.Context, request EmployeesV1ReportsPersonalRequest, timeoutSeconds *int) (*ReportsPersonalReportResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.EmployeesV1ReportsPersonalWithResponse(ctx, &EmployeesV1ReportsPersonalParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/employees/v1/reports/personal", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/employees/v1/reports/personal", resp.StatusCode())
+}
+
+// GetEmployeesReportsTransactionTotalsV1 sends POST /api/employees/v1/reports/transaction_totals using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetEmployeesReportsTransactionTotalsV1(ctx context.Context, request EmployeesV1ReportsTransactionTotalsRequest, timeoutSeconds *int) (*ReportsTransactionTotalsResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.EmployeesV1ReportsTransactionTotalsWithResponse(ctx, &EmployeesV1ReportsTransactionTotalsParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/employees/v1/reports/transaction_totals", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/employees/v1/reports/transaction_totals", resp.StatusCode())
+}
+
+// GetEmployeesSalaryV1 sends POST /api/employees/v1/salary/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalaryGetRequest, timeoutSeconds *int) (*SalaryResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.EmployeesV1SalaryGetWithResponse(ctx, &EmployeesV1SalaryGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/employees/v1/salary/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/employees/v1/salary/get", resp.StatusCode())
+}
+
+// ListEmployeesSalariesV1 sends POST /api/employees/v1/salary/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListEmployeesSalariesV1(ctx context.Context, request EmployeesV1SalaryListRequest, timeoutSeconds *int) (*SalaryListResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.EmployeesV1SalaryListWithResponse(ctx, &EmployeesV1SalaryListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/employees/v1/salary/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/employees/v1/salary/list", resp.StatusCode())
+}
+
+// SetEmployeesSalaryV1 sends POST /api/employees/v1/salary/set using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) SetEmployeesSalaryV1(ctx context.Context, request EmployeesV1SalarySetRequest, timeoutSeconds *int) (*SalaryResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.EmployeesV1SalarySetWithResponse(ctx, &EmployeesV1SalarySetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/employees/v1/salary/set", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/employees/v1/salary/set", resp.StatusCode())
 }
 
 // CreateEmployeesScheduleV1 sends POST /api/employees/v1/schedule/create using the authenticated connection.
@@ -6070,6 +6229,27 @@ func (c *Connection) ListInventoryPaymentTypesV1(ctx context.Context, request In
 	return nil, unexpectedStatus("POST /api/inventory/v1/payment_types/list", resp.StatusCode())
 }
 
+// ListInventoryPriceListsV1 sends POST /api/inventory/v1/price-list/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListRequest, timeoutSeconds *int) (*PriceListDeltaResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV1PriceListListWithResponse(ctx, &InventoryV1PriceListListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v1/price-list/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v1/price-list/list", resp.StatusCode())
+}
+
 // CancelInventoryProductionDocumentV1 sends POST /api/inventory/v1/production_document/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
@@ -7013,6 +7193,27 @@ func (c *Connection) ListInventoryDisassembleDocumentsV2(ctx context.Context, re
 	return nil, unexpectedStatus("POST /api/inventory/v2/disassemble_document/list", resp.StatusCode())
 }
 
+// RestoreInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentRestoreRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2DisassembleDocumentRestoreWithResponse(ctx, &InventoryV2DisassembleDocumentRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/disassemble_document/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/disassemble_document/restore", resp.StatusCode())
+}
+
 // UpdateInventoryDisassembleDocumentV2 sends POST /api/inventory/v2/disassemble_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) UpdateInventoryDisassembleDocumentV2(ctx context.Context, request InventoryV2DisassembleDocumentUpdateRequest, timeoutSeconds *int) (*DisassembleDocumentSaveResponse, error) {
@@ -7032,6 +7233,27 @@ func (c *Connection) UpdateInventoryDisassembleDocumentV2(ctx context.Context, r
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/disassemble_document/update", resp.StatusCode())
+}
+
+// CreateInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryCreateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryCreateWithResponse(ctx, &InventoryV2IncomingInventoryCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/create", resp.StatusCode())
 }
 
 // DeleteInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/delete using the authenticated connection.
@@ -7055,6 +7277,27 @@ func (c *Connection) DeleteInventoryIncomingInventoryV2(ctx context.Context, req
 	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/delete", resp.StatusCode())
 }
 
+// GetInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryGetRequest, timeoutSeconds *int) (*IncomingInventoryGetResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryGetWithResponse(ctx, &InventoryV2IncomingInventoryGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/get", resp.StatusCode())
+}
+
 // ListInventoryIncomingInventoriesV2 sends POST /api/inventory/v2/incoming_inventory/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) ListInventoryIncomingInventoriesV2(ctx context.Context, request InventoryV2IncomingInventoryListRequest, timeoutSeconds *int) (*[]IncomingInventoryListItemV2, error) {
@@ -7074,6 +7317,111 @@ func (c *Connection) ListInventoryIncomingInventoriesV2(ctx context.Context, req
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/list", resp.StatusCode())
+}
+
+// PostInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryPostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryPostWithResponse(ctx, &InventoryV2IncomingInventoryPostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/post", resp.StatusCode())
+}
+
+// RestoreInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryRestoreRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryRestoreWithResponse(ctx, &InventoryV2IncomingInventoryRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/restore", resp.StatusCode())
+}
+
+// UnpostInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUnpostRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryUnpostWithResponse(ctx, &InventoryV2IncomingInventoryUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryIncomingInventoryV2 sends POST /api/inventory/v2/incoming_inventory/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryIncomingInventoryV2(ctx context.Context, request InventoryV2IncomingInventoryUpdateRequest, timeoutSeconds *int) (*IncomingInventorySaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInventoryUpdateWithResponse(ctx, &InventoryV2IncomingInventoryUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_inventory/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_inventory/update", resp.StatusCode())
+}
+
+// CreateInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceCreateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceCreateWithResponse(ctx, &InventoryV2IncomingInvoiceCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/create", resp.StatusCode())
 }
 
 // DeleteInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/delete using the authenticated connection.
@@ -7097,6 +7445,195 @@ func (c *Connection) DeleteInventoryIncomingInvoiceV2(ctx context.Context, reque
 	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/delete", resp.StatusCode())
 }
 
+// GetInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceGetRequest, timeoutSeconds *int) (*IncomingInvoice, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceGetWithResponse(ctx, &InventoryV2IncomingInvoiceGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/get", resp.StatusCode())
+}
+
+// ListInventoryIncomingInvoicesV2 sends POST /api/inventory/v2/incoming_invoice/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryIncomingInvoicesV2(ctx context.Context, request InventoryV2IncomingInvoiceListRequest, timeoutSeconds *int) (*[]IncomingInvoiceListItem, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceListWithResponse(ctx, &InventoryV2IncomingInvoiceListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/list", resp.StatusCode())
+}
+
+// AddInventoryIncomingInvoiceModifyPaymentV2 sends POST /api/inventory/v2/incoming_invoice/modify/add_payment using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2IncomingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceModifyAddPaymentWithResponse(ctx, &InventoryV2IncomingInvoiceModifyAddPaymentParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/modify/add_payment", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/modify/add_payment", resp.StatusCode())
+}
+
+// SetInventoryIncomingInvoicePatchPaymentDateV2 sends POST /api/inventory/v2/incoming_invoice/patch/set_payment_date using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2IncomingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoicePatchSetPaymentDateWithResponse(ctx, &InventoryV2IncomingInvoicePatchSetPaymentDateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/patch/set_payment_date", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/patch/set_payment_date", resp.StatusCode())
+}
+
+// PostInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoicePostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoicePostWithResponse(ctx, &InventoryV2IncomingInvoicePostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/post", resp.StatusCode())
+}
+
+// RestoreInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceRestoreRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceRestoreWithResponse(ctx, &InventoryV2IncomingInvoiceRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/restore", resp.StatusCode())
+}
+
+// UnpostInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceUnpostWithResponse(ctx, &InventoryV2IncomingInvoiceUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryIncomingInvoiceV2 sends POST /api/inventory/v2/incoming_invoice/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryIncomingInvoiceV2(ctx context.Context, request InventoryV2IncomingInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceUpdateWithResponse(ctx, &InventoryV2IncomingInvoiceUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/update", resp.StatusCode())
+}
+
+// CreateInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceCreateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceCreateWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/create", resp.StatusCode())
+}
+
 // DeleteInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) DeleteInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceDeleteRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
@@ -7116,6 +7653,132 @@ func (c *Connection) DeleteInventoryIncomingReturnedInvoiceV2(ctx context.Contex
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/delete", resp.StatusCode())
+}
+
+// GetInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceGetRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceGetResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceGetWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/get", resp.StatusCode())
+}
+
+// ListInventoryIncomingReturnedInvoicesV2 sends POST /api/inventory/v2/incoming_returned_invoice/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryIncomingReturnedInvoicesV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceListRequest, timeoutSeconds *int) (*[]IncomingReturnedInvoiceListItem, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceListWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/list", resp.StatusCode())
+}
+
+// PostInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoicePostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoicePostWithResponse(ctx, &InventoryV2IncomingReturnedInvoicePostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/post", resp.StatusCode())
+}
+
+// RestoreInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceRestoreRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceRestoreWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/restore", resp.StatusCode())
+}
+
+// UnpostInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceUnpostWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryIncomingReturnedInvoiceV2 sends POST /api/inventory/v2/incoming_returned_invoice/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryIncomingReturnedInvoiceV2(ctx context.Context, request InventoryV2IncomingReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*IncomingReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingReturnedInvoiceUpdateWithResponse(ctx, &InventoryV2IncomingReturnedInvoiceUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_returned_invoice/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_returned_invoice/update", resp.StatusCode())
 }
 
 // CreateInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/create using the authenticated connection.
@@ -7202,6 +7865,27 @@ func (c *Connection) ListInventoryInternalTransfersV2(ctx context.Context, reque
 	return nil, unexpectedStatus("POST /api/inventory/v2/internal_transfer/list", resp.StatusCode())
 }
 
+// RestoreInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferRestoreRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2InternalTransferRestoreWithResponse(ctx, &InventoryV2InternalTransferRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/internal_transfer/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/internal_transfer/restore", resp.StatusCode())
+}
+
 // UpdateInventoryInternalTransferV2 sends POST /api/inventory/v2/internal_transfer/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) UpdateInventoryInternalTransferV2(ctx context.Context, request InventoryV2InternalTransferUpdateRequest, timeoutSeconds *int) (*TransferSaveResponse, error) {
@@ -7244,6 +7928,27 @@ func (c *Connection) GetInventoryOrganizationsTreeV2(ctx context.Context, reques
 	return nil, unexpectedStatus("POST /api/inventory/v2/organizations/tree", resp.StatusCode())
 }
 
+// CreateInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceCreateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceCreateWithResponse(ctx, &InventoryV2OutgoingInvoiceCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/create", resp.StatusCode())
+}
+
 // DeleteInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) DeleteInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceDeleteRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
@@ -7263,6 +7968,174 @@ func (c *Connection) DeleteInventoryOutgoingInvoiceV2(ctx context.Context, reque
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/delete", resp.StatusCode())
+}
+
+// GetInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceGetRequest, timeoutSeconds *int) (*OutgoingInvoice, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceGetWithResponse(ctx, &InventoryV2OutgoingInvoiceGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/get", resp.StatusCode())
+}
+
+// ListInventoryOutgoingInvoicesV2 sends POST /api/inventory/v2/outgoing_invoice/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryOutgoingInvoicesV2(ctx context.Context, request InventoryV2OutgoingInvoiceListRequest, timeoutSeconds *int) (*[]OutgoingInvoiceListItem, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceListWithResponse(ctx, &InventoryV2OutgoingInvoiceListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/list", resp.StatusCode())
+}
+
+// AddInventoryOutgoingInvoiceModifyPaymentV2 sends POST /api/inventory/v2/outgoing_invoice/modify/add_payment using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) AddInventoryOutgoingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2OutgoingInvoiceModifyAddPaymentRequest, timeoutSeconds *int) (*AccountingTransactionUserResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceModifyAddPaymentWithResponse(ctx, &InventoryV2OutgoingInvoiceModifyAddPaymentParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/modify/add_payment", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/modify/add_payment", resp.StatusCode())
+}
+
+// SetInventoryOutgoingInvoicePatchPaymentDateV2 sends POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) SetInventoryOutgoingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2OutgoingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateOutgoingResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoicePatchSetPaymentDateWithResponse(ctx, &InventoryV2OutgoingInvoicePatchSetPaymentDateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date", resp.StatusCode())
+}
+
+// PostInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoicePostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoicePostWithResponse(ctx, &InventoryV2OutgoingInvoicePostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/post", resp.StatusCode())
+}
+
+// RestoreInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceRestoreRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceRestoreWithResponse(ctx, &InventoryV2OutgoingInvoiceRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/restore", resp.StatusCode())
+}
+
+// UnpostInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUnpostRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceUnpostWithResponse(ctx, &InventoryV2OutgoingInvoiceUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryOutgoingInvoiceV2 sends POST /api/inventory/v2/outgoing_invoice/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryOutgoingInvoiceV2(ctx context.Context, request InventoryV2OutgoingInvoiceUpdateRequest, timeoutSeconds *int) (*OutgoingInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2OutgoingInvoiceUpdateWithResponse(ctx, &InventoryV2OutgoingInvoiceUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/outgoing_invoice/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/outgoing_invoice/update", resp.StatusCode())
 }
 
 // CreateInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/create using the authenticated connection.
@@ -7349,6 +8222,27 @@ func (c *Connection) ListInventoryProductionDocumentsV2(ctx context.Context, req
 	return nil, unexpectedStatus("POST /api/inventory/v2/production_document/list", resp.StatusCode())
 }
 
+// RestoreInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentRestoreRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ProductionDocumentRestoreWithResponse(ctx, &InventoryV2ProductionDocumentRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/production_document/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/production_document/restore", resp.StatusCode())
+}
+
 // UpdateInventoryProductionDocumentV2 sends POST /api/inventory/v2/production_document/update using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) UpdateInventoryProductionDocumentV2(ctx context.Context, request InventoryV2ProductionDocumentUpdateRequest, timeoutSeconds *int) (*ProductionDocumentSaveResponse, error) {
@@ -7368,6 +8262,27 @@ func (c *Connection) UpdateInventoryProductionDocumentV2(ctx context.Context, re
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/production_document/update", resp.StatusCode())
+}
+
+// CreateInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceCreateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceCreateWithResponse(ctx, &InventoryV2ReturnedInvoiceCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/create", resp.StatusCode())
 }
 
 // DeleteInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/delete using the authenticated connection.
@@ -7391,6 +8306,153 @@ func (c *Connection) DeleteInventoryReturnedInvoiceV2(ctx context.Context, reque
 	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/delete", resp.StatusCode())
 }
 
+// GetInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceGetRequest, timeoutSeconds *int) (*ReturnedInvoiceGetResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceGetWithResponse(ctx, &InventoryV2ReturnedInvoiceGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/get", resp.StatusCode())
+}
+
+// ListInventoryReturnedInvoicesV2 sends POST /api/inventory/v2/returned_invoice/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryReturnedInvoicesV2(ctx context.Context, request InventoryV2ReturnedInvoiceListRequest, timeoutSeconds *int) (*[]ReturnedInvoiceListItem, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceListWithResponse(ctx, &InventoryV2ReturnedInvoiceListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/list", resp.StatusCode())
+}
+
+// PostInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoicePostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoicePostWithResponse(ctx, &InventoryV2ReturnedInvoicePostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/post", resp.StatusCode())
+}
+
+// RestoreInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceRestoreRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceRestoreWithResponse(ctx, &InventoryV2ReturnedInvoiceRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/restore", resp.StatusCode())
+}
+
+// UnpostInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUnpostRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceUnpostWithResponse(ctx, &InventoryV2ReturnedInvoiceUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryReturnedInvoiceV2 sends POST /api/inventory/v2/returned_invoice/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedInvoiceUpdateRequest, timeoutSeconds *int) (*ReturnedInvoiceSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2ReturnedInvoiceUpdateWithResponse(ctx, &InventoryV2ReturnedInvoiceUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/returned_invoice/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/returned_invoice/update", resp.StatusCode())
+}
+
+// CreateInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/create using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CreateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentCreateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentCreateWithResponse(ctx, &InventoryV2SalesDocumentCreateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 201:
+		if resp.JSON201 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/create", 201)
+		}
+		return resp.JSON201, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/create", resp.StatusCode())
+}
+
 // DeleteInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) DeleteInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentDeleteRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
@@ -7410,6 +8472,132 @@ func (c *Connection) DeleteInventorySalesDocumentV2(ctx context.Context, request
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/delete", resp.StatusCode())
+}
+
+// GetInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentGetRequest, timeoutSeconds *int) (*SalesDocumentGetResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentGetWithResponse(ctx, &InventoryV2SalesDocumentGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/get", resp.StatusCode())
+}
+
+// ListInventorySalesDocumentsV2 sends POST /api/inventory/v2/sales_document/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventorySalesDocumentsV2(ctx context.Context, request InventoryV2SalesDocumentListRequest, timeoutSeconds *int) (*[]SalesDocumentListItem, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentListWithResponse(ctx, &InventoryV2SalesDocumentListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/list", resp.StatusCode())
+}
+
+// PostInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/post using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) PostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentPostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentPostWithResponse(ctx, &InventoryV2SalesDocumentPostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/post", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/post", resp.StatusCode())
+}
+
+// RestoreInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentRestoreRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentRestoreWithResponse(ctx, &InventoryV2SalesDocumentRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/restore", resp.StatusCode())
+}
+
+// UnpostInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/unpost using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UnpostInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUnpostRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentUnpostWithResponse(ctx, &InventoryV2SalesDocumentUnpostParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/unpost", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/unpost", resp.StatusCode())
+}
+
+// UpdateInventorySalesDocumentV2 sends POST /api/inventory/v2/sales_document/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventorySalesDocumentV2(ctx context.Context, request InventoryV2SalesDocumentUpdateRequest, timeoutSeconds *int) (*SalesDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2SalesDocumentUpdateWithResponse(ctx, &InventoryV2SalesDocumentUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/sales_document/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/sales_document/update", resp.StatusCode())
 }
 
 // ListInventoryStoragesV2 sends POST /api/inventory/v2/storages/list using the authenticated connection.
@@ -7433,151 +8621,172 @@ func (c *Connection) ListInventoryStoragesV2(ctx context.Context, request Invent
 	return nil, unexpectedStatus("POST /api/inventory/v2/storages/list", resp.StatusCode())
 }
 
-// CreateInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/create using the authenticated connection.
+// CreateInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) CreateInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordCreateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentCreateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordCreateWithResponse(ctx, &InventoryV2SubstitutionRecordCreateParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentCreateWithResponse(ctx, &InventoryV2TransformationDocumentCreateParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 201:
 		if resp.JSON201 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/create", 201)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/create", 201)
 		}
 		return resp.JSON201, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/create", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/create", resp.StatusCode())
 }
 
-// DeleteInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/delete using the authenticated connection.
+// DeleteInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/delete using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) DeleteInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordDeleteRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentDeleteRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordDeleteWithResponse(ctx, &InventoryV2SubstitutionRecordDeleteParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentDeleteWithResponse(ctx, &InventoryV2TransformationDocumentDeleteParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/delete", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/delete", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/delete", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/delete", resp.StatusCode())
 }
 
-// GetInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/get using the authenticated connection.
+// GetInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/get using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) GetInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordGetRequest, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error) {
+func (c *Connection) GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentGetRequest, timeoutSeconds *int) (*SubstitutionRecordGetResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordGetWithResponse(ctx, &InventoryV2SubstitutionRecordGetParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentGetWithResponse(ctx, &InventoryV2TransformationDocumentGetParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/get", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/get", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/get", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/get", resp.StatusCode())
 }
 
-// ListInventorySubstitutionRecordsV2 sends POST /api/inventory/v2/substitution_record/list using the authenticated connection.
+// ListInventoryTransformationDocumentsV2 sends POST /api/inventory/v2/transformation_document/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListInventorySubstitutionRecordsV2(ctx context.Context, request InventoryV2SubstitutionRecordListRequest, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error) {
+func (c *Connection) ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2TransformationDocumentListRequest, timeoutSeconds *int) (*[]SubstitutionRecordListItem, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordListWithResponse(ctx, &InventoryV2SubstitutionRecordListParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentListWithResponse(ctx, &InventoryV2TransformationDocumentListParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/list", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/list", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/list", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/list", resp.StatusCode())
 }
 
-// PostInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/post using the authenticated connection.
+// PostInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/post using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) PostInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordPostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentPostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordPostWithResponse(ctx, &InventoryV2SubstitutionRecordPostParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentPostWithResponse(ctx, &InventoryV2TransformationDocumentPostParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/post", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/post", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/post", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/post", resp.StatusCode())
 }
 
-// UnpostInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/unpost using the authenticated connection.
+// RestoreInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/restore using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UnpostInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordUnpostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentRestoreRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordUnpostWithResponse(ctx, &InventoryV2SubstitutionRecordUnpostParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentRestoreWithResponse(ctx, &InventoryV2TransformationDocumentRestoreParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/unpost", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/restore", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/unpost", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/restore", resp.StatusCode())
 }
 
-// UpdateInventorySubstitutionRecordV2 sends POST /api/inventory/v2/substitution_record/update using the authenticated connection.
+// UnpostInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/unpost using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) UpdateInventorySubstitutionRecordV2(ctx context.Context, request InventoryV2SubstitutionRecordUpdateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+func (c *Connection) UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUnpostRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
 	seconds, err := requestTimeout(timeoutSeconds)
 	if err != nil {
 		return nil, err
 	}
-	resp, err := c.InventoryV2SubstitutionRecordUpdateWithResponse(ctx, &InventoryV2SubstitutionRecordUpdateParams{Timeout: &seconds}, request)
+	resp, err := c.InventoryV2TransformationDocumentUnpostWithResponse(ctx, &InventoryV2TransformationDocumentUnpostParams{Timeout: &seconds}, request)
 	if err != nil {
 		return nil, err
 	}
 	switch resp.StatusCode() {
 	case 200:
 		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/inventory/v2/substitution_record/update", 200)
+			return nil, responseError("POST /api/inventory/v2/transformation_document/unpost", 200)
 		}
 		return resp.JSON200, nil
 	}
-	return nil, unexpectedStatus("POST /api/inventory/v2/substitution_record/update", resp.StatusCode())
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/unpost", resp.StatusCode())
+}
+
+// UpdateInventoryTransformationDocumentV2 sends POST /api/inventory/v2/transformation_document/update using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2TransformationDocumentUpdateRequest, timeoutSeconds *int) (*SubstitutionRecordSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2TransformationDocumentUpdateWithResponse(ctx, &InventoryV2TransformationDocumentUpdateParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/transformation_document/update", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/transformation_document/update", resp.StatusCode())
 }
 
 // CreateInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/create using the authenticated connection.
@@ -7662,6 +8871,27 @@ func (c *Connection) ListInventoryWriteoffDocumentsV2(ctx context.Context, reque
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v2/writeoff_document/list", resp.StatusCode())
+}
+
+// RestoreInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/restore using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) RestoreInventoryWriteoffDocumentV2(ctx context.Context, request InventoryV2WriteoffDocumentRestoreRequest, timeoutSeconds *int) (*WriteoffDocumentSaveResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2WriteoffDocumentRestoreWithResponse(ctx, &InventoryV2WriteoffDocumentRestoreParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/writeoff_document/restore", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/writeoff_document/restore", resp.StatusCode())
 }
 
 // UpdateInventoryWriteoffDocumentV2 sends POST /api/inventory/v2/writeoff_document/update using the authenticated connection.
@@ -9241,27 +10471,6 @@ func (c *Connection) ListPlatformEventsMetadatasV1(ctx context.Context, request 
 	return nil, unexpectedStatus("POST /api/platform/v1/events/metadata/list", resp.StatusCode())
 }
 
-// ListPricingPriceListsV1 sends POST /api/pricing/v1/price-list/list using the authenticated connection.
-// A nil timeoutSeconds uses the default server timeout of 15 seconds.
-func (c *Connection) ListPricingPriceListsV1(ctx context.Context, request PricingV1PriceListListRequest, timeoutSeconds *int) (*PriceListDeltaResponse, error) {
-	seconds, err := requestTimeout(timeoutSeconds)
-	if err != nil {
-		return nil, err
-	}
-	resp, err := c.PricingV1PriceListListWithResponse(ctx, &PricingV1PriceListListParams{Timeout: &seconds}, request)
-	if err != nil {
-		return nil, err
-	}
-	switch resp.StatusCode() {
-	case 200:
-		if resp.JSON200 == nil {
-			return nil, responseError("POST /api/pricing/v1/price-list/list", 200)
-		}
-		return resp.JSON200, nil
-	}
-	return nil, unexpectedStatus("POST /api/pricing/v1/price-list/list", resp.StatusCode())
-}
-
 // CreatePurchasingOrdersV1 sends POST /api/purchasing/v1/orders/create using the authenticated connection.
 func (c *Connection) CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateRequest) (*OrdersCreateOrderResponse, error) {
 	resp, err := c.PurchasingV1OrdersCreateWithResponse(ctx, request)
@@ -9717,6 +10926,8 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/1/webhooks/update_settings":                                      {},
 	"POST /api/2/menu":                                                          {},
 	"POST /api/2/menu/by_id":                                                    {},
+	"POST /api/business_hours_and_mapping/v2/allowed":                           {},
+	"POST /api/business_hours_and_mapping/v2/list":                              {},
 	"POST /api/employees/v1/attendance-type/list":                               {},
 	"POST /api/employees/v1/attendance/availability/list":                       {},
 	"POST /api/employees/v1/attendance/create":                                  {},
@@ -9731,6 +10942,11 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/employees/v1/employee/update":                                    {},
 	"POST /api/employees/v1/positions/get":                                      {},
 	"POST /api/employees/v1/positions/list":                                     {},
+	"POST /api/employees/v1/reports/personal":                                   {},
+	"POST /api/employees/v1/reports/transaction_totals":                         {},
+	"POST /api/employees/v1/salary/get":                                         {},
+	"POST /api/employees/v1/salary/list":                                        {},
+	"POST /api/employees/v1/salary/set":                                         {},
 	"POST /api/employees/v1/schedule/create":                                    {},
 	"POST /api/employees/v1/schedule/delete":                                    {},
 	"POST /api/employees/v1/schedule/list":                                      {},
@@ -9839,6 +11055,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v1/outgoing_invoice/update":                            {},
 	"POST /api/inventory/v1/payment_types/get":                                  {},
 	"POST /api/inventory/v1/payment_types/list":                                 {},
+	"POST /api/inventory/v1/price-list/list":                                    {},
 	"POST /api/inventory/v1/production_document/cancel":                         {},
 	"POST /api/inventory/v1/production_document/create":                         {},
 	"POST /api/inventory/v1/production_document/get":                            {},
@@ -9882,37 +11099,87 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v2/disassemble_document/delete":                        {},
 	"POST /api/inventory/v2/disassemble_document/get":                           {},
 	"POST /api/inventory/v2/disassemble_document/list":                          {},
+	"POST /api/inventory/v2/disassemble_document/restore":                       {},
 	"POST /api/inventory/v2/disassemble_document/update":                        {},
+	"POST /api/inventory/v2/incoming_inventory/create":                          {},
 	"POST /api/inventory/v2/incoming_inventory/delete":                          {},
+	"POST /api/inventory/v2/incoming_inventory/get":                             {},
 	"POST /api/inventory/v2/incoming_inventory/list":                            {},
+	"POST /api/inventory/v2/incoming_inventory/post":                            {},
+	"POST /api/inventory/v2/incoming_inventory/restore":                         {},
+	"POST /api/inventory/v2/incoming_inventory/unpost":                          {},
+	"POST /api/inventory/v2/incoming_inventory/update":                          {},
+	"POST /api/inventory/v2/incoming_invoice/create":                            {},
 	"POST /api/inventory/v2/incoming_invoice/delete":                            {},
+	"POST /api/inventory/v2/incoming_invoice/get":                               {},
+	"POST /api/inventory/v2/incoming_invoice/list":                              {},
+	"POST /api/inventory/v2/incoming_invoice/modify/add_payment":                {},
+	"POST /api/inventory/v2/incoming_invoice/patch/set_payment_date":            {},
+	"POST /api/inventory/v2/incoming_invoice/post":                              {},
+	"POST /api/inventory/v2/incoming_invoice/restore":                           {},
+	"POST /api/inventory/v2/incoming_invoice/unpost":                            {},
+	"POST /api/inventory/v2/incoming_invoice/update":                            {},
+	"POST /api/inventory/v2/incoming_returned_invoice/create":                   {},
 	"POST /api/inventory/v2/incoming_returned_invoice/delete":                   {},
+	"POST /api/inventory/v2/incoming_returned_invoice/get":                      {},
+	"POST /api/inventory/v2/incoming_returned_invoice/list":                     {},
+	"POST /api/inventory/v2/incoming_returned_invoice/post":                     {},
+	"POST /api/inventory/v2/incoming_returned_invoice/restore":                  {},
+	"POST /api/inventory/v2/incoming_returned_invoice/unpost":                   {},
+	"POST /api/inventory/v2/incoming_returned_invoice/update":                   {},
 	"POST /api/inventory/v2/internal_transfer/create":                           {},
 	"POST /api/inventory/v2/internal_transfer/delete":                           {},
 	"POST /api/inventory/v2/internal_transfer/get":                              {},
 	"POST /api/inventory/v2/internal_transfer/list":                             {},
+	"POST /api/inventory/v2/internal_transfer/restore":                          {},
 	"POST /api/inventory/v2/internal_transfer/update":                           {},
 	"POST /api/inventory/v2/organizations/tree":                                 {},
+	"POST /api/inventory/v2/outgoing_invoice/create":                            {},
 	"POST /api/inventory/v2/outgoing_invoice/delete":                            {},
+	"POST /api/inventory/v2/outgoing_invoice/get":                               {},
+	"POST /api/inventory/v2/outgoing_invoice/list":                              {},
+	"POST /api/inventory/v2/outgoing_invoice/modify/add_payment":                {},
+	"POST /api/inventory/v2/outgoing_invoice/patch/set_payment_date":            {},
+	"POST /api/inventory/v2/outgoing_invoice/post":                              {},
+	"POST /api/inventory/v2/outgoing_invoice/restore":                           {},
+	"POST /api/inventory/v2/outgoing_invoice/unpost":                            {},
+	"POST /api/inventory/v2/outgoing_invoice/update":                            {},
 	"POST /api/inventory/v2/production_document/create":                         {},
 	"POST /api/inventory/v2/production_document/delete":                         {},
 	"POST /api/inventory/v2/production_document/get":                            {},
 	"POST /api/inventory/v2/production_document/list":                           {},
+	"POST /api/inventory/v2/production_document/restore":                        {},
 	"POST /api/inventory/v2/production_document/update":                         {},
+	"POST /api/inventory/v2/returned_invoice/create":                            {},
 	"POST /api/inventory/v2/returned_invoice/delete":                            {},
+	"POST /api/inventory/v2/returned_invoice/get":                               {},
+	"POST /api/inventory/v2/returned_invoice/list":                              {},
+	"POST /api/inventory/v2/returned_invoice/post":                              {},
+	"POST /api/inventory/v2/returned_invoice/restore":                           {},
+	"POST /api/inventory/v2/returned_invoice/unpost":                            {},
+	"POST /api/inventory/v2/returned_invoice/update":                            {},
+	"POST /api/inventory/v2/sales_document/create":                              {},
 	"POST /api/inventory/v2/sales_document/delete":                              {},
+	"POST /api/inventory/v2/sales_document/get":                                 {},
+	"POST /api/inventory/v2/sales_document/list":                                {},
+	"POST /api/inventory/v2/sales_document/post":                                {},
+	"POST /api/inventory/v2/sales_document/restore":                             {},
+	"POST /api/inventory/v2/sales_document/unpost":                              {},
+	"POST /api/inventory/v2/sales_document/update":                              {},
 	"POST /api/inventory/v2/storages/list":                                      {},
-	"POST /api/inventory/v2/substitution_record/create":                         {},
-	"POST /api/inventory/v2/substitution_record/delete":                         {},
-	"POST /api/inventory/v2/substitution_record/get":                            {},
-	"POST /api/inventory/v2/substitution_record/list":                           {},
-	"POST /api/inventory/v2/substitution_record/post":                           {},
-	"POST /api/inventory/v2/substitution_record/unpost":                         {},
-	"POST /api/inventory/v2/substitution_record/update":                         {},
+	"POST /api/inventory/v2/transformation_document/create":                     {},
+	"POST /api/inventory/v2/transformation_document/delete":                     {},
+	"POST /api/inventory/v2/transformation_document/get":                        {},
+	"POST /api/inventory/v2/transformation_document/list":                       {},
+	"POST /api/inventory/v2/transformation_document/post":                       {},
+	"POST /api/inventory/v2/transformation_document/restore":                    {},
+	"POST /api/inventory/v2/transformation_document/unpost":                     {},
+	"POST /api/inventory/v2/transformation_document/update":                     {},
 	"POST /api/inventory/v2/writeoff_document/create":                           {},
 	"POST /api/inventory/v2/writeoff_document/delete":                           {},
 	"POST /api/inventory/v2/writeoff_document/get":                              {},
 	"POST /api/inventory/v2/writeoff_document/list":                             {},
+	"POST /api/inventory/v2/writeoff_document/restore":                          {},
 	"POST /api/inventory/v2/writeoff_document/update":                           {},
 	"POST /api/licenses/v2/list":                                                {},
 	"POST /api/menu/v3/by_id":                                                   {},
@@ -9986,7 +11253,6 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/nomenclature/v3/assembly-chart/update":                           {},
 	"POST /api/platform/v1/events/list":                                         {},
 	"POST /api/platform/v1/events/metadata/list":                                {},
-	"POST /api/pricing/v1/price-list/list":                                      {},
 	"POST /api/purchasing/v1/orders/create":                                     {},
 	"POST /api/purchasing/v1/orders/get":                                        {},
 	"POST /api/purchasing/v1/orders/list":                                       {},

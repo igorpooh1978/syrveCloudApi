@@ -17,7 +17,7 @@
 | <a name="index-getstoplistsclearv1"></a> `POST /api/1/stop_lists/clear` | [`GetStopListsClearV1`](#getstoplistsclearv1) | [`*V1StopListsClearRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-clearstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#getstoplistsclearv1-http-200) — Fields `correlationId` | [400](#getstoplistsclearv1-http-400), [401](#getstoplistsclearv1-http-401), [408](#getstoplistsclearv1-http-408), [500](#getstoplistsclearv1-http-500) |
 | <a name="index-removestoplistsv1"></a> `POST /api/1/stop_lists/remove` | [`RemoveStopListsV1`](#removestoplistsv1) | [`*V1StopListsRemoveRequest`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-removeproductsfromstoplistrequest) | [`*ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [200](#removestoplistsv1-http-200) — Fields `correlationId` | [400](#removestoplistsv1-http-400), [401](#removestoplistsv1-http-401), [408](#removestoplistsv1-http-408), [500](#removestoplistsv1-http-500) |
 | <a name="index-listexternalmenusv2"></a> `POST /api/2/menu` | [`ListExternalMenusV2`](#listexternalmenusv2) | No body | [`*ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [200](#listexternalmenusv2-http-200) — External menus in `externalMenus` and price categories in `priceCategories` | [400](#listexternalmenusv2-http-400), [401](#listexternalmenusv2-http-401), [408](#listexternalmenusv2-http-408), [500](#listexternalmenusv2-http-500) |
-| <a name="index-getexternalmenubyidv2"></a> `POST /api/2/menu/by_id` | [`GetExternalMenuByIDV2`](#getexternalmenubyidv2) | [`*V2MenuByIdRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) | [200](#getexternalmenubyidv2-http-200) — JSON structure depends on the response variant | [400](#getexternalmenubyidv2-http-400), [401](#getexternalmenubyidv2-http-401), [402](#getexternalmenubyidv2-http-402), [408](#getexternalmenubyidv2-http-408), [500](#getexternalmenubyidv2-http-500) |
+| <a name="index-getexternalmenubyidv2"></a> `POST /api/2/menu/by_id` | [`GetExternalMenuByIDV2`](#getexternalmenubyidv2) | [`*V2MenuByIdRequest`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menurequest) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L26251) | [200](#getexternalmenubyidv2-http-200) — JSON structure depends on the response variant | [400](#getexternalmenubyidv2-http-400), [401](#getexternalmenubyidv2-http-401), [402](#getexternalmenubyidv2-http-402), [408](#getexternalmenubyidv2-http-408), [500](#getexternalmenubyidv2-http-500) |
 | <a name="index-getmenubyidv3"></a> `POST /api/menu/v3/by_id` | [`GetMenuByIDV3`](#getmenubyidv3) | [`*MenuV3ByIdRequest`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menurequestv3) | [`*ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [200](#getmenubyidv3-http-200) — Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more | [400](#getmenubyidv3-http-400), [401](#getmenubyidv3-http-401), [408](#getmenubyidv3-http-408), [500](#getmenubyidv3-http-500) |
 
 ## GetComboV1
@@ -40,7 +40,7 @@ GetComboV1(ctx context.Context, request *V1ComboRequest, timeoutSeconds *int) (*
 
 ### Request body
 
-Pass a [`*V1ComboRequest`](../../models.gen.go#L2823) as `request`.
+Pass a [`*V1ComboRequest`](../../models.gen.go#L3099) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -79,7 +79,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getcombov1-http-200) | Fields `Warnings`, `comboCategories`, `comboSpecifications` | [`IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1848) |
+| [200 OK](#getcombov1-http-200) | Fields `Warnings`, `comboCategories`, `comboSpecifications` | [`IikoNetLoyaltyResultGetCombosInfoResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-getcombosinforesponse) | [`*IikoNetLoyaltyResultGetCombosInfoResponse`](../../models.gen.go#L1938) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getcombov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getcombov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getcombov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -124,7 +124,7 @@ CalculateComboV1(ctx context.Context, request *V1ComboCalculateRequest, timeoutS
 
 ### Request body
 
-Pass a [`*V1ComboCalculateRequest`](../../models.gen.go#L2820) as `request`.
+Pass a [`*V1ComboCalculateRequest`](../../models.gen.go#L3096) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -169,7 +169,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculatecombov1-http-200) | Fields `incorrectlyFilledGroups`, `price` | [`IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1800) |
+| [200 OK](#calculatecombov1-http-200) | Fields `incorrectlyFilledGroups`, `price` | [`IikoNetLoyaltyResultCalculateComboPriceResponse`](models-iikonet.md#iikonet-service-contracts-api-iikotransport-loyaltyresult-calculatecombopriceresponse) | [`*IikoNetLoyaltyResultCalculateComboPriceResponse`](../../models.gen.go#L1890) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculatecombov1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculatecombov1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="calculatecombov1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -213,7 +213,7 @@ GetNomenclatureV1(ctx context.Context, request *V1NomenclatureRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V1NomenclatureRequest`](../../models.gen.go#L3060) as `request`.
+Pass a [`*V1NomenclatureRequest`](../../models.gen.go#L3336) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -252,7 +252,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclaturev1-http-200) | Fields `groups`, `productCategories`, `products` and 1 more | [`ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [`*ContractsNomenclatureNomenclatureResponse`](../../models.gen.go#L849) |
+| [200 OK](#getnomenclaturev1-http-200) | Fields `groups`, `productCategories`, `products` and 1 more | [`ContractsNomenclatureNomenclatureResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-nomenclatureresponse) | [`*ContractsNomenclatureNomenclatureResponse`](../../models.gen.go#L924) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclaturev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclaturev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getnomenclaturev1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -337,7 +337,7 @@ GetStopListsV1(ctx context.Context, request *V1StopListsRequest, timeoutSeconds 
 
 ### Request body
 
-Pass a [`*V1StopListsRequest`](../../models.gen.go#L3168) as `request`.
+Pass a [`*V1StopListsRequest`](../../models.gen.go#L3444) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -379,7 +379,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstoplistsv1-http-200) | List in `terminalGroupStopLists` | [`ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [`*ContractsStopListsStopListsResponse`](../../models.gen.go#L1212) |
+| [200 OK](#getstoplistsv1-http-200) | List in `terminalGroupStopLists` | [`ContractsStopListsStopListsResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-stoplistsresponse) | [`*ContractsStopListsStopListsResponse`](../../models.gen.go#L1287) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -395,7 +395,7 @@ List in `terminalGroupStopLists`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -440,7 +440,7 @@ AddStopListsV1(ctx context.Context, request *V1StopListsAddRequest, timeoutSecon
 
 ### Request body
 
-Pass a [`*V1StopListsAddRequest`](../../models.gen.go#L3156) as `request`.
+Pass a [`*V1StopListsAddRequest`](../../models.gen.go#L3432) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -487,7 +487,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#addstoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#addstoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="addstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="addstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="addstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -532,7 +532,7 @@ CheckStopListsV1(ctx context.Context, request *V1StopListsCheckRequest, timeoutS
 
 ### Request body
 
-Pass a [`*V1StopListsCheckRequest`](../../models.gen.go#L3159) as `request`.
+Pass a [`*V1StopListsCheckRequest`](../../models.gen.go#L3435) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -579,7 +579,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#checkstoplistsv1-http-200) | List in `rejectedItems` | [`ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [`*ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1194) |
+| [200 OK](#checkstoplistsv1-http-200) | List in `rejectedItems` | [`ContractsStopListsCheckStopListResponse`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-checkstoplistresponse) | [`*ContractsStopListsCheckStopListResponse`](../../models.gen.go#L1269) |
 | [400 Bad Request](../errors.md#http-400) | <a name="checkstoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="checkstoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="checkstoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -625,7 +625,7 @@ GetStopListsClearV1(ctx context.Context, request *V1StopListsClearRequest, timeo
 
 ### Request body
 
-Pass a [`*V1StopListsClearRequest`](../../models.gen.go#L3162) as `request`.
+Pass a [`*V1StopListsClearRequest`](../../models.gen.go#L3438) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -665,7 +665,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getstoplistsclearv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#getstoplistsclearv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getstoplistsclearv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getstoplistsclearv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getstoplistsclearv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -710,7 +710,7 @@ RemoveStopListsV1(ctx context.Context, request *V1StopListsRemoveRequest, timeou
 
 ### Request body
 
-Pass a [`*V1StopListsRemoveRequest`](../../models.gen.go#L3165) as `request`.
+Pass a [`*V1StopListsRemoveRequest`](../../models.gen.go#L3441) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -756,7 +756,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#removestoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L141) |
+| [200 OK](#removestoplistsv1-http-200) | Fields `correlationId` | [`ContractsCommonCorrelationIdResponse`](models-common.md#iikotransport-publicapi-contracts-common-correlationidresponse) | [`*ContractsCommonCorrelationIdResponse`](../../models.gen.go#L147) |
 | [400 Bad Request](../errors.md#http-400) | <a name="removestoplistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="removestoplistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="removestoplistsv1-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -813,7 +813,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listexternalmenusv2-http-200) | External menus in `externalMenus` and price categories in `priceCategories` | [`ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [`*ContractsNomenclatureMenusDataResponse`](../../models.gen.go#L843) |
+| [200 OK](#listexternalmenusv2-http-200) | External menus in `externalMenus` and price categories in `priceCategories` | [`ContractsNomenclatureMenusDataResponse`](models-nomenclature.md#iikotransport-publicapi-contracts-nomenclature-menusdataresponse) | [`*ContractsNomenclatureMenusDataResponse`](../../models.gen.go#L918) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listexternalmenusv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listexternalmenusv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="listexternalmenusv2-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -860,7 +860,7 @@ GetExternalMenuByIDV2(ctx context.Context, request *V2MenuByIdRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V2MenuByIdRequest`](../../models.gen.go#L3195) as `request`.
+Pass a [`*V2MenuByIdRequest`](../../models.gen.go#L3471) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -907,7 +907,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getexternalmenubyidv2-http-200) | JSON structure depends on the response variant | `oneOf` ([`ExternalMenuV2`](models-external.md#externalmenuv2), [`ExternalMenuV3`](models-external.md#externalmenuv3), [`ExternalMenuV4`](models-external.md#externalmenuv4)) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L25507) |
+| [200 OK](#getexternalmenubyidv2-http-200) | JSON structure depends on the response variant | `oneOf` ([`ExternalMenuV2`](models-external.md#externalmenuv2), [`ExternalMenuV3`](models-external.md#externalmenuv3), [`ExternalMenuV4`](models-external.md#externalmenuv4)) | [`*V2MenuById200JSONResponseBody`](../../api.gen.go#L26251) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getexternalmenubyidv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getexternalmenubyidv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [402 Payment Required](../errors.md#http-402) | <a name="getexternalmenubyidv2-http-402"></a> Access is restricted. Check the error code, API key, and license. | `object` | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -989,7 +989,7 @@ GetMenuByIDV3(ctx context.Context, request *MenuV3ByIdRequest, timeoutSeconds *i
 
 ### Request body
 
-Pass a [`*MenuV3ByIdRequest`](../../models.gen.go#L2424) as `request`.
+Pass a [`*MenuV3ByIdRequest`](../../models.gen.go#L2667) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1030,7 +1030,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getmenubyidv3-http-200) | Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more | [`ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [`*ContractsNomenclatureV3MenuV3`](../../models.gen.go#L921) |
+| [200 OK](#getmenubyidv3-http-200) | Fields `allergenGroups`, `buttonImageUrl`, `customerTagGroups` and 10 more | [`ContractsNomenclatureV3MenuV3`](models-nomenclaturev3.md#iikotransport-publicapi-contracts-nomenclaturev3-menuv3) | [`*ContractsNomenclatureV3MenuV3`](../../models.gen.go#L996) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getmenubyidv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getmenubyidv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [408 Request Timeout](../errors.md#http-408) | <a name="getmenubyidv3-http-408"></a> The server ran out of time while processing the request. | [`ContractsErrorsErrorResponse`](models-errors.md#iikotransport-publicapi-contracts-errors-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

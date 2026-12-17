@@ -6,7 +6,7 @@
 
 ## iikotransport-publicapi-contracts-notifications-deliveryattentionnotificationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.DeliveryAttentionNotificationRequest`. Go [`ContractsNotificationsDeliveryAttentionNotificationRequest`](../../models.gen.go#L978).
+OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.DeliveryAttentionNotificationRequest`. Go [`ContractsNotificationsDeliveryAttentionNotificationRequest`](../../models.gen.go#L1053).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.DeliveryAttentionNotifi
 
 ## iikotransport-publicapi-contracts-notifications-externalcourierarrivednotificationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierArrivedNotificationRequest`. Go [`ContractsNotificationsExternalCourierArrivedNotificationRequest`](../../models.gen.go#L981).
+OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierArrivedNotificationRequest`. Go [`ContractsNotificationsExternalCourierArrivedNotificationRequest`](../../models.gen.go#L1056).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierArrivedN
 
 ## iikotransport-publicapi-contracts-notifications-externalcourierassignednotificationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierAssignedNotificationRequest`. Go [`ContractsNotificationsExternalCourierAssignedNotificationRequest`](../../models.gen.go#L984).
+OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierAssignedNotificationRequest`. Go [`ContractsNotificationsExternalCourierAssignedNotificationRequest`](../../models.gen.go#L1059).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.ExternalCourierAssigned
 
 ## iikotransport-publicapi-contracts-notifications-orderattentionnotificationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.OrderAttentionNotificationRequest`. Go [`ContractsNotificationsOrderAttentionNotificationRequest`](../../models.gen.go#L987).
+OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.OrderAttentionNotificationRequest`. Go [`ContractsNotificationsOrderAttentionNotificationRequest`](../../models.gen.go#L1062).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -55,7 +55,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.OrderAttentionNotificat
 
 ## iikotransport-publicapi-contracts-notifications-sendnotificationrequest
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.SendNotificationRequest`. Go [`ContractsNotificationsSendNotificationRequest`](../../models.gen.go#L990).
+OpenAPI `iikoTransport.PublicApi.Contracts.Notifications.SendNotificationRequest`. Go [`ContractsNotificationsSendNotificationRequest`](../../models.gen.go#L1065).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
