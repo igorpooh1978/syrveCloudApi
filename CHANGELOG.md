@@ -1,25 +1,35 @@
 # Changelog
 
-## Unreleased
+## v0.3.0
 
 ### Added
 
-- Typed methods and English references for 65 Syrve Cloud EU operations covering business hours, employee reports and salaries, and inventory. The SDK now covers 477 operations.
-- Page iteration and full-list collection for [employee salaries](docs/reference/employees-salary.md#listemployeessalariesv1), with a default page size of 50, a maximum of 1,000, and retry after HTTP 429 at the same offset.
+- Typed methods and English references for 65 Syrve Cloud EU operations. These cover business hours and delivery mapping, employee personal and transaction totals reports, employee salaries, and inventory documents. The SDK now covers 477 operations.
+- `IterEmployeesSalariesV1Pages` and `ListAllEmployeesSalariesV1` for employee salary lists. The default page size is 50 and the maximum is 1,000. After HTTP 429 the iterator follows `Retry-After` and retries the same offset. [`ListEmployeesSalariesV1`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/employees-salary.md#listemployeessalariesv1)
 
 ### Changed
 
-- Fifteen inventory update operations now document HTTP 409 when a document is outside draft status. Unpost the document before editing it where the operation supports that workflow.
-- Regenerated 23 affected schema entries, including sales document ingredient fields, delivery and schedule models, and response wrappers. Existing Go aliases and published wrapper documentation anchors still resolve.
+- Fifteen inventory update operations now document HTTP 409 when a document is outside draft status. The SDK returns an `*APIError` with that status. Unpost the document before editing where the operation supports that workflow.
+- Updated 23 existing OpenAPI schemas, including optional ingredient details for sales documents, delivery and schedule models, and response wrappers. Published Go type aliases and wrapper documentation anchors still resolve.
 
 ### Deprecated
 
-- The retained Go request aliases for the moved routes below are deprecated in favor of their current names. The upstream OpenAPI adds no new route deprecations.
+- The Go request type aliases for the moved routes below are deprecated. Use the request types documented on the replacement pages. Syrve added no new route deprecations.
 
 ### Removed
 
-- Syrve removed seven v2 substitution-record routes. Replace calls to those SDK methods with the corresponding [v2 transformation document methods](docs/reference/inventory-substitutionrecords.md#operation-table).
-- Syrve moved the v1 price delta route from pricing to inventory. Use [`ListInventoryPriceListsV1`](docs/reference/inventory-pricelist.md#listinventorypricelistsv1).
+Syrve removed seven v2 substitution-record routes and moved the v1 price delta route from pricing to inventory. Update calls to the eight former SDK methods using the replacements below.
+
+| Former SDK method | Replacement |
+| --- | --- |
+| `CreateInventorySubstitutionRecordV2` | [`CreateInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#createinventorytransformationdocumentv2) |
+| `DeleteInventorySubstitutionRecordV2` | [`DeleteInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#deleteinventorytransformationdocumentv2) |
+| `GetInventorySubstitutionRecordV2` | [`GetInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#getinventorytransformationdocumentv2) |
+| `ListInventorySubstitutionRecordsV2` | [`ListInventoryTransformationDocumentsV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#listinventorytransformationdocumentsv2) |
+| `PostInventorySubstitutionRecordV2` | [`PostInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#postinventorytransformationdocumentv2) |
+| `UnpostInventorySubstitutionRecordV2` | [`UnpostInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#unpostinventorytransformationdocumentv2) |
+| `UpdateInventorySubstitutionRecordV2` | [`UpdateInventoryTransformationDocumentV2`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-transformationdocument.md#updateinventorytransformationdocumentv2) |
+| `ListPricingPriceListsV1` | [`ListInventoryPriceListsV1`](https://github.com/igorpooh1978/syrveCloudApi/blob/v0.3.0/docs/reference/inventory-pricelist.md#listinventorypricelistsv1) |
 
 ## v0.2.0
 
