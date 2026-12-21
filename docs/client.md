@@ -64,6 +64,24 @@ Use `conn.AccessToken(ctx)` if an external consumer needs a copy of the token an
 
 Find the typed method in the [operation index](operations.md). Its entry documents the request, response, timeout, and response conditions. Check the returned error before using the success value. Use the generated wire client when you need the underlying HTTP status, headers, or response envelope.
 
+### RMS protocol version
+
+Some finance operations document the optional `X-Resto-Protocol-Version` header for older RMS versions. Use the version required by your RMS. Syrve documents `6.3.1136.0` as its minimum. Set the header with the authenticated wire method on the same connection. The convenience methods continue to accept a timeout in seconds.
+
+~~~go
+version := "6.3.1136.0"
+resp, err := conn.FinanceV1AccountListWithResponse(ctx, &syrvecloud.FinanceV1AccountListParams{
+    Timeout: new(15),
+    XRestoProtocolVersion: &version,
+}, request)
+if err != nil {
+    return err
+}
+accounts := resp.JSON200
+~~~
+
+[Account list signature and request](reference/finance-account.md#listfinanceaccountsv1)
+
 ## Errors and retries
 
 Typed requests can be replayed. On HTTP 401 from a protected operation, the SDK exchanges credentials for a new token, saves it, and retries the request once. A second 401 is returned as `*APIError`. A streaming body without `GetBody` cannot be replayed. For a state-changing operation with an uncertain result, check the operation's state before resubmitting. [Error handling](errors.md)

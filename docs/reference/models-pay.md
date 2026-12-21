@@ -6,7 +6,7 @@
 
 ## payinouttype
 
-OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10776).
+OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10878).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `PayInOutType`. Go [`PayInOutType`](../../api.gen.go#L10776).
 
 ## payinouttypelistrequest
 
-OpenAPI `PayInOutTypeListRequest`. Go [`PayInOutTypeListRequest`](../../api.gen.go#L10791).
+OpenAPI `PayInOutTypeListRequest`. Go [`PayInOutTypeListRequest`](../../api.gen.go#L10893).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## payinouttypelistresponse
 
-OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.gen.go#L10803).
+OpenAPI `PayInOutTypeListResponse`. Go [`PayInOutTypeListResponse`](../../api.gen.go#L10905).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Used by
 
 ## payoutgoinginvoicerequest
 
-OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.gen.go#L10818).
+OpenAPI `PayOutgoingInvoiceRequest`. Go [`PayOutgoingInvoiceRequest`](../../api.gen.go#L10920).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Used by
 
 ## payrequest
 
-OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10839).
+OpenAPI `PayRequest`. Go [`PayRequest`](../../api.gen.go#L10941).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

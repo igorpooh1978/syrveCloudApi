@@ -6,7 +6,7 @@
 
 ## jurperson
 
-OpenAPI `JurPerson`. Go [`JurPerson`](../../api.gen.go#L7716).
+OpenAPI `JurPerson`. Go [`JurPerson`](../../api.gen.go#L7821).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Used by
 
 ## jurpersonv2
 
-OpenAPI `JurPersonV2`. Go [`JurPersonV2`](../../api.gen.go#L7743).
+OpenAPI `JurPersonV2`. Go [`JurPersonV2`](../../api.gen.go#L7848).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

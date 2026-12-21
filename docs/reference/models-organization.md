@@ -6,13 +6,14 @@
 
 ## organization
 
-OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L10098).
+OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L10194).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `children` | Child records under this entry. | array of [`Organization`](models-organization.md#organization) | optional | — |
 | `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
 | `crmId` | ID of `crm`. | `integer` | optional | — |
+| `departmentId` | ID of department. | `string` | optional | — |
 | `iikoUid` | See the OpenAPI schema description for details. | `string` | optional | — |
 | `isCloud` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `name` | Display name of the record. | `string` | optional | — |
@@ -24,7 +25,7 @@ OpenAPI `Organization`. Go [`Organization`](../../api.gen.go#L10098).
 
 ## organizationrequest
 
-OpenAPI `OrganizationRequest`. Go [`OrganizationRequest`](../../api.gen.go#L10134).
+OpenAPI `OrganizationRequest`. Go [`OrganizationRequest`](../../api.gen.go#L10233).
 
 JSON type is `object`.
 
@@ -36,13 +37,14 @@ Used by
 
 ## organizationv2
 
-OpenAPI `OrganizationV2`. Go [`OrganizationV2`](../../api.gen.go#L10137).
+OpenAPI `OrganizationV2`. Go [`OrganizationV2`](../../api.gen.go#L10236).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `children` | Child records under this entry. | array of [`OrganizationV2`](models-organization.md#organizationv2) | optional | — |
 | `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
 | `crmId` | ID of `crm`. | `integer` | optional | — |
+| `departmentId` | ID of department. | `string` | optional | — |
 | `iikoUid` | See the OpenAPI schema description for details. | `string` | optional | — |
 | `isCloud` | See the OpenAPI schema description for details. | `boolean` | optional | — |
 | `name` | Display name of the record. | `string` | optional | — |

@@ -6,7 +6,7 @@
 
 ## listpositionsrequest
 
-OpenAPI `ListPositionsRequest`. Go [`ListPositionsRequest`](../../api.gen.go#L7821).
+OpenAPI `ListPositionsRequest`. Go [`ListPositionsRequest`](../../api.gen.go#L7926).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## listpositionsresponse
 
-OpenAPI `ListPositionsResponse`. Go [`ListPositionsResponse`](../../api.gen.go#L7836).
+OpenAPI `ListPositionsResponse`. Go [`ListPositionsResponse`](../../api.gen.go#L7941).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Used by
 
 ## listrequest
 
-OpenAPI `ListRequest`. Go [`ListRequest`](../../api.gen.go#L7851).
+OpenAPI `ListRequest`. Go [`ListRequest`](../../api.gen.go#L7956).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ Used by
 
 ## listresponse
 
-OpenAPI `ListResponse`. Go [`ListResponse`](../../api.gen.go#L7875).
+OpenAPI `ListResponse`. Go [`ListResponse`](../../api.gen.go#L7980).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

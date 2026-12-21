@@ -6,7 +6,7 @@
 
 ## intervaldto
 
-OpenAPI `IntervalDto`. Go [`IntervalDto`](../../api.gen.go#L7611).
+OpenAPI `IntervalDto`. Go [`IntervalDto`](../../api.gen.go#L7716).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

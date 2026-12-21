@@ -6,7 +6,7 @@
 
 ## setpaymentdateoutgoingrequest
 
-OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](../../api.gen.go#L12613).
+OpenAPI `SetPaymentDateOutgoingRequest`. Go [`SetPaymentDateOutgoingRequest`](../../api.gen.go#L12790).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## setpaymentdateoutgoingresponse
 
-OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](../../api.gen.go#L12625).
+OpenAPI `SetPaymentDateOutgoingResponse`. Go [`SetPaymentDateOutgoingResponse`](../../api.gen.go#L12802).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Used by
 
 ## setpaymentdaterequest
 
-OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L12631).
+OpenAPI `SetPaymentDateRequest`. Go [`SetPaymentDateRequest`](../../api.gen.go#L12808).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## setpaymentdateresponse
 
-OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go#L12643).
+OpenAPI `SetPaymentDateResponse`. Go [`SetPaymentDateResponse`](../../api.gen.go#L12820).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -30,7 +30,7 @@ CalculateInventoryStockOperationsV1(ctx context.Context, request InventoryV1Stoc
 
 ### Request body
 
-Pass a [`InventoryV1StockOperationsCalculateRequest`](../../models.gen.go#L2355) as `request`.
+Pass a [`InventoryV1StockOperationsCalculateRequest`](../../models.gen.go#L2370) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -120,7 +120,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorystockoperationsv1-http-200) | Fields `dateFrom`, `dateTo`, `items` | [`StockOperationsCalculateResponse`](models-stock.md#stockoperationscalculateresponse) | [`*StockOperationsCalculateResponse`](../../api.gen.go#L12892) |
+| [200 OK](#calculateinventorystockoperationsv1-http-200) | Fields `dateFrom`, `dateTo`, `items` | [`StockOperationsCalculateResponse`](models-stock.md#stockoperationscalculateresponse) | [`*StockOperationsCalculateResponse`](../../api.gen.go#L13117) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorystockoperationsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorystockoperationsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="calculateinventorystockoperationsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

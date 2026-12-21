@@ -34,7 +34,7 @@ CreatePurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersCreateRe
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersCreateRequest`](../../models.gen.go#L2931) as `request`.
+Pass a [`PurchasingV1OrdersCreateRequest`](../../models.gen.go#L2952) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createpurchasingordersv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2889) |
+| [200 OK](#createpurchasingordersv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2910) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="createpurchasingordersv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -114,7 +114,7 @@ GetPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersGetRequest)
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersGetRequest`](../../models.gen.go#L2934) as `request`.
+Pass a [`PurchasingV1OrdersGetRequest`](../../models.gen.go#L2955) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -151,7 +151,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingordersv1-http-200) | Fields `actualDeliveryDate`, `childOrderId`, `createdAt` and 24 more | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9861) |
+| [200 OK](#getpurchasingordersv1-http-200) | Fields `actualDeliveryDate`, `childOrderId`, `createdAt` and 24 more | [`Order`](models-order.md#order) | [`*Order`](../../api.gen.go#L9957) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getpurchasingordersv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -221,7 +221,7 @@ ListPurchasingOrdersV1(ctx context.Context, request PurchasingV1OrdersListReques
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersListRequest`](../../models.gen.go#L2937) as `request`.
+Pass a [`PurchasingV1OrdersListRequest`](../../models.gen.go#L2958) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -299,7 +299,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingordersv1-http-200) | List in `orders` | [`OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*OrdersOrderListResponse`](../../models.gen.go#L2901) |
+| [200 OK](#listpurchasingordersv1-http-200) | List in `orders` | [`OrdersOrderListResponse`](models-internal-orders.md#internal-orders-orderlistresponse) | [`*OrdersOrderListResponse`](../../models.gen.go#L2922) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingordersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listpurchasingordersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingordersv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -340,7 +340,7 @@ AddPurchasingOrdersProductsV1(ctx context.Context, request PurchasingV1OrdersPro
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersProductsAddRequest`](../../models.gen.go#L2940) as `request`.
+Pass a [`PurchasingV1OrdersProductsAddRequest`](../../models.gen.go#L2961) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -377,7 +377,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#addpurchasingordersproductsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2889) |
+| [200 OK](#addpurchasingordersproductsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2910) |
 | [400 Bad Request](../errors.md#http-400) | <a name="addpurchasingordersproductsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="addpurchasingordersproductsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="addpurchasingordersproductsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -418,7 +418,7 @@ SelectPurchasingOrdersSupplierV1(ctx context.Context, request PurchasingV1Orders
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersSupplierSelectRequest`](../../models.gen.go#L2943) as `request`.
+Pass a [`PurchasingV1OrdersSupplierSelectRequest`](../../models.gen.go#L2964) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -455,7 +455,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2889) |
+| [200 OK](#selectpurchasingorderssupplierv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2910) |
 | [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingorderssupplierv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingorderssupplierv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingorderssupplierv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -496,7 +496,7 @@ GetPurchasingOrdersTaskStatusV1(ctx context.Context, request PurchasingV1OrdersT
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersTaskStatusRequest`](../../models.gen.go#L2946) as `request`.
+Pass a [`PurchasingV1OrdersTaskStatusRequest`](../../models.gen.go#L2967) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -532,7 +532,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Fields `error`, `order_id`, `status` and 1 more | [`OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*OrdersTaskStatusResponse`](../../models.gen.go#L2919) |
+| [200 OK](#getpurchasingorderstaskstatusv1-http-200) | Fields `error`, `order_id`, `status` and 1 more | [`OrdersTaskStatusResponse`](models-internal-orders.md#internal-orders-taskstatusresponse) | [`*OrdersTaskStatusResponse`](../../models.gen.go#L2940) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingorderstaskstatusv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getpurchasingorderstaskstatusv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingorderstaskstatusv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -576,7 +576,7 @@ SelectPurchasingOrdersUnitsV1(ctx context.Context, request PurchasingV1OrdersUni
 
 ### Request body
 
-Pass a [`PurchasingV1OrdersUnitsSelectRequest`](../../models.gen.go#L2949) as `request`.
+Pass a [`PurchasingV1OrdersUnitsSelectRequest`](../../models.gen.go#L2970) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -613,7 +613,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#selectpurchasingordersunitsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2889) |
+| [200 OK](#selectpurchasingordersunitsv1-http-200) | Fields `taskId` | [`OrdersCreateOrderResponse`](models-internal-orders.md#internal-orders-createorderresponse) | [`*OrdersCreateOrderResponse`](../../models.gen.go#L2910) |
 | [400 Bad Request](../errors.md#http-400) | <a name="selectpurchasingordersunitsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="selectpurchasingordersunitsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="selectpurchasingordersunitsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

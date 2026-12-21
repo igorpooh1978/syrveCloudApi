@@ -6,7 +6,7 @@
 
 ## order
 
-OpenAPI `Order`. Go [`Order`](../../api.gen.go#L9861).
+OpenAPI `Order`. Go [`Order`](../../api.gen.go#L9957).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Used by
 
 ## ordercontents
 
-OpenAPI `OrderContents`. Go [`OrderContents`](../../api.gen.go#L9945).
+OpenAPI `OrderContents`. Go [`OrderContents`](../../api.gen.go#L10041).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ OpenAPI `OrderContents`. Go [`OrderContents`](../../api.gen.go#L9945).
 
 ## orderhistoryitem
 
-OpenAPI `OrderHistoryItem`. Go [`OrderHistoryItem`](../../api.gen.go#L10011).
+OpenAPI `OrderHistoryItem`. Go [`OrderHistoryItem`](../../api.gen.go#L10107).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ OpenAPI `OrderHistoryItem`. Go [`OrderHistoryItem`](../../api.gen.go#L10011).
 
 ## orderitem
 
-OpenAPI `OrderItem`. Go [`OrderItem`](../../api.gen.go#L10026).
+OpenAPI `OrderItem`. Go [`OrderItem`](../../api.gen.go#L10122).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -101,7 +101,7 @@ OpenAPI `OrderItem`. Go [`OrderItem`](../../api.gen.go#L10026).
 
 ## orderitemproduct
 
-OpenAPI `OrderItemProduct`. Go [`OrderItemProduct`](../../api.gen.go#L10062).
+OpenAPI `OrderItemProduct`. Go [`OrderItemProduct`](../../api.gen.go#L10158).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

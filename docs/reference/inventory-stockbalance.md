@@ -8,7 +8,7 @@
 
 | HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
-| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListRequest`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
+| <a name="index-listinventorystockbalancesv1"></a> `POST /api/inventory/v1/stock_balance/list` | [`ListInventoryStockBalancesV1`](#listinventorystockbalancesv1) | [`InventoryV1StockBalanceListRequest`](models-stock.md#stockbalancelistrequest) | [`*StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [200](#listinventorystockbalancesv1-http-200) — Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [400](#listinventorystockbalancesv1-http-400), [401](#listinventorystockbalancesv1-http-401), [403](#listinventorystockbalancesv1-http-403), [404](#listinventorystockbalancesv1-http-404), [429](#listinventorystockbalancesv1-http-429), [500](#listinventorystockbalancesv1-http-500), [502](#listinventorystockbalancesv1-http-502), [504](#listinventorystockbalancesv1-http-504) |
 
 ## ListInventoryStockBalancesV1
 
@@ -30,7 +30,7 @@ ListInventoryStockBalancesV1(ctx context.Context, request InventoryV1StockBalanc
 
 ### Request body
 
-Pass a [`InventoryV1StockBalanceListRequest`](../../models.gen.go#L2352) as `request`.
+Pass a [`InventoryV1StockBalanceListRequest`](../../models.gen.go#L2367) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -39,6 +39,7 @@ The JSON model is [`StockBalanceListRequest`](models-stock.md#stockbalancelistre
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Data for balance / `at`. | `string` | required | — |
+| `excludedDocumentId` | ID of excluded / document. | `string` (`uuid`) | optional | — |
 | `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
@@ -113,10 +114,11 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystockbalancesv1-http-200) | Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12760) |
+| [200 OK](#listinventorystockbalancesv1-http-200) | Fields `balanceAt`, `currencyCode`, `generatedAt` and 2 more | [`StockBalanceListResponse`](models-stock.md#stockbalancelistresponse) | [`*StockBalanceListResponse`](../../api.gen.go#L12985) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorystockbalancesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystockbalancesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listinventorystockbalancesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [404 Not Found](../errors.md#http-404) | <a name="listinventorystockbalancesv1-http-404"></a> The document identified by excludedDocumentId was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystockbalancesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorystockbalancesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorystockbalancesv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -2618,7 +2618,7 @@
         "500",
         "502"
       ],
-      "sha256": "2467241b7d3d8b0ed1f5141feaa591c5ff2fa151dfc5af192065467e7c394132",
+      "sha256": "89afacb43edca2266a7d77d1afb30191f6f218ca5d1ba80cf5ffdf94e8b4b12b",
       "tags": [
         "Finance.AccountPosting"
       ]
@@ -2635,7 +2635,7 @@
         "429",
         "500"
       ],
-      "sha256": "be96893b578a5f4689cd20e80503b7a5c567607cced7b6feb38d28a2b8717bd9",
+      "sha256": "657572f8f7ae5e7b21d69209b3689733f3b92bd6241235df8d47edf32819b681",
       "tags": [
         "Finance.AccountType"
       ]
@@ -2656,7 +2656,7 @@
         "500",
         "502"
       ],
-      "sha256": "5026c9495cfb84328b290250b25f36f188829f6150faed4917f49234129e7629",
+      "sha256": "5161b9726842f92d86c2edf8b2134336f9f38fe85e61eaa619cc266505824b16",
       "tags": [
         "Finance.Account"
       ]
@@ -2677,7 +2677,7 @@
         "500",
         "502"
       ],
-      "sha256": "1fe67f6c966e816dab81a27bb80816c061b794147756750b7981bc1d3f52af34",
+      "sha256": "0f5880ab5c403ac083c2a507437c18bcec89ae8d0f8a8c6d89296bf7cba1a954",
       "tags": [
         "Finance.Account"
       ]
@@ -2696,7 +2696,7 @@
         "500",
         "502"
       ],
-      "sha256": "f8b5014dd986f1516c4ec2cd8bd0cafb9fa5ecc4e4977493c1aee84378b2c829",
+      "sha256": "05d38f7a3a2d732dd126d65aa309dda9c76d60c110f3a46037e65857cc0fabd0",
       "tags": [
         "Finance.Account"
       ]
@@ -2714,7 +2714,7 @@
         "500",
         "502"
       ],
-      "sha256": "fd374eae02e4e82d59e5546b51154076e1815bca3bc08b15d3fdf9682d92fdba",
+      "sha256": "6abf96c3b1aef021b50e01778047717bb8fbb024cd03aff14063b35540b2bf71",
       "tags": [
         "Finance.Account"
       ]
@@ -2735,7 +2735,7 @@
         "500",
         "502"
       ],
-      "sha256": "f5d6a82dc890bfdf2d85c0a1e095698ef1390d7166842a7f09524d052bff8ecd",
+      "sha256": "efeae82105d56e1cd889a32c28b95f0d3e8d65cd6b16734358df874c03616883",
       "tags": [
         "Finance.Account"
       ]
@@ -2756,7 +2756,7 @@
         "500",
         "502"
       ],
-      "sha256": "905abd92460a8304f48720ee427ede866355e52c850497d3fb56625b85728866",
+      "sha256": "5a21d007961487d73954dfbe724398c0c9c7bfe1eb1c30b5d5d562a7ecccecb4",
       "tags": [
         "Finance.Account"
       ]
@@ -2768,7 +2768,7 @@
       "responses": [
         "200"
       ],
-      "sha256": "9129b63e1f8f3d4e4945aee87789725d7f459d2267f30978b597488dddd1815f",
+      "sha256": "2d19791d2f2434c91dff9ebdf77585b5a3373bba8d933b032fe68e82bb0943be",
       "tags": [
         "Finance.AccountTransactions"
       ]
@@ -2787,7 +2787,7 @@
         "500",
         "502"
       ],
-      "sha256": "e680017c3a5e63b84d32093cd6a899e333accd54477656058ea6ef1c22783951",
+      "sha256": "721772e0f1fe5f475305d5e7704829dd60f7dc6bf99ca9ed63aa3ac4b4c96c2b",
       "tags": [
         "Finance.BalanceSheet"
       ]
@@ -2808,7 +2808,7 @@
         "500",
         "502"
       ],
-      "sha256": "063b6aca97bb44dc3b1ace65e3564a43f3fe4fd8dc2b243203a69ec01a40892d",
+      "sha256": "bab6a465834ef7ed190021c6a05680a49ad6ccee1548448b0cef69a9a2841b84",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2829,7 +2829,7 @@
         "500",
         "502"
       ],
-      "sha256": "4b3dcbb529fcbacc9a95253e9a718ea17836db20bfed46d5d948bee242403b72",
+      "sha256": "c41dcb5ba00bfe2c03211d39a8f29867a91b8ba418ae26e94f3cd995235cd64d",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2848,7 +2848,7 @@
         "500",
         "502"
       ],
-      "sha256": "fc71dcea1e1a1f2c10c1ea25504a91ba2f4f36d05970a44db45c4774fb79c891",
+      "sha256": "47263ccdeb63a03a04a209197ba1ae71dd2ed3cd92b81394343b09746eb29cc1",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2866,7 +2866,7 @@
         "500",
         "502"
       ],
-      "sha256": "a233352dff3e2f7da6998c3f40c17c915e44d231c5a6a0956fe62971f97d81ab",
+      "sha256": "b25d3ff549de8c5bbca717b07889f5fadbe1f30b0a578c516f249b63ab095e1e",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2887,7 +2887,7 @@
         "500",
         "502"
       ],
-      "sha256": "57871edbe9ef1ea70544516cb27a58ff8a7346f1c0314cb39960a4fe96c5b711",
+      "sha256": "e493fe18156063af29388445f6623a03004823bd62d2cf44a362b138fd510fdd",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2908,7 +2908,7 @@
         "500",
         "502"
       ],
-      "sha256": "0fb9008194e2d6e336f953a25b57cd9de9ba0b94e2fd40eaf0f3fa88435cf703",
+      "sha256": "56b95e581ab2167c9320a05def7f3e896d4ef2b8241ba6234729f3a2d7a41a33",
       "tags": [
         "Finance.CashFlowCategory"
       ]
@@ -2926,7 +2926,7 @@
         "500",
         "502"
       ],
-      "sha256": "d6cf6a69f69181c6cbb31143618e0443679a9a729070462d43f85a948f0c8b89",
+      "sha256": "447e43d138676224905994f79c16cdead55fbe2360e8a23b086a806e4583cc88",
       "tags": [
         "Finance.ChartOfAccounts"
       ]
@@ -2938,7 +2938,7 @@
       "responses": [
         "200"
       ],
-      "sha256": "f0a3327e235a7b122abff3a33ff3654df5753e9941207ac99b35844152f26179",
+      "sha256": "e705b4ae942266dd05a28c285d53c44ece2ddeedff76f7bf2cfb056a39b9fc22",
       "tags": [
         "Finance.DocumentTransactions"
       ]
@@ -2955,7 +2955,7 @@
         "429",
         "500"
       ],
-      "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
+      "sha256": "bae43f793de6e59afd42d6e5cd1909a8146fcdad33c58e83bd81728e4f358790",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -2972,7 +2972,7 @@
         "429",
         "500"
       ],
-      "sha256": "2f020f01afc69525d69a606719f5db8bf00178415f272ae022d273be2be5776b",
+      "sha256": "eb2dccd3cbcdfa7fb56307b49c7c61031813543940102395debb3b51d4f6dd5a",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -2989,7 +2989,7 @@
         "429",
         "500"
       ],
-      "sha256": "5bdb1438e9d9f94057e57f2d5eb77904ea7acec11c8eff689e898049cfae487a",
+      "sha256": "c86d7e9e14aa5bab6fc0ff637a239feb8873b2fe4c040f9ba730be4575703daa",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -3006,7 +3006,7 @@
         "429",
         "500"
       ],
-      "sha256": "fc334c32f8995f949fb87fcaa6c583e9ff0808c595a7136ab9fe1bdcc45ec775",
+      "sha256": "3269d85a8c452df95cb234aa2fe10343c766263ea2ad47d218a088161bfab103",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -3023,7 +3023,7 @@
         "429",
         "500"
       ],
-      "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
+      "sha256": "bae43f793de6e59afd42d6e5cd1909a8146fcdad33c58e83bd81728e4f358790",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -3040,7 +3040,7 @@
         "429",
         "500"
       ],
-      "sha256": "cd7460e0885ccd0e57119d1c6a3187e7f4f6975c5b9fe4ff9589f68ee2ae82c1",
+      "sha256": "bae43f793de6e59afd42d6e5cd1909a8146fcdad33c58e83bd81728e4f358790",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -3057,7 +3057,7 @@
         "429",
         "500"
       ],
-      "sha256": "4c73aa34e90358691ac97959f63f72ed96661dccd5424269dd5fcc7d9f63873d",
+      "sha256": "e94a9b1659b8039651e0447e0d37c1b1ff920d5e5bf00010f617da31284fa923",
       "tags": [
         "Finance.IncomingService"
       ]
@@ -3074,7 +3074,7 @@
         "429",
         "500"
       ],
-      "sha256": "552086e6df7468a4b844ab45dd38026c4052b378c8b40e7e3c837098c3b6f4b1",
+      "sha256": "4368a647b5a971dac463f8b1593411d0ea1c75d5b23214aeb70538f1c5ddd491",
       "tags": [
         "Finance.Directories"
       ]
@@ -3091,7 +3091,7 @@
         "429",
         "500"
       ],
-      "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
+      "sha256": "2338545cc2042f403da0b05c68eb0d7603968bc0749a6e5cb7fc36625aa0e27b",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3108,7 +3108,7 @@
         "429",
         "500"
       ],
-      "sha256": "33137ee40b61d4766a90ed6c3d3b33b87beb9e44355061fe046ecf5506fa02a6",
+      "sha256": "24022fa69c2215b604bfebdd242cd53cc1a5dc3e3d2f782e264c62a780492706",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3125,7 +3125,7 @@
         "429",
         "500"
       ],
-      "sha256": "b16d2e4d227d590030e0c2107cbc7d6fb0409673cdd4d17b8cd9e1f5bd828b7c",
+      "sha256": "d622402211edb25de18b9d6f6c9fca1e82c98717e8f8c42b3babba0995bf5157",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3142,7 +3142,7 @@
         "429",
         "500"
       ],
-      "sha256": "a2772acf5f7371ca7bd14976437208e644c28b06f03caf2a3da87075927eeb1f",
+      "sha256": "fbbb426724630e98acc09fcfc6c1746b2040bf9f286c3e21427e2907096349a7",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3159,7 +3159,7 @@
         "429",
         "500"
       ],
-      "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
+      "sha256": "2338545cc2042f403da0b05c68eb0d7603968bc0749a6e5cb7fc36625aa0e27b",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3176,7 +3176,7 @@
         "429",
         "500"
       ],
-      "sha256": "a89b897928691aaebd22e5451329868ce6da08646f7684f9d66f9e504ab1ba96",
+      "sha256": "2338545cc2042f403da0b05c68eb0d7603968bc0749a6e5cb7fc36625aa0e27b",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3193,7 +3193,7 @@
         "429",
         "500"
       ],
-      "sha256": "bf33552f85539878e5f0cb4c88d8ff740ba88e34aa397e3b4f7c7e9e0ef1524c",
+      "sha256": "aaab5cb198fb66a5f4acb13a028aabbdea536f3fde5fcbb1fd0d8afdcc9e116e",
       "tags": [
         "Finance.OutgoingService"
       ]
@@ -3210,7 +3210,7 @@
         "429",
         "500"
       ],
-      "sha256": "7fb3c43e5dec6b92ff75a672c048b0fc23fc92a67e50081f12c2b564413c0ecf",
+      "sha256": "f9a97739f0ede29be65331ec4a0957bebc19ce4d70e1b2c7e4536d18bf43fbf3",
       "tags": [
         "Finance.Directories"
       ]
@@ -3294,6 +3294,26 @@
         "500"
       ],
       "sha256": "6e7b6ca28eb0adce42abd7733b77acf1c8deb4db5c7a2785de3753999783713c",
+      "tags": [
+        "Inventory.CostPrices"
+      ]
+    },
+    "POST /api/inventory/v1/costings/sliding_avg/list": {
+      "connection": "ListInventoryCostingsSlidingAvgsV1",
+      "deprecated": false,
+      "go": "InventoryV1CostingsSlidingAvgList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
+      "sha256": "7075cf6bb982aaf11d7dfce838e45128875292aa6af03e03427a61cda98551b8",
       "tags": [
         "Inventory.CostPrices"
       ]
@@ -3458,6 +3478,26 @@
         "Inventory.Counteragents"
       ]
     },
+    "POST /api/inventory/v1/department-un-code/list": {
+      "connection": "ListInventoryDepartmentUnCodesV1",
+      "deprecated": false,
+      "go": "InventoryV1DepartmentUnCodeList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
+      "sha256": "002f3e1c3c74d03f31ccc0293c6f2ae85a8ba557b97bf83b0572cbe0b5b3c80c",
+      "tags": [
+        "Inventory.Organizations"
+      ]
+    },
     "POST /api/inventory/v1/disassemble_document/cancel": {
       "connection": "CancelInventoryDisassembleDocumentV1",
       "deprecated": true,
@@ -3576,6 +3616,26 @@
       "sha256": "1a878cebaf22680120b3a8f105473ceff056986bb54ca614da6f644a5a964524",
       "tags": [
         "Inventory.DisassembleDocument"
+      ]
+    },
+    "POST /api/inventory/v1/hierarchy/get": {
+      "connection": "GetInventoryHierarchyV1",
+      "deprecated": false,
+      "go": "InventoryV1HierarchyGet",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "405",
+        "429",
+        "500",
+        "502",
+        "504"
+      ],
+      "sha256": "bc8520a44a367295ced0eb2ef45cb2f898197a775627547054514b0b544da1dc",
+      "tags": [
+        "Inventory.Organizations"
       ]
     },
     "POST /api/inventory/v1/incoming_inventory/cancel": {
@@ -3773,10 +3833,29 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "f49f203b08d88fde6a104829d6bdd72c5be4a9975133fc86ebd4f1d217cdf145",
+      "sha256": "5a96d5194ddf8fa80cd4a772cae840ee8dd003031e1b16ac64f4c3aa37b94403",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v1/incoming_invoice/modify/cancel_payment": {
+      "connection": "CancelInventoryIncomingInvoiceModifyPaymentV1",
+      "deprecated": false,
+      "go": "InventoryV1IncomingInvoiceModifyCancelPayment",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "65f21a15d817f439b05421f0bddec7e7f79577f7f9e027e8b220461138914678",
       "tags": [
         "Inventory.IncomingInvoices"
       ]
@@ -3790,10 +3869,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "96541427b9c0f71fc7c7176bd3dafe9c6351de31c241e90e3b3bb22c5a1d076c",
+      "sha256": "cf06f7749597e68ff2ca041de388fad915d068111e107729c343a8c182569649",
       "tags": [
         "Inventory.IncomingInvoices"
       ]
@@ -4309,10 +4389,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "3eb0b412c64c0ca3902c52c731194c060438aef714ccffffadd0a3c116d13a2d",
+      "sha256": "ea7d32fe754ed28367b54d1a6ec3833ec29e1d5c34a3cf19096c67798265754e",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -4326,10 +4407,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "9200a7a32b542113c31c68ef3f0929ecd470c037016b8150729e8d67cc4dbc2e",
+      "sha256": "63a3b9eeac43f57f10b621f822a00b2e33c462105b742970668d9e53d6aeaf16",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -4823,12 +4905,13 @@
         "400",
         "401",
         "403",
+        "404",
         "429",
         "500",
         "502",
         "504"
       ],
-      "sha256": "1383bf8194de01cbb78f0d4038f691ece5aa7235c30cf88a8d2e78d2a4959829",
+      "sha256": "f1254da0b5d8aacb9c9e8b2024406b20ecb2503371d2af7fb66ada7a0f5dce77",
       "tags": [
         "Inventory.StockBalance"
       ]
@@ -5420,10 +5503,29 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "f49f203b08d88fde6a104829d6bdd72c5be4a9975133fc86ebd4f1d217cdf145",
+      "sha256": "5a96d5194ddf8fa80cd4a772cae840ee8dd003031e1b16ac64f4c3aa37b94403",
+      "tags": [
+        "Inventory.IncomingInvoices"
+      ]
+    },
+    "POST /api/inventory/v2/incoming_invoice/modify/cancel_payment": {
+      "connection": "CancelInventoryIncomingInvoiceModifyPaymentV2",
+      "deprecated": false,
+      "go": "InventoryV2IncomingInvoiceModifyCancelPayment",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "405",
+        "409",
+        "429",
+        "500"
+      ],
+      "sha256": "65f21a15d817f439b05421f0bddec7e7f79577f7f9e027e8b220461138914678",
       "tags": [
         "Inventory.IncomingInvoices"
       ]
@@ -5437,10 +5539,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "96541427b9c0f71fc7c7176bd3dafe9c6351de31c241e90e3b3bb22c5a1d076c",
+      "sha256": "cf06f7749597e68ff2ca041de388fad915d068111e107729c343a8c182569649",
       "tags": [
         "Inventory.IncomingInvoices"
       ]
@@ -5836,10 +5939,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "3eb0b412c64c0ca3902c52c731194c060438aef714ccffffadd0a3c116d13a2d",
+      "sha256": "ea7d32fe754ed28367b54d1a6ec3833ec29e1d5c34a3cf19096c67798265754e",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -5853,10 +5957,11 @@
         "400",
         "401",
         "405",
+        "409",
         "429",
         "500"
       ],
-      "sha256": "9200a7a32b542113c31c68ef3f0929ecd470c037016b8150729e8d67cc4dbc2e",
+      "sha256": "63a3b9eeac43f57f10b621f822a00b2e33c462105b742970668d9e53d6aeaf16",
       "tags": [
         "Inventory.OutgoingInvoices"
       ]
@@ -7072,6 +7177,23 @@
         "500"
       ],
       "sha256": "fde9e7dd7fcff45f9437bff2d16430f08921d6e28db6bc58cd94dfd9fe711511",
+      "tags": [
+        "Nomenclature.Directories"
+      ]
+    },
+    "POST /api/nomenclature/v1/price-category/list": {
+      "connection": "ListNomenclaturePriceCategoriesV1",
+      "deprecated": false,
+      "go": "NomenclatureV1PriceCategoryList",
+      "responses": [
+        "200",
+        "400",
+        "401",
+        "403",
+        "429",
+        "500"
+      ],
+      "sha256": "69217407cd4d2dcf4ade9306d50480e303fb4e79222632d84aeb5c2e695c6983",
       "tags": [
         "Nomenclature.Directories"
       ]
@@ -8408,6 +8530,20 @@
     "schemas/PlaceTypeListResponse/properties/offset": {
       "minimum": 0
     },
+    "schemas/PriceCategoryListRequest/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PriceCategoryListRequest/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/PriceCategoryListResponse/properties/limit": {
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/PriceCategoryListResponse/properties/offset": {
+      "minimum": 0
+    },
     "schemas/ProducerListRequest/properties/limit": {
       "maximum": 1000,
       "minimum": 1
@@ -8468,6 +8604,15 @@
       "minimum": 1
     },
     "schemas/ScheduleTypeListResponse/properties/offset": {
+      "minimum": 0
+    },
+    "schemas/SlidingAvgCostListRequest/properties/limit": {
+      "default": 50,
+      "maximum": 1000,
+      "minimum": 1
+    },
+    "schemas/SlidingAvgCostListRequest/properties/offset": {
+      "default": 0,
       "minimum": 0
     },
     "schemas/StockBalanceListRequest/properties/limit": {
@@ -8544,7 +8689,7 @@
     }
   },
   "schemas": {
-    "AccountTransactionsListRequest": "0dcf7a5ab441d619389211c143cc88796d712aa3483283ddd6e4610e117ba913",
+    "AccountTransactionsListRequest": "28d71ac689320dc5cb24c6f4d0bdd5afa4832dec298c5c637047695c92e5642e",
     "AccountTransactionsResponse": "cc00c77811daced3bb0d4001979c30d55f6a8182e874ba974e23fb6d57c82f97",
     "AccountType": "5787035c898f8f7419b41613e862758d3185217ee6bfe9f3634970e5ddd567cd",
     "AccountTypeListRequest": "a2c799262a3ce3c19ef5cdd983bf3d12b43ab3c426227091b909dcb7054738c0",
@@ -8552,7 +8697,7 @@
     "AccountingCategoryGetByIDRequest": "e36382ec6abef464816fd2d62cfb88a3995907a5e91763b95fe4cbed24380252",
     "AccountingCategoryListRequest": "ca45dc56793043579a9e2cd71194a2b01d54c296fa8f3017c5ffaf187eb50853",
     "AccountingCategoryListResponse": "f3a86033507be636d9e8b9d65b3d2c8faa9aed8cc8fa54a2ca3c9e23a2f95c84",
-    "AccountingTransactionUserResponse": "e6282123ad4a35f43735112c906be62348ddd840002e06d05345267c86cc81ce",
+    "AccountingTransactionUserResponse": "33bbd13410a9ed98f57e1125a064dc92f802ce5a921e0fdd6b812d8f9e0a699a",
     "AlcoholClass": "12cbc9976d957106c03191cbcd538ba4e947b4b0e2662d2a5e8e3b110a6dc27c",
     "AlcoholClassListRequest": "e7c5638b73ff6d56acfc0352b9f9d26da61af63c5af2b0b5e82c3379bda7c4f4",
     "AlcoholClassListResponse": "48cc0f5682739ecfcb40ac3e25dcef865130d7af47c655daaa2847a07af76102",
@@ -8583,6 +8728,8 @@
     "BarcodeDto": "2e8a1a1ac31212d473b7c559cc263141538ddbc5fef21b9e58ea72aebe6ea296",
     "BarcodeDto2": "c5052aee36bbd1997aa36ac44612799384337d4e6904ce077cd6dd0f39217090",
     "ButtonImageDto": "562b7ddd6b3a6dd3a3bce7d6af20397699ec2ae4077bc35f1e0fe7dd7369291b",
+    "CancelPaymentRequest": "e4440cd156c1c65ea2ba8e406fd119e56c2e35ff3a9e32fe353b75eb26850a9a",
+    "CancelPaymentResponse": "80aa11998a1535c7846183ec3595949efd4730792233f93b9b3f7f4211df15f7",
     "CashRegisterListItem": "82f4ac72988ccd66f7967ca6e4741ed8097a3936122ebc3d0921e4f92f5215fa",
     "CashRegisterListRequest": "2746fae73a9ea51f3718f70264f5f185352eb7a867b8d41bf16e4a349cb3842b",
     "CashRegisterListResponse": "b3eb8c0ba3a80812d118b9b450cfbace8417b4bad427dda7b4bd4050cab70f3a",
@@ -8615,6 +8762,9 @@
     "CustomerTagItem": "f06d2d858884dcd1fb11774493c88d9c4cbc3b3b2c5991c48b849a566d467297",
     "DeleteRequest": "5b1b61cb0d70e5dd07b5faab3612ee016295483d5eb607fb2fe4ede984bfc1f8",
     "DeleteRequestV3": "5b1b61cb0d70e5dd07b5faab3612ee016295483d5eb607fb2fe4ede984bfc1f8",
+    "DepartmentUnCode": "09792c196f7fe40026cc11335d49e03c31308ab28f14f4947cc0bfff558d655a",
+    "DepartmentUnCodeListRequest": "0a5f10f493973be07811a71210b7ac8eddbcafe43e4ca1eea241c7dea86bb0d3",
+    "DepartmentUnCodeListResponse": "f691684c5cbe0f8b8dd7e1c139c94c5af697feb72cd74f83e7b43c548d0b80f0",
     "DisassembleDocumentCreateItem": "121cb37886962622bc80c925c3534b116042718608a0df706e7e09d42dcd539a",
     "DisassembleDocumentCreateRequest": "663cb6371b988922b7f25916ae3df4130ff12f03518fa17836da9a892b6f0633",
     "DisassembleDocumentCreateRequestV2": "82b29ab79242c32aa167a5b9468968dfacb020c660f041cc142f873bd5a3df3f",
@@ -8630,7 +8780,7 @@
     "DiscountTypeListRequest": "d83c96fa0957dbdcbfe7c3a73ffa1fd90703744a23ae08bb61fd148e118aa282",
     "DiscountTypeListResponse": "d8778cffec8b29a85c200760ec9e493a702501e4ffdf7ab367e2defc4b8c861d",
     "DocumentTransactionItem": "66af380be0c9b3aa6996213d2b708091681ff74c32bc5bb32f0bbd8bae9cd8d8",
-    "DocumentTransactionsListRequest": "d33a370d3102831d5f52cbb8b267daae6ad7090e7161d1160c37e2282de02381",
+    "DocumentTransactionsListRequest": "aa854ee2fb6ab1eca2f1078dac47ac91c8cbf50cb3825368b977cd23437cfad9",
     "EmployeePositionDTO": "28ffa73d7e637aaa55003aa6b6326a32f1367c23a0e7fda47f02fd60cba11a4e",
     "EmployeePositionFilterItem": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "EmployeePositionResponse": "28ffa73d7e637aaa55003aa6b6326a32f1367c23a0e7fda47f02fd60cba11a4e",
@@ -8680,6 +8830,9 @@
     "GetPriceListResponse": "005a9db2b0aa2d159d8e90e50b8b4592aeb4494ffcd3fe88940e958b959ff2af",
     "GetRequest": "5b1b61cb0d70e5dd07b5faab3612ee016295483d5eb607fb2fe4ede984bfc1f8",
     "GetRequestV3": "5b1b61cb0d70e5dd07b5faab3612ee016295483d5eb607fb2fe4ede984bfc1f8",
+    "HierarchyGetRequest": "0a5f10f493973be07811a71210b7ac8eddbcafe43e4ca1eea241c7dea86bb0d3",
+    "HierarchyGetResponse": "1e1a9f9df6b861e1d243a32732e49247d82b11b39e85784029b36a1a67d49ee0",
+    "HierarchyItem": "deb31cb3a252e6a2add3615e26171ef4f4541767a853730da41e77dc42fa1546",
     "IncomePlanItem": "5a0485a0bf7dbce167e8d3b8833ea144113d8cc4a17db336df9923eb50da3e5d",
     "IncomingInventoryCreateFirstStepItem": "e2d086f3faa43664d793412fc5765238dc53148d41bcb71fcbfc544f9cdd4643",
     "IncomingInventoryCreateItem": "e0e463a38003b875947c7af709689bc194f19a3edba8f6cb6f9c50df9e10a12c",
@@ -8693,7 +8846,7 @@
     "IncomingInventoryUpdateRequest": "acb4e277c579ea9708b76197fd56116c871011ef97bf857a7423b4a7dc4e9ace",
     "IncomingInvoice": "cdee903a9df22ca4dba0d25aca53bd1d46f67c3c0bd6be6f2a0b26828bbd14f8",
     "IncomingInvoiceItem": "8baf6e8f95777a6e987b98fb3667096bd504f5c2af4efabe479fb130ee7799cb",
-    "IncomingInvoiceListItem": "d305ae56b69742d560608d00c84026e85f1abb3940737c086075e9fb1e098855",
+    "IncomingInvoiceListItem": "db4aee8c3be361c51259baacea1e07a13c45c5bb3a1e90fa7e968dacdb851c84",
     "IncomingInvoiceRequest": "170020685c4ae1c3238a3ce12351e152bf66f00ed895c5df3b57cf3bceb24da8",
     "IncomingInvoiceRequestItem": "76b029361a595ea41d587cfe8a6ba66c4403c78205cc995d865c4ed319f75a42",
     "IncomingInvoiceSaveResponse": "8061b189acb67abab408794d915a6ba5ada25416ac16c661e78588983c8b88e0",
@@ -8786,7 +8939,7 @@
     "NomenclatureProductBarcode": "e54edcac851db9ddade37182578be373206de12489961b5f3df0dc35f3d49292",
     "NomenclatureProductChildModifier": "aef68b130b0a206a7f217f972c98ecf7157b1eb032ac93fc75e05994abf73c52",
     "NomenclatureProductContainer": "7ad1d5295ee5476952b253f8c511ade4ee7a0dab5c0807ce6c826afeb57fcae5",
-    "NomenclatureProductCreateRequest": "5fec8ec5ef445cc7942ebfa2beb28974e54baddeb85c481472e7c3e752497117",
+    "NomenclatureProductCreateRequest": "97c241147765343dc4efee198ec3a6913d375d4e4f6d738d16ff0cd99fa9dad0",
     "NomenclatureProductCreateResponse": "84a3870cb776314a246162493bee1d1f2c067ba12a7a83455e6766d47454fab6",
     "NomenclatureProductCustomCategory": "19bf731f27df7c89c7b7c4d4c7160da560a59db4bf7c2cd7b668020ebfc25420",
     "NomenclatureProductDayTime": "0a296a2d5d25f1b1c8c37fae25e73ba156699a1f84b0becaeaa8b15bf86422b2",
@@ -8803,14 +8956,14 @@
     "NomenclatureProductRate": "6b67dc6c095907e8ea16adb4a71c70f35f4d77b4fa09981be6b7777b629b3fc5",
     "NomenclatureProductRateInterval": "6848baab38d51c4fb3fa8df23dd691845dec5629d53d601cb519dcd4dd4d03bd",
     "NomenclatureProductRateSchedule": "043a513c8270a4a8a02b67e73c2307e5105d554659eeedb04cce2b513dca183e",
-    "NomenclatureProductResponse": "47a05bf784a4e9711de18ddf16bfca7e261e0435465e9f5947b2bb46c3910ff7",
+    "NomenclatureProductResponse": "4593feeb3442eaa7682ca472d1cbdca726711d97c050c533fd3a7dffe75d3077",
     "NomenclatureProductSizeFactors": "6ff9432e920e530c8ed4a685a26ad65b095b561a63cea855ba28d211fc0d5e94",
     "NomenclatureProductStoreBalanceLevel": "dab4a00f8d9f7ace9a9c17edfc87a891f5cb3d5aa58781454d1e153560b66906",
     "NomenclatureProductUndeleteRequest": "641c4bfd12f5dc8af8e1914806de35d4f44f893c115d7ad9581775a288ced922",
     "NomenclatureProductUndeleteResponse": "d803b8cd6aef950bd59c7467fe8ce4d612d0730f5b0270a521b792f7ef6e4550",
     "NomenclatureProductUpdateBarcodesRequest": "9218e0a02516f4faf010058222c519c5781951cc03061719ec959208b7c44434",
     "NomenclatureProductUpdateBarcodesResponse": "ad6adb3e601a5f1cbb20103baf6520ff983ea6ab9f8b268ed33507999de0c12a",
-    "NomenclatureProductUpdateRequest": "60af55cec97c0d8466c5b6d8f78ec6aaa29685b7874d64d06315594877b9e0df",
+    "NomenclatureProductUpdateRequest": "f48a28ade4f3dfc3279abd30abd1d01ac23bf841ee5a27daa09f2466d22f6caa",
     "NomenclatureProductUpdateResponse": "84a3870cb776314a246162493bee1d1f2c067ba12a7a83455e6766d47454fab6",
     "NutritionComponent": "12cbc9976d957106c03191cbcd538ba4e947b4b0e2662d2a5e8e3b110a6dc27c",
     "NutritionComponentListRequest": "57e459c056f51982e8a50a9c03893bd1de3ee4e01a3add2ae91cdea97b3e3423",
@@ -8826,9 +8979,9 @@
     "OrderHistoryItem": "bb3adf4708f83fdc14e58376ae934210c662cd6166c976c07da51ffcc750609e",
     "OrderItem": "2ddf5a1a5a9e567b16d0c21dc5324bfdd362e66126d76c4b19c5946a18420e32",
     "OrderItemProduct": "91207a292330c177f2f158b31460da2a1c9d711f10771ca022d6e3fad631ab7f",
-    "Organization": "47aa8187ed4e5d6a168575b7d78f00376ba14037c36129594a30605549a08d2f",
+    "Organization": "e24e31e6cb8d381d5c5adb3b46bfc46365bac8b60883f177747622e15ed7dcec",
     "OrganizationRequest": "a2c799262a3ce3c19ef5cdd983bf3d12b43ab3c426227091b909dcb7054738c0",
-    "OrganizationV2": "1f35176b74c70eb9a9aeab306a516eedd286c4fffc726da9c6898171494cb05c",
+    "OrganizationV2": "36192fa97e99b0c298497e60804b91d6dd7d7b22a7955a8f678e201424c9c3de",
     "OuterEconomicActivityNomenclatureCode": "a909fdfd6ac8c34003b0c3d274b6c7296789dd9d6edd459b4c02fbc7b732e8c5",
     "OuterEconomicActivityNomenclatureCodeGetRequest": "5b1b61cb0d70e5dd07b5faab3612ee016295483d5eb607fb2fe4ede984bfc1f8",
     "OuterEconomicActivityNomenclatureCodeListRequest": "16dfc516f8ec5f08a7fddb5b4ed91d92d3f714c4e5d1b050611eb3259173484d",
@@ -8865,6 +9018,11 @@
     "PreparedChartItemDto": "c66b9f83d35e1741a8ea8d889936f192032835191370dd9e8b51d1a2b4742e4f",
     "PreparedChartItemDtoV3": "13e807e3b6d6818b05859145a430032ef08a988e3cb4beb170b91fef88690382",
     "PreparedRequest": "843c817cc7a82d63544ddfcaa3238c99079142e0add7c5df6fd2dd8ff4150a57",
+    "PriceCategory": "d17e6a1a672474e887f865da4e92bdbda1d135dd747c89ce50ad4bd5fbf50728",
+    "PriceCategoryListRequest": "067267c99fc377883eb52174505839d10d15239ffe1b8e77441eff12dce88a02",
+    "PriceCategoryListResponse": "ea3e84db86d63b8152b6c94f6c9d1108e9e5e7ed6a18a2fcf43194db14c7ff18",
+    "PriceCategoryPricingStrategy": "55676154ded0f946a8d82db59db0bbecf11e86b86322d29ddb6f959496e46274",
+    "PriceCategoryRoundRule": "00d5621b1c440f581820afd534ec0e597599fff6949758febe2025748d97f819",
     "PriceItem": "5b6cc89193385de1a2935be2c2aac92cf33638cd039b5ceffdc2bc58377cb4c9",
     "PriceItemV2": "7deb2826af3c4eb80d3c9314f5ba35452e918955f3325e7be04c884f27e9af36",
     "PriceListDeltaItem": "8edd03c348f161688f77264e64848b850232bf3bb437ce67e20c27ee86f6d66d",
@@ -8931,9 +9089,12 @@
     "SetPaymentDateResponse": "d803b8cd6aef950bd59c7467fe8ce4d612d0730f5b0270a521b792f7ef6e4550",
     "ShortOrder": "d8a1ac7b1e09e59fb656af66483efae26830d82da6a1d65e96320ac66901fde7",
     "ShortWorkflow": "4ac5509b18b45d3d910bb1c6a7d708f9235a4d8242bd222015c364bb59ce1100",
+    "SlidingAvgCostItem": "86c3f8ed97efc6bd99364f8ac899592b2ddb76d6f0106aa05e28bb1a55e6f746",
+    "SlidingAvgCostListRequest": "2d9026ee94d3b1ee6f4f386952fb65e9c9efe35eae7a2c4560eb930ae6cdbc0d",
+    "SlidingAvgCostListResponse": "148af31fb85c48cc316e360a6bbe83d9695c0ca273eaacb89a13b29cc941645c",
     "StockBalanceDetails": "328a7faa408ca4728996ac6a07f55aadc84af3b0308f7670d502a50ce7da8470",
     "StockBalanceItem": "6d2ce47488ed4ace58461b916b971dbdbe06296b9dcfb5f78997276b425b3279",
-    "StockBalanceListRequest": "d3f0b3cfff9a7a360fab73ade9d2e6663ae3bacd95747a3165b0d6c63657ae21",
+    "StockBalanceListRequest": "e8b3ab3d8da61151469b6c32a3dfa917a6b0fccb0e29d4ee5a2429bda384755d",
     "StockBalanceListResponse": "b9632cf5e3185a95718b0faf8572b45ceb19a70f430c84212dbbdd9ae823377a",
     "StockOperationItem": "ccac1705e3829a317a5a94bdcbc48e5366af51893e1ebf014da861969fe7d3c1",
     "StockOperationsCalculateRequest": "13ae272821a48c45bafe01620f0c9a0f865ba781c933a254571b0fdc34655819",
@@ -9594,6 +9755,7 @@
     "internal_entities_nutrition_component.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "internal_entities_pay_in_out_type.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "internal_entities_place_type.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
+    "internal_entities_price_category.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "internal_entities_producer.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "internal_entities_product_size.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",
     "internal_entities_product_tag.Filter": "edcb4fe5ef8f3fa9c616026da6636eb19a931442ab516a4a0d84e76464bae0e5",

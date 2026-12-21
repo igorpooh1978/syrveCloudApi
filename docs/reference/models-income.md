@@ -6,7 +6,7 @@
 
 ## incomeplanitem
 
-OpenAPI `IncomePlanItem`. Go [`IncomePlanItem`](../../api.gen.go#L5649).
+OpenAPI `IncomePlanItem`. Go [`IncomePlanItem`](../../api.gen.go#L5739).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

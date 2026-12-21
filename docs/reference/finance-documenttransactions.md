@@ -26,11 +26,13 @@ ListFinanceDocumentTransactionsV1(ctx context.Context, request FinanceV1Document
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1DocumentTransactionsListParams` when calling `conn.FinanceV1DocumentTransactionsListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinancedocumenttransactionsv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1722) as `request`.
+Pass a [`FinanceV1DocumentTransactionsListRequest`](../../models.gen.go#L1725) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -40,6 +42,7 @@ The JSON model is [`DocumentTransactionsListRequest`](models-document.md#documen
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 
 ### Example body
 

@@ -160,6 +160,13 @@ def prepare(spec, state):
     clean["info"]["title"] = "Syrve Cloud API"
     for schema in clean["components"]["schemas"].values():
         schema_comment(schema)
+    # Omitted and empty codes have the same meaning for Syrve product writes.
+    # Preserve the published Go string while omitting its zero value on the wire.
+    for name in ("NomenclatureProductCreateRequest", "NomenclatureProductUpdateRequest"):
+        schema = clean["components"]["schemas"].get(name, {})
+        code = schema.get("properties", {}).get("code", {})
+        if code.get("type") == "string" and "code" not in schema.get("required", ()):
+            code["x-go-type-skip-optional-pointer"] = True
     for route, entry in state["operations"].items():
         method, path = route.split(" ", 1)
         operation = clean["paths"][path][method.lower()]

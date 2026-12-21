@@ -30,7 +30,7 @@ GetMarketingSourcesV1(ctx context.Context, request *V1MarketingSourcesRequest, t
 
 ### Request body
 
-Pass a [`*V1MarketingSourcesRequest`](../../models.gen.go#L3333) as `request`.
+Pass a [`*V1MarketingSourcesRequest`](../../models.gen.go#L3354) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

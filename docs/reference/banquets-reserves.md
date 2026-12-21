@@ -41,7 +41,7 @@ AddReserveItemsV1(ctx context.Context, request *V1ReserveAddItemsRequest, timeou
 
 ### Request body
 
-Pass a [`*V1ReserveAddItemsRequest`](../../models.gen.go#L3396) as `request`.
+Pass a [`*V1ReserveAddItemsRequest`](../../models.gen.go#L3417) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -134,7 +134,7 @@ AddReservePaymentsV1(ctx context.Context, request *V1ReserveAddPaymentsRequest, 
 
 ### Request body
 
-Pass a [`*V1ReserveAddPaymentsRequest`](../../models.gen.go#L3399) as `request`.
+Pass a [`*V1ReserveAddPaymentsRequest`](../../models.gen.go#L3420) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -227,7 +227,7 @@ GetReserveAvailableOrganizationsV1(ctx context.Context, request *V1ReserveAvaila
 
 ### Request body
 
-Pass a [`*V1ReserveAvailableOrganizationsRequest`](../../models.gen.go#L3402) as `request`.
+Pass a [`*V1ReserveAvailableOrganizationsRequest`](../../models.gen.go#L3423) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -323,7 +323,7 @@ GetReserveAvailableRestaurantSectionsV1(ctx context.Context, request *V1ReserveA
 
 ### Request body
 
-Pass a [`*V1ReserveAvailableRestaurantSectionsRequest`](../../models.gen.go#L3405) as `request`.
+Pass a [`*V1ReserveAvailableRestaurantSectionsRequest`](../../models.gen.go#L3426) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -431,7 +431,7 @@ GetReserveAvailableTerminalGroupsV1(ctx context.Context, request *V1ReserveAvail
 
 ### Request body
 
-Pass a [`*V1ReserveAvailableTerminalGroupsRequest`](../../models.gen.go#L3408) as `request`.
+Pass a [`*V1ReserveAvailableTerminalGroupsRequest`](../../models.gen.go#L3429) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -546,7 +546,7 @@ CancelReserveV1(ctx context.Context, request *V1ReserveCancelRequest, timeoutSec
 
 ### Request body
 
-Pass a [`*V1ReserveCancelRequest`](../../models.gen.go#L3411) as `request`.
+Pass a [`*V1ReserveCancelRequest`](../../models.gen.go#L3432) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -633,7 +633,7 @@ ChangeReserveEstimatedStartTimeV1(ctx context.Context, request *V1ReserveChangeE
 
 ### Request body
 
-Pass a [`*V1ReserveChangeEstimatedStartTimeRequest`](../../models.gen.go#L3414) as `request`.
+Pass a [`*V1ReserveChangeEstimatedStartTimeRequest`](../../models.gen.go#L3435) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -720,7 +720,7 @@ ChangeReserveItemsV1(ctx context.Context, request *V1ReserveChangeItemsRequest, 
 
 ### Request body
 
-Pass a [`*V1ReserveChangeItemsRequest`](../../models.gen.go#L3417) as `request`.
+Pass a [`*V1ReserveChangeItemsRequest`](../../models.gen.go#L3438) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -807,7 +807,7 @@ ChangeReserveTablesV1(ctx context.Context, request *V1ReserveChangeTablesRequest
 
 ### Request body
 
-Pass a [`*V1ReserveChangeTablesRequest`](../../models.gen.go#L3420) as `request`.
+Pass a [`*V1ReserveChangeTablesRequest`](../../models.gen.go#L3441) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -896,7 +896,7 @@ CreateReserveV1(ctx context.Context, request *V1ReserveCreateRequest, timeoutSec
 
 ### Request body
 
-Pass a [`*V1ReserveCreateRequest`](../../models.gen.go#L3423) as `request`.
+Pass a [`*V1ReserveCreateRequest`](../../models.gen.go#L3444) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1013,7 +1013,7 @@ GetReserveRestaurantSectionsWorkloadV1(ctx context.Context, request *V1ReserveRe
 
 ### Request body
 
-Pass a [`*V1ReserveRestaurantSectionsWorkloadRequest`](../../models.gen.go#L3426) as `request`.
+Pass a [`*V1ReserveRestaurantSectionsWorkloadRequest`](../../models.gen.go#L3447) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1113,7 +1113,7 @@ GetReserveStatusByIDV1(ctx context.Context, request *V1ReserveStatusByIdRequest,
 
 ### Request body
 
-Pass a [`*V1ReserveStatusByIdRequest`](../../models.gen.go#L3429) as `request`.
+Pass a [`*V1ReserveStatusByIdRequest`](../../models.gen.go#L3450) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

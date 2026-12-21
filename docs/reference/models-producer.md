@@ -6,7 +6,7 @@
 
 ## producer
 
-OpenAPI `Producer`. Go [`Producer`](../../api.gen.go#L11223).
+OpenAPI `Producer`. Go [`Producer`](../../api.gen.go#L11400).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `Producer`. Go [`Producer`](../../api.gen.go#L11223).
 
 ## producerlistrequest
 
-OpenAPI `ProducerListRequest`. Go [`ProducerListRequest`](../../api.gen.go#L11238).
+OpenAPI `ProducerListRequest`. Go [`ProducerListRequest`](../../api.gen.go#L11415).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## producerlistresponse
 
-OpenAPI `ProducerListResponse`. Go [`ProducerListResponse`](../../api.gen.go#L11250).
+OpenAPI `ProducerListResponse`. Go [`ProducerListResponse`](../../api.gen.go#L11427).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

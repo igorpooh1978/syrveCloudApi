@@ -6,7 +6,7 @@
 
 ## scheduletype
 
-OpenAPI `ScheduleType`. Go [`ScheduleType`](../../api.gen.go#L12562).
+OpenAPI `ScheduleType`. Go [`ScheduleType`](../../api.gen.go#L12739).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `ScheduleType`. Go [`ScheduleType`](../../api.gen.go#L12562).
 
 ## scheduletypelistrequest
 
-OpenAPI `ScheduleTypeListRequest`. Go [`ScheduleTypeListRequest`](../../api.gen.go#L12577).
+OpenAPI `ScheduleTypeListRequest`. Go [`ScheduleTypeListRequest`](../../api.gen.go#L12754).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## scheduletypelistresponse
 
-OpenAPI `ScheduleTypeListResponse`. Go [`ScheduleTypeListResponse`](../../api.gen.go#L12589).
+OpenAPI `ScheduleTypeListResponse`. Go [`ScheduleTypeListResponse`](../../api.gen.go#L12766).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

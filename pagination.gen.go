@@ -473,6 +473,32 @@ func (c *Connection) ListAllInventoryConceptionsV1(ctx context.Context, request 
 		func(page *ConceptionListResponse) []Conception { return pageItems(page.Entities) })
 }
 
+// IterInventoryCostingsSlidingAvgsV1Pages reads complete pages from ListInventoryCostingsSlidingAvgsV1 and retries HTTP 429.
+// Pass a context deadline to bound the traversal and retry waits.
+func (c *Connection) IterInventoryCostingsSlidingAvgsV1Pages(ctx context.Context, request InventoryV1CostingsSlidingAvgListRequest, timeoutSeconds *int) iter.Seq2[*SlidingAvgCostListResponse, error] {
+	body := request
+	return numberedPages(ctx, numberedPageConfig{
+		limit:        body.Limit,
+		position:     body.Offset,
+		defaultLimit: 50,
+		maxLimit:     1000,
+	}, func(limit, position int) (*SlidingAvgCostListResponse, error) {
+		body := body
+		body.Limit = &limit
+		body.Offset = &position
+		return c.ListInventoryCostingsSlidingAvgsV1(ctx, body, timeoutSeconds)
+	}, func(page *SlidingAvgCostListResponse) (int, *int) {
+		return len(pageItems(page.Items)), page.TotalCount
+	})
+}
+
+// ListAllInventoryCostingsSlidingAvgsV1 collects the records from IterInventoryCostingsSlidingAvgsV1Pages.
+// If any page fails, it returns a nil slice and the error.
+func (c *Connection) ListAllInventoryCostingsSlidingAvgsV1(ctx context.Context, request InventoryV1CostingsSlidingAvgListRequest, timeoutSeconds *int) ([]SlidingAvgCostItem, error) {
+	return collectPageItems(ctx, c.IterInventoryCostingsSlidingAvgsV1Pages(ctx, request, timeoutSeconds),
+		func(page *SlidingAvgCostListResponse) []SlidingAvgCostItem { return pageItems(page.Items) })
+}
+
 // IterInventoryCounteragentsV1Pages reads complete pages from ListInventoryCounteragentsV1 and retries HTTP 429.
 // Pass a context deadline to bound the traversal and retry waits.
 func (c *Connection) IterInventoryCounteragentsV1Pages(ctx context.Context, request InventoryV1CounteragentsListRequest, timeoutSeconds *int) iter.Seq2[*GetCounteragentsResponse, error] {
@@ -1029,6 +1055,32 @@ func (c *Connection) IterNomenclaturePlaceTypesV1Pages(ctx context.Context, requ
 func (c *Connection) ListAllNomenclaturePlaceTypesV1(ctx context.Context, request NomenclatureV1PlaceTypeListRequest, timeoutSeconds *int) ([]PlaceType, error) {
 	return collectPageItems(ctx, c.IterNomenclaturePlaceTypesV1Pages(ctx, request, timeoutSeconds),
 		func(page *PlaceTypeListResponse) []PlaceType { return pageItems(page.Items) })
+}
+
+// IterNomenclaturePriceCategoriesV1Pages reads complete pages from ListNomenclaturePriceCategoriesV1 and retries HTTP 429.
+// Pass a context deadline to bound the traversal and retry waits.
+func (c *Connection) IterNomenclaturePriceCategoriesV1Pages(ctx context.Context, request NomenclatureV1PriceCategoryListRequest, timeoutSeconds *int) iter.Seq2[*PriceCategoryListResponse, error] {
+	body := request
+	return numberedPages(ctx, numberedPageConfig{
+		limit:        body.Limit,
+		position:     body.Offset,
+		defaultLimit: 100,
+		maxLimit:     1000,
+	}, func(limit, position int) (*PriceCategoryListResponse, error) {
+		body := body
+		body.Limit = &limit
+		body.Offset = &position
+		return c.ListNomenclaturePriceCategoriesV1(ctx, body, timeoutSeconds)
+	}, func(page *PriceCategoryListResponse) (int, *int) {
+		return len(pageItems(page.Items)), page.TotalCount
+	})
+}
+
+// ListAllNomenclaturePriceCategoriesV1 collects the records from IterNomenclaturePriceCategoriesV1Pages.
+// If any page fails, it returns a nil slice and the error.
+func (c *Connection) ListAllNomenclaturePriceCategoriesV1(ctx context.Context, request NomenclatureV1PriceCategoryListRequest, timeoutSeconds *int) ([]PriceCategory, error) {
+	return collectPageItems(ctx, c.IterNomenclaturePriceCategoriesV1Pages(ctx, request, timeoutSeconds),
+		func(page *PriceCategoryListResponse) []PriceCategory { return pageItems(page.Items) })
 }
 
 // IterNomenclatureProducersV1Pages reads complete pages from ListNomenclatureProducersV1 and retries HTTP 429.

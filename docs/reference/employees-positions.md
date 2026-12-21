@@ -68,7 +68,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeespositionsv1-http-200) | Fields `canWorkBySubstitutedCard`, `code`, `id` and 5 more | [`EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [`*EmployeePositionResponse`](../../api.gen.go#L4523) |
+| [200 OK](#getemployeespositionsv1-http-200) | Fields `canWorkBySubstitutedCard`, `code`, `id` and 5 more | [`EmployeePositionResponse`](models-employee.md#employeepositionresponse) | [`*EmployeePositionResponse`](../../api.gen.go#L4580) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeespositionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeespositionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeespositionsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -202,7 +202,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeespositionsv1-http-200) | List in `items` | [`ListPositionsResponse`](models-list.md#listpositionsresponse) | [`*ListPositionsResponse`](../../api.gen.go#L7836) |
+| [200 OK](#listemployeespositionsv1-http-200) | List in `items` | [`ListPositionsResponse`](models-list.md#listpositionsresponse) | [`*ListPositionsResponse`](../../api.gen.go#L7941) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeespositionsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeespositionsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="listemployeespositionsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

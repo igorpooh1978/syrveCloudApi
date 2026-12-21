@@ -41,7 +41,7 @@ AddOrderCustomerV1(ctx context.Context, request *V1OrderAddCustomerRequest, time
 
 ### Request body
 
-Pass a [`*V1OrderAddCustomerRequest`](../../models.gen.go#L3342) as `request`.
+Pass a [`*V1OrderAddCustomerRequest`](../../models.gen.go#L3363) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -128,7 +128,7 @@ AddOrderItemsV1(ctx context.Context, request *V1OrderAddItemsRequest, timeoutSec
 
 ### Request body
 
-Pass a [`*V1OrderAddItemsRequest`](../../models.gen.go#L3345) as `request`.
+Pass a [`*V1OrderAddItemsRequest`](../../models.gen.go#L3366) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -222,7 +222,7 @@ AddOrderPaymentsV1(ctx context.Context, request *V1OrderAddPaymentsRequest, time
 
 ### Request body
 
-Pass a [`*V1OrderAddPaymentsRequest`](../../models.gen.go#L3348) as `request`.
+Pass a [`*V1OrderAddPaymentsRequest`](../../models.gen.go#L3369) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -316,7 +316,7 @@ GetOrderByIDV1(ctx context.Context, request *V1OrderByIdRequest, timeoutSeconds 
 
 ### Request body
 
-Pass a [`*V1OrderByIdRequest`](../../models.gen.go#L3351) as `request`.
+Pass a [`*V1OrderByIdRequest`](../../models.gen.go#L3372) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -414,7 +414,7 @@ GetOrderByTableV1(ctx context.Context, request *V1OrderByTableRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V1OrderByTableRequest`](../../models.gen.go#L3354) as `request`.
+Pass a [`*V1OrderByTableRequest`](../../models.gen.go#L3375) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -516,7 +516,7 @@ CancelOrderV1(ctx context.Context, request *V1OrderCancelRequest, timeoutSeconds
 
 ### Request body
 
-Pass a [`*V1OrderCancelRequest`](../../models.gen.go#L3357) as `request`.
+Pass a [`*V1OrderCancelRequest`](../../models.gen.go#L3378) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -604,7 +604,7 @@ ChangeOrderExternalDataV1(ctx context.Context, request *V1OrderChangeExternalDat
 
 ### Request body
 
-Pass a [`*V1OrderChangeExternalDataRequest`](../../models.gen.go#L3360) as `request`.
+Pass a [`*V1OrderChangeExternalDataRequest`](../../models.gen.go#L3381) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -696,7 +696,7 @@ ChangeOrderPaymentsV1(ctx context.Context, request *V1OrderChangePaymentsRequest
 
 ### Request body
 
-Pass a [`*V1OrderChangePaymentsRequest`](../../models.gen.go#L3363) as `request`.
+Pass a [`*V1OrderChangePaymentsRequest`](../../models.gen.go#L3384) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -790,7 +790,7 @@ CloseOrderV1(ctx context.Context, request *V1OrderCloseRequest, timeoutSeconds *
 
 ### Request body
 
-Pass a [`*V1OrderCloseRequest`](../../models.gen.go#L3366) as `request`.
+Pass a [`*V1OrderCloseRequest`](../../models.gen.go#L3387) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -876,7 +876,7 @@ CreateOrderV1(ctx context.Context, request *V1OrderCreateRequest, timeoutSeconds
 
 ### Request body
 
-Pass a [`*V1OrderCreateRequest`](../../models.gen.go#L3369) as `request`.
+Pass a [`*V1OrderCreateRequest`](../../models.gen.go#L3390) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -972,7 +972,7 @@ InitOrderByPosorderV1(ctx context.Context, request *V1OrderInitByPosOrderRequest
 
 ### Request body
 
-Pass a [`*V1OrderInitByPosOrderRequest`](../../models.gen.go#L3372) as `request`.
+Pass a [`*V1OrderInitByPosOrderRequest`](../../models.gen.go#L3393) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1061,7 +1061,7 @@ InitOrderByTableV1(ctx context.Context, request *V1OrderInitByTableRequest, time
 
 ### Request body
 
-Pass a [`*V1OrderInitByTableRequest`](../../models.gen.go#L3375) as `request`.
+Pass a [`*V1OrderInitByTableRequest`](../../models.gen.go#L3396) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

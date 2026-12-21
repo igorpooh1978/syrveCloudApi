@@ -31,7 +31,7 @@ GetWebhooksSettingsV1(ctx context.Context, request *V1WebhooksSettingsRequest, t
 
 ### Request body
 
-Pass a [`*V1WebhooksSettingsRequest`](../../models.gen.go#L3462) as `request`.
+Pass a [`*V1WebhooksSettingsRequest`](../../models.gen.go#L3483) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -120,7 +120,7 @@ UpdateWebhooksSettingsV1(ctx context.Context, request *V1WebhooksUpdateSettingsR
 
 ### Request body
 
-Pass a [`*V1WebhooksUpdateSettingsRequest`](../../models.gen.go#L3465) as `request`.
+Pass a [`*V1WebhooksUpdateSettingsRequest`](../../models.gen.go#L3486) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

@@ -6,7 +6,7 @@
 
 ## cashregisterlistitem
 
-OpenAPI `CashRegisterListItem`. Go [`CashRegisterListItem`](../../api.gen.go#L3112).
+OpenAPI `CashRegisterListItem`. Go [`CashRegisterListItem`](../../api.gen.go#L3136).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `CashRegisterListItem`. Go [`CashRegisterListItem`](../../api.gen.go#L31
 
 ## cashregisterlistrequest
 
-OpenAPI `CashRegisterListRequest`. Go [`CashRegisterListRequest`](../../api.gen.go#L3130).
+OpenAPI `CashRegisterListRequest`. Go [`CashRegisterListRequest`](../../api.gen.go#L3154).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Used by
 
 ## cashregisterlistresponse
 
-OpenAPI `CashRegisterListResponse`. Go [`CashRegisterListResponse`](../../api.gen.go#L3148).
+OpenAPI `CashRegisterListResponse`. Go [`CashRegisterListResponse`](../../api.gen.go#L3172).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

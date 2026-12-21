@@ -6,7 +6,7 @@
 
 ## terminallistitem
 
-OpenAPI `TerminalListItem`. Go [`TerminalListItem`](../../api.gen.go#L13486).
+OpenAPI `TerminalListItem`. Go [`TerminalListItem`](../../api.gen.go#L13711).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `TerminalListItem`. Go [`TerminalListItem`](../../api.gen.go#L13486).
 
 ## terminallistrequest
 
-OpenAPI `TerminalListRequest`. Go [`TerminalListRequest`](../../api.gen.go#L13504).
+OpenAPI `TerminalListRequest`. Go [`TerminalListRequest`](../../api.gen.go#L13729).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -32,7 +32,7 @@ Used by
 
 ## terminallistresponse
 
-OpenAPI `TerminalListResponse`. Go [`TerminalListResponse`](../../api.gen.go#L13516).
+OpenAPI `TerminalListResponse`. Go [`TerminalListResponse`](../../api.gen.go#L13741).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

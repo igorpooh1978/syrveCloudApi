@@ -26,11 +26,13 @@ ListFinanceAccountTypesV1(ctx context.Context, request FinanceV1AccountTypeListR
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountTypeListParams` when calling `conn.FinanceV1AccountTypeListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceaccounttypesv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1692) as `request`.
+Pass a [`FinanceV1AccountTypeListRequest`](../../models.gen.go#L1695) as `request`.
 
 OpenAPI requires a JSON body.
 

@@ -6,7 +6,7 @@
 
 ## container
 
-OpenAPI `Container`. Go [`Container`](../../api.gen.go#L3395).
+OpenAPI `Container`. Go [`Container`](../../api.gen.go#L3419).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `Container`. Go [`Container`](../../api.gen.go#L3395).
 
 ## containerlistrequest
 
-OpenAPI `ContainerListRequest`. Go [`ContainerListRequest`](../../api.gen.go#L3407).
+OpenAPI `ContainerListRequest`. Go [`ContainerListRequest`](../../api.gen.go#L3431).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Used by
 
 ## containerlistresponse
 
-OpenAPI `ContainerListResponse`. Go [`ContainerListResponse`](../../api.gen.go#L3419).
+OpenAPI `ContainerListResponse`. Go [`ContainerListResponse`](../../api.gen.go#L3443).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

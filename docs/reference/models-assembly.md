@@ -6,7 +6,7 @@
 
 ## assemblychartcommonresponse
 
-OpenAPI `AssemblyChartCommonResponse`. Go [`AssemblyChartCommonResponse`](../../api.gen.go#L2635).
+OpenAPI `AssemblyChartCommonResponse`. Go [`AssemblyChartCommonResponse`](../../api.gen.go#L2641).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Used by
 
 ## assemblychartcommonresponsev3
 
-OpenAPI `AssemblyChartCommonResponseV3`. Go [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2641).
+OpenAPI `AssemblyChartCommonResponseV3`. Go [`AssemblyChartCommonResponseV3`](../../api.gen.go#L2647).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Used by
 
 ## assemblychartitem
 
-OpenAPI `AssemblyChartItem`. Go [`AssemblyChartItem`](../../api.gen.go#L2647).
+OpenAPI `AssemblyChartItem`. Go [`AssemblyChartItem`](../../api.gen.go#L2653).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -60,7 +60,7 @@ OpenAPI `AssemblyChartItem`. Go [`AssemblyChartItem`](../../api.gen.go#L2647).
 
 ## assemblychartitemresponse
 
-OpenAPI `AssemblyChartItemResponse`. Go [`AssemblyChartItemResponse`](../../api.gen.go#L2698).
+OpenAPI `AssemblyChartItemResponse`. Go [`AssemblyChartItemResponse`](../../api.gen.go#L2704).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -83,7 +83,7 @@ OpenAPI `AssemblyChartItemResponse`. Go [`AssemblyChartItemResponse`](../../api.
 
 ## assemblychartitemresponsev3
 
-OpenAPI `AssemblyChartItemResponseV3`. Go [`AssemblyChartItemResponseV3`](../../api.gen.go#L2749).
+OpenAPI `AssemblyChartItemResponseV3`. Go [`AssemblyChartItemResponseV3`](../../api.gen.go#L2755).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -106,7 +106,7 @@ OpenAPI `AssemblyChartItemResponseV3`. Go [`AssemblyChartItemResponseV3`](../../
 
 ## assemblychartitemv3
 
-OpenAPI `AssemblyChartItemV3`. Go [`AssemblyChartItemV3`](../../api.gen.go#L2800).
+OpenAPI `AssemblyChartItemV3`. Go [`AssemblyChartItemV3`](../../api.gen.go#L2806).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -129,7 +129,7 @@ OpenAPI `AssemblyChartItemV3`. Go [`AssemblyChartItemV3`](../../api.gen.go#L2800
 
 ## assemblychartlistrequest
 
-OpenAPI `AssemblyChartListRequest`. Go [`AssemblyChartListRequest`](../../api.gen.go#L2851).
+OpenAPI `AssemblyChartListRequest`. Go [`AssemblyChartListRequest`](../../api.gen.go#L2857).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ Used by
 
 ## assemblychartlistrequestv3
 
-OpenAPI `AssemblyChartListRequestV3`. Go [`AssemblyChartListRequestV3`](../../api.gen.go#L2872).
+OpenAPI `AssemblyChartListRequestV3`. Go [`AssemblyChartListRequestV3`](../../api.gen.go#L2878).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -165,7 +165,7 @@ Used by
 
 ## assemblychartlistresponse
 
-OpenAPI `AssemblyChartListResponse`. Go [`AssemblyChartListResponse`](../../api.gen.go#L2899).
+OpenAPI `AssemblyChartListResponse`. Go [`AssemblyChartListResponse`](../../api.gen.go#L2905).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -182,7 +182,7 @@ Used by
 
 ## assemblychartlistresponsev3
 
-OpenAPI `AssemblyChartListResponseV3`. Go [`AssemblyChartListResponseV3`](../../api.gen.go#L2920).
+OpenAPI `AssemblyChartListResponseV3`. Go [`AssemblyChartListResponseV3`](../../api.gen.go#L2926).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -198,7 +198,7 @@ Used by
 
 ## assemblychartresponse
 
-OpenAPI `AssemblyChartResponse`. Go [`AssemblyChartResponse`](../../api.gen.go#L2938).
+OpenAPI `AssemblyChartResponse`. Go [`AssemblyChartResponse`](../../api.gen.go#L2944).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -225,7 +225,7 @@ Used by
 
 ## assemblychartresponsev3
 
-OpenAPI `AssemblyChartResponseV3`. Go [`AssemblyChartResponseV3`](../../api.gen.go#L2983).
+OpenAPI `AssemblyChartResponseV3`. Go [`AssemblyChartResponseV3`](../../api.gen.go#L2989).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

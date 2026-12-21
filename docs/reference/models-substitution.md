@@ -6,7 +6,7 @@
 
 ## substitutionrecordcreateitem
 
-OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../../api.gen.go#L13069).
+OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../../api.gen.go#L13294).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `SubstitutionRecordCreateItem`. Go [`SubstitutionRecordCreateItem`](../.
 
 ## substitutionrecordcreaterequest
 
-OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`](../../api.gen.go#L13087).
+OpenAPI `SubstitutionRecordCreateRequest`. Go [`SubstitutionRecordCreateRequest`](../../api.gen.go#L13312).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Used by
 
 ## substitutionrecordgetitem
 
-OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.gen.go#L13135).
+OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.gen.go#L13360).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ OpenAPI `SubstitutionRecordGetItem`. Go [`SubstitutionRecordGetItem`](../../api.
 
 ## substitutionrecordgetresponse
 
-OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](../../api.gen.go#L13156).
+OpenAPI `SubstitutionRecordGetResponse`. Go [`SubstitutionRecordGetResponse`](../../api.gen.go#L13381).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ Used by
 
 ## substitutionrecordlistitem
 
-OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../api.gen.go#L13219).
+OpenAPI `SubstitutionRecordListItem`. Go [`SubstitutionRecordListItem`](../../api.gen.go#L13444).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ Used by
 
 ## substitutionrecordsaveresponse
 
-OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](../../api.gen.go#L13276).
+OpenAPI `SubstitutionRecordSaveResponse`. Go [`SubstitutionRecordSaveResponse`](../../api.gen.go#L13501).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -136,7 +136,7 @@ Used by
 
 ## substitutionrecordupdaterequest
 
-OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`](../../api.gen.go#L13288).
+OpenAPI `SubstitutionRecordUpdateRequest`. Go [`SubstitutionRecordUpdateRequest`](../../api.gen.go#L13513).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

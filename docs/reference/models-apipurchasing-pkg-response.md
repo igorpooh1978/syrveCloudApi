@@ -6,7 +6,7 @@
 
 ## apipurchasing-pkg-response-errorresponse
 
-OpenAPI `ApiPurchasing_pkg_response.ErrorResponse`. Go [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2614).
+OpenAPI `ApiPurchasing_pkg_response.ErrorResponse`. Go [`ApiPurchasingPkgResponseErrorResponse`](../../api.gen.go#L2620).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

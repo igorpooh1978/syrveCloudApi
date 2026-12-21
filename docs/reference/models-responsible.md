@@ -6,7 +6,7 @@
 
 ## responsibleperson
 
-OpenAPI `ResponsiblePerson`. Go [`ResponsiblePerson`](../../api.gen.go#L11919).
+OpenAPI `ResponsiblePerson`. Go [`ResponsiblePerson`](../../api.gen.go#L12096).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

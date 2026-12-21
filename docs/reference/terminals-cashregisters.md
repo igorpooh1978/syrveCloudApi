@@ -30,7 +30,7 @@ ListTerminalsCashRegistersV1(ctx context.Context, request TerminalsV1CashRegiste
 
 ### Request body
 
-Pass a [`TerminalsV1CashRegistersListRequest`](../../models.gen.go#L3048) as `request`.
+Pass a [`TerminalsV1CashRegistersListRequest`](../../models.gen.go#L3069) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -110,7 +110,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listterminalscashregistersv1-http-200) | List in `items` | [`CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [`*CashRegisterListResponse`](../../api.gen.go#L3148) |
+| [200 OK](#listterminalscashregistersv1-http-200) | List in `items` | [`CashRegisterListResponse`](models-cash.md#cashregisterlistresponse) | [`*CashRegisterListResponse`](../../api.gen.go#L3172) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listterminalscashregistersv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listterminalscashregistersv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listterminalscashregistersv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

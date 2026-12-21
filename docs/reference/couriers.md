@@ -39,7 +39,7 @@ GetEmployeesCouriersV1(ctx context.Context, request *V1EmployeesCouriersRequest,
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersRequest`](../../models.gen.go#L3234) as `request`.
+Pass a [`*V1EmployeesCouriersRequest`](../../models.gen.go#L3255) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -135,7 +135,7 @@ GetEmployeesCouriersActiveLocationV1(ctx context.Context, request *V1EmployeesCo
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L3225) as `request`.
+Pass a [`*V1EmployeesCouriersActiveLocationRequest`](../../models.gen.go#L3246) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -229,7 +229,7 @@ GetEmployeesCouriersActiveLocationByTerminalV1(ctx context.Context, request *V1E
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L3222) as `request`.
+Pass a [`*V1EmployeesCouriersActiveLocationByTerminalRequest`](../../models.gen.go#L3243) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -323,7 +323,7 @@ GetEmployeesCouriersByRoleV1(ctx context.Context, request *V1EmployeesCouriersBy
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L3228) as `request`.
+Pass a [`*V1EmployeesCouriersByRoleRequest`](../../models.gen.go#L3249) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -423,7 +423,7 @@ GetEmployeesCouriersLocationsByTimeOffsetV1(ctx context.Context, request *V1Empl
 
 ### Request body
 
-Pass a [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L3231) as `request`.
+Pass a [`*V1EmployeesCouriersLocationsByTimeOffsetRequest`](../../models.gen.go#L3252) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -527,7 +527,7 @@ GetEmployeesInfoV1(ctx context.Context, request *V1EmployeesInfoRequest, timeout
 
 ### Request body
 
-Pass a [`*V1EmployeesInfoRequest`](../../models.gen.go#L3237) as `request`.
+Pass a [`*V1EmployeesInfoRequest`](../../models.gen.go#L3258) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -616,7 +616,7 @@ GetEmployeesShiftClockinV1(ctx context.Context, request *V1EmployeesShiftClockin
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L3240) as `request`.
+Pass a [`*V1EmployeesShiftClockinRequest`](../../models.gen.go#L3261) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -705,7 +705,7 @@ GetEmployeesShiftClockoutV1(ctx context.Context, request *V1EmployeesShiftClocko
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L3243) as `request`.
+Pass a [`*V1EmployeesShiftClockoutRequest`](../../models.gen.go#L3264) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -793,7 +793,7 @@ GetEmployeesShiftIsOpenV1(ctx context.Context, request *V1EmployeesShiftIsOpenRe
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L3246) as `request`.
+Pass a [`*V1EmployeesShiftIsOpenRequest`](../../models.gen.go#L3267) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -882,7 +882,7 @@ GetEmployeesShiftsByCourierV1(ctx context.Context, request *V1EmployeesShiftsByC
 
 ### Request body
 
-Pass a [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L3249) as `request`.
+Pass a [`*V1EmployeesShiftsByCourierRequest`](../../models.gen.go#L3270) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

@@ -34,7 +34,7 @@ For existing integrations using an API login, use `NewClientWithResponses` and `
 
 ### Request body
 
-Pass a [`*V1AccessTokenRequest`](../../models.gen.go#L3087) as `request`.
+Pass a [`*V1AccessTokenRequest`](../../models.gen.go#L3108) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

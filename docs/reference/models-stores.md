@@ -6,7 +6,7 @@
 
 ## storeslistrequest
 
-OpenAPI `StoresListRequest`. Go [`StoresListRequest`](../../api.gen.go#L13057).
+OpenAPI `StoresListRequest`. Go [`StoresListRequest`](../../api.gen.go#L13282).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

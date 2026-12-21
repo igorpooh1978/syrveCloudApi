@@ -6,7 +6,7 @@
 
 ## internal-reports-employeetransaction
 
-OpenAPI `internal_reports.EmployeeTransaction`. Go [`ReportsEmployeeTransaction`](../../models.gen.go#L2979).
+OpenAPI `internal_reports.EmployeeTransaction`. Go [`ReportsEmployeeTransaction`](../../models.gen.go#L3000).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ OpenAPI `internal_reports.EmployeeTransaction`. Go [`ReportsEmployeeTransaction`
 
 ## internal-reports-personalreportrequest
 
-OpenAPI `internal_reports.PersonalReportRequest`. Go [`ReportsPersonalReportRequest`](../../models.gen.go#L2982).
+OpenAPI `internal_reports.PersonalReportRequest`. Go [`ReportsPersonalReportRequest`](../../models.gen.go#L3003).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Used by
 
 ## internal-reports-personalreportresponse
 
-OpenAPI `internal_reports.PersonalReportResponse`. Go [`ReportsPersonalReportResponse`](../../models.gen.go#L2985).
+OpenAPI `internal_reports.PersonalReportResponse`. Go [`ReportsPersonalReportResponse`](../../models.gen.go#L3006).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Used by
 
 ## internal-reports-personalreportrow
 
-OpenAPI `internal_reports.PersonalReportRow`. Go [`ReportsPersonalReportRow`](../../models.gen.go#L2988).
+OpenAPI `internal_reports.PersonalReportRow`. Go [`ReportsPersonalReportRow`](../../models.gen.go#L3009).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ OpenAPI `internal_reports.PersonalReportRow`. Go [`ReportsPersonalReportRow`](..
 
 ## internal-reports-personalreporttotals
 
-OpenAPI `internal_reports.PersonalReportTotals`. Go [`ReportsPersonalReportTotals`](../../models.gen.go#L2991).
+OpenAPI `internal_reports.PersonalReportTotals`. Go [`ReportsPersonalReportTotals`](../../models.gen.go#L3012).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -94,7 +94,7 @@ OpenAPI `internal_reports.PersonalReportTotals`. Go [`ReportsPersonalReportTotal
 
 ## internal-reports-transactiontotalsrequest
 
-OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`ReportsTransactionTotalsRequest`](../../models.gen.go#L2994).
+OpenAPI `internal_reports.TransactionTotalsRequest`. Go [`ReportsTransactionTotalsRequest`](../../models.gen.go#L3015).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -108,7 +108,7 @@ Used by
 
 ## internal-reports-transactiontotalsresponse
 
-OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`ReportsTransactionTotalsResponse`](../../models.gen.go#L2997).
+OpenAPI `internal_reports.TransactionTotalsResponse`. Go [`ReportsTransactionTotalsResponse`](../../models.gen.go#L3018).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

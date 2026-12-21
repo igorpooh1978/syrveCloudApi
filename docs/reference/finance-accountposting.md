@@ -26,11 +26,13 @@ ListFinanceAccountPostingsV1(ctx context.Context, request FinanceV1AccountPostin
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountPostingListParams` when calling `conn.FinanceV1AccountPostingListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceaccountpostingsv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountPostingListRequest`](../../models.gen.go#L1683) as `request`.
+Pass a [`FinanceV1AccountPostingListRequest`](../../models.gen.go#L1686) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -74,7 +76,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountpostingsv1-http-200) | Fields `accountId`, `canEdit`, `openingBalanceAmount` and 2 more | [`FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1578) |
+| [200 OK](#listfinanceaccountpostingsv1-http-200) | Fields `accountId`, `canEdit`, `openingBalanceAmount` and 2 more | [`FinanceAccountpostingAccountPostingListResponse`](models-internal-finance-accountposting.md#internal-finance-accountposting-accountpostinglistresponse) | [`*FinanceAccountpostingAccountPostingListResponse`](../../models.gen.go#L1581) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountpostingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountpostingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountpostingsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

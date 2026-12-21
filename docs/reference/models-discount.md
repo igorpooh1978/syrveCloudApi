@@ -6,7 +6,7 @@
 
 ## discounttype
 
-OpenAPI `DiscountType`. Go [`DiscountType`](../../api.gen.go#L4322).
+OpenAPI `DiscountType`. Go [`DiscountType`](../../api.gen.go#L4376).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ OpenAPI `DiscountType`. Go [`DiscountType`](../../api.gen.go#L4322).
 
 ## discounttypelistrequest
 
-OpenAPI `DiscountTypeListRequest`. Go [`DiscountTypeListRequest`](../../api.gen.go#L4388).
+OpenAPI `DiscountTypeListRequest`. Go [`DiscountTypeListRequest`](../../api.gen.go#L4442).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## discounttypelistresponse
 
-OpenAPI `DiscountTypeListResponse`. Go [`DiscountTypeListResponse`](../../api.gen.go#L4400).
+OpenAPI `DiscountTypeListResponse`. Go [`DiscountTypeListResponse`](../../api.gen.go#L4454).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

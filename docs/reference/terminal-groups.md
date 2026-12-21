@@ -32,7 +32,7 @@ GetTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsRequest, timeo
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsRequest`](../../models.gen.go#L3459) as `request`.
+Pass a [`*V1TerminalGroupsRequest`](../../models.gen.go#L3480) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -149,7 +149,7 @@ AwakeTerminalGroupsV1(ctx context.Context, request *V1TerminalGroupsAwakeRequest
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsAwakeRequest`](../../models.gen.go#L3453) as `request`.
+Pass a [`*V1TerminalGroupsAwakeRequest`](../../models.gen.go#L3474) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -237,7 +237,7 @@ GetTerminalGroupsIsAliveV1(ctx context.Context, request *V1TerminalGroupsIsAlive
 
 ### Request body
 
-Pass a [`*V1TerminalGroupsIsAliveRequest`](../../models.gen.go#L3456) as `request`.
+Pass a [`*V1TerminalGroupsIsAliveRequest`](../../models.gen.go#L3477) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

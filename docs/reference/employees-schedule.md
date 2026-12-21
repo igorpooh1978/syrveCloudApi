@@ -82,7 +82,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3033) |
+| [200 OK](#createemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3054) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -187,7 +187,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteemployeesschedulev1-http-200) | Fields `deleted`, `id` | [`ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*ScheduleScheduleDeleteResponse`](../../models.gen.go#L3021) |
+| [200 OK](#deleteemployeesschedulev1-http-200) | Fields `deleted`, `id` | [`ScheduleScheduleDeleteResponse`](models-internal-schedule.md#internal-schedule-scheduledeleteresponse) | [`*ScheduleScheduleDeleteResponse`](../../models.gen.go#L3042) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deleteemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -324,7 +324,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulesv1-http-200) | List in `items` | [`ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*ScheduleScheduleListResponse`](../../models.gen.go#L3027) |
+| [200 OK](#listemployeesschedulesv1-http-200) | List in `items` | [`ScheduleScheduleListResponse`](models-internal-schedule.md#internal-schedule-schedulelistresponse) | [`*ScheduleScheduleListResponse`](../../models.gen.go#L3048) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -462,7 +462,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | List in `items` | [`ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*ScheduleScheduleTypeListResponse`](../../models.gen.go#L3039) |
+| [200 OK](#listemployeesschedulescheduletypesv1-http-200) | List in `items` | [`ScheduleScheduleTypeListResponse`](models-internal-schedule.md#internal-schedule-scheduletypelistresponse) | [`*ScheduleScheduleTypeListResponse`](../../models.gen.go#L3060) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeesschedulescheduletypesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeesschedulescheduletypesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeesschedulescheduletypesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -565,7 +565,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3033) |
+| [200 OK](#updateemployeesschedulev1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 13 more | [`ScheduleScheduleResponse`](models-internal-schedule.md#internal-schedule-scheduleresponse) | [`*ScheduleScheduleResponse`](../../models.gen.go#L3054) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateemployeesschedulev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateemployeesschedulev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateemployeesschedulev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

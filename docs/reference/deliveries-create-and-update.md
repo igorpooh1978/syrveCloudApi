@@ -51,7 +51,7 @@ AddDeliveriesItemsV1(ctx context.Context, request *V1DeliveriesAddItemsRequest, 
 
 ### Request body
 
-Pass a [`*V1DeliveriesAddItemsRequest`](../../models.gen.go#L3105) as `request`.
+Pass a [`*V1DeliveriesAddItemsRequest`](../../models.gen.go#L3126) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -144,7 +144,7 @@ AddDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesAddPaymentsReq
 
 ### Request body
 
-Pass a [`*V1DeliveriesAddPaymentsRequest`](../../models.gen.go#L3108) as `request`.
+Pass a [`*V1DeliveriesAddPaymentsRequest`](../../models.gen.go#L3129) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -238,7 +238,7 @@ CancelDeliveriesV1(ctx context.Context, request *V1DeliveriesCancelRequest, time
 
 ### Request body
 
-Pass a [`*V1DeliveriesCancelRequest`](../../models.gen.go#L3129) as `request`.
+Pass a [`*V1DeliveriesCancelRequest`](../../models.gen.go#L3150) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -329,7 +329,7 @@ CancelDeliveriesConfirmationV1(ctx context.Context, request *V1DeliveriesCancelC
 
 ### Request body
 
-Pass a [`*V1DeliveriesCancelConfirmationRequest`](../../models.gen.go#L3126) as `request`.
+Pass a [`*V1DeliveriesCancelConfirmationRequest`](../../models.gen.go#L3147) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -414,7 +414,7 @@ ChangeDeliveriesCommentV1(ctx context.Context, request *V1DeliveriesChangeCommen
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeCommentRequest`](../../models.gen.go#L3132) as `request`.
+Pass a [`*V1DeliveriesChangeCommentRequest`](../../models.gen.go#L3153) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -501,7 +501,7 @@ ChangeDeliveriesCompleteBeforeV1(ctx context.Context, request *V1DeliveriesChang
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeCompleteBeforeRequest`](../../models.gen.go#L3135) as `request`.
+Pass a [`*V1DeliveriesChangeCompleteBeforeRequest`](../../models.gen.go#L3156) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -588,7 +588,7 @@ ChangeDeliveriesDeliveryPointV1(ctx context.Context, request *V1DeliveriesChange
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeDeliveryPointRequest`](../../models.gen.go#L3138) as `request`.
+Pass a [`*V1DeliveriesChangeDeliveryPointRequest`](../../models.gen.go#L3159) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -675,7 +675,7 @@ ChangeDeliveriesDriverInfoV1(ctx context.Context, request *V1DeliveriesChangeDri
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeDriverInfoRequest`](../../models.gen.go#L3141) as `request`.
+Pass a [`*V1DeliveriesChangeDriverInfoRequest`](../../models.gen.go#L3162) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -762,7 +762,7 @@ ChangeDeliveriesExternalDataV1(ctx context.Context, request *V1DeliveriesChangeE
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeExternalDataRequest`](../../models.gen.go#L3144) as `request`.
+Pass a [`*V1DeliveriesChangeExternalDataRequest`](../../models.gen.go#L3165) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -854,7 +854,7 @@ ChangeDeliveriesOperatorV1(ctx context.Context, request *V1DeliveriesChangeOpera
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeOperatorRequest`](../../models.gen.go#L3147) as `request`.
+Pass a [`*V1DeliveriesChangeOperatorRequest`](../../models.gen.go#L3168) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -941,7 +941,7 @@ ChangeDeliveriesPaymentsV1(ctx context.Context, request *V1DeliveriesChangePayme
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangePaymentsRequest`](../../models.gen.go#L3150) as `request`.
+Pass a [`*V1DeliveriesChangePaymentsRequest`](../../models.gen.go#L3171) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1035,7 +1035,7 @@ ChangeDeliveriesServiceTypeV1(ctx context.Context, request *V1DeliveriesChangeSe
 
 ### Request body
 
-Pass a [`*V1DeliveriesChangeServiceTypeRequest`](../../models.gen.go#L3153) as `request`.
+Pass a [`*V1DeliveriesChangeServiceTypeRequest`](../../models.gen.go#L3174) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1122,7 +1122,7 @@ CloseDeliveriesV1(ctx context.Context, request *V1DeliveriesCloseRequest, timeou
 
 ### Request body
 
-Pass a [`*V1DeliveriesCloseRequest`](../../models.gen.go#L3156) as `request`.
+Pass a [`*V1DeliveriesCloseRequest`](../../models.gen.go#L3177) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1208,7 +1208,7 @@ ConfirmDeliveriesV1(ctx context.Context, request *V1DeliveriesConfirmRequest, ti
 
 ### Request body
 
-Pass a [`*V1DeliveriesConfirmRequest`](../../models.gen.go#L3159) as `request`.
+Pass a [`*V1DeliveriesConfirmRequest`](../../models.gen.go#L3180) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1293,7 +1293,7 @@ CreateDeliveryV1(ctx context.Context, request *V1DeliveriesCreateRequest, timeou
 
 ### Request body
 
-Pass a [`*V1DeliveriesCreateRequest`](../../models.gen.go#L3162) as `request`.
+Pass a [`*V1DeliveriesCreateRequest`](../../models.gen.go#L3183) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1397,7 +1397,7 @@ PrintDeliveriesDeliveryBillV1(ctx context.Context, request *V1DeliveriesPrintDel
 
 ### Request body
 
-Pass a [`*V1DeliveriesPrintDeliveryBillRequest`](../../models.gen.go#L3195) as `request`.
+Pass a [`*V1DeliveriesPrintDeliveryBillRequest`](../../models.gen.go#L3216) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1484,7 +1484,7 @@ UpdateDeliveriesOrderCourierV1(ctx context.Context, request *V1DeliveriesUpdateO
 
 ### Request body
 
-Pass a [`*V1DeliveriesUpdateOrderCourierRequest`](../../models.gen.go#L3198) as `request`.
+Pass a [`*V1DeliveriesUpdateOrderCourierRequest`](../../models.gen.go#L3219) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1571,7 +1571,7 @@ UpdateDeliveriesOrderDeliveryStatusV1(ctx context.Context, request *V1Deliveries
 
 ### Request body
 
-Pass a [`*V1DeliveriesUpdateOrderDeliveryStatusRequest`](../../models.gen.go#L3201) as `request`.
+Pass a [`*V1DeliveriesUpdateOrderDeliveryStatusRequest`](../../models.gen.go#L3222) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1661,7 +1661,7 @@ UpdateDeliveriesOrderPaymentsV1(ctx context.Context, request *V1DeliveriesUpdate
 
 ### Request body
 
-Pass a [`*V1DeliveriesUpdateOrderPaymentsRequest`](../../models.gen.go#L3204) as `request`.
+Pass a [`*V1DeliveriesUpdateOrderPaymentsRequest`](../../models.gen.go#L3225) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1747,7 +1747,7 @@ UpdateDeliveriesOrderProblemV1(ctx context.Context, request *V1DeliveriesUpdateO
 
 ### Request body
 
-Pass a [`*V1DeliveriesUpdateOrderProblemRequest`](../../models.gen.go#L3207) as `request`.
+Pass a [`*V1DeliveriesUpdateOrderProblemRequest`](../../models.gen.go#L3228) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1836,7 +1836,7 @@ UpdateDeliveryTrackingLinkV1(ctx context.Context, request *V1DeliveriesUpdateTra
 
 ### Request body
 
-Pass a [`*V1DeliveriesUpdateTrackingLinkRequest`](../../models.gen.go#L3210) as `request`.
+Pass a [`*V1DeliveriesUpdateTrackingLinkRequest`](../../models.gen.go#L3231) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -1909,7 +1909,7 @@ PrintOrderBillV1(ctx context.Context, request *V1OrderPrintBillRequest, timeoutS
 
 ### Request body
 
-Pass a [`*V1OrderPrintBillRequest`](../../models.gen.go#L3378) as `request`.
+Pass a [`*V1OrderPrintBillRequest`](../../models.gen.go#L3399) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

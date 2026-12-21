@@ -6,7 +6,7 @@
 
 ## preparedchartdto
 
-OpenAPI `PreparedChartDto`. Go [`PreparedChartDto`](../../api.gen.go#L10965).
+OpenAPI `PreparedChartDto`. Go [`PreparedChartDto`](../../api.gen.go#L11067).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Used by
 
 ## preparedchartdtov3
 
-OpenAPI `PreparedChartDtoV3`. Go [`PreparedChartDtoV3`](../../api.gen.go#L10992).
+OpenAPI `PreparedChartDtoV3`. Go [`PreparedChartDtoV3`](../../api.gen.go#L11094).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ OpenAPI `PreparedChartDtoV3`. Go [`PreparedChartDtoV3`](../../api.gen.go#L10992)
 
 ## preparedchartitemdto
 
-OpenAPI `PreparedChartItemDto`. Go [`PreparedChartItemDto`](../../api.gen.go#L11016).
+OpenAPI `PreparedChartItemDto`. Go [`PreparedChartItemDto`](../../api.gen.go#L11118).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ OpenAPI `PreparedChartItemDto`. Go [`PreparedChartItemDto`](../../api.gen.go#L11
 
 ## preparedchartitemdtov3
 
-OpenAPI `PreparedChartItemDtoV3`. Go [`PreparedChartItemDtoV3`](../../api.gen.go#L11037).
+OpenAPI `PreparedChartItemDtoV3`. Go [`PreparedChartItemDtoV3`](../../api.gen.go#L11139).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ OpenAPI `PreparedChartItemDtoV3`. Go [`PreparedChartItemDtoV3`](../../api.gen.go
 
 ## preparedrequest
 
-OpenAPI `PreparedRequest`. Go [`PreparedRequest`](../../api.gen.go#L11058).
+OpenAPI `PreparedRequest`. Go [`PreparedRequest`](../../api.gen.go#L11160).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

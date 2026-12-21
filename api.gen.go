@@ -2378,6 +2378,9 @@ type AccountTransactionsListRequest struct {
 	// OrganizationId Required JSON field organizationId.
 	OrganizationId string `json:"organizationId"`
 
+	// ReturnFullDetails Optional JSON field returnFullDetails.
+	ReturnFullDetails *bool `json:"returnFullDetails,omitempty"`
+
 	// To Required JSON field to.
 	To string `json:"to"`
 }
@@ -2461,6 +2464,9 @@ type AccountingCategoryListResponse struct {
 type AccountingTransactionUserResponse struct {
 	// AccountingTransactionId Optional JSON field accountingTransactionId.
 	AccountingTransactionId *string `json:"accountingTransactionId,omitempty"`
+
+	// DepartmentId Optional JSON field departmentId.
+	DepartmentId *string `json:"departmentId,omitempty"`
 
 	// Message Optional JSON field message.
 	Message *string `json:"message,omitempty"`
@@ -3106,6 +3112,24 @@ type ButtonImageDto struct {
 
 	// Url Optional JSON field url. Accepts null.
 	Url nullable.Nullable[string] `json:"url,omitempty"`
+}
+
+// CancelPaymentRequest defines model for CancelPaymentRequest.
+type CancelPaymentRequest struct {
+	// DocumentId Required JSON field documentId.
+	DocumentId string `json:"documentId"`
+
+	// OrganizationId Required JSON field organizationId.
+	OrganizationId string `json:"organizationId"`
+}
+
+// CancelPaymentResponse defines model for CancelPaymentResponse.
+type CancelPaymentResponse struct {
+	// CancelledCount Optional JSON field cancelledCount.
+	CancelledCount *int `json:"cancelledCount,omitempty"`
+
+	// Message Optional JSON field message.
+	Message *string `json:"message,omitempty"`
 }
 
 // CashRegisterListItem defines model for CashRegisterListItem.
@@ -3892,6 +3916,36 @@ type DeleteRequestV3 struct {
 	Id *openapi_types.UUID `json:"id,omitempty"`
 }
 
+// DepartmentUnCode defines model for DepartmentUnCode.
+type DepartmentUnCode struct {
+	// DepartmentId Optional JSON field departmentId.
+	DepartmentId *string `json:"departmentId,omitempty"`
+
+	// Name Optional JSON field name.
+	Name *string `json:"name,omitempty"`
+
+	// ParentId Optional JSON field parentId.
+	ParentId *string `json:"parentId,omitempty"`
+
+	// Type Optional JSON field type.
+	Type *string `json:"type,omitempty"`
+
+	// UnCode Optional JSON field unCode.
+	UnCode *string `json:"unCode,omitempty"`
+}
+
+// DepartmentUnCodeListRequest defines model for DepartmentUnCodeListRequest.
+type DepartmentUnCodeListRequest struct {
+	// OrganizationId Optional JSON field organizationId.
+	OrganizationId *string `json:"organizationId,omitempty"`
+}
+
+// DepartmentUnCodeListResponse defines model for DepartmentUnCodeListResponse.
+type DepartmentUnCodeListResponse struct {
+	// Items Optional JSON field items.
+	Items *[]DepartmentUnCode `json:"items,omitempty"`
+}
+
 // DisassembleDocumentCreateItem defines model for DisassembleDocumentCreateItem.
 type DisassembleDocumentCreateItem struct {
 	// Amount Required JSON field amount.
@@ -4475,6 +4529,9 @@ type DocumentTransactionsListRequest struct {
 
 	// OrganizationId Required JSON field organizationId.
 	OrganizationId string `json:"organizationId"`
+
+	// ReturnFullDetails Optional JSON field returnFullDetails.
+	ReturnFullDetails *bool `json:"returnFullDetails,omitempty"`
 }
 
 // EmployeePositionDTO defines model for EmployeePositionDTO.
@@ -5645,6 +5702,39 @@ type GetRequestV3 struct {
 	Id *openapi_types.UUID `json:"id,omitempty"`
 }
 
+// HierarchyGetRequest defines model for HierarchyGetRequest.
+type HierarchyGetRequest struct {
+	// OrganizationId Optional JSON field organizationId.
+	OrganizationId *string `json:"organizationId,omitempty"`
+}
+
+// HierarchyGetResponse defines model for HierarchyGetResponse.
+type HierarchyGetResponse struct {
+	// Items Optional JSON field items.
+	Items *[]HierarchyItem `json:"items,omitempty"`
+}
+
+// HierarchyItem defines model for HierarchyItem.
+type HierarchyItem struct {
+	// Children Optional JSON field children.
+	Children *[]HierarchyItem `json:"children,omitempty"`
+
+	// Code Optional JSON field code.
+	Code *string `json:"code,omitempty"`
+
+	// Id Optional JSON field id.
+	Id *string `json:"id,omitempty"`
+
+	// Name Optional JSON field name.
+	Name *string `json:"name,omitempty"`
+
+	// ParentId Optional JSON field parentId.
+	ParentId *string `json:"parentId,omitempty"`
+
+	// Type Optional JSON field type.
+	Type *string `json:"type,omitempty"`
+}
+
 // IncomePlanItem defines model for IncomePlanItem.
 type IncomePlanItem struct {
 	// Date Optional JSON field date.
@@ -6229,6 +6319,9 @@ type IncomingInvoiceListItem struct {
 	// DateModified Optional JSON field dateModified.
 	DateModified *string `json:"dateModified,omitempty"`
 
+	// DefaultStore Optional JSON field defaultStore.
+	DefaultStore *string `json:"defaultStore,omitempty"`
+
 	// Deleted Optional JSON field deleted.
 	Deleted *bool `json:"deleted,omitempty"`
 
@@ -6237,6 +6330,12 @@ type IncomingInvoiceListItem struct {
 
 	// DueDate Optional JSON field dueDate.
 	DueDate *string `json:"dueDate,omitempty"`
+
+	// IncomingDocumentNumber Optional JSON field incomingDocumentNumber.
+	IncomingDocumentNumber *string `json:"incomingDocumentNumber,omitempty"`
+
+	// Invoice Optional JSON field invoice.
+	Invoice *string `json:"invoice,omitempty"`
 
 	// IsEditable Optional JSON field isEditable.
 	IsEditable *bool `json:"isEditable,omitempty"`
@@ -6253,11 +6352,17 @@ type IncomingInvoiceListItem struct {
 	// Revision Optional JSON field revision.
 	Revision *int `json:"revision,omitempty"`
 
+	// Status Optional JSON field status.
+	Status *string `json:"status,omitempty"`
+
 	// Sum Optional JSON field sum.
 	Sum *float32 `json:"sum,omitempty"`
 
 	// SumWithoutVat Optional JSON field sumWithoutVat.
 	SumWithoutVat *float32 `json:"sumWithoutVat,omitempty"`
+
+	// TransportInvoiceNumber Optional JSON field transportInvoiceNumber.
+	TransportInvoiceNumber *string `json:"transportInvoiceNumber,omitempty"`
 
 	// UserCreated Optional JSON field userCreated.
 	UserCreated *string `json:"userCreated,omitempty"`
@@ -8623,8 +8728,8 @@ type NomenclatureProductCreateRequest struct {
 	// ChequePrintable Optional JSON field chequePrintable.
 	ChequePrintable *bool `json:"chequePrintable,omitempty"`
 
-	// Code Required JSON field code.
-	Code string `json:"code"`
+	// Code Optional JSON field code.
+	Code string `json:"code,omitempty"`
 
 	// ColdLossPercent Optional JSON field coldLossPercent.
 	ColdLossPercent *float32 `json:"coldLossPercent,omitempty"`
@@ -8649,9 +8754,6 @@ type NomenclatureProductCreateRequest struct {
 
 	// CustomCategories Optional JSON field customCategories.
 	CustomCategories *[]NomenclatureProductCustomCategory `json:"customCategories,omitempty"`
-
-	// DefaultContainerId Optional JSON field defaultContainerId.
-	DefaultContainerId *openapi_types.UUID `json:"defaultContainerId,omitempty"`
 
 	// DefaultCourse Optional JSON field defaultCourse.
 	DefaultCourse *int `json:"defaultCourse,omitempty"`
@@ -9139,9 +9241,6 @@ type NomenclatureProductResponse struct {
 	// CustomCategories Optional JSON field customCategories.
 	CustomCategories *[]NomenclatureProductCustomCategory `json:"customCategories,omitempty"`
 
-	// DefaultContainerId Optional JSON field defaultContainerId.
-	DefaultContainerId *openapi_types.UUID `json:"defaultContainerId,omitempty"`
-
 	// DefaultCourse Optional JSON field defaultCourse.
 	DefaultCourse *int `json:"defaultCourse,omitempty"`
 
@@ -9463,8 +9562,8 @@ type NomenclatureProductUpdateRequest struct {
 	// ChequePrintable Optional JSON field chequePrintable.
 	ChequePrintable *bool `json:"chequePrintable,omitempty"`
 
-	// Code Required JSON field code.
-	Code string `json:"code"`
+	// Code Optional JSON field code.
+	Code string `json:"code,omitempty"`
 
 	// ColdLossPercent Optional JSON field coldLossPercent.
 	ColdLossPercent *float32 `json:"coldLossPercent,omitempty"`
@@ -9489,9 +9588,6 @@ type NomenclatureProductUpdateRequest struct {
 
 	// CustomCategories Optional JSON field customCategories.
 	CustomCategories *[]NomenclatureProductCustomCategory `json:"customCategories,omitempty"`
-
-	// DefaultContainerId Optional JSON field defaultContainerId.
-	DefaultContainerId *openapi_types.UUID `json:"defaultContainerId,omitempty"`
 
 	// DefaultCourse Optional JSON field defaultCourse.
 	DefaultCourse *int `json:"defaultCourse,omitempty"`
@@ -10105,6 +10201,9 @@ type Organization struct {
 	// CrmId Optional JSON field crmId.
 	CrmId *int `json:"crmId,omitempty"`
 
+	// DepartmentId Optional JSON field departmentId.
+	DepartmentId *string `json:"departmentId,omitempty"`
+
 	// IikoUid Optional JSON field iikoUid.
 	IikoUid *string `json:"iikoUid,omitempty"`
 
@@ -10143,6 +10242,9 @@ type OrganizationV2 struct {
 
 	// CrmId Optional JSON field crmId.
 	CrmId *int `json:"crmId,omitempty"`
+
+	// DepartmentId Optional JSON field departmentId.
+	DepartmentId *string `json:"departmentId,omitempty"`
 
 	// IikoUid Optional JSON field iikoUid.
 	IikoUid *string `json:"iikoUid,omitempty"`
@@ -11064,6 +11166,81 @@ type PreparedRequest struct {
 
 	// ProductId Optional JSON field productId.
 	ProductId *openapi_types.UUID `json:"productId,omitempty"`
+}
+
+// PriceCategory defines model for PriceCategory.
+type PriceCategory struct {
+	// AssignableManually Optional JSON field assignableManually.
+	AssignableManually *bool `json:"assignableManually,omitempty"`
+
+	// Code Optional JSON field code.
+	Code *string `json:"code,omitempty"`
+
+	// Id Optional JSON field id.
+	Id *openapi_types.UUID `json:"id,omitempty"`
+
+	// IsDeleted Optional JSON field isDeleted.
+	IsDeleted *bool `json:"isDeleted,omitempty"`
+
+	// Name Optional JSON field name.
+	Name *string `json:"name,omitempty"`
+
+	// PricingStrategy Optional JSON field pricingStrategy.
+	PricingStrategy *PriceCategoryPricingStrategy `json:"pricingStrategy,omitempty"`
+
+	// Revision Optional JSON field revision.
+	Revision *int `json:"revision,omitempty"`
+}
+
+// PriceCategoryListRequest defines model for PriceCategoryListRequest.
+type PriceCategoryListRequest struct {
+	// Filters Optional JSON field filters.
+	Filters *[]InternalEntitiesPriceCategoryFilter `json:"filters,omitempty"`
+
+	// Limit Optional JSON field limit.
+	Limit *int `json:"limit,omitempty"`
+
+	// Offset Optional JSON field offset.
+	Offset *int `json:"offset,omitempty"`
+}
+
+// PriceCategoryListResponse defines model for PriceCategoryListResponse.
+type PriceCategoryListResponse struct {
+	// Items Optional JSON field items.
+	Items *[]PriceCategory `json:"items,omitempty"`
+
+	// Limit Optional JSON field limit.
+	Limit *int `json:"limit,omitempty"`
+
+	// Offset Optional JSON field offset.
+	Offset *int `json:"offset,omitempty"`
+
+	// TotalCount Optional JSON field totalCount.
+	TotalCount *int `json:"totalCount,omitempty"`
+}
+
+// PriceCategoryPricingStrategy defines model for PriceCategoryPricingStrategy.
+type PriceCategoryPricingStrategy struct {
+	// Delta Optional JSON field delta.
+	Delta *float32 `json:"delta,omitempty"`
+
+	// Percent Optional JSON field percent.
+	Percent *float32 `json:"percent,omitempty"`
+
+	// RoundRule Optional JSON field roundRule.
+	RoundRule *PriceCategoryRoundRule `json:"roundRule,omitempty"`
+
+	// Type Optional JSON field type.
+	Type *string `json:"type,omitempty"`
+}
+
+// PriceCategoryRoundRule defines model for PriceCategoryRoundRule.
+type PriceCategoryRoundRule struct {
+	// Precision Optional JSON field precision.
+	Precision *float32 `json:"precision,omitempty"`
+
+	// RoundMode Optional JSON field roundMode.
+	RoundMode *string `json:"roundMode,omitempty"`
 }
 
 // PriceItem defines model for PriceItem.
@@ -12672,6 +12849,51 @@ type ShortWorkflow struct {
 	Name *string `json:"name,omitempty"`
 }
 
+// SlidingAvgCostItem defines model for SlidingAvgCostItem.
+type SlidingAvgCostItem struct {
+	// CostPrice Optional JSON field costPrice.
+	CostPrice *float32 `json:"costPrice,omitempty"`
+
+	// IsEvaluative Optional JSON field isEvaluative.
+	IsEvaluative *bool `json:"isEvaluative,omitempty"`
+
+	// ProductId Optional JSON field productId.
+	ProductId *openapi_types.UUID `json:"productId,omitempty"`
+}
+
+// SlidingAvgCostListRequest defines model for SlidingAvgCostListRequest.
+type SlidingAvgCostListRequest struct {
+	// Date Optional JSON field date.
+	Date *time.Time `json:"date,omitempty"`
+
+	// Limit Optional JSON field limit.
+	Limit *int `json:"limit,omitempty"`
+
+	// Offset Optional JSON field offset.
+	Offset *int `json:"offset,omitempty"`
+
+	// OrganizationId Optional JSON field organizationId.
+	OrganizationId *openapi_types.UUID `json:"organizationId,omitempty"`
+
+	// ProductIds Optional JSON field productIds.
+	ProductIds *[]openapi_types.UUID `json:"productIds,omitempty"`
+
+	// StoreIds Optional JSON field storeIds.
+	StoreIds *[]openapi_types.UUID `json:"storeIds,omitempty"`
+
+	// UseEstimatedPurchasePrices Optional JSON field useEstimatedPurchasePrices.
+	UseEstimatedPurchasePrices *bool `json:"useEstimatedPurchasePrices,omitempty"`
+}
+
+// SlidingAvgCostListResponse defines model for SlidingAvgCostListResponse.
+type SlidingAvgCostListResponse struct {
+	// Items Optional JSON field items.
+	Items *[]SlidingAvgCostItem `json:"items,omitempty"`
+
+	// TotalCount Optional JSON field totalCount.
+	TotalCount *int `json:"totalCount,omitempty"`
+}
+
 // StockBalanceDetails defines model for StockBalanceDetails.
 type StockBalanceDetails struct {
 	// AmountUnitId Optional JSON field amountUnitId.
@@ -12733,6 +12955,9 @@ type StockBalanceItem struct {
 type StockBalanceListRequest struct {
 	// BalanceAt Required JSON field balanceAt.
 	BalanceAt string `json:"balanceAt"`
+
+	// ExcludedDocumentId Optional JSON field excludedDocumentId.
+	ExcludedDocumentId *openapi_types.UUID `json:"excludedDocumentId,omitempty"`
 
 	// Limit Optional JSON field limit.
 	Limit *int `json:"limit,omitempty"`
@@ -24096,6 +24321,21 @@ type InternalEntitiesPlaceTypeFilter struct {
 	Values *[]any `json:"values,omitempty"`
 }
 
+// InternalEntitiesPriceCategoryFilter defines model for internal_entities_price_category.Filter.
+type InternalEntitiesPriceCategoryFilter struct {
+	// Field Optional JSON field field.
+	Field *string `json:"field,omitempty"`
+
+	// Op Optional JSON field op.
+	Op *string `json:"op,omitempty"`
+
+	// Value Optional JSON field value.
+	Value any `json:"value,omitempty"`
+
+	// Values Optional JSON field values.
+	Values *[]any `json:"values,omitempty"`
+}
+
 // InternalEntitiesProducerFilter defines model for internal_entities_producer.Filter.
 type InternalEntitiesProducerFilter struct {
 	// Field Optional JSON field field.
@@ -26411,205 +26651,239 @@ type EmployeesV1ScheduleUpdateParams struct {
 // FinanceV1AccountPostingListParams defines parameters for FinanceV1AccountPostingList.
 type FinanceV1AccountPostingListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountTypeListParams defines parameters for FinanceV1AccountTypeList.
 type FinanceV1AccountTypeListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountCreateParams defines parameters for FinanceV1AccountCreate.
 type FinanceV1AccountCreateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountDeleteParams defines parameters for FinanceV1AccountDelete.
 type FinanceV1AccountDeleteParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountGetParams defines parameters for FinanceV1AccountGet.
 type FinanceV1AccountGetParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountListParams defines parameters for FinanceV1AccountList.
 type FinanceV1AccountListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountRestoreParams defines parameters for FinanceV1AccountRestore.
 type FinanceV1AccountRestoreParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountUpdateParams defines parameters for FinanceV1AccountUpdate.
 type FinanceV1AccountUpdateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1AccountTransactionsListParams defines parameters for FinanceV1AccountTransactionsList.
 type FinanceV1AccountTransactionsListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1BalanceSheetListParams defines parameters for FinanceV1BalanceSheetList.
 type FinanceV1BalanceSheetListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryCreateParams defines parameters for FinanceV1CashFlowCategoryCreate.
 type FinanceV1CashFlowCategoryCreateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryDeleteParams defines parameters for FinanceV1CashFlowCategoryDelete.
 type FinanceV1CashFlowCategoryDeleteParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryGetParams defines parameters for FinanceV1CashFlowCategoryGet.
 type FinanceV1CashFlowCategoryGetParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryListParams defines parameters for FinanceV1CashFlowCategoryList.
 type FinanceV1CashFlowCategoryListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryRestoreParams defines parameters for FinanceV1CashFlowCategoryRestore.
 type FinanceV1CashFlowCategoryRestoreParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1CashFlowCategoryUpdateParams defines parameters for FinanceV1CashFlowCategoryUpdate.
 type FinanceV1CashFlowCategoryUpdateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1ChartOfAccountsListParams defines parameters for FinanceV1ChartOfAccountsList.
 type FinanceV1ChartOfAccountsListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1DocumentTransactionsListParams defines parameters for FinanceV1DocumentTransactionsList.
 type FinanceV1DocumentTransactionsListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceCancelParams defines parameters for FinanceV1IncomingServiceCancel.
 type FinanceV1IncomingServiceCancelParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceCreateParams defines parameters for FinanceV1IncomingServiceCreate.
 type FinanceV1IncomingServiceCreateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceGetParams defines parameters for FinanceV1IncomingServiceGet.
 type FinanceV1IncomingServiceGetParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceListParams defines parameters for FinanceV1IncomingServiceList.
 type FinanceV1IncomingServiceListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServicePostParams defines parameters for FinanceV1IncomingServicePost.
 type FinanceV1IncomingServicePostParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceUnpostParams defines parameters for FinanceV1IncomingServiceUnpost.
 type FinanceV1IncomingServiceUnpostParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1IncomingServiceUpdateParams defines parameters for FinanceV1IncomingServiceUpdate.
 type FinanceV1IncomingServiceUpdateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1ItemCategoryListParams defines parameters for FinanceV1ItemCategoryList.
 type FinanceV1ItemCategoryListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceCancelParams defines parameters for FinanceV1OutgoingServiceCancel.
 type FinanceV1OutgoingServiceCancelParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceCreateParams defines parameters for FinanceV1OutgoingServiceCreate.
 type FinanceV1OutgoingServiceCreateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceGetParams defines parameters for FinanceV1OutgoingServiceGet.
 type FinanceV1OutgoingServiceGetParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceListParams defines parameters for FinanceV1OutgoingServiceList.
 type FinanceV1OutgoingServiceListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServicePostParams defines parameters for FinanceV1OutgoingServicePost.
 type FinanceV1OutgoingServicePostParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceUnpostParams defines parameters for FinanceV1OutgoingServiceUnpost.
 type FinanceV1OutgoingServiceUnpostParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1OutgoingServiceUpdateParams defines parameters for FinanceV1OutgoingServiceUpdate.
 type FinanceV1OutgoingServiceUpdateParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // FinanceV1TaxCategoryListParams defines parameters for FinanceV1TaxCategoryList.
 type FinanceV1TaxCategoryListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
-	Timeout *int `json:"Timeout,omitempty"`
+	Timeout               *int    `json:"Timeout,omitempty"`
+	XRestoProtocolVersion *string `json:"X-Resto-Protocol-Version,omitempty"`
 }
 
 // InventoryV1AccountingCategoriesGetParams defines parameters for InventoryV1AccountingCategoriesGet.
@@ -26638,6 +26912,12 @@ type InventoryV1ConceptionsListParams struct {
 
 // InventoryV1CostingsCalculateParams defines parameters for InventoryV1CostingsCalculate.
 type InventoryV1CostingsCalculateParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
+// InventoryV1CostingsSlidingAvgListParams defines parameters for InventoryV1CostingsSlidingAvgList.
+type InventoryV1CostingsSlidingAvgListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
 	Timeout *int `json:"Timeout,omitempty"`
 }
@@ -26690,6 +26970,12 @@ type InventoryV1CounteragentsUpdateParams struct {
 	Timeout *int `json:"Timeout,omitempty"`
 }
 
+// InventoryV1DepartmentUnCodeListParams defines parameters for InventoryV1DepartmentUnCodeList.
+type InventoryV1DepartmentUnCodeListParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
 // InventoryV1DisassembleDocumentCancelParams defines parameters for InventoryV1DisassembleDocumentCancel.
 type InventoryV1DisassembleDocumentCancelParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
@@ -26728,6 +27014,12 @@ type InventoryV1DisassembleDocumentUnpostParams struct {
 
 // InventoryV1DisassembleDocumentUpdateParams defines parameters for InventoryV1DisassembleDocumentUpdate.
 type InventoryV1DisassembleDocumentUpdateParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
+// InventoryV1HierarchyGetParams defines parameters for InventoryV1HierarchyGet.
+type InventoryV1HierarchyGetParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
 	Timeout *int `json:"Timeout,omitempty"`
 }
@@ -26800,6 +27092,12 @@ type InventoryV1IncomingInvoiceListParams struct {
 
 // InventoryV1IncomingInvoiceModifyAddPaymentParams defines parameters for InventoryV1IncomingInvoiceModifyAddPayment.
 type InventoryV1IncomingInvoiceModifyAddPaymentParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentParams defines parameters for InventoryV1IncomingInvoiceModifyCancelPayment.
+type InventoryV1IncomingInvoiceModifyCancelPaymentParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
 	Timeout *int `json:"Timeout,omitempty"`
 }
@@ -27376,6 +27674,12 @@ type InventoryV2IncomingInvoiceListParams struct {
 
 // InventoryV2IncomingInvoiceModifyAddPaymentParams defines parameters for InventoryV2IncomingInvoiceModifyAddPayment.
 type InventoryV2IncomingInvoiceModifyAddPaymentParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
+// InventoryV2IncomingInvoiceModifyCancelPaymentParams defines parameters for InventoryV2IncomingInvoiceModifyCancelPayment.
+type InventoryV2IncomingInvoiceModifyCancelPaymentParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
 	Timeout *int `json:"Timeout,omitempty"`
 }
@@ -27958,6 +28262,12 @@ type NomenclatureV1PayInOutTypeListParams struct {
 
 // NomenclatureV1PlaceTypeListParams defines parameters for NomenclatureV1PlaceTypeList.
 type NomenclatureV1PlaceTypeListParams struct {
+	// Timeout Optional Syrve Cloud request timeout in seconds.
+	Timeout *int `json:"Timeout,omitempty"`
+}
+
+// NomenclatureV1PriceCategoryListParams defines parameters for NomenclatureV1PriceCategoryList.
+type NomenclatureV1PriceCategoryListParams struct {
 	// Timeout Optional Syrve Cloud request timeout in seconds.
 	Timeout *int `json:"Timeout,omitempty"`
 }
@@ -28849,6 +29159,9 @@ type InventoryV1ConceptionsListJSONRequestBody = ConceptionListRequest
 // Deprecated: this type has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 type InventoryV1CostingsCalculateJSONRequestBody = GetCostPricesRequest
 
+// InventoryV1CostingsSlidingAvgListJSONRequestBody defines body for InventoryV1CostingsSlidingAvgList for application/json ContentType.
+type InventoryV1CostingsSlidingAvgListJSONRequestBody = SlidingAvgCostListRequest
+
 // InventoryV1CounteragentsCreateJSONRequestBody defines body for InventoryV1CounteragentsCreate for application/json ContentType.
 type InventoryV1CounteragentsCreateJSONRequestBody = CreateCounteragentRequest
 
@@ -28872,6 +29185,9 @@ type InventoryV1CounteragentsPricelistUpdateJSONRequestBody = SupplierPriceListU
 
 // InventoryV1CounteragentsUpdateJSONRequestBody defines body for InventoryV1CounteragentsUpdate for application/json ContentType.
 type InventoryV1CounteragentsUpdateJSONRequestBody = UpdateCounteragentRequest
+
+// InventoryV1DepartmentUnCodeListJSONRequestBody defines body for InventoryV1DepartmentUnCodeList for application/json ContentType.
+type InventoryV1DepartmentUnCodeListJSONRequestBody = DepartmentUnCodeListRequest
 
 // InventoryV1DisassembleDocumentCancelJSONRequestBody defines body for InventoryV1DisassembleDocumentCancel for application/json ContentType.
 //
@@ -28903,6 +29219,9 @@ type InventoryV1DisassembleDocumentUnpostJSONRequestBody = GetByIDRequest
 //
 // Deprecated: this type has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 type InventoryV1DisassembleDocumentUpdateJSONRequestBody = DisassembleDocumentUpdateRequest
+
+// InventoryV1HierarchyGetJSONRequestBody defines body for InventoryV1HierarchyGet for application/json ContentType.
+type InventoryV1HierarchyGetJSONRequestBody = HierarchyGetRequest
 
 // InventoryV1IncomingInventoryCancelJSONRequestBody defines body for InventoryV1IncomingInventoryCancel for application/json ContentType.
 //
@@ -28945,6 +29264,9 @@ type InventoryV1IncomingInvoiceListJSONRequestBody = ListRequest
 
 // InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody defines body for InventoryV1IncomingInvoiceModifyAddPayment for application/json ContentType.
 type InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody = PayRequest
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody defines body for InventoryV1IncomingInvoiceModifyCancelPayment for application/json ContentType.
+type InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody = CancelPaymentRequest
 
 // InventoryV1IncomingInvoicePatchSetPaymentDateJSONRequestBody defines body for InventoryV1IncomingInvoicePatchSetPaymentDate for application/json ContentType.
 type InventoryV1IncomingInvoicePatchSetPaymentDateJSONRequestBody = SetPaymentDateRequest
@@ -29290,6 +29612,9 @@ type InventoryV2IncomingInvoiceListJSONRequestBody = ListRequest
 // InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody defines body for InventoryV2IncomingInvoiceModifyAddPayment for application/json ContentType.
 type InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody = PayRequest
 
+// InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody defines body for InventoryV2IncomingInvoiceModifyCancelPayment for application/json ContentType.
+type InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody = CancelPaymentRequest
+
 // InventoryV2IncomingInvoicePatchSetPaymentDateJSONRequestBody defines body for InventoryV2IncomingInvoicePatchSetPaymentDate for application/json ContentType.
 type InventoryV2IncomingInvoicePatchSetPaymentDateJSONRequestBody = SetPaymentDateRequest
 
@@ -29600,6 +29925,9 @@ type NomenclatureV1PayInOutTypeListJSONRequestBody = PayInOutTypeListRequest
 
 // NomenclatureV1PlaceTypeListJSONRequestBody defines body for NomenclatureV1PlaceTypeList for application/json ContentType.
 type NomenclatureV1PlaceTypeListJSONRequestBody = PlaceTypeListRequest
+
+// NomenclatureV1PriceCategoryListJSONRequestBody defines body for NomenclatureV1PriceCategoryList for application/json ContentType.
+type NomenclatureV1PriceCategoryListJSONRequestBody = PriceCategoryListRequest
 
 // NomenclatureV1ProducerListJSONRequestBody defines body for NomenclatureV1ProducerList for application/json ContentType.
 type NomenclatureV1ProducerListJSONRequestBody = ProducerListRequest
@@ -33023,6 +33351,20 @@ type ClientInterface interface {
 	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	InventoryV1CostingsCalculate(ctx context.Context, params *InventoryV1CostingsCalculateParams, body InventoryV1CostingsCalculateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// InventoryV1CostingsSlidingAvgListWithBody POST /api/inventory/v1/costings/sliding_avg/list
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+	InventoryV1CostingsSlidingAvgListWithBody(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1CostingsSlidingAvgList POST /api/inventory/v1/costings/sliding_avg/list
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+	InventoryV1CostingsSlidingAvgList(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, body InventoryV1CostingsSlidingAvgListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// InventoryV1CounteragentsCreateWithBody POST /api/inventory/v1/counteragents/create
 	//
 	// Takes any type of body and a specified content type.
@@ -33134,6 +33476,20 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /api/inventory/v1/counteragents/update (the `InventoryV1CounteragentsUpdate` operationId).
 	InventoryV1CounteragentsUpdate(ctx context.Context, params *InventoryV1CounteragentsUpdateParams, body InventoryV1CounteragentsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1DepartmentUnCodeListWithBody POST /api/inventory/v1/department-un-code/list
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+	InventoryV1DepartmentUnCodeListWithBody(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1DepartmentUnCodeList POST /api/inventory/v1/department-un-code/list
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+	InventoryV1DepartmentUnCodeList(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, body InventoryV1DepartmentUnCodeListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// InventoryV1DisassembleDocumentCancelWithBody POST /api/inventory/v1/disassemble_document/cancel
 	//
@@ -33252,6 +33608,20 @@ type ClientInterface interface {
 	//
 	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	InventoryV1DisassembleDocumentUpdate(ctx context.Context, params *InventoryV1DisassembleDocumentUpdateParams, body InventoryV1DisassembleDocumentUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1HierarchyGetWithBody POST /api/inventory/v1/hierarchy/get
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+	InventoryV1HierarchyGetWithBody(ctx context.Context, params *InventoryV1HierarchyGetParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1HierarchyGet POST /api/inventory/v1/hierarchy/get
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+	InventoryV1HierarchyGet(ctx context.Context, params *InventoryV1HierarchyGetParams, body InventoryV1HierarchyGetJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// InventoryV1IncomingInventoryCancelWithBody POST /api/inventory/v1/incoming_inventory/cancel
 	//
@@ -33432,6 +33802,20 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/add_payment (the `InventoryV1IncomingInvoiceModifyAddPayment` operationId).
 	InventoryV1IncomingInvoiceModifyAddPayment(ctx context.Context, params *InventoryV1IncomingInvoiceModifyAddPaymentParams, body InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1IncomingInvoiceModifyCancelPaymentWithBody POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV1IncomingInvoiceModifyCancelPaymentWithBody(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV1IncomingInvoiceModifyCancelPayment POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV1IncomingInvoiceModifyCancelPayment(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, body InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// InventoryV1IncomingInvoicePatchSetPaymentDateWithBody POST /api/inventory/v1/incoming_invoice/patch/set_payment_date
 	//
@@ -34889,6 +35273,20 @@ type ClientInterface interface {
 	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/add_payment (the `InventoryV2IncomingInvoiceModifyAddPayment` operationId).
 	InventoryV2IncomingInvoiceModifyAddPayment(ctx context.Context, params *InventoryV2IncomingInvoiceModifyAddPaymentParams, body InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
+	// InventoryV2IncomingInvoiceModifyCancelPaymentWithBody POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV2IncomingInvoiceModifyCancelPaymentWithBody(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// InventoryV2IncomingInvoiceModifyCancelPayment POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV2IncomingInvoiceModifyCancelPayment(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, body InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
 	// InventoryV2IncomingInvoicePatchSetPaymentDateWithBody POST /api/inventory/v2/incoming_invoice/patch/set_payment_date
 	//
 	// Takes any type of body and a specified content type.
@@ -36286,6 +36684,20 @@ type ClientInterface interface {
 	//
 	// Corresponds with POST /api/nomenclature/v1/place-type/list (the `NomenclatureV1PlaceTypeList` operationId).
 	NomenclatureV1PlaceTypeList(ctx context.Context, params *NomenclatureV1PlaceTypeListParams, body NomenclatureV1PlaceTypeListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// NomenclatureV1PriceCategoryListWithBody POST /api/nomenclature/v1/price-category/list
+	//
+	// Takes any type of body and a specified content type.
+	//
+	// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+	NomenclatureV1PriceCategoryListWithBody(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error)
+
+	// NomenclatureV1PriceCategoryList POST /api/nomenclature/v1/price-category/list
+	//
+	// Takes a body of the `application/json` content type.
+	//
+	// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+	NomenclatureV1PriceCategoryList(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, body NomenclatureV1PriceCategoryListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error)
 
 	// NomenclatureV1ProducerListWithBody POST /api/nomenclature/v1/producer/list
 	//
@@ -43782,6 +44194,40 @@ func (c *Client) InventoryV1CostingsCalculate(ctx context.Context, params *Inven
 	return c.Client.Do(req)
 }
 
+// InventoryV1CostingsSlidingAvgListWithBody POST /api/inventory/v1/costings/sliding_avg/list
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+func (c *Client) InventoryV1CostingsSlidingAvgListWithBody(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1CostingsSlidingAvgListRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1CostingsSlidingAvgList POST /api/inventory/v1/costings/sliding_avg/list
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+func (c *Client) InventoryV1CostingsSlidingAvgList(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, body InventoryV1CostingsSlidingAvgListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1CostingsSlidingAvgListRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // InventoryV1CounteragentsCreateWithBody POST /api/inventory/v1/counteragents/create
 //
 // Takes any type of body and a specified content type.
@@ -44054,6 +44500,40 @@ func (c *Client) InventoryV1CounteragentsUpdate(ctx context.Context, params *Inv
 	return c.Client.Do(req)
 }
 
+// InventoryV1DepartmentUnCodeListWithBody POST /api/inventory/v1/department-un-code/list
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+func (c *Client) InventoryV1DepartmentUnCodeListWithBody(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1DepartmentUnCodeListRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1DepartmentUnCodeList POST /api/inventory/v1/department-un-code/list
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+func (c *Client) InventoryV1DepartmentUnCodeList(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, body InventoryV1DepartmentUnCodeListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1DepartmentUnCodeListRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // InventoryV1DisassembleDocumentCancelWithBody POST /api/inventory/v1/disassemble_document/cancel
 //
 // Takes any type of body and a specified content type.
@@ -44292,6 +44772,40 @@ func (c *Client) InventoryV1DisassembleDocumentUpdateWithBody(ctx context.Contex
 // Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 func (c *Client) InventoryV1DisassembleDocumentUpdate(ctx context.Context, params *InventoryV1DisassembleDocumentUpdateParams, body InventoryV1DisassembleDocumentUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInventoryV1DisassembleDocumentUpdateRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1HierarchyGetWithBody POST /api/inventory/v1/hierarchy/get
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+func (c *Client) InventoryV1HierarchyGetWithBody(ctx context.Context, params *InventoryV1HierarchyGetParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1HierarchyGetRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1HierarchyGet POST /api/inventory/v1/hierarchy/get
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+func (c *Client) InventoryV1HierarchyGet(ctx context.Context, params *InventoryV1HierarchyGetParams, body InventoryV1HierarchyGetJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1HierarchyGetRequest(c.Server, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -44706,6 +45220,40 @@ func (c *Client) InventoryV1IncomingInvoiceModifyAddPaymentWithBody(ctx context.
 // Corresponds with POST /api/inventory/v1/incoming_invoice/modify/add_payment (the `InventoryV1IncomingInvoiceModifyAddPayment` operationId).
 func (c *Client) InventoryV1IncomingInvoiceModifyAddPayment(ctx context.Context, params *InventoryV1IncomingInvoiceModifyAddPaymentParams, body InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewInventoryV1IncomingInvoiceModifyAddPaymentRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentWithBody POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+func (c *Client) InventoryV1IncomingInvoiceModifyCancelPaymentWithBody(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1IncomingInvoiceModifyCancelPaymentRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV1IncomingInvoiceModifyCancelPayment POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+func (c *Client) InventoryV1IncomingInvoiceModifyCancelPayment(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, body InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV1IncomingInvoiceModifyCancelPaymentRequest(c.Server, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -48036,6 +48584,40 @@ func (c *Client) InventoryV2IncomingInvoiceModifyAddPayment(ctx context.Context,
 	return c.Client.Do(req)
 }
 
+// InventoryV2IncomingInvoiceModifyCancelPaymentWithBody POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+func (c *Client) InventoryV2IncomingInvoiceModifyCancelPaymentWithBody(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV2IncomingInvoiceModifyCancelPaymentRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// InventoryV2IncomingInvoiceModifyCancelPayment POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+func (c *Client) InventoryV2IncomingInvoiceModifyCancelPayment(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, body InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewInventoryV2IncomingInvoiceModifyCancelPaymentRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
 // InventoryV2IncomingInvoicePatchSetPaymentDateWithBody POST /api/inventory/v2/incoming_invoice/patch/set_payment_date
 //
 // Takes any type of body and a specified content type.
@@ -51344,6 +51926,40 @@ func (c *Client) NomenclatureV1PlaceTypeListWithBody(ctx context.Context, params
 // Corresponds with POST /api/nomenclature/v1/place-type/list (the `NomenclatureV1PlaceTypeList` operationId).
 func (c *Client) NomenclatureV1PlaceTypeList(ctx context.Context, params *NomenclatureV1PlaceTypeListParams, body NomenclatureV1PlaceTypeListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
 	req, err := NewNomenclatureV1PlaceTypeListRequest(c.Server, params, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// NomenclatureV1PriceCategoryListWithBody POST /api/nomenclature/v1/price-category/list
+//
+// Takes any type of body and a specified content type.
+//
+// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+func (c *Client) NomenclatureV1PriceCategoryListWithBody(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNomenclatureV1PriceCategoryListRequestWithBody(c.Server, params, contentType, body)
+	if err != nil {
+		return nil, err
+	}
+	req = req.WithContext(ctx)
+	if err := c.applyEditors(ctx, req, reqEditors); err != nil {
+		return nil, err
+	}
+	return c.Client.Do(req)
+}
+
+// NomenclatureV1PriceCategoryList POST /api/nomenclature/v1/price-category/list
+//
+// Takes a body of the `application/json` content type.
+//
+// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+func (c *Client) NomenclatureV1PriceCategoryList(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, body NomenclatureV1PriceCategoryListJSONRequestBody, reqEditors ...RequestEditorFn) (*http.Response, error) {
+	req, err := NewNomenclatureV1PriceCategoryListRequest(c.Server, params, body)
 	if err != nil {
 		return nil, err
 	}
@@ -62086,6 +62702,17 @@ func NewFinanceV1AccountPostingListRequestWithBody(server string, params *Financ
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62139,6 +62766,17 @@ func NewFinanceV1AccountTypeListRequestWithBody(server string, params *FinanceV1
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62196,6 +62834,17 @@ func NewFinanceV1AccountCreateRequestWithBody(server string, params *FinanceV1Ac
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62249,6 +62898,17 @@ func NewFinanceV1AccountDeleteRequestWithBody(server string, params *FinanceV1Ac
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62306,6 +62966,17 @@ func NewFinanceV1AccountGetRequestWithBody(server string, params *FinanceV1Accou
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62359,6 +63030,17 @@ func NewFinanceV1AccountListRequestWithBody(server string, params *FinanceV1Acco
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62416,6 +63098,17 @@ func NewFinanceV1AccountRestoreRequestWithBody(server string, params *FinanceV1A
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62469,6 +63162,17 @@ func NewFinanceV1AccountUpdateRequestWithBody(server string, params *FinanceV1Ac
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62526,6 +63230,17 @@ func NewFinanceV1AccountTransactionsListRequestWithBody(server string, params *F
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62579,6 +63294,17 @@ func NewFinanceV1BalanceSheetListRequestWithBody(server string, params *FinanceV
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62636,6 +63362,17 @@ func NewFinanceV1CashFlowCategoryCreateRequestWithBody(server string, params *Fi
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62689,6 +63426,17 @@ func NewFinanceV1CashFlowCategoryDeleteRequestWithBody(server string, params *Fi
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62746,6 +63494,17 @@ func NewFinanceV1CashFlowCategoryGetRequestWithBody(server string, params *Finan
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62799,6 +63558,17 @@ func NewFinanceV1CashFlowCategoryListRequestWithBody(server string, params *Fina
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62856,6 +63626,17 @@ func NewFinanceV1CashFlowCategoryRestoreRequestWithBody(server string, params *F
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -62909,6 +63690,17 @@ func NewFinanceV1CashFlowCategoryUpdateRequestWithBody(server string, params *Fi
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -62966,6 +63758,17 @@ func NewFinanceV1ChartOfAccountsListRequestWithBody(server string, params *Finan
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63019,6 +63822,17 @@ func NewFinanceV1DocumentTransactionsListRequestWithBody(server string, params *
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63076,6 +63890,17 @@ func NewFinanceV1IncomingServiceCancelRequestWithBody(server string, params *Fin
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63129,6 +63954,17 @@ func NewFinanceV1IncomingServiceCreateRequestWithBody(server string, params *Fin
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63186,6 +64022,17 @@ func NewFinanceV1IncomingServiceGetRequestWithBody(server string, params *Financ
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63239,6 +64086,17 @@ func NewFinanceV1IncomingServiceListRequestWithBody(server string, params *Finan
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63296,6 +64154,17 @@ func NewFinanceV1IncomingServicePostRequestWithBody(server string, params *Finan
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63349,6 +64218,17 @@ func NewFinanceV1IncomingServiceUnpostRequestWithBody(server string, params *Fin
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63406,6 +64286,17 @@ func NewFinanceV1IncomingServiceUpdateRequestWithBody(server string, params *Fin
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63459,6 +64350,17 @@ func NewFinanceV1ItemCategoryListRequestWithBody(server string, params *FinanceV
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63516,6 +64418,17 @@ func NewFinanceV1OutgoingServiceCancelRequestWithBody(server string, params *Fin
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63569,6 +64482,17 @@ func NewFinanceV1OutgoingServiceCreateRequestWithBody(server string, params *Fin
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63626,6 +64550,17 @@ func NewFinanceV1OutgoingServiceGetRequestWithBody(server string, params *Financ
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63679,6 +64614,17 @@ func NewFinanceV1OutgoingServiceListRequestWithBody(server string, params *Finan
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63736,6 +64682,17 @@ func NewFinanceV1OutgoingServicePostRequestWithBody(server string, params *Finan
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63789,6 +64746,17 @@ func NewFinanceV1OutgoingServiceUnpostRequestWithBody(server string, params *Fin
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -63846,6 +64814,17 @@ func NewFinanceV1OutgoingServiceUpdateRequestWithBody(server string, params *Fin
 			req.Header.Set("Timeout", headerParam0)
 		}
 
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
+		}
+
 	}
 
 	return req, nil
@@ -63899,6 +64878,17 @@ func NewFinanceV1TaxCategoryListRequestWithBody(server string, params *FinanceV1
 			}
 
 			req.Header.Set("Timeout", headerParam0)
+		}
+
+		if params.XRestoProtocolVersion != nil {
+			var headerParam1 string
+
+			headerParam1, err = runtime.StyleParamWithOptions("simple", false, "X-Resto-Protocol-Version", *params.XRestoProtocolVersion, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "string", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("X-Resto-Protocol-Version", headerParam1)
 		}
 
 	}
@@ -64147,6 +65137,61 @@ func NewInventoryV1CostingsCalculateRequestWithBody(server string, params *Inven
 	}
 
 	operationPath := "/api/inventory/v1/costings/calculate"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewInventoryV1CostingsSlidingAvgListRequest calls the generic InventoryV1CostingsSlidingAvgList builder with application/json body
+func NewInventoryV1CostingsSlidingAvgListRequest(server string, params *InventoryV1CostingsSlidingAvgListParams, body InventoryV1CostingsSlidingAvgListJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewInventoryV1CostingsSlidingAvgListRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewInventoryV1CostingsSlidingAvgListRequestWithBody constructs an http.Request for the InventoryV1CostingsSlidingAvgList method, with any body, and a specified content type
+func NewInventoryV1CostingsSlidingAvgListRequestWithBody(server string, params *InventoryV1CostingsSlidingAvgListParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/inventory/v1/costings/sliding_avg/list"
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -64621,6 +65666,61 @@ func NewInventoryV1CounteragentsUpdateRequestWithBody(server string, params *Inv
 	return req, nil
 }
 
+// NewInventoryV1DepartmentUnCodeListRequest calls the generic InventoryV1DepartmentUnCodeList builder with application/json body
+func NewInventoryV1DepartmentUnCodeListRequest(server string, params *InventoryV1DepartmentUnCodeListParams, body InventoryV1DepartmentUnCodeListJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewInventoryV1DepartmentUnCodeListRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewInventoryV1DepartmentUnCodeListRequestWithBody constructs an http.Request for the InventoryV1DepartmentUnCodeList method, with any body, and a specified content type
+func NewInventoryV1DepartmentUnCodeListRequestWithBody(server string, params *InventoryV1DepartmentUnCodeListParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/inventory/v1/department-un-code/list"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
 // NewInventoryV1DisassembleDocumentCancelRequest calls the generic InventoryV1DisassembleDocumentCancel builder with application/json body
 func NewInventoryV1DisassembleDocumentCancelRequest(server string, params *InventoryV1DisassembleDocumentCancelParams, body InventoryV1DisassembleDocumentCancelJSONRequestBody) (*http.Request, error) {
 	var bodyReader io.Reader
@@ -64972,6 +66072,61 @@ func NewInventoryV1DisassembleDocumentUpdateRequestWithBody(server string, param
 	}
 
 	operationPath := "/api/inventory/v1/disassemble_document/update"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewInventoryV1HierarchyGetRequest calls the generic InventoryV1HierarchyGet builder with application/json body
+func NewInventoryV1HierarchyGetRequest(server string, params *InventoryV1HierarchyGetParams, body InventoryV1HierarchyGetJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewInventoryV1HierarchyGetRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewInventoryV1HierarchyGetRequestWithBody constructs an http.Request for the InventoryV1HierarchyGet method, with any body, and a specified content type
+func NewInventoryV1HierarchyGetRequestWithBody(server string, params *InventoryV1HierarchyGetParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/inventory/v1/hierarchy/get"
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -65632,6 +66787,61 @@ func NewInventoryV1IncomingInvoiceModifyAddPaymentRequestWithBody(server string,
 	}
 
 	operationPath := "/api/inventory/v1/incoming_invoice/modify/add_payment"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewInventoryV1IncomingInvoiceModifyCancelPaymentRequest calls the generic InventoryV1IncomingInvoiceModifyCancelPayment builder with application/json body
+func NewInventoryV1IncomingInvoiceModifyCancelPaymentRequest(server string, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, body InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewInventoryV1IncomingInvoiceModifyCancelPaymentRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewInventoryV1IncomingInvoiceModifyCancelPaymentRequestWithBody constructs an http.Request for the InventoryV1IncomingInvoiceModifyCancelPayment method, with any body, and a specified content type
+func NewInventoryV1IncomingInvoiceModifyCancelPaymentRequestWithBody(server string, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/inventory/v1/incoming_invoice/modify/cancel_payment"
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -70912,6 +72122,61 @@ func NewInventoryV2IncomingInvoiceModifyAddPaymentRequestWithBody(server string,
 	}
 
 	operationPath := "/api/inventory/v2/incoming_invoice/modify/add_payment"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewInventoryV2IncomingInvoiceModifyCancelPaymentRequest calls the generic InventoryV2IncomingInvoiceModifyCancelPayment builder with application/json body
+func NewInventoryV2IncomingInvoiceModifyCancelPaymentRequest(server string, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, body InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewInventoryV2IncomingInvoiceModifyCancelPaymentRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewInventoryV2IncomingInvoiceModifyCancelPaymentRequestWithBody constructs an http.Request for the InventoryV2IncomingInvoiceModifyCancelPayment method, with any body, and a specified content type
+func NewInventoryV2IncomingInvoiceModifyCancelPaymentRequestWithBody(server string, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/inventory/v2/incoming_invoice/modify/cancel_payment"
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -76247,6 +77512,61 @@ func NewNomenclatureV1PlaceTypeListRequestWithBody(server string, params *Nomenc
 	}
 
 	operationPath := "/api/nomenclature/v1/place-type/list"
+	if operationPath[0] == '/' {
+		operationPath = "." + operationPath
+	}
+
+	queryURL, err := serverURL.Parse(operationPath)
+	if err != nil {
+		return nil, err
+	}
+
+	req, err := http.NewRequest(http.MethodPost, queryURL.String(), body)
+	if err != nil {
+		return nil, err
+	}
+
+	req.Header.Add("Content-Type", contentType)
+
+	if params != nil {
+
+		if params.Timeout != nil {
+			var headerParam0 string
+
+			headerParam0, err = runtime.StyleParamWithOptions("simple", false, "Timeout", *params.Timeout, runtime.StyleParamOptions{ParamLocation: runtime.ParamLocationHeader, Type: "integer", Format: ""})
+			if err != nil {
+				return nil, err
+			}
+
+			req.Header.Set("Timeout", headerParam0)
+		}
+
+	}
+
+	return req, nil
+}
+
+// NewNomenclatureV1PriceCategoryListRequest calls the generic NomenclatureV1PriceCategoryList builder with application/json body
+func NewNomenclatureV1PriceCategoryListRequest(server string, params *NomenclatureV1PriceCategoryListParams, body NomenclatureV1PriceCategoryListJSONRequestBody) (*http.Request, error) {
+	var bodyReader io.Reader
+	buf, err := runtime.JSONMarshal(body)
+	if err != nil {
+		return nil, err
+	}
+	bodyReader = bytes.NewReader(buf)
+	return NewNomenclatureV1PriceCategoryListRequestWithBody(server, params, "application/json", bodyReader)
+}
+
+// NewNomenclatureV1PriceCategoryListRequestWithBody constructs an http.Request for the NomenclatureV1PriceCategoryList method, with any body, and a specified content type
+func NewNomenclatureV1PriceCategoryListRequestWithBody(server string, params *NomenclatureV1PriceCategoryListParams, contentType string, body io.Reader) (*http.Request, error) {
+	var err error
+
+	serverURL, err := url.Parse(server)
+	if err != nil {
+		return nil, err
+	}
+
+	operationPath := "/api/nomenclature/v1/price-category/list"
 	if operationPath[0] == '/' {
 		operationPath = "." + operationPath
 	}
@@ -82256,6 +83576,20 @@ type ClientWithResponsesInterface interface {
 	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	InventoryV1CostingsCalculateWithResponse(ctx context.Context, params *InventoryV1CostingsCalculateParams, body InventoryV1CostingsCalculateJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1CostingsCalculateResponse, error)
 
+	// InventoryV1CostingsSlidingAvgListWithBodyWithResponse POST /api/inventory/v1/costings/sliding_avg/list
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+	InventoryV1CostingsSlidingAvgListWithBodyWithResponse(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1CostingsSlidingAvgListResponse, error)
+
+	// InventoryV1CostingsSlidingAvgListWithResponse POST /api/inventory/v1/costings/sliding_avg/list
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+	InventoryV1CostingsSlidingAvgListWithResponse(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, body InventoryV1CostingsSlidingAvgListJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1CostingsSlidingAvgListResponse, error)
+
 	// InventoryV1CounteragentsCreateWithBodyWithResponse POST /api/inventory/v1/counteragents/create
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -82367,6 +83701,20 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /api/inventory/v1/counteragents/update (the `InventoryV1CounteragentsUpdate` operationId).
 	InventoryV1CounteragentsUpdateWithResponse(ctx context.Context, params *InventoryV1CounteragentsUpdateParams, body InventoryV1CounteragentsUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1CounteragentsUpdateResponse, error)
+
+	// InventoryV1DepartmentUnCodeListWithBodyWithResponse POST /api/inventory/v1/department-un-code/list
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+	InventoryV1DepartmentUnCodeListWithBodyWithResponse(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1DepartmentUnCodeListResponse, error)
+
+	// InventoryV1DepartmentUnCodeListWithResponse POST /api/inventory/v1/department-un-code/list
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+	InventoryV1DepartmentUnCodeListWithResponse(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, body InventoryV1DepartmentUnCodeListJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1DepartmentUnCodeListResponse, error)
 
 	// InventoryV1DisassembleDocumentCancelWithBodyWithResponse POST /api/inventory/v1/disassemble_document/cancel
 	//
@@ -82485,6 +83833,20 @@ type ClientWithResponsesInterface interface {
 	//
 	// Deprecated: this operation has been marked as deprecated upstream, but no `x-deprecated-reason` was set
 	InventoryV1DisassembleDocumentUpdateWithResponse(ctx context.Context, params *InventoryV1DisassembleDocumentUpdateParams, body InventoryV1DisassembleDocumentUpdateJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1DisassembleDocumentUpdateResponse, error)
+
+	// InventoryV1HierarchyGetWithBodyWithResponse POST /api/inventory/v1/hierarchy/get
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+	InventoryV1HierarchyGetWithBodyWithResponse(ctx context.Context, params *InventoryV1HierarchyGetParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1HierarchyGetResponse, error)
+
+	// InventoryV1HierarchyGetWithResponse POST /api/inventory/v1/hierarchy/get
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+	InventoryV1HierarchyGetWithResponse(ctx context.Context, params *InventoryV1HierarchyGetParams, body InventoryV1HierarchyGetJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1HierarchyGetResponse, error)
 
 	// InventoryV1IncomingInventoryCancelWithBodyWithResponse POST /api/inventory/v1/incoming_inventory/cancel
 	//
@@ -82665,6 +84027,20 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/add_payment (the `InventoryV1IncomingInvoiceModifyAddPayment` operationId).
 	InventoryV1IncomingInvoiceModifyAddPaymentWithResponse(ctx context.Context, params *InventoryV1IncomingInvoiceModifyAddPaymentParams, body InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1IncomingInvoiceModifyAddPaymentResponse, error)
+
+	// InventoryV1IncomingInvoiceModifyCancelPaymentWithBodyWithResponse POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV1IncomingInvoiceModifyCancelPaymentWithBodyWithResponse(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1IncomingInvoiceModifyCancelPaymentResponse, error)
+
+	// InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, body InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1IncomingInvoiceModifyCancelPaymentResponse, error)
 
 	// InventoryV1IncomingInvoicePatchSetPaymentDateWithBodyWithResponse POST /api/inventory/v1/incoming_invoice/patch/set_payment_date
 	//
@@ -84122,6 +85498,20 @@ type ClientWithResponsesInterface interface {
 	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/add_payment (the `InventoryV2IncomingInvoiceModifyAddPayment` operationId).
 	InventoryV2IncomingInvoiceModifyAddPaymentWithResponse(ctx context.Context, params *InventoryV2IncomingInvoiceModifyAddPaymentParams, body InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV2IncomingInvoiceModifyAddPaymentResponse, error)
 
+	// InventoryV2IncomingInvoiceModifyCancelPaymentWithBodyWithResponse POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV2IncomingInvoiceModifyCancelPaymentWithBodyWithResponse(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV2IncomingInvoiceModifyCancelPaymentResponse, error)
+
+	// InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+	InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, body InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV2IncomingInvoiceModifyCancelPaymentResponse, error)
+
 	// InventoryV2IncomingInvoicePatchSetPaymentDateWithBodyWithResponse POST /api/inventory/v2/incoming_invoice/patch/set_payment_date
 	//
 	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -85519,6 +86909,20 @@ type ClientWithResponsesInterface interface {
 	//
 	// Corresponds with POST /api/nomenclature/v1/place-type/list (the `NomenclatureV1PlaceTypeList` operationId).
 	NomenclatureV1PlaceTypeListWithResponse(ctx context.Context, params *NomenclatureV1PlaceTypeListParams, body NomenclatureV1PlaceTypeListJSONRequestBody, reqEditors ...RequestEditorFn) (*NomenclatureV1PlaceTypeListResponse, error)
+
+	// NomenclatureV1PriceCategoryListWithBodyWithResponse POST /api/nomenclature/v1/price-category/list
+	//
+	// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+	NomenclatureV1PriceCategoryListWithBodyWithResponse(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NomenclatureV1PriceCategoryListResponse, error)
+
+	// NomenclatureV1PriceCategoryListWithResponse POST /api/nomenclature/v1/price-category/list
+	//
+	// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+	//
+	// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+	NomenclatureV1PriceCategoryListWithResponse(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, body NomenclatureV1PriceCategoryListJSONRequestBody, reqEditors ...RequestEditorFn) (*NomenclatureV1PriceCategoryListResponse, error)
 
 	// NomenclatureV1ProducerListWithBodyWithResponse POST /api/nomenclature/v1/producer/list
 	//
@@ -101048,6 +102452,103 @@ func (r InventoryV1CostingsCalculateResponse) ContentType() string {
 	return ""
 }
 
+type InventoryV1CostingsSlidingAvgListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *SlidingAvgCostListResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON405 the response for an HTTP 405 `application/json` response
+	JSON405 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+	// JSON502 the response for an HTTP 502 `application/json` response
+	JSON502 *ErrorResponse
+	// JSON504 the response for an HTTP 504 `application/json` response
+	JSON504 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON200() *SlidingAvgCostListResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON405 returns the response for an HTTP 405 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON405() *ErrorResponse {
+	return r.JSON405
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetJSON502 returns the response for an HTTP 502 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON502() *ErrorResponse {
+	return r.JSON502
+}
+
+// GetJSON504 returns the response for an HTTP 504 `application/json` response
+func (r InventoryV1CostingsSlidingAvgListResponse) GetJSON504() *ErrorResponse {
+	return r.JSON504
+}
+
+// GetBody returns the raw response body bytes
+func (r InventoryV1CostingsSlidingAvgListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r InventoryV1CostingsSlidingAvgListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r InventoryV1CostingsSlidingAvgListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r InventoryV1CostingsSlidingAvgListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type InventoryV1CounteragentsCreateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -101824,6 +103325,103 @@ func (r InventoryV1CounteragentsUpdateResponse) ContentType() string {
 	return ""
 }
 
+type InventoryV1DepartmentUnCodeListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *DepartmentUnCodeListResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON405 the response for an HTTP 405 `application/json` response
+	JSON405 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+	// JSON502 the response for an HTTP 502 `application/json` response
+	JSON502 *ErrorResponse
+	// JSON504 the response for an HTTP 504 `application/json` response
+	JSON504 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON200() *DepartmentUnCodeListResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON405 returns the response for an HTTP 405 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON405() *ErrorResponse {
+	return r.JSON405
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetJSON502 returns the response for an HTTP 502 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON502() *ErrorResponse {
+	return r.JSON502
+}
+
+// GetJSON504 returns the response for an HTTP 504 `application/json` response
+func (r InventoryV1DepartmentUnCodeListResponse) GetJSON504() *ErrorResponse {
+	return r.JSON504
+}
+
+// GetBody returns the raw response body bytes
+func (r InventoryV1DepartmentUnCodeListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r InventoryV1DepartmentUnCodeListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r InventoryV1DepartmentUnCodeListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r InventoryV1DepartmentUnCodeListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type InventoryV1DisassembleDocumentCancelResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -102357,6 +103955,103 @@ func (r InventoryV1DisassembleDocumentUpdateResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r InventoryV1DisassembleDocumentUpdateResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type InventoryV1HierarchyGetResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *HierarchyGetResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON405 the response for an HTTP 405 `application/json` response
+	JSON405 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+	// JSON502 the response for an HTTP 502 `application/json` response
+	JSON502 *ErrorResponse
+	// JSON504 the response for an HTTP 504 `application/json` response
+	JSON504 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON200() *HierarchyGetResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON405 returns the response for an HTTP 405 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON405() *ErrorResponse {
+	return r.JSON405
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetJSON502 returns the response for an HTTP 502 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON502() *ErrorResponse {
+	return r.JSON502
+}
+
+// GetJSON504 returns the response for an HTTP 504 `application/json` response
+func (r InventoryV1HierarchyGetResponse) GetJSON504() *ErrorResponse {
+	return r.JSON504
+}
+
+// GetBody returns the raw response body bytes
+func (r InventoryV1HierarchyGetResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r InventoryV1HierarchyGetResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r InventoryV1HierarchyGetResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r InventoryV1HierarchyGetResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -103203,6 +104898,8 @@ type InventoryV1IncomingInvoiceModifyAddPaymentResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -103227,6 +104924,11 @@ func (r InventoryV1IncomingInvoiceModifyAddPaymentResponse) GetJSON401() *ErrorR
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV1IncomingInvoiceModifyAddPaymentResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyAddPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -103268,6 +104970,89 @@ func (r InventoryV1IncomingInvoiceModifyAddPaymentResponse) ContentType() string
 	return ""
 }
 
+type InventoryV1IncomingInvoiceModifyCancelPaymentResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *CancelPaymentResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON405 the response for an HTTP 405 `application/json` response
+	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON200() *CancelPaymentResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON405 returns the response for an HTTP 405 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON405() *ErrorResponse {
+	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r InventoryV1IncomingInvoiceModifyCancelPaymentResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type InventoryV1IncomingInvoicePatchSetPaymentDateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -103279,6 +105064,8 @@ type InventoryV1IncomingInvoicePatchSetPaymentDateResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -103303,6 +105090,11 @@ func (r InventoryV1IncomingInvoicePatchSetPaymentDateResponse) GetJSON401() *Err
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV1IncomingInvoicePatchSetPaymentDateResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV1IncomingInvoicePatchSetPaymentDateResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -105622,6 +107414,8 @@ type InventoryV1OutgoingInvoiceModifyAddPaymentResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -105646,6 +107440,11 @@ func (r InventoryV1OutgoingInvoiceModifyAddPaymentResponse) GetJSON401() *ErrorR
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV1OutgoingInvoiceModifyAddPaymentResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV1OutgoingInvoiceModifyAddPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -105698,6 +107497,8 @@ type InventoryV1OutgoingInvoicePatchSetPaymentDateResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -105722,6 +107523,11 @@ func (r InventoryV1OutgoingInvoicePatchSetPaymentDateResponse) GetJSON401() *Err
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV1OutgoingInvoicePatchSetPaymentDateResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV1OutgoingInvoicePatchSetPaymentDateResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -107930,6 +109736,8 @@ type InventoryV1StockBalanceListResponse struct {
 	JSON401 *ErrorResponse
 	// JSON403 the response for an HTTP 403 `application/json` response
 	JSON403 *ErrorResponse
+	// JSON404 the response for an HTTP 404 `application/json` response
+	JSON404 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -107958,6 +109766,11 @@ func (r InventoryV1StockBalanceListResponse) GetJSON401() *ErrorResponse {
 // GetJSON403 returns the response for an HTTP 403 `application/json` response
 func (r InventoryV1StockBalanceListResponse) GetJSON403() *ErrorResponse {
 	return r.JSON403
+}
+
+// GetJSON404 returns the response for an HTTP 404 `application/json` response
+func (r InventoryV1StockBalanceListResponse) GetJSON404() *ErrorResponse {
+	return r.JSON404
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -110604,6 +112417,8 @@ type InventoryV2IncomingInvoiceModifyAddPaymentResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -110628,6 +112443,11 @@ func (r InventoryV2IncomingInvoiceModifyAddPaymentResponse) GetJSON401() *ErrorR
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV2IncomingInvoiceModifyAddPaymentResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyAddPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -110669,6 +112489,89 @@ func (r InventoryV2IncomingInvoiceModifyAddPaymentResponse) ContentType() string
 	return ""
 }
 
+type InventoryV2IncomingInvoiceModifyCancelPaymentResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *CancelPaymentResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON405 the response for an HTTP 405 `application/json` response
+	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON200() *CancelPaymentResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON405 returns the response for an HTTP 405 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON405() *ErrorResponse {
+	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r InventoryV2IncomingInvoiceModifyCancelPaymentResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
 type InventoryV2IncomingInvoicePatchSetPaymentDateResponse struct {
 	Body         []byte
 	HTTPResponse *http.Response
@@ -110680,6 +112583,8 @@ type InventoryV2IncomingInvoicePatchSetPaymentDateResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -110704,6 +112609,11 @@ func (r InventoryV2IncomingInvoicePatchSetPaymentDateResponse) GetJSON401() *Err
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV2IncomingInvoicePatchSetPaymentDateResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV2IncomingInvoicePatchSetPaymentDateResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -112441,6 +114351,8 @@ type InventoryV2OutgoingInvoiceModifyAddPaymentResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -112465,6 +114377,11 @@ func (r InventoryV2OutgoingInvoiceModifyAddPaymentResponse) GetJSON401() *ErrorR
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV2OutgoingInvoiceModifyAddPaymentResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV2OutgoingInvoiceModifyAddPaymentResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -112517,6 +114434,8 @@ type InventoryV2OutgoingInvoicePatchSetPaymentDateResponse struct {
 	JSON401 *ErrorResponse
 	// JSON405 the response for an HTTP 405 `application/json` response
 	JSON405 *ErrorResponse
+	// JSON409 the response for an HTTP 409 `application/json` response
+	JSON409 *ErrorResponse
 	// JSON429 the response for an HTTP 429 `application/json` response
 	JSON429 *ErrorResponse
 	// JSON500 the response for an HTTP 500 `application/json` response
@@ -112541,6 +114460,11 @@ func (r InventoryV2OutgoingInvoicePatchSetPaymentDateResponse) GetJSON401() *Err
 // GetJSON405 returns the response for an HTTP 405 `application/json` response
 func (r InventoryV2OutgoingInvoicePatchSetPaymentDateResponse) GetJSON405() *ErrorResponse {
 	return r.JSON405
+}
+
+// GetJSON409 returns the response for an HTTP 409 `application/json` response
+func (r InventoryV2OutgoingInvoicePatchSetPaymentDateResponse) GetJSON409() *ErrorResponse {
+	return r.JSON409
 }
 
 // GetJSON429 returns the response for an HTTP 429 `application/json` response
@@ -118028,6 +119952,82 @@ func (r NomenclatureV1PlaceTypeListResponse) StatusCode() int {
 
 // ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
 func (r NomenclatureV1PlaceTypeListResponse) ContentType() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Header.Get("Content-Type")
+	}
+	return ""
+}
+
+type NomenclatureV1PriceCategoryListResponse struct {
+	Body         []byte
+	HTTPResponse *http.Response
+	// JSON200 the response for an HTTP 200 `application/json` response
+	JSON200 *PriceCategoryListResponse
+	// JSON400 the response for an HTTP 400 `application/json` response
+	JSON400 *ErrorResponse
+	// JSON401 the response for an HTTP 401 `application/json` response
+	JSON401 *ErrorResponse
+	// JSON403 the response for an HTTP 403 `application/json` response
+	JSON403 *ErrorResponse
+	// JSON429 the response for an HTTP 429 `application/json` response
+	JSON429 *ErrorResponse
+	// JSON500 the response for an HTTP 500 `application/json` response
+	JSON500 *ErrorResponse
+}
+
+// GetJSON200 returns the response for an HTTP 200 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON200() *PriceCategoryListResponse {
+	return r.JSON200
+}
+
+// GetJSON400 returns the response for an HTTP 400 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON400() *ErrorResponse {
+	return r.JSON400
+}
+
+// GetJSON401 returns the response for an HTTP 401 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON401() *ErrorResponse {
+	return r.JSON401
+}
+
+// GetJSON403 returns the response for an HTTP 403 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON403() *ErrorResponse {
+	return r.JSON403
+}
+
+// GetJSON429 returns the response for an HTTP 429 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON429() *ErrorResponse {
+	return r.JSON429
+}
+
+// GetJSON500 returns the response for an HTTP 500 `application/json` response
+func (r NomenclatureV1PriceCategoryListResponse) GetJSON500() *ErrorResponse {
+	return r.JSON500
+}
+
+// GetBody returns the raw response body bytes
+func (r NomenclatureV1PriceCategoryListResponse) GetBody() []byte {
+	return r.Body
+}
+
+// Status returns HTTPResponse.Status
+func (r NomenclatureV1PriceCategoryListResponse) Status() string {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.Status
+	}
+	return http.StatusText(0)
+}
+
+// StatusCode returns HTTPResponse.StatusCode
+func (r NomenclatureV1PriceCategoryListResponse) StatusCode() int {
+	if r.HTTPResponse != nil {
+		return r.HTTPResponse.StatusCode
+	}
+	return 0
+}
+
+// ContentType is a convenience method to retrieve the Content-Type value from the HTTP response headers
+func (r NomenclatureV1PriceCategoryListResponse) ContentType() string {
 	if r.HTTPResponse != nil {
 		return r.HTTPResponse.Header.Get("Content-Type")
 	}
@@ -128049,6 +130049,32 @@ func (c *ClientWithResponses) InventoryV1CostingsCalculateWithResponse(ctx conte
 	return ParseInventoryV1CostingsCalculateResponse(rsp)
 }
 
+// InventoryV1CostingsSlidingAvgListWithBodyWithResponse POST /api/inventory/v1/costings/sliding_avg/list
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+func (c *ClientWithResponses) InventoryV1CostingsSlidingAvgListWithBodyWithResponse(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1CostingsSlidingAvgListResponse, error) {
+	rsp, err := c.InventoryV1CostingsSlidingAvgListWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1CostingsSlidingAvgListResponse(rsp)
+}
+
+// InventoryV1CostingsSlidingAvgListWithResponse POST /api/inventory/v1/costings/sliding_avg/list
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/costings/sliding_avg/list (the `InventoryV1CostingsSlidingAvgList` operationId).
+func (c *ClientWithResponses) InventoryV1CostingsSlidingAvgListWithResponse(ctx context.Context, params *InventoryV1CostingsSlidingAvgListParams, body InventoryV1CostingsSlidingAvgListJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1CostingsSlidingAvgListResponse, error) {
+	rsp, err := c.InventoryV1CostingsSlidingAvgList(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1CostingsSlidingAvgListResponse(rsp)
+}
+
 // InventoryV1CounteragentsCreateWithBodyWithResponse POST /api/inventory/v1/counteragents/create
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -128257,6 +130283,32 @@ func (c *ClientWithResponses) InventoryV1CounteragentsUpdateWithResponse(ctx con
 	return ParseInventoryV1CounteragentsUpdateResponse(rsp)
 }
 
+// InventoryV1DepartmentUnCodeListWithBodyWithResponse POST /api/inventory/v1/department-un-code/list
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+func (c *ClientWithResponses) InventoryV1DepartmentUnCodeListWithBodyWithResponse(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1DepartmentUnCodeListResponse, error) {
+	rsp, err := c.InventoryV1DepartmentUnCodeListWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1DepartmentUnCodeListResponse(rsp)
+}
+
+// InventoryV1DepartmentUnCodeListWithResponse POST /api/inventory/v1/department-un-code/list
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/department-un-code/list (the `InventoryV1DepartmentUnCodeList` operationId).
+func (c *ClientWithResponses) InventoryV1DepartmentUnCodeListWithResponse(ctx context.Context, params *InventoryV1DepartmentUnCodeListParams, body InventoryV1DepartmentUnCodeListJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1DepartmentUnCodeListResponse, error) {
+	rsp, err := c.InventoryV1DepartmentUnCodeList(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1DepartmentUnCodeListResponse(rsp)
+}
+
 // InventoryV1DisassembleDocumentCancelWithBodyWithResponse POST /api/inventory/v1/disassemble_document/cancel
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -128452,6 +130504,32 @@ func (c *ClientWithResponses) InventoryV1DisassembleDocumentUpdateWithResponse(c
 		return nil, err
 	}
 	return ParseInventoryV1DisassembleDocumentUpdateResponse(rsp)
+}
+
+// InventoryV1HierarchyGetWithBodyWithResponse POST /api/inventory/v1/hierarchy/get
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+func (c *ClientWithResponses) InventoryV1HierarchyGetWithBodyWithResponse(ctx context.Context, params *InventoryV1HierarchyGetParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1HierarchyGetResponse, error) {
+	rsp, err := c.InventoryV1HierarchyGetWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1HierarchyGetResponse(rsp)
+}
+
+// InventoryV1HierarchyGetWithResponse POST /api/inventory/v1/hierarchy/get
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/hierarchy/get (the `InventoryV1HierarchyGet` operationId).
+func (c *ClientWithResponses) InventoryV1HierarchyGetWithResponse(ctx context.Context, params *InventoryV1HierarchyGetParams, body InventoryV1HierarchyGetJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1HierarchyGetResponse, error) {
+	rsp, err := c.InventoryV1HierarchyGet(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1HierarchyGetResponse(rsp)
 }
 
 // InventoryV1IncomingInventoryCancelWithBodyWithResponse POST /api/inventory/v1/incoming_inventory/cancel
@@ -128773,6 +130851,32 @@ func (c *ClientWithResponses) InventoryV1IncomingInvoiceModifyAddPaymentWithResp
 		return nil, err
 	}
 	return ParseInventoryV1IncomingInvoiceModifyAddPaymentResponse(rsp)
+}
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentWithBodyWithResponse POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+func (c *ClientWithResponses) InventoryV1IncomingInvoiceModifyCancelPaymentWithBodyWithResponse(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV1IncomingInvoiceModifyCancelPaymentResponse, error) {
+	rsp, err := c.InventoryV1IncomingInvoiceModifyCancelPaymentWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1IncomingInvoiceModifyCancelPaymentResponse(rsp)
+}
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse POST /api/inventory/v1/incoming_invoice/modify/cancel_payment
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v1/incoming_invoice/modify/cancel_payment (the `InventoryV1IncomingInvoiceModifyCancelPayment` operationId).
+func (c *ClientWithResponses) InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse(ctx context.Context, params *InventoryV1IncomingInvoiceModifyCancelPaymentParams, body InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV1IncomingInvoiceModifyCancelPaymentResponse, error) {
+	rsp, err := c.InventoryV1IncomingInvoiceModifyCancelPayment(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV1IncomingInvoiceModifyCancelPaymentResponse(rsp)
 }
 
 // InventoryV1IncomingInvoicePatchSetPaymentDateWithBodyWithResponse POST /api/inventory/v1/incoming_invoice/patch/set_payment_date
@@ -131355,6 +133459,32 @@ func (c *ClientWithResponses) InventoryV2IncomingInvoiceModifyAddPaymentWithResp
 	return ParseInventoryV2IncomingInvoiceModifyAddPaymentResponse(rsp)
 }
 
+// InventoryV2IncomingInvoiceModifyCancelPaymentWithBodyWithResponse POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+func (c *ClientWithResponses) InventoryV2IncomingInvoiceModifyCancelPaymentWithBodyWithResponse(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*InventoryV2IncomingInvoiceModifyCancelPaymentResponse, error) {
+	rsp, err := c.InventoryV2IncomingInvoiceModifyCancelPaymentWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV2IncomingInvoiceModifyCancelPaymentResponse(rsp)
+}
+
+// InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse POST /api/inventory/v2/incoming_invoice/modify/cancel_payment
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/inventory/v2/incoming_invoice/modify/cancel_payment (the `InventoryV2IncomingInvoiceModifyCancelPayment` operationId).
+func (c *ClientWithResponses) InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse(ctx context.Context, params *InventoryV2IncomingInvoiceModifyCancelPaymentParams, body InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody, reqEditors ...RequestEditorFn) (*InventoryV2IncomingInvoiceModifyCancelPaymentResponse, error) {
+	rsp, err := c.InventoryV2IncomingInvoiceModifyCancelPayment(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseInventoryV2IncomingInvoiceModifyCancelPaymentResponse(rsp)
+}
+
 // InventoryV2IncomingInvoicePatchSetPaymentDateWithBodyWithResponse POST /api/inventory/v2/incoming_invoice/patch/set_payment_date
 //
 // Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
@@ -133905,6 +136035,32 @@ func (c *ClientWithResponses) NomenclatureV1PlaceTypeListWithResponse(ctx contex
 		return nil, err
 	}
 	return ParseNomenclatureV1PlaceTypeListResponse(rsp)
+}
+
+// NomenclatureV1PriceCategoryListWithBodyWithResponse POST /api/nomenclature/v1/price-category/list
+//
+// Takes any type of body and a specified content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+func (c *ClientWithResponses) NomenclatureV1PriceCategoryListWithBodyWithResponse(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, contentType string, body io.Reader, reqEditors ...RequestEditorFn) (*NomenclatureV1PriceCategoryListResponse, error) {
+	rsp, err := c.NomenclatureV1PriceCategoryListWithBody(ctx, params, contentType, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNomenclatureV1PriceCategoryListResponse(rsp)
+}
+
+// NomenclatureV1PriceCategoryListWithResponse POST /api/nomenclature/v1/price-category/list
+//
+// Takes a body of the `application/json` content type, and returns a wrapper object for the known response body format(s).
+//
+// Corresponds with POST /api/nomenclature/v1/price-category/list (the `NomenclatureV1PriceCategoryList` operationId).
+func (c *ClientWithResponses) NomenclatureV1PriceCategoryListWithResponse(ctx context.Context, params *NomenclatureV1PriceCategoryListParams, body NomenclatureV1PriceCategoryListJSONRequestBody, reqEditors ...RequestEditorFn) (*NomenclatureV1PriceCategoryListResponse, error) {
+	rsp, err := c.NomenclatureV1PriceCategoryList(ctx, params, body, reqEditors...)
+	if err != nil {
+		return nil, err
+	}
+	return ParseNomenclatureV1PriceCategoryListResponse(rsp)
 }
 
 // NomenclatureV1ProducerListWithBodyWithResponse POST /api/nomenclature/v1/producer/list
@@ -147217,6 +149373,88 @@ func ParseInventoryV1CostingsCalculateResponse(rsp *http.Response) (*InventoryV1
 	return response, nil
 }
 
+// ParseInventoryV1CostingsSlidingAvgListResponse parses an HTTP response from a InventoryV1CostingsSlidingAvgListWithResponse call
+func ParseInventoryV1CostingsSlidingAvgListResponse(rsp *http.Response) (*InventoryV1CostingsSlidingAvgListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &InventoryV1CostingsSlidingAvgListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest SlidingAvgCostListResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 405:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 502:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON502 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 504:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON504 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseInventoryV1CounteragentsCreateResponse parses an HTTP response from a InventoryV1CounteragentsCreateWithResponse call
 func ParseInventoryV1CounteragentsCreateResponse(rsp *http.Response) (*InventoryV1CounteragentsCreateResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -147873,6 +150111,88 @@ func ParseInventoryV1CounteragentsUpdateResponse(rsp *http.Response) (*Inventory
 	return response, nil
 }
 
+// ParseInventoryV1DepartmentUnCodeListResponse parses an HTTP response from a InventoryV1DepartmentUnCodeListWithResponse call
+func ParseInventoryV1DepartmentUnCodeListResponse(rsp *http.Response) (*InventoryV1DepartmentUnCodeListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &InventoryV1DepartmentUnCodeListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest DepartmentUnCodeListResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 405:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 502:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON502 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 504:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON504 = &dest
+
+	}
+
+	return response, nil
+}
+
 // ParseInventoryV1DisassembleDocumentCancelResponse parses an HTTP response from a InventoryV1DisassembleDocumentCancelWithResponse call
 func ParseInventoryV1DisassembleDocumentCancelResponse(rsp *http.Response) (*InventoryV1DisassembleDocumentCancelResponse, error) {
 	bodyBytes, err := io.ReadAll(rsp.Body)
@@ -148301,6 +150621,88 @@ func ParseInventoryV1DisassembleDocumentUpdateResponse(rsp *http.Response) (*Inv
 			return nil, err
 		}
 		response.JSON502 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseInventoryV1HierarchyGetResponse parses an HTTP response from a InventoryV1HierarchyGetWithResponse call
+func ParseInventoryV1HierarchyGetResponse(rsp *http.Response) (*InventoryV1HierarchyGetResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &InventoryV1HierarchyGetResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest HierarchyGetResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 405:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 502:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON502 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 504:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON504 = &dest
 
 	}
 
@@ -149013,6 +151415,81 @@ func ParseInventoryV1IncomingInvoiceModifyAddPaymentResponse(rsp *http.Response)
 		}
 		response.JSON405 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseInventoryV1IncomingInvoiceModifyCancelPaymentResponse parses an HTTP response from a InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse call
+func ParseInventoryV1IncomingInvoiceModifyCancelPaymentResponse(rsp *http.Response) (*InventoryV1IncomingInvoiceModifyCancelPaymentResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &InventoryV1IncomingInvoiceModifyCancelPaymentResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CancelPaymentResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 405:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
 		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
@@ -149073,6 +151550,13 @@ func ParseInventoryV1IncomingInvoicePatchSetPaymentDateResponse(rsp *http.Respon
 			return nil, err
 		}
 		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -150967,6 +153451,13 @@ func ParseInventoryV1OutgoingInvoiceModifyAddPaymentResponse(rsp *http.Response)
 		}
 		response.JSON405 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
 		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
@@ -151027,6 +153518,13 @@ func ParseInventoryV1OutgoingInvoicePatchSetPaymentDateResponse(rsp *http.Respon
 			return nil, err
 		}
 		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -152824,6 +155322,13 @@ func ParseInventoryV1StockBalanceListResponse(rsp *http.Response) (*InventoryV1S
 			return nil, err
 		}
 		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 404:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON404 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -154974,6 +157479,81 @@ func ParseInventoryV2IncomingInvoiceModifyAddPaymentResponse(rsp *http.Response)
 		}
 		response.JSON405 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseInventoryV2IncomingInvoiceModifyCancelPaymentResponse parses an HTTP response from a InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse call
+func ParseInventoryV2IncomingInvoiceModifyCancelPaymentResponse(rsp *http.Response) (*InventoryV2IncomingInvoiceModifyCancelPaymentResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &InventoryV2IncomingInvoiceModifyCancelPaymentResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest CancelPaymentResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 405:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
 		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
@@ -155034,6 +157614,13 @@ func ParseInventoryV2IncomingInvoicePatchSetPaymentDateResponse(rsp *http.Respon
 			return nil, err
 		}
 		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -156436,6 +159023,13 @@ func ParseInventoryV2OutgoingInvoiceModifyAddPaymentResponse(rsp *http.Response)
 		}
 		response.JSON405 = &dest
 
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
+
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
 		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
@@ -156496,6 +159090,13 @@ func ParseInventoryV2OutgoingInvoicePatchSetPaymentDateResponse(rsp *http.Respon
 			return nil, err
 		}
 		response.JSON405 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 409:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON409 = &dest
 
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
 		var dest ErrorResponse
@@ -160858,6 +163459,67 @@ func ParseNomenclatureV1PlaceTypeListResponse(rsp *http.Response) (*Nomenclature
 	switch {
 	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
 		var dest PlaceTypeListResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON200 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 400:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON400 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 401:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON401 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 403:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON403 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 429:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON429 = &dest
+
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 500:
+		var dest ErrorResponse
+		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
+			return nil, err
+		}
+		response.JSON500 = &dest
+
+	}
+
+	return response, nil
+}
+
+// ParseNomenclatureV1PriceCategoryListResponse parses an HTTP response from a NomenclatureV1PriceCategoryListWithResponse call
+func ParseNomenclatureV1PriceCategoryListResponse(rsp *http.Response) (*NomenclatureV1PriceCategoryListResponse, error) {
+	bodyBytes, err := io.ReadAll(rsp.Body)
+	defer func() { _ = rsp.Body.Close() }()
+	if err != nil {
+		return nil, err
+	}
+
+	response := &NomenclatureV1PriceCategoryListResponse{
+		Body:         bodyBytes,
+		HTTPResponse: rsp,
+	}
+
+	switch {
+	case strings.Contains(rsp.Header.Get("Content-Type"), "json") && rsp.StatusCode == 200:
+		var dest PriceCategoryListResponse
 		if err := runtime.JSONUnmarshal(bodyBytes, &dest); err != nil {
 			return nil, err
 		}

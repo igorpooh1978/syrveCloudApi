@@ -6,7 +6,7 @@
 
 ## getbyidrequest
 
-OpenAPI `GetByIDRequest`. Go [`GetByIDRequest`](../../api.gen.go#L5472).
+OpenAPI `GetByIDRequest`. Go [`GetByIDRequest`](../../api.gen.go#L5529).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Used by
 
 ## getcostpricesrequest
 
-OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L5484).
+OpenAPI `GetCostPricesRequest`. Go [`GetCostPricesRequest`](../../api.gen.go#L5541).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ Used by
 
 ## getcostpricesrequestv2
 
-OpenAPI `GetCostPricesRequestV2`. Go [`GetCostPricesRequestV2`](../../api.gen.go#L5496).
+OpenAPI `GetCostPricesRequestV2`. Go [`GetCostPricesRequestV2`](../../api.gen.go#L5553).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -146,7 +146,7 @@ Used by
 
 ## getcostpricesresponse
 
-OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L5508).
+OpenAPI `GetCostPricesResponse`. Go [`GetCostPricesResponse`](../../api.gen.go#L5565).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -159,7 +159,7 @@ Used by
 
 ## getcostpricesresponsev2
 
-OpenAPI `GetCostPricesResponseV2`. Go [`GetCostPricesResponseV2`](../../api.gen.go#L5517).
+OpenAPI `GetCostPricesResponseV2`. Go [`GetCostPricesResponseV2`](../../api.gen.go#L5574).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -172,7 +172,7 @@ Used by
 
 ## getcounteragentrequest
 
-OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go#L5526).
+OpenAPI `GetCounteragentRequest`. Go [`GetCounteragentRequest`](../../api.gen.go#L5583).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -185,7 +185,7 @@ Used by
 
 ## getcounteragentsrequest
 
-OpenAPI `GetCounteragentsRequest`. Go [`GetCounteragentsRequest`](../../api.gen.go#L5535).
+OpenAPI `GetCounteragentsRequest`. Go [`GetCounteragentsRequest`](../../api.gen.go#L5592).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -201,7 +201,7 @@ Used by
 
 ## getcounteragentsresponse
 
-OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.gen.go#L5553).
+OpenAPI `GetCounteragentsResponse`. Go [`GetCounteragentsResponse`](../../api.gen.go#L5610).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -214,7 +214,7 @@ Used by
 
 ## getincomeplanrequest
 
-OpenAPI `GetIncomePlanRequest`. Go [`GetIncomePlanRequest`](../../api.gen.go#L5562).
+OpenAPI `GetIncomePlanRequest`. Go [`GetIncomePlanRequest`](../../api.gen.go#L5619).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ Used by
 
 ## getincomeplanresponse
 
-OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L5574).
+OpenAPI `GetIncomePlanResponse`. Go [`GetIncomePlanResponse`](../../api.gen.go#L5631).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -240,7 +240,7 @@ Used by
 
 ## getolapcolumnsrequest
 
-OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L5580).
+OpenAPI `GetOlapColumnsRequest`. Go [`GetOlapColumnsRequest`](../../api.gen.go#L5637).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -252,7 +252,7 @@ Used by
 
 ## getolapreportrequest
 
-OpenAPI `GetOlapReportRequest`. Go [`GetOlapReportRequest`](../../api.gen.go#L5586).
+OpenAPI `GetOlapReportRequest`. Go [`GetOlapReportRequest`](../../api.gen.go#L5643).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -269,7 +269,7 @@ Used by
 
 ## getolapreportresponse
 
-OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L5607).
+OpenAPI `GetOlapReportResponse`. Go [`GetOlapReportResponse`](../../api.gen.go#L5664).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -283,7 +283,7 @@ Used by
 
 ## getpositionrequest
 
-OpenAPI `GetPositionRequest`. Go [`GetPositionRequest`](../../api.gen.go#L5616).
+OpenAPI `GetPositionRequest`. Go [`GetPositionRequest`](../../api.gen.go#L5673).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -296,7 +296,7 @@ Used by
 
 ## getpricelistrequest
 
-OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5625).
+OpenAPI `GetPriceListRequest`. Go [`GetPriceListRequest`](../../api.gen.go#L5682).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -308,7 +308,7 @@ Used by
 
 ## getpricelistresponse
 
-OpenAPI `GetPriceListResponse`. Go [`GetPriceListResponse`](../../api.gen.go#L5631).
+OpenAPI `GetPriceListResponse`. Go [`GetPriceListResponse`](../../api.gen.go#L5688).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -320,7 +320,7 @@ Used by
 
 ## getrequest
 
-OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5637).
+OpenAPI `GetRequest`. Go [`GetRequest`](../../api.gen.go#L5694).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -333,7 +333,7 @@ Used by
 
 ## getrequestv3
 
-OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5643).
+OpenAPI `GetRequestV3`. Go [`GetRequestV3`](../../api.gen.go#L5700).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## shortorder
 
-OpenAPI `ShortOrder`. Go [`ShortOrder`](../../api.gen.go#L12649).
+OpenAPI `ShortOrder`. Go [`ShortOrder`](../../api.gen.go#L12826).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `ShortOrder`. Go [`ShortOrder`](../../api.gen.go#L12649).
 
 ## shortworkflow
 
-OpenAPI `ShortWorkflow`. Go [`ShortWorkflow`](../../api.gen.go#L12667).
+OpenAPI `ShortWorkflow`. Go [`ShortWorkflow`](../../api.gen.go#L12844).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

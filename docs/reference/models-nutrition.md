@@ -6,7 +6,7 @@
 
 ## nutritioncomponent
 
-OpenAPI `NutritionComponent`. Go [`NutritionComponent`](../../api.gen.go#L9717).
+OpenAPI `NutritionComponent`. Go [`NutritionComponent`](../../api.gen.go#L9813).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `NutritionComponent`. Go [`NutritionComponent`](../../api.gen.go#L9717).
 
 ## nutritioncomponentlistrequest
 
-OpenAPI `NutritionComponentListRequest`. Go [`NutritionComponentListRequest`](../../api.gen.go#L9732).
+OpenAPI `NutritionComponentListRequest`. Go [`NutritionComponentListRequest`](../../api.gen.go#L9828).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## nutritioncomponentlistresponse
 
-OpenAPI `NutritionComponentListResponse`. Go [`NutritionComponentListResponse`](../../api.gen.go#L9744).
+OpenAPI `NutritionComponentListResponse`. Go [`NutritionComponentListResponse`](../../api.gen.go#L9840).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -46,7 +46,7 @@ Used by
 
 ## nutritioninfodto
 
-OpenAPI `NutritionInfoDto`. Go [`NutritionInfoDto`](../../api.gen.go#L9759).
+OpenAPI `NutritionInfoDto`. Go [`NutritionInfoDto`](../../api.gen.go#L9855).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

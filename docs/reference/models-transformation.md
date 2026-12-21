@@ -6,7 +6,7 @@
 
 ## transformationdocumentcreateitem
 
-OpenAPI `TransformationDocumentCreateItem`. Go [`TransformationDocumentCreateItem`](../../api.gen.go#L13609).
+OpenAPI `TransformationDocumentCreateItem`. Go [`TransformationDocumentCreateItem`](../../api.gen.go#L13834).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `TransformationDocumentCreateItem`. Go [`TransformationDocumentCreateIte
 
 ## transformationdocumentcreaterequest
 
-OpenAPI `TransformationDocumentCreateRequest`. Go [`TransformationDocumentCreateRequest`](../../api.gen.go#L13627).
+OpenAPI `TransformationDocumentCreateRequest`. Go [`TransformationDocumentCreateRequest`](../../api.gen.go#L13852).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Used by
 
 ## transformationdocumentgetitem
 
-OpenAPI `TransformationDocumentGetItem`. Go [`TransformationDocumentGetItem`](../../api.gen.go#L13675).
+OpenAPI `TransformationDocumentGetItem`. Go [`TransformationDocumentGetItem`](../../api.gen.go#L13900).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ OpenAPI `TransformationDocumentGetItem`. Go [`TransformationDocumentGetItem`](..
 
 ## transformationdocumentgetresponse
 
-OpenAPI `TransformationDocumentGetResponse`. Go [`TransformationDocumentGetResponse`](../../api.gen.go#L13696).
+OpenAPI `TransformationDocumentGetResponse`. Go [`TransformationDocumentGetResponse`](../../api.gen.go#L13921).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -88,7 +88,7 @@ Used by
 
 ## transformationdocumentlistitem
 
-OpenAPI `TransformationDocumentListItem`. Go [`TransformationDocumentListItem`](../../api.gen.go#L13759).
+OpenAPI `TransformationDocumentListItem`. Go [`TransformationDocumentListItem`](../../api.gen.go#L13984).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ Used by
 
 ## transformationdocumentsaveresponse
 
-OpenAPI `TransformationDocumentSaveResponse`. Go [`TransformationDocumentSaveResponse`](../../api.gen.go#L13816).
+OpenAPI `TransformationDocumentSaveResponse`. Go [`TransformationDocumentSaveResponse`](../../api.gen.go#L14041).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -135,7 +135,7 @@ Used by
 
 ## transformationdocumentupdaterequest
 
-OpenAPI `TransformationDocumentUpdateRequest`. Go [`TransformationDocumentUpdateRequest`](../../api.gen.go#L13828).
+OpenAPI `TransformationDocumentUpdateRequest`. Go [`TransformationDocumentUpdateRequest`](../../api.gen.go#L14053).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

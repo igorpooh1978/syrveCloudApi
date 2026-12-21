@@ -35,7 +35,7 @@ GetDeliveriesByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Deliveries
 
 ### Request body
 
-Pass a [`*V1DeliveriesByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3111) as `request`.
+Pass a [`*V1DeliveriesByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3132) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -143,7 +143,7 @@ GetDeliveriesByDeliveryDateAndSourceKeyAndFilterV1(ctx context.Context, request 
 
 ### Request body
 
-Pass a [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest`](../../models.gen.go#L3114) as `request`.
+Pass a [`*V1DeliveriesByDeliveryDateAndSourceKeyAndFilterRequest`](../../models.gen.go#L3135) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -259,7 +259,7 @@ GetDeliveriesByDeliveryDateAndStatusV1(ctx context.Context, request *V1Deliverie
 
 ### Request body
 
-Pass a [`*V1DeliveriesByDeliveryDateAndStatusRequest`](../../models.gen.go#L3117) as `request`.
+Pass a [`*V1DeliveriesByDeliveryDateAndStatusRequest`](../../models.gen.go#L3138) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -366,7 +366,7 @@ GetDeliveriesByIDV1(ctx context.Context, request *V1DeliveriesByIdRequest, timeo
 
 ### Request body
 
-Pass a [`*V1DeliveriesByIdRequest`](../../models.gen.go#L3120) as `request`.
+Pass a [`*V1DeliveriesByIdRequest`](../../models.gen.go#L3141) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -463,7 +463,7 @@ GetDeliveriesByRevisionV1(ctx context.Context, request *V1DeliveriesByRevisionRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesByRevisionRequest`](../../models.gen.go#L3123) as `request`.
+Pass a [`*V1DeliveriesByRevisionRequest`](../../models.gen.go#L3144) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -567,7 +567,7 @@ GetDeliveriesHistoryByDeliveryDateAndPhoneV1(ctx context.Context, request *V1Del
 
 ### Request body
 
-Pass a [`*V1DeliveriesHistoryByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3189) as `request`.
+Pass a [`*V1DeliveriesHistoryByDeliveryDateAndPhoneRequest`](../../models.gen.go#L3210) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

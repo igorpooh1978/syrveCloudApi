@@ -6,7 +6,7 @@
 
 ## selectedcustomertag
 
-OpenAPI `SelectedCustomerTag`. Go [`SelectedCustomerTag`](../../api.gen.go#L12604).
+OpenAPI `SelectedCustomerTag`. Go [`SelectedCustomerTag`](../../api.gen.go#L12781).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

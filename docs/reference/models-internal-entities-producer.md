@@ -6,7 +6,7 @@
 
 ## internal-entities-producer-filter
 
-OpenAPI `internal_entities_producer.Filter`. Go [`EntitiesProducerFilter`](../../models.gen.go#L1563).
+OpenAPI `internal_entities_producer.Filter`. Go [`EntitiesProducerFilter`](../../models.gen.go#L1566).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

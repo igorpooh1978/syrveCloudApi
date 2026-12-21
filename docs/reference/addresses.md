@@ -33,7 +33,7 @@ GetCitiesV1(ctx context.Context, request *V1CitiesRequest, timeoutSeconds *int) 
 
 ### Request body
 
-Pass a [`*V1CitiesRequest`](../../models.gen.go#L3093) as `request`.
+Pass a [`*V1CitiesRequest`](../../models.gen.go#L3114) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -132,7 +132,7 @@ GetRegionsV1(ctx context.Context, request *V1RegionsRequest, timeoutSeconds *int
 
 ### Request body
 
-Pass a [`*V1RegionsRequest`](../../models.gen.go#L3390) as `request`.
+Pass a [`*V1RegionsRequest`](../../models.gen.go#L3411) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -230,7 +230,7 @@ GetStreetsByCityV1(ctx context.Context, request *V1StreetsByCityRequest, timeout
 
 ### Request body
 
-Pass a [`*V1StreetsByCityRequest`](../../models.gen.go#L3447) as `request`.
+Pass a [`*V1StreetsByCityRequest`](../../models.gen.go#L3468) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -324,7 +324,7 @@ GetStreetsByIDV1(ctx context.Context, request *V1StreetsByIdRequest, timeoutSeco
 
 ### Request body
 
-Pass a [`*V1StreetsByIdRequest`](../../models.gen.go#L3450) as `request`.
+Pass a [`*V1StreetsByIdRequest`](../../models.gen.go#L3471) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

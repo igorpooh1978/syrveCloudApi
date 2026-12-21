@@ -6,7 +6,7 @@
 
 ## storage
 
-OpenAPI `Storage`. Go [`Storage`](../../api.gen.go#L12913).
+OpenAPI `Storage`. Go [`Storage`](../../api.gen.go#L13138).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ OpenAPI `Storage`. Go [`Storage`](../../api.gen.go#L12913).
 
 ## storagelistresponse
 
-OpenAPI `StorageListResponse`. Go [`StorageListResponse`](../../api.gen.go#L12964).
+OpenAPI `StorageListResponse`. Go [`StorageListResponse`](../../api.gen.go#L13189).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

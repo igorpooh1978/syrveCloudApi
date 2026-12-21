@@ -6,7 +6,7 @@
 
 ## internal-salary-salarygetrequest
 
-OpenAPI `internal_salary.SalaryGetRequest`. Go [`SalaryGetRequest`](../../models.gen.go#L3000).
+OpenAPI `internal_salary.SalaryGetRequest`. Go [`SalaryGetRequest`](../../models.gen.go#L3021).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Used by
 
 ## internal-salary-salarylistrequest
 
-OpenAPI `internal_salary.SalaryListRequest`. Go [`SalaryListRequest`](../../models.gen.go#L3003).
+OpenAPI `internal_salary.SalaryListRequest`. Go [`SalaryListRequest`](../../models.gen.go#L3024).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ Used by
 
 ## internal-salary-salarylistresponse
 
-OpenAPI `internal_salary.SalaryListResponse`. Go [`SalaryListResponse`](../../models.gen.go#L3006).
+OpenAPI `internal_salary.SalaryListResponse`. Go [`SalaryListResponse`](../../models.gen.go#L3027).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Used by
 
 ## internal-salary-salaryresponse
 
-OpenAPI `internal_salary.SalaryResponse`. Go [`SalaryResponse`](../../models.gen.go#L3009).
+OpenAPI `internal_salary.SalaryResponse`. Go [`SalaryResponse`](../../models.gen.go#L3030).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ Used by
 
 ## internal-salary-salarysetrequest
 
-OpenAPI `internal_salary.SalarySetRequest`. Go [`SalarySetRequest`](../../models.gen.go#L3012).
+OpenAPI `internal_salary.SalarySetRequest`. Go [`SalarySetRequest`](../../models.gen.go#L3033).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
