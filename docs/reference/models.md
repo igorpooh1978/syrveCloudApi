@@ -20,6 +20,7 @@ Use the field tables to follow links to nested models.
 - [iikoTransport.PublicApi.Contracts.Auth.GetAccessTokenRequest …](models-auth.md) · 4
 - [Barcode …](models-barcode.md) · 3
 - [ButtonImageDto …](models-button.md) · 1
+- [CancelPaymentRequest …](models-cancel.md) · 2
 - [iikoTransport.PublicApi.Contracts.CancelCauses.CancelCause …](models-cancelcauses.md) · 3
 - [CashRegisterListItem …](models-cash.md) · 3
 - [ChartTreeNodeDto …](models-chart.md) · 2
@@ -37,6 +38,7 @@ Use the field tables to follow links to nested models.
 - [DeleteRequest …](models-delete.md) · 2
 - [iikoTransport.PublicApi.Contracts.Deliveries.Common.CardPaymentAdditionalData …](models-deliveries.md) · 151
 - [iikoTransport.PublicApi.Contracts.DeliveryRestrictions.ActionOnValidationRejection …](models-deliveryrestrictions.md) · 22
+- [DepartmentUnCode …](models-department.md) · 3
 - [DisassembleDocumentCreateItem …](models-disassemble.md) · 11
 - [DiscountType …](models-discount.md) · 3
 - [iikoTransport.PublicApi.Contracts.Discounts.DiscountCardMode …](models-discounts.md) · 5
@@ -49,6 +51,7 @@ Use the field tables to follow links to nested models.
 - [ExternalMenuCategory …](models-external.md) · 17
 - [FilterCondition …](models-filter.md) · 2
 - [GetByIDRequest …](models-get.md) · 18
+- [HierarchyGetRequest …](models-hierarchy.md) · 3
 - [iikoNet.Common.Enums.CounterMetric …](models-iikonet.md) · 106
 - [iikoTransport.PublicApi.Contracts.IikoWebAllowedDeliveryRestrictions.AddressV2 …](models-iikoweballoweddeliveryrestrictions.md) · 8
 - [iikoTransport.PublicApi.Contracts.IikoWebDeliveryRestrictions.CostRule …](models-iikowebdeliveryrestrictions.md) · 15
@@ -77,6 +80,7 @@ Use the field tables to follow links to nested models.
 - [internal_entities_nutrition_component.Filter …](models-internal-entities-nutrition-component.md) · 1
 - [internal_entities_pay_in_out_type.Filter …](models-internal-entities-pay-in-out-type.md) · 1
 - [internal_entities_place_type.Filter …](models-internal-entities-place-type.md) · 1
+- [internal_entities_price_category.Filter …](models-internal-entities-price-category.md) · 1
 - [internal_entities_producer.Filter …](models-internal-entities-producer.md) · 1
 - [internal_entities_product_size.Filter …](models-internal-entities-product-size.md) · 1
 - [internal_entities_product_tag.Filter …](models-internal-entities-product-tag.md) · 1
@@ -125,7 +129,7 @@ Use the field tables to follow links to nested models.
 - [PeriodScheduleDto …](models-period.md) · 1
 - [PlaceType …](models-place.md) · 3
 - [PreparedChartDto …](models-prepared.md) · 5
-- [PriceItem …](models-price.md) · 6
+- [PriceCategory …](models-price.md) · 11
 - [Producer …](models-producer.md) · 3
 - [ProductCategoryDto …](models-product.md) · 16
 - [ProductionDocumentCreateItem …](models-production.md) · 11
@@ -141,6 +145,7 @@ Use the field tables to follow links to nested models.
 - [SelectedCustomerTag …](models-selected.md) · 1
 - [SetPaymentDateOutgoingRequest …](models-set.md) · 4
 - [ShortOrder …](models-short.md) · 2
+- [SlidingAvgCostItem …](models-sliding.md) · 3
 - [StockBalanceDetails …](models-stock.md) · 7
 - [iikoTransport.PublicApi.Contracts.StopLists.AddProductsToStopListItem …](models-stoplists.md) · 13
 - [Storage …](models-storage.md) · 2

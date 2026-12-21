@@ -6,7 +6,7 @@
 
 ## salesdocumentcreateitem
 
-OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.go#L12241).
+OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.go#L12418).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `SalesDocumentCreateItem`. Go [`SalesDocumentCreateItem`](../../api.gen.
 
 ## salesdocumentcreaterequest
 
-OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../api.gen.go#L12277).
+OpenAPI `SalesDocumentCreateRequest`. Go [`SalesDocumentCreateRequest`](../../api.gen.go#L12454).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## salesdocumentgetitem
 
-OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12319).
+OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12496).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ OpenAPI `SalesDocumentGetItem`. Go [`SalesDocumentGetItem`](../../api.gen.go#L12
 
 ## salesdocumentgetresponse
 
-OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.gen.go#L12370).
+OpenAPI `SalesDocumentGetResponse`. Go [`SalesDocumentGetResponse`](../../api.gen.go#L12547).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -102,7 +102,7 @@ Used by
 
 ## salesdocumentingredient
 
-OpenAPI `SalesDocumentIngredient`. Go [`SalesDocumentIngredient`](../../api.gen.go#L12427).
+OpenAPI `SalesDocumentIngredient`. Go [`SalesDocumentIngredient`](../../api.gen.go#L12604).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ OpenAPI `SalesDocumentIngredient`. Go [`SalesDocumentIngredient`](../../api.gen.
 
 ## salesdocumentlistitem
 
-OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L12442).
+OpenAPI `SalesDocumentListItem`. Go [`SalesDocumentListItem`](../../api.gen.go#L12619).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -144,7 +144,7 @@ Used by
 
 ## salesdocumentsaveresponse
 
-OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.gen.go#L12502).
+OpenAPI `SalesDocumentSaveResponse`. Go [`SalesDocumentSaveResponse`](../../api.gen.go#L12679).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Used by
 
 ## salesdocumentupdaterequest
 
-OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../api.gen.go#L12514).
+OpenAPI `SalesDocumentUpdateRequest`. Go [`SalesDocumentUpdateRequest`](../../api.gen.go#L12691).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## barcode
 
-OpenAPI `Barcode`. Go [`Barcode`](../../api.gen.go#L3076).
+OpenAPI `Barcode`. Go [`Barcode`](../../api.gen.go#L3082).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -14,7 +14,7 @@ OpenAPI `Barcode`. Go [`Barcode`](../../api.gen.go#L3076).
 
 ## barcodedto
 
-OpenAPI `BarcodeDto`. Go [`BarcodeDto`](../../api.gen.go#L3082).
+OpenAPI `BarcodeDto`. Go [`BarcodeDto`](../../api.gen.go#L3088).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `BarcodeDto`. Go [`BarcodeDto`](../../api.gen.go#L3082).
 
 ## barcodedto2
 
-OpenAPI `BarcodeDto2`. Go [`BarcodeDto2`](../../api.gen.go#L3094).
+OpenAPI `BarcodeDto2`. Go [`BarcodeDto2`](../../api.gen.go#L3100).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

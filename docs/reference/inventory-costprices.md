@@ -9,6 +9,7 @@
 | HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
 | <a name="index-calculateinventorycostingsv1"></a> `POST /api/inventory/v1/costings/calculate` | [`CalculateInventoryCostingsV1`](#calculateinventorycostingsv1) · deprecated | [`InventoryV1CostingsCalculateRequest`](models-get.md#getcostpricesrequest) | [`*GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [200](#calculateinventorycostingsv1-http-200) — Fields `items`, `problemItems` | [400](#calculateinventorycostingsv1-http-400), [401](#calculateinventorycostingsv1-http-401), [405](#calculateinventorycostingsv1-http-405), [429](#calculateinventorycostingsv1-http-429), [500](#calculateinventorycostingsv1-http-500) |
+| <a name="index-listinventorycostingsslidingavgsv1"></a> `POST /api/inventory/v1/costings/sliding_avg/list` | [`ListInventoryCostingsSlidingAvgsV1`](#listinventorycostingsslidingavgsv1) | [`InventoryV1CostingsSlidingAvgListRequest`](models-sliding.md#slidingavgcostlistrequest) | [`*SlidingAvgCostListResponse`](models-sliding.md#slidingavgcostlistresponse) | [200](#listinventorycostingsslidingavgsv1-http-200) — List in `items` | [400](#listinventorycostingsslidingavgsv1-http-400), [401](#listinventorycostingsslidingavgsv1-http-401), [403](#listinventorycostingsslidingavgsv1-http-403), [405](#listinventorycostingsslidingavgsv1-http-405), [429](#listinventorycostingsslidingavgsv1-http-429), [500](#listinventorycostingsslidingavgsv1-http-500), [502](#listinventorycostingsslidingavgsv1-http-502), [504](#listinventorycostingsslidingavgsv1-http-504) |
 | <a name="index-calculateinventorycostingsv2"></a> `POST /api/inventory/v2/costings/calculate` | [`CalculateInventoryCostingsV2`](#calculateinventorycostingsv2) | [`InventoryV2CostingsCalculateRequest`](models-get.md#getcostpricesrequestv2) | [`*GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [200](#calculateinventorycostingsv2-http-200) — Fields `items`, `problemItems` | [400](#calculateinventorycostingsv2-http-400), [401](#calculateinventorycostingsv2-http-401), [405](#calculateinventorycostingsv2-http-405), [429](#calculateinventorycostingsv2-http-429), [500](#calculateinventorycostingsv2-http-500) |
 
 ## CalculateInventoryCostingsV1
@@ -33,7 +34,7 @@ CalculateInventoryCostingsV1(ctx context.Context, request InventoryV1CostingsCal
 
 ### Request body
 
-Pass a [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2091) as `request`.
+Pass a [`InventoryV1CostingsCalculateRequest`](../../models.gen.go#L2094) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -81,7 +82,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv1-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5508) |
+| [200 OK](#calculateinventorycostingsv1-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponse`](models-get.md#getcostpricesresponse) | [`*GetCostPricesResponse`](../../api.gen.go#L5565) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -112,6 +113,142 @@ The following JSON uses example values.
 }
 ```
 
+## ListInventoryCostingsSlidingAvgsV1
+
+[Back to the operation table](#index-listinventorycostingsslidingavgsv1)
+
+`POST /api/inventory/v1/costings/sliding_avg/list`
+
+Lists the `sliding_avg` resource in Inventory.CostPrices.
+
+```go
+ListInventoryCostingsSlidingAvgsV1(ctx context.Context, request InventoryV1CostingsSlidingAvgListRequest, timeoutSeconds *int) (*SlidingAvgCostListResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="listinventorycostingsslidingavgsv1-request"></a>
+
+### Request body
+
+Pass a [`InventoryV1CostingsSlidingAvgListRequest`](../../models.gen.go#L2097) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`SlidingAvgCostListRequest`](models-sliding.md#slidingavgcostlistrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `date` | Date associated with the record or operation. | `string` (`date-time`) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
+| `productIds` | IDs of product. | array of `string` (`uuid`) | optional | — |
+| `storeIds` | IDs of store. | array of `string` (`uuid`) | optional | — |
+| `useEstimatedPurchasePrices` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+
+### Example body
+
+```json
+{
+  "limit": 10
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV1CostingsSlidingAvgListRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.ListInventoryCostingsSlidingAvgsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+<a name="listinventorycostingsslidingavgsv1-pagination"></a>
+
+### Pagination
+
+[All pagination limits](../pagination-methods.md).
+
+`limit` · min 1, max 1000, API default 50, SDK starts at 50.
+
+`offset` advances by the number of records in `items`. The iterator stops on an empty page or when it reaches `totalCount`.
+
+~~~go
+IterInventoryCostingsSlidingAvgsV1Pages(ctx context.Context, request InventoryV1CostingsSlidingAvgListRequest, timeoutSeconds *int) iter.Seq2[*SlidingAvgCostListResponse, error]
+~~~
+
+Use the request described above, retaining its filters and required fields.
+
+~~~go
+for page, err := range conn.IterInventoryCostingsSlidingAvgsV1Pages(ctx, request, nil) {
+    if err != nil {
+        return err
+    }
+    if page.Items != nil {
+        fmt.Println(len(*page.Items))
+    }
+}
+~~~
+
+To collect the records into a single slice, use the same request.
+
+~~~go
+records, err := conn.ListAllInventoryCostingsSlidingAvgsV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+fmt.Println(len(records))
+~~~
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#listinventorycostingsslidingavgsv1-http-200) | List in `items` | [`SlidingAvgCostListResponse`](models-sliding.md#slidingavgcostlistresponse) | [`*SlidingAvgCostListResponse`](../../api.gen.go#L12889) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorycostingsslidingavgsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorycostingsslidingavgsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorycostingsslidingavgsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorycostingsslidingavgsv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorycostingsslidingavgsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorycostingsslidingavgsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorycostingsslidingavgsv1-http-502"></a> Syrve reports an RMS failure. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventorycostingsslidingavgsv1-http-504"></a> Syrve timed out waiting for RMS. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### ListInventoryCostingsSlidingAvgsV1 HTTP 200
+
+List in `items`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`SlidingAvgCostItem`](models-sliding.md#slidingavgcostitem) | optional | — |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "items": [
+    {
+      "productId": "00000000-0000-4000-8000-000000000001"
+    }
+  ],
+  "totalCount": 1
+}
+```
+
 ## CalculateInventoryCostingsV2
 
 [Back to the operation table](#index-calculateinventorycostingsv2)
@@ -132,7 +269,7 @@ CalculateInventoryCostingsV2(ctx context.Context, request InventoryV2CostingsCal
 
 ### Request body
 
-Pass a [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2403) as `request`.
+Pass a [`InventoryV2CostingsCalculateRequest`](../../models.gen.go#L2418) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -180,7 +317,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#calculateinventorycostingsv2-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5517) |
+| [200 OK](#calculateinventorycostingsv2-http-200) | Fields `items`, `problemItems` | [`GetCostPricesResponseV2`](models-get.md#getcostpricesresponsev2) | [`*GetCostPricesResponseV2`](../../api.gen.go#L5574) |
 | [400 Bad Request](../errors.md#http-400) | <a name="calculateinventorycostingsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="calculateinventorycostingsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="calculateinventorycostingsv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

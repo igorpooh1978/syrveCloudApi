@@ -6,7 +6,7 @@
 
 ## eventattributedoc
 
-OpenAPI `EventAttributeDoc`. Go [`EventAttributeDoc`](../../api.gen.go#L4559).
+OpenAPI `EventAttributeDoc`. Go [`EventAttributeDoc`](../../api.gen.go#L4616).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ OpenAPI `EventAttributeDoc`. Go [`EventAttributeDoc`](../../api.gen.go#L4559).
 
 ## eventgroup
 
-OpenAPI `EventGroup`. Go [`EventGroup`](../../api.gen.go#L4568).
+OpenAPI `EventGroup`. Go [`EventGroup`](../../api.gen.go#L4625).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ OpenAPI `EventGroup`. Go [`EventGroup`](../../api.gen.go#L4568).
 
 ## eventlistitem
 
-OpenAPI `EventListItem`. Go [`EventListItem`](../../api.gen.go#L4580).
+OpenAPI `EventListItem`. Go [`EventListItem`](../../api.gen.go#L4637).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,7 +37,7 @@ OpenAPI `EventListItem`. Go [`EventListItem`](../../api.gen.go#L4580).
 
 ## eventlistrequest
 
-OpenAPI `EventListRequest`. Go [`EventListRequest`](../../api.gen.go#L4598).
+OpenAPI `EventListRequest`. Go [`EventListRequest`](../../api.gen.go#L4655).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Used by
 
 ## eventlistresponse
 
-OpenAPI `EventListResponse`. Go [`EventListResponse`](../../api.gen.go#L4616).
+OpenAPI `EventListResponse`. Go [`EventListResponse`](../../api.gen.go#L4673).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -67,7 +67,7 @@ Used by
 
 ## eventmetadatalistrequest
 
-OpenAPI `EventMetadataListRequest`. Go [`EventMetadataListRequest`](../../api.gen.go#L4628).
+OpenAPI `EventMetadataListRequest`. Go [`EventMetadataListRequest`](../../api.gen.go#L4685).
 
 JSON type is `object`.
 
@@ -77,7 +77,7 @@ Used by
 
 ## eventmetadatalistresponse
 
-OpenAPI `EventMetadataListResponse`. Go [`EventMetadataListResponse`](../../api.gen.go#L4631).
+OpenAPI `EventMetadataListResponse`. Go [`EventMetadataListResponse`](../../api.gen.go#L4688).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -90,7 +90,7 @@ Used by
 
 ## eventtype
 
-OpenAPI `EventType`. Go [`EventType`](../../api.gen.go#L4640).
+OpenAPI `EventType`. Go [`EventType`](../../api.gen.go#L4697).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

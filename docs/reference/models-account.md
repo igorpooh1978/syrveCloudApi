@@ -13,6 +13,7 @@ OpenAPI `AccountTransactionsListRequest`. Go [`AccountTransactionsListRequest`](
 | `accountId` | ID of account. | `string` | required | — |
 | `from` | Data for from. | `string` | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `to` | Data for to. | `string` | required | — |
 
 Used by
@@ -21,7 +22,7 @@ Used by
 
 ## accounttransactionsresponse
 
-OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../api.gen.go#L2386).
+OpenAPI `AccountTransactionsResponse`. Go [`AccountTransactionsResponse`](../../api.gen.go#L2389).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,7 +36,7 @@ Used by
 
 ## accounttype
 
-OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2398).
+OpenAPI `AccountType`. Go [`AccountType`](../../api.gen.go#L2401).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +49,7 @@ Used by
 
 ## accounttypelistrequest
 
-OpenAPI `AccountTypeListRequest`. Go [`AccountTypeListRequest`](../../api.gen.go#L2407).
+OpenAPI `AccountTypeListRequest`. Go [`AccountTypeListRequest`](../../api.gen.go#L2410).
 
 JSON type is `object`.
 

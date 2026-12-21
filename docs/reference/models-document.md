@@ -6,7 +6,7 @@
 
 ## documenttransactionitem
 
-OpenAPI `DocumentTransactionItem`. Go [`DocumentTransactionItem`](../../api.gen.go#L4415).
+OpenAPI `DocumentTransactionItem`. Go [`DocumentTransactionItem`](../../api.gen.go#L4469).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,12 +35,13 @@ Used by
 
 ## documenttransactionslistrequest
 
-OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`](../../api.gen.go#L4472).
+OpenAPI `DocumentTransactionsListRequest`. Go [`DocumentTransactionsListRequest`](../../api.gen.go#L4526).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `documentId` | Document ID. Use the ID returned by the read operation for this document type when updating a record. | `string` | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 
 Used by
 

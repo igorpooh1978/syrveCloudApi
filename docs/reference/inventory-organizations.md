@@ -8,10 +8,195 @@
 
 | HTTP | Connection method | Request | Response | Success | OpenAPI errors |
 | --- | --- | --- | --- | --- | --- |
+| <a name="index-listinventorydepartmentuncodesv1"></a> `POST /api/inventory/v1/department-un-code/list` | [`ListInventoryDepartmentUnCodesV1`](#listinventorydepartmentuncodesv1) | [`InventoryV1DepartmentUnCodeListRequest`](models-department.md#departmentuncodelistrequest) | [`*DepartmentUnCodeListResponse`](models-department.md#departmentuncodelistresponse) | [200](#listinventorydepartmentuncodesv1-http-200) — List in `items` | [400](#listinventorydepartmentuncodesv1-http-400), [401](#listinventorydepartmentuncodesv1-http-401), [403](#listinventorydepartmentuncodesv1-http-403), [405](#listinventorydepartmentuncodesv1-http-405), [429](#listinventorydepartmentuncodesv1-http-429), [500](#listinventorydepartmentuncodesv1-http-500), [502](#listinventorydepartmentuncodesv1-http-502), [504](#listinventorydepartmentuncodesv1-http-504) |
+| <a name="index-getinventoryhierarchyv1"></a> `POST /api/inventory/v1/hierarchy/get` | [`GetInventoryHierarchyV1`](#getinventoryhierarchyv1) | [`InventoryV1HierarchyGetRequest`](models-hierarchy.md#hierarchygetrequest) | [`*HierarchyGetResponse`](models-hierarchy.md#hierarchygetresponse) | [200](#getinventoryhierarchyv1-http-200) — List in `items` | [400](#getinventoryhierarchyv1-http-400), [401](#getinventoryhierarchyv1-http-401), [403](#getinventoryhierarchyv1-http-403), [405](#getinventoryhierarchyv1-http-405), [429](#getinventoryhierarchyv1-http-429), [500](#getinventoryhierarchyv1-http-500), [502](#getinventoryhierarchyv1-http-502), [504](#getinventoryhierarchyv1-http-504) |
 | <a name="index-listinventoryorganizationssettingsv1"></a> `POST /api/inventory/v1/organizations/settings/list` | [`ListInventoryOrganizationsSettingsV1`](#listinventoryorganizationssettingsv1) | [`InventoryV1OrganizationsSettingsListRequest`](models-organization.md#organizationrequest) | [`*CorporationSettings`](models-corporation.md#corporationsettings) | [200](#listinventoryorganizationssettingsv1-http-200) — Fields `crmId`, `currency`, `defaultDeviationAction` and 15 more | [400](#listinventoryorganizationssettingsv1-http-400), [401](#listinventoryorganizationssettingsv1-http-401), [429](#listinventoryorganizationssettingsv1-http-429), [500](#listinventoryorganizationssettingsv1-http-500) |
 | <a name="index-getinventoryorganizationstreev1"></a> `POST /api/inventory/v1/organizations/tree` | [`GetInventoryOrganizationsTreeV1`](#getinventoryorganizationstreev1) · deprecated | [`InventoryV1OrganizationsTreeRequest`](models-organization.md#organizationrequest) | [`*[]JurPerson`](models-jur.md#jurperson) | [200](#getinventoryorganizationstreev1-http-200) — Array of `JurPerson` items | [400](#getinventoryorganizationstreev1-http-400), [401](#getinventoryorganizationstreev1-http-401), [429](#getinventoryorganizationstreev1-http-429), [500](#getinventoryorganizationstreev1-http-500) |
 | <a name="index-listinventorystoresv1"></a> `POST /api/inventory/v1/stores/list` | [`ListInventoryStoresV1`](#listinventorystoresv1) · deprecated | [`InventoryV1StoresListRequest`](models-stores.md#storeslistrequest) | [`*StoreListResponse`](models-store.md#storelistresponse) | [200](#listinventorystoresv1-http-200) — List in `stores` | [400](#listinventorystoresv1-http-400), [401](#listinventorystoresv1-http-401), [429](#listinventorystoresv1-http-429), [500](#listinventorystoresv1-http-500) |
 | <a name="index-getinventoryorganizationstreev2"></a> `POST /api/inventory/v2/organizations/tree` | [`GetInventoryOrganizationsTreeV2`](#getinventoryorganizationstreev2) | [`InventoryV2OrganizationsTreeRequest`](models-organization.md#organizationrequest) | [`*[]JurPersonV2`](models-jur.md#jurpersonv2) | [200](#getinventoryorganizationstreev2-http-200) — Array of `JurPersonV2` items | [400](#getinventoryorganizationstreev2-http-400), [401](#getinventoryorganizationstreev2-http-401), [429](#getinventoryorganizationstreev2-http-429), [500](#getinventoryorganizationstreev2-http-500) |
+
+## ListInventoryDepartmentUnCodesV1
+
+[Back to the operation table](#index-listinventorydepartmentuncodesv1)
+
+`POST /api/inventory/v1/department-un-code/list`
+
+Lists the `department-un-code` resource in Inventory.Organizations.
+
+```go
+ListInventoryDepartmentUnCodesV1(ctx context.Context, request InventoryV1DepartmentUnCodeListRequest, timeoutSeconds *int) (*DepartmentUnCodeListResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="listinventorydepartmentuncodesv1-request"></a>
+
+### Request body
+
+Pass a [`InventoryV1DepartmentUnCodeListRequest`](../../models.gen.go#L2124) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`DepartmentUnCodeListRequest`](models-department.md#departmentuncodelistrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | optional | — |
+
+### Example body
+
+```json
+{
+  "organizationId": "00000000-0000-4000-8000-000000000001"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV1DepartmentUnCodeListRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.ListInventoryDepartmentUnCodesV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#listinventorydepartmentuncodesv1-http-200) | List in `items` | [`DepartmentUnCodeListResponse`](models-department.md#departmentuncodelistresponse) | [`*DepartmentUnCodeListResponse`](../../api.gen.go#L3944) |
+| [400 Bad Request](../errors.md#http-400) | <a name="listinventorydepartmentuncodesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="listinventorydepartmentuncodesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="listinventorydepartmentuncodesv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="listinventorydepartmentuncodesv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorydepartmentuncodesv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="listinventorydepartmentuncodesv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="listinventorydepartmentuncodesv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="listinventorydepartmentuncodesv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### ListInventoryDepartmentUnCodesV1 HTTP 200
+
+List in `items`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`DepartmentUnCode`](models-department.md#departmentuncode) | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "items": [
+    {
+      "name": "example"
+    }
+  ]
+}
+```
+
+## GetInventoryHierarchyV1
+
+[Back to the operation table](#index-getinventoryhierarchyv1)
+
+`POST /api/inventory/v1/hierarchy/get`
+
+Reads the `hierarchy` resource in Inventory.Organizations.
+
+```go
+GetInventoryHierarchyV1(ctx context.Context, request InventoryV1HierarchyGetRequest, timeoutSeconds *int) (*HierarchyGetResponse, error)
+```
+
+`Connection` sets `Authorization: Bearer …`.
+
+`Timeout` is an optional header in seconds. Pass `nil` to send 15.
+
+<a name="getinventoryhierarchyv1-request"></a>
+
+### Request body
+
+Pass a [`InventoryV1HierarchyGetRequest`](../../models.gen.go#L2148) as `request`.
+
+OpenAPI requires a JSON body.
+
+The JSON model is [`HierarchyGetRequest`](models-hierarchy.md#hierarchygetrequest).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | optional | — |
+
+### Example body
+
+```json
+{
+  "organizationId": "00000000-0000-4000-8000-000000000001"
+}
+```
+
+### Go example
+
+Set `requestJSON` to the example JSON with values for your organization.
+
+```go
+var request syrvecloud.InventoryV1HierarchyGetRequest
+if err := json.Unmarshal([]byte(requestJSON), &request); err != nil {
+    return err
+}
+result, err := conn.GetInventoryHierarchyV1(ctx, request, nil)
+if err != nil {
+    return err
+}
+// Use result here.
+```
+
+### Responses
+
+| HTTP | Condition | Syrve response body | Go result |
+| --- | --- | --- | --- |
+| [200 OK](#getinventoryhierarchyv1-http-200) | List in `items` | [`HierarchyGetResponse`](models-hierarchy.md#hierarchygetresponse) | [`*HierarchyGetResponse`](../../api.gen.go#L5712) |
+| [400 Bad Request](../errors.md#http-400) | <a name="getinventoryhierarchyv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [401 Unauthorized](../errors.md#http-401) | <a name="getinventoryhierarchyv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [403 Forbidden](../errors.md#http-403) | <a name="getinventoryhierarchyv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventoryhierarchyv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [429 Too Many Requests](../errors.md#http-429) | <a name="getinventoryhierarchyv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [500 Internal Server Error](../errors.md#http-500) | <a name="getinventoryhierarchyv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [502 Bad Gateway](../errors.md#http-502) | <a name="getinventoryhierarchyv1-http-502"></a> The gateway encountered an upstream error. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+| [504 Gateway Timeout](../errors.md#http-504) | <a name="getinventoryhierarchyv1-http-504"></a> The gateway timed out waiting for an upstream service. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
+
+The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
+[Handling errors and unexpected responses](../errors.md#handling-results).
+
+#### GetInventoryHierarchyV1 HTTP 200
+
+List in `items`.
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`HierarchyItem`](models-hierarchy.md#hierarchyitem) | optional | — |
+
+The following JSON uses example values.
+
+```json
+{
+  "items": [
+    {
+      "id": "example",
+      "name": "example"
+    }
+  ]
+}
+```
 
 ## ListInventoryOrganizationsSettingsV1
 
@@ -33,7 +218,7 @@ ListInventoryOrganizationsSettingsV1(ctx context.Context, request InventoryV1Org
 
 ### Request body
 
-Pass a [`InventoryV1OrganizationsSettingsListRequest`](../../models.gen.go#L2247) as `request`.
+Pass a [`InventoryV1OrganizationsSettingsListRequest`](../../models.gen.go#L2262) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -67,7 +252,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryorganizationssettingsv1-http-200) | Fields `crmId`, `currency`, `defaultDeviationAction` and 15 more | [`CorporationSettings`](models-corporation.md#corporationsettings) | [`*CorporationSettings`](../../api.gen.go#L3434) |
+| [200 OK](#listinventoryorganizationssettingsv1-http-200) | Fields `crmId`, `currency`, `defaultDeviationAction` and 15 more | [`CorporationSettings`](models-corporation.md#corporationsettings) | [`*CorporationSettings`](../../api.gen.go#L3458) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryorganizationssettingsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryorganizationssettingsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventoryorganizationssettingsv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -132,7 +317,7 @@ GetInventoryOrganizationsTreeV1(ctx context.Context, request InventoryV1Organiza
 
 ### Request body
 
-Pass a [`InventoryV1OrganizationsTreeRequest`](../../models.gen.go#L2250) as `request`.
+Pass a [`InventoryV1OrganizationsTreeRequest`](../../models.gen.go#L2265) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -211,7 +396,7 @@ ListInventoryStoresV1(ctx context.Context, request InventoryV1StoresListRequest,
 
 ### Request body
 
-Pass a [`InventoryV1StoresListRequest`](../../models.gen.go#L2358) as `request`.
+Pass a [`InventoryV1StoresListRequest`](../../models.gen.go#L2373) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -289,7 +474,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorystoresv1-http-200) | List in `stores` | [`StoreListResponse`](models-store.md#storelistresponse) | [`*StoreListResponse`](../../api.gen.go#L13033) |
+| [200 OK](#listinventorystoresv1-http-200) | List in `stores` | [`StoreListResponse`](models-store.md#storelistresponse) | [`*StoreListResponse`](../../api.gen.go#L13258) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorystoresv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorystoresv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listinventorystoresv1-http-429"></a> The request exceeded a rate limit. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -332,7 +517,7 @@ GetInventoryOrganizationsTreeV2(ctx context.Context, request InventoryV2Organiza
 
 ### Request body
 
-Pass a [`InventoryV2OrganizationsTreeRequest`](../../models.gen.go#L2520) as `request`.
+Pass a [`InventoryV2OrganizationsTreeRequest`](../../models.gen.go#L2538) as `request`.
 
 OpenAPI requires a JSON body.
 

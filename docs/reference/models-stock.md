@@ -6,7 +6,7 @@
 
 ## stockbalancedetails
 
-OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L12676).
+OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L12898).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ OpenAPI `StockBalanceDetails`. Go [`StockBalanceDetails`](../../api.gen.go#L1267
 
 ## stockbalanceitem
 
-OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12712).
+OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12934).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -37,11 +37,12 @@ OpenAPI `StockBalanceItem`. Go [`StockBalanceItem`](../../api.gen.go#L12712).
 
 ## stockbalancelistrequest
 
-OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.go#L12733).
+OpenAPI `StockBalanceListRequest`. Go [`StockBalanceListRequest`](../../api.gen.go#L12955).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `balanceAt` | Data for balance / `at`. | `string` | required | — |
+| `excludedDocumentId` | ID of excluded / document. | `string` (`uuid`) | optional | — |
 | `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000`, `default=50` |
 | `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `default=0`, `minimum=0` |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | optional | — |
@@ -56,7 +57,7 @@ Used by
 
 ## stockbalancelistresponse
 
-OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.gen.go#L12760).
+OpenAPI `StockBalanceListResponse`. Go [`StockBalanceListResponse`](../../api.gen.go#L12985).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -75,7 +76,7 @@ Used by
 
 ## stockoperationitem
 
-OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L12787).
+OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L13012).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -102,7 +103,7 @@ OpenAPI `StockOperationItem`. Go [`StockOperationItem`](../../api.gen.go#L12787)
 
 ## stockoperationscalculaterequest
 
-OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`](../../api.gen.go#L12856).
+OpenAPI `StockOperationsCalculateRequest`. Go [`StockOperationsCalculateRequest`](../../api.gen.go#L13081).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -123,7 +124,7 @@ Used by
 
 ## stockoperationscalculateresponse
 
-OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateResponse`](../../api.gen.go#L12892).
+OpenAPI `StockOperationsCalculateResponse`. Go [`StockOperationsCalculateResponse`](../../api.gen.go#L13117).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## writeoffdocumentcreateitem
 
-OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../api.gen.go#L14044).
+OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../api.gen.go#L14269).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ OpenAPI `WriteoffDocumentCreateItem`. Go [`WriteoffDocumentCreateItem`](../../ap
 
 ## writeoffdocumentcreaterequest
 
-OpenAPI `WriteoffDocumentCreateRequest`. Go [`WriteoffDocumentCreateRequest`](../../api.gen.go#L14065).
+OpenAPI `WriteoffDocumentCreateRequest`. Go [`WriteoffDocumentCreateRequest`](../../api.gen.go#L14290).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## writeoffdocumentcreaterequestv2
 
-OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`](../../api.gen.go#L14101).
+OpenAPI `WriteoffDocumentCreateRequestV2`. Go [`WriteoffDocumentCreateRequestV2`](../../api.gen.go#L14326).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +63,7 @@ Used by
 
 ## writeoffdocumentgetitem
 
-OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.go#L14137).
+OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.go#L14362).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -77,7 +77,7 @@ OpenAPI `WriteoffDocumentGetItem`. Go [`WriteoffDocumentGetItem`](../../api.gen.
 
 ## writeoffdocumentgetresponse
 
-OpenAPI `WriteoffDocumentGetResponse`. Go [`WriteoffDocumentGetResponse`](../../api.gen.go#L14161).
+OpenAPI `WriteoffDocumentGetResponse`. Go [`WriteoffDocumentGetResponse`](../../api.gen.go#L14386).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Used by
 
 ## writeoffdocumentgetresponsev2
 
-OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](../../api.gen.go#L14212).
+OpenAPI `WriteoffDocumentGetResponseV2`. Go [`WriteoffDocumentGetResponseV2`](../../api.gen.go#L14437).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Used by
 
 ## writeoffdocumentlistitem
 
-OpenAPI `WriteoffDocumentListItem`. Go [`WriteoffDocumentListItem`](../../api.gen.go#L14263).
+OpenAPI `WriteoffDocumentListItem`. Go [`WriteoffDocumentListItem`](../../api.gen.go#L14488).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -160,7 +160,7 @@ Used by
 
 ## writeoffdocumentlistitemv2
 
-OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../api.gen.go#L14320).
+OpenAPI `WriteoffDocumentListItemV2`. Go [`WriteoffDocumentListItemV2`](../../api.gen.go#L14545).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -189,7 +189,7 @@ Used by
 
 ## writeoffdocumentsaveresponse
 
-OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../../api.gen.go#L14377).
+OpenAPI `WriteoffDocumentSaveResponse`. Go [`WriteoffDocumentSaveResponse`](../../api.gen.go#L14602).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -211,7 +211,7 @@ Used by
 
 ## writeoffdocumentupdaterequest
 
-OpenAPI `WriteoffDocumentUpdateRequest`. Go [`WriteoffDocumentUpdateRequest`](../../api.gen.go#L14389).
+OpenAPI `WriteoffDocumentUpdateRequest`. Go [`WriteoffDocumentUpdateRequest`](../../api.gen.go#L14614).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -233,7 +233,7 @@ Used by
 
 ## writeoffdocumentupdaterequestv2
 
-OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`](../../api.gen.go#L14425).
+OpenAPI `WriteoffDocumentUpdateRequestV2`. Go [`WriteoffDocumentUpdateRequestV2`](../../api.gen.go#L14650).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

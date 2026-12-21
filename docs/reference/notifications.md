@@ -30,7 +30,7 @@ SendNotificationsV1(ctx context.Context, request *V1NotificationsSendRequest, ti
 
 ### Request body
 
-Pass a [`*V1NotificationsSendRequest`](../../models.gen.go#L3339) as `request`.
+Pass a [`*V1NotificationsSendRequest`](../../models.gen.go#L3360) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

@@ -6,7 +6,7 @@
 
 ## outgoinginvoice
 
-OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10206).
+OpenAPI `OutgoingInvoice`. Go [`OutgoingInvoice`](../../api.gen.go#L10308).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ Used by
 
 ## outgoinginvoiceitem
 
-OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L10272).
+OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L10374).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -61,7 +61,7 @@ OpenAPI `OutgoingInvoiceItem`. Go [`OutgoingInvoiceItem`](../../api.gen.go#L1027
 
 ## outgoinginvoicelistitem
 
-OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.go#L10320).
+OpenAPI `OutgoingInvoiceListItem`. Go [`OutgoingInvoiceListItem`](../../api.gen.go#L10422).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -92,7 +92,7 @@ Used by
 
 ## outgoinginvoicerequest
 
-OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go#L10380).
+OpenAPI `OutgoingInvoiceRequest`. Go [`OutgoingInvoiceRequest`](../../api.gen.go#L10482).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -121,7 +121,7 @@ Used by
 
 ## outgoinginvoicerequestitem
 
-OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../api.gen.go#L10428).
+OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../api.gen.go#L10530).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -139,7 +139,7 @@ OpenAPI `OutgoingInvoiceRequestItem`. Go [`OutgoingInvoiceRequestItem`](../../ap
 
 ## outgoinginvoicesaveresponse
 
-OpenAPI `OutgoingInvoiceSaveResponse`. Go [`OutgoingInvoiceSaveResponse`](../../api.gen.go#L10464).
+OpenAPI `OutgoingInvoiceSaveResponse`. Go [`OutgoingInvoiceSaveResponse`](../../api.gen.go#L10566).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -163,7 +163,7 @@ Used by
 
 ## outgoingservicecreateitem
 
-OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.gen.go#L10476).
+OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.gen.go#L10578).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -179,7 +179,7 @@ OpenAPI `OutgoingServiceCreateItem`. Go [`OutgoingServiceCreateItem`](../../api.
 
 ## outgoingservicecreaterequest
 
-OpenAPI `OutgoingServiceCreateRequest`. Go [`OutgoingServiceCreateRequest`](../../api.gen.go#L10506).
+OpenAPI `OutgoingServiceCreateRequest`. Go [`OutgoingServiceCreateRequest`](../../api.gen.go#L10608).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -204,7 +204,7 @@ Used by
 
 ## outgoingservicegetitem
 
-OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go#L10551).
+OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go#L10653).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -223,7 +223,7 @@ OpenAPI `OutgoingServiceGetItem`. Go [`OutgoingServiceGetItem`](../../api.gen.go
 
 ## outgoingservicegetresponse
 
-OpenAPI `OutgoingServiceGetResponse`. Go [`OutgoingServiceGetResponse`](../../api.gen.go#L10590).
+OpenAPI `OutgoingServiceGetResponse`. Go [`OutgoingServiceGetResponse`](../../api.gen.go#L10692).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -254,7 +254,7 @@ Used by
 
 ## outgoingservicelistitem
 
-OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.go#L10653).
+OpenAPI `OutgoingServiceListItem`. Go [`OutgoingServiceListItem`](../../api.gen.go#L10755).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -282,7 +282,7 @@ Used by
 
 ## outgoingservicesaveresponse
 
-OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../api.gen.go#L10707).
+OpenAPI `OutgoingServiceSaveResponse`. Go [`OutgoingServiceSaveResponse`](../../api.gen.go#L10809).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -300,7 +300,7 @@ Used by
 
 ## outgoingserviceupdaterequest
 
-OpenAPI `OutgoingServiceUpdateRequest`. Go [`OutgoingServiceUpdateRequest`](../../api.gen.go#L10719).
+OpenAPI `OutgoingServiceUpdateRequest`. Go [`OutgoingServiceUpdateRequest`](../../api.gen.go#L10821).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

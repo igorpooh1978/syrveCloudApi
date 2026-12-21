@@ -6,7 +6,7 @@
 
 ## paymenttype
 
-OpenAPI `PaymentType`. Go [`PaymentType`](../../api.gen.go#L10860).
+OpenAPI `PaymentType`. Go [`PaymentType`](../../api.gen.go#L10962).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## paymenttypegetbyidrequest
 
-OpenAPI `PaymentTypeGetByIDRequest`. Go [`PaymentTypeGetByIDRequest`](../../api.gen.go#L10875).
+OpenAPI `PaymentTypeGetByIDRequest`. Go [`PaymentTypeGetByIDRequest`](../../api.gen.go#L10977).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Used by
 
 ## paymenttypelistrequest
 
-OpenAPI `PaymentTypeListRequest`. Go [`PaymentTypeListRequest`](../../api.gen.go#L10881).
+OpenAPI `PaymentTypeListRequest`. Go [`PaymentTypeListRequest`](../../api.gen.go#L10983).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## paymenttypelistresponse
 
-OpenAPI `PaymentTypeListResponse`. Go [`PaymentTypeListResponse`](../../api.gen.go#L10896).
+OpenAPI `PaymentTypeListResponse`. Go [`PaymentTypeListResponse`](../../api.gen.go#L10998).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

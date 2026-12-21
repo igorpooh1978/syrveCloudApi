@@ -6,7 +6,7 @@
 
 ## returnedinvoicecreateitem
 
-OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.gen.go#L11953).
+OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.gen.go#L12130).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ OpenAPI `ReturnedInvoiceCreateItem`. Go [`ReturnedInvoiceCreateItem`](../../api.
 
 ## returnedinvoicecreaterequest
 
-OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../../api.gen.go#L11992).
+OpenAPI `ReturnedInvoiceCreateRequest`. Go [`ReturnedInvoiceCreateRequest`](../../api.gen.go#L12169).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## returnedinvoicegetitem
 
-OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go#L12028).
+OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go#L12205).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ OpenAPI `ReturnedInvoiceGetItem`. Go [`ReturnedInvoiceGetItem`](../../api.gen.go
 
 ## returnedinvoicegetresponse
 
-OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../api.gen.go#L12082).
+OpenAPI `ReturnedInvoiceGetResponse`. Go [`ReturnedInvoiceGetResponse`](../../api.gen.go#L12259).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -100,7 +100,7 @@ Used by
 
 ## returnedinvoicelistitem
 
-OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.go#L12133).
+OpenAPI `ReturnedInvoiceListItem`. Go [`ReturnedInvoiceListItem`](../../api.gen.go#L12310).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -131,7 +131,7 @@ Used by
 
 ## returnedinvoicesaveresponse
 
-OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193).
+OpenAPI `ReturnedInvoiceSaveResponse`. Go [`ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -155,7 +155,7 @@ Used by
 
 ## returnedinvoiceupdaterequest
 
-OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../../api.gen.go#L12205).
+OpenAPI `ReturnedInvoiceUpdateRequest`. Go [`ReturnedInvoiceUpdateRequest`](../../api.gen.go#L12382).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## workflow
 
-OpenAPI `Workflow`. Go [`Workflow`](../../api.gen.go#L14002).
+OpenAPI `Workflow`. Go [`Workflow`](../../api.gen.go#L14227).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

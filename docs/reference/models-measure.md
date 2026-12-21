@@ -6,7 +6,7 @@
 
 ## measureunit
 
-OpenAPI `MeasureUnit`. Go [`MeasureUnit`](../../api.gen.go#L7884).
+OpenAPI `MeasureUnit`. Go [`MeasureUnit`](../../api.gen.go#L7989).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Used by
 
 ## measureunitgetbyidrequest
 
-OpenAPI `MeasureUnitGetByIDRequest`. Go [`MeasureUnitGetByIDRequest`](../../api.gen.go#L7902).
+OpenAPI `MeasureUnitGetByIDRequest`. Go [`MeasureUnitGetByIDRequest`](../../api.gen.go#L8007).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Used by
 
 ## measureunitlistrequest
 
-OpenAPI `MeasureUnitListRequest`. Go [`MeasureUnitListRequest`](../../api.gen.go#L7908).
+OpenAPI `MeasureUnitListRequest`. Go [`MeasureUnitListRequest`](../../api.gen.go#L8013).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## measureunitlistresponse
 
-OpenAPI `MeasureUnitListResponse`. Go [`MeasureUnitListResponse`](../../api.gen.go#L7923).
+OpenAPI `MeasureUnitListResponse`. Go [`MeasureUnitListResponse`](../../api.gen.go#L8028).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

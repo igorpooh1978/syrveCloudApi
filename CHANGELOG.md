@@ -1,5 +1,27 @@
 # Changelog
 
+## Unreleased
+
+### Added
+
+- Six Syrve Cloud EU operations for sliding weighted average product costs, department codes, corporate hierarchy, incoming invoice payment cancellation in v1 and v2, and counterparty price categories. The SDK covers 483 operations.
+- Page iterators and full-list methods for sliding average costs and price categories. Both support up to 1,000 items per page and retry HTTP 429 at the same offset. [Pagination limits](docs/pagination-methods.md)
+
+### Changed
+
+- The wire client accepts `X-Resto-Protocol-Version` for 34 finance operations. Existing convenience methods and iterators still accept a timeout in seconds. [RMS header example](docs/client.md#rms-protocol-version)
+- Eight invoice payment operations now document HTTP 409 when transactions are unavailable. The stock balance list supports `excludedDocumentId` and documents HTTP 404 when that document is missing.
+- Finance transaction lists accept `returnFullDetails`. Transaction and organization responses include department IDs, and incoming invoice lists expose additional document fields.
+- Product codes are optional on create and update. The Go `Code` field remains a string and a zero value is omitted from the request.
+
+### Deprecated
+
+- None.
+
+### Removed
+
+- Syrve removed `defaultContainerId` from the product create, update, and response schemas. The corresponding Go fields were removed. All previously supported routes remain in the contract.
+
 ## v0.3.0
 
 ### Added

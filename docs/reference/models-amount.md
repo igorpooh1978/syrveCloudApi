@@ -6,7 +6,7 @@
 
 ## amountunit
 
-OpenAPI `AmountUnit`. Go [`AmountUnit`](../../api.gen.go#L2572).
+OpenAPI `AmountUnit`. Go [`AmountUnit`](../../api.gen.go#L2578).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -17,7 +17,7 @@ OpenAPI `AmountUnit`. Go [`AmountUnit`](../../api.gen.go#L2572).
 
 ## amountunitlistrequest
 
-OpenAPI `AmountUnitListRequest`. Go [`AmountUnitListRequest`](../../api.gen.go#L2587).
+OpenAPI `AmountUnitListRequest`. Go [`AmountUnitListRequest`](../../api.gen.go#L2593).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -31,7 +31,7 @@ Used by
 
 ## amountunitlistresponse
 
-OpenAPI `AmountUnitListResponse`. Go [`AmountUnitListResponse`](../../api.gen.go#L2599).
+OpenAPI `AmountUnitListResponse`. Go [`AmountUnitListResponse`](../../api.gen.go#L2605).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

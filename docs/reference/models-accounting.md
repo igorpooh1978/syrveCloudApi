@@ -6,7 +6,7 @@
 
 ## accountingcategory
 
-OpenAPI `AccountingCategory`. Go [`AccountingCategory`](../../api.gen.go#L2410).
+OpenAPI `AccountingCategory`. Go [`AccountingCategory`](../../api.gen.go#L2413).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## accountingcategorygetbyidrequest
 
-OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDRequest`](../../api.gen.go#L2425).
+OpenAPI `AccountingCategoryGetByIDRequest`. Go [`AccountingCategoryGetByIDRequest`](../../api.gen.go#L2428).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ Used by
 
 ## accountingcategorylistrequest
 
-OpenAPI `AccountingCategoryListRequest`. Go [`AccountingCategoryListRequest`](../../api.gen.go#L2431).
+OpenAPI `AccountingCategoryListRequest`. Go [`AccountingCategoryListRequest`](../../api.gen.go#L2434).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Used by
 
 ## accountingcategorylistresponse
 
-OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](../../api.gen.go#L2446).
+OpenAPI `AccountingCategoryListResponse`. Go [`AccountingCategoryListResponse`](../../api.gen.go#L2449).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,11 +63,12 @@ Used by
 
 ## accountingtransactionuserresponse
 
-OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserResponse`](../../api.gen.go#L2461).
+OpenAPI `AccountingTransactionUserResponse`. Go [`AccountingTransactionUserResponse`](../../api.gen.go#L2464).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `accountingTransactionId` | ID of accounting / transaction. | `string` | optional | — |
+| `departmentId` | ID of department. | `string` | optional | — |
 | `message` | Syrve's explanation of the operation result. | `string` | optional | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | optional | — |
 

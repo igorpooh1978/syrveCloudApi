@@ -31,7 +31,7 @@ ListPlatformEventsV1(ctx context.Context, request PlatformV1EventsListRequest, t
 
 ### Request body
 
-Pass a [`PlatformV1EventsListRequest`](../../models.gen.go#L2922) as `request`.
+Pass a [`PlatformV1EventsListRequest`](../../models.gen.go#L2943) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listplatformeventsv1-http-200) | List in `items` | [`EventListResponse`](models-event.md#eventlistresponse) | [`*EventListResponse`](../../api.gen.go#L4616) |
+| [200 OK](#listplatformeventsv1-http-200) | List in `items` | [`EventListResponse`](models-event.md#eventlistresponse) | [`*EventListResponse`](../../api.gen.go#L4673) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -127,7 +127,7 @@ ListPlatformEventsMetadatasV1(ctx context.Context, request PlatformV1EventsMetad
 
 ### Request body
 
-Pass a [`PlatformV1EventsMetadataListRequest`](../../models.gen.go#L2925) as `request`.
+Pass a [`PlatformV1EventsMetadataListRequest`](../../models.gen.go#L2946) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -161,7 +161,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listplatformeventsmetadatasv1-http-200) | List in `eventGroups` | [`EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [`*EventMetadataListResponse`](../../api.gen.go#L4631) |
+| [200 OK](#listplatformeventsmetadatasv1-http-200) | List in `eventGroups` | [`EventMetadataListResponse`](models-event.md#eventmetadatalistresponse) | [`*EventMetadataListResponse`](../../api.gen.go#L4688) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listplatformeventsmetadatasv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listplatformeventsmetadatasv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listplatformeventsmetadatasv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

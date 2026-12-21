@@ -613,10 +613,16 @@ def response_condition(route, status, description):
         if "method not allowed" in source:
             return "The OpenAPI description mentions the HTTP method. Check the actual request and Syrve's response."
     if status == "404":
+        if "excluded from balances" in source:
+            return "The document identified by excludedDocumentId was not found."
         entity = source.removesuffix(" not found")
         if entity in NOT_FOUND:
             return f"Resource not found ({NOT_FOUND[entity]}). Check its ID and organization."
     if status == "409":
+        if "no payment transactions found" in source:
+            return "No manual payment transactions were found for the invoice, or Syrve could not cancel them."
+        if "no transactions found" in source:
+            return "The document has no transactions yet. Retry later once it is ready."
         if "draft status" in source:
             return "The document is no longer in NEW status. Editing requires a draft."
         if "counteragent" in source:

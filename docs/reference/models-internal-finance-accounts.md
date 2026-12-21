@@ -6,7 +6,7 @@
 
 ## internal-finance-accounts-account
 
-OpenAPI `internal_finance_accounts.Account`. Go [`FinanceAccountsAccount`](../../models.gen.go#L1584).
+OpenAPI `internal_finance_accounts.Account`. Go [`FinanceAccountsAccount`](../../models.gen.go#L1587).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ OpenAPI `internal_finance_accounts.Account`. Go [`FinanceAccountsAccount`](../..
 
 ## internal-finance-accounts-accountcreaterequest
 
-OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`FinanceAccountsAccountCreateRequest`](../../models.gen.go#L1587).
+OpenAPI `internal_finance_accounts.AccountCreateRequest`. Go [`FinanceAccountsAccountCreateRequest`](../../models.gen.go#L1590).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Used by
 
 ## internal-finance-accounts-accountdeleterequest
 
-OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`FinanceAccountsAccountDeleteRequest`](../../models.gen.go#L1590).
+OpenAPI `internal_finance_accounts.AccountDeleteRequest`. Go [`FinanceAccountsAccountDeleteRequest`](../../models.gen.go#L1593).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -59,7 +59,7 @@ Used by
 
 ## internal-finance-accounts-accountdeleteresponse
 
-OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1593).
+OpenAPI `internal_finance_accounts.AccountDeleteResponse`. Go [`FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1596).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -72,7 +72,7 @@ Used by
 
 ## internal-finance-accounts-accountgetrequest
 
-OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`FinanceAccountsAccountGetRequest`](../../models.gen.go#L1596).
+OpenAPI `internal_finance_accounts.AccountGetRequest`. Go [`FinanceAccountsAccountGetRequest`](../../models.gen.go#L1599).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Used by
 
 ## internal-finance-accounts-accountlistrequest
 
-OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`FinanceAccountsAccountListRequest`](../../models.gen.go#L1599).
+OpenAPI `internal_finance_accounts.AccountListRequest`. Go [`FinanceAccountsAccountListRequest`](../../models.gen.go#L1602).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -98,7 +98,7 @@ Used by
 
 ## internal-finance-accounts-accountlistresponse
 
-OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`FinanceAccountsAccountListResponse`](../../models.gen.go#L1602).
+OpenAPI `internal_finance_accounts.AccountListResponse`. Go [`FinanceAccountsAccountListResponse`](../../models.gen.go#L1605).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -113,7 +113,7 @@ Used by
 
 ## internal-finance-accounts-accountresponse
 
-OpenAPI `internal_finance_accounts.AccountResponse`. Go [`FinanceAccountsAccountResponse`](../../models.gen.go#L1605).
+OpenAPI `internal_finance_accounts.AccountResponse`. Go [`FinanceAccountsAccountResponse`](../../models.gen.go#L1608).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -141,7 +141,7 @@ Used by
 
 ## internal-finance-accounts-accountrestorerequest
 
-OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`FinanceAccountsAccountRestoreRequest`](../../models.gen.go#L1608).
+OpenAPI `internal_finance_accounts.AccountRestoreRequest`. Go [`FinanceAccountsAccountRestoreRequest`](../../models.gen.go#L1611).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -154,7 +154,7 @@ Used by
 
 ## internal-finance-accounts-accountrestoreresponse
 
-OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1611).
+OpenAPI `internal_finance_accounts.AccountRestoreResponse`. Go [`FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1614).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -168,7 +168,7 @@ Used by
 
 ## internal-finance-accounts-accountupdaterequest
 
-OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`FinanceAccountsAccountUpdateRequest`](../../models.gen.go#L1614).
+OpenAPI `internal_finance_accounts.AccountUpdateRequest`. Go [`FinanceAccountsAccountUpdateRequest`](../../models.gen.go#L1617).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -187,7 +187,7 @@ Used by
 
 ## internal-finance-accounts-filter
 
-OpenAPI `internal_finance_accounts.Filter`. Go [`FinanceAccountsFilter`](../../models.gen.go#L1617).
+OpenAPI `internal_finance_accounts.Filter`. Go [`FinanceAccountsFilter`](../../models.gen.go#L1620).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

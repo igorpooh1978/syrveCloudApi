@@ -6,7 +6,7 @@
 
 ## transactionitem
 
-OpenAPI `TransactionItem`. Go [`TransactionItem`](../../api.gen.go#L13525).
+OpenAPI `TransactionItem`. Go [`TransactionItem`](../../api.gen.go#L13750).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -35,7 +35,7 @@ OpenAPI `TransactionItem`. Go [`TransactionItem`](../../api.gen.go#L13525).
 
 ## transactionside
 
-OpenAPI `TransactionSide`. Go [`TransactionSide`](../../api.gen.go#L13594).
+OpenAPI `TransactionSide`. Go [`TransactionSide`](../../api.gen.go#L13819).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

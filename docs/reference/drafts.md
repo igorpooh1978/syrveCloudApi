@@ -37,7 +37,7 @@ GetDeliveriesDraftsByFilterV1(ctx context.Context, request *V1DeliveriesDraftsBy
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L3165) as `request`.
+Pass a [`*V1DeliveriesDraftsByFilterRequest`](../../models.gen.go#L3186) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -189,7 +189,7 @@ GetDeliveriesDraftsByIDV1(ctx context.Context, request *V1DeliveriesDraftsByIdRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L3168) as `request`.
+Pass a [`*V1DeliveriesDraftsByIdRequest`](../../models.gen.go#L3189) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -293,7 +293,7 @@ GetDeliveriesDraftsCommitV1(ctx context.Context, request *V1DeliveriesDraftsComm
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L3171) as `request`.
+Pass a [`*V1DeliveriesDraftsCommitRequest`](../../models.gen.go#L3192) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -387,7 +387,7 @@ CreateDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsCreateR
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L3174) as `request`.
+Pass a [`*V1DeliveriesDraftsCreateRequest`](../../models.gen.go#L3195) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -484,7 +484,7 @@ DeleteDeliveriesDraftsV1(ctx context.Context, request *V1DeliveriesDraftsDeleteR
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L3177) as `request`.
+Pass a [`*V1DeliveriesDraftsDeleteRequest`](../../models.gen.go#L3198) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -569,7 +569,7 @@ GetDeliveriesDraftsLockV1(ctx context.Context, request *V1DeliveriesDraftsLockRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L3180) as `request`.
+Pass a [`*V1DeliveriesDraftsLockRequest`](../../models.gen.go#L3201) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -656,7 +656,7 @@ GetDeliveriesDraftsSaveV1(ctx context.Context, request *V1DeliveriesDraftsSaveRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L3183) as `request`.
+Pass a [`*V1DeliveriesDraftsSaveRequest`](../../models.gen.go#L3204) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -755,7 +755,7 @@ GetDeliveriesDraftsUnlockV1(ctx context.Context, request *V1DeliveriesDraftsUnlo
 
 ### Request body
 
-Pass a [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L3186) as `request`.
+Pass a [`*V1DeliveriesDraftsUnlockRequest`](../../models.gen.go#L3207) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

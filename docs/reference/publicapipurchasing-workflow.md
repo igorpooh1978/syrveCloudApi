@@ -31,7 +31,7 @@ ActivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflows
 
 ### Request body
 
-Pass a [`PurchasingV1WorkflowsActivateRequest`](../../models.gen.go#L2952) as `request`.
+Pass a [`PurchasingV1WorkflowsActivateRequest`](../../models.gen.go#L2973) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -67,7 +67,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#activatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3483) |
+| [200 OK](#activatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3504) |
 | [400 Bad Request](../errors.md#http-400) | <a name="activatepurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="activatepurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="activatepurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -110,7 +110,7 @@ DeactivatePurchasingWorkflowsV1(ctx context.Context, request PurchasingV1Workflo
 
 ### Request body
 
-Pass a [`PurchasingV1WorkflowsDeactivateRequest`](../../models.gen.go#L2955) as `request`.
+Pass a [`PurchasingV1WorkflowsDeactivateRequest`](../../models.gen.go#L2976) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -146,7 +146,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3483) |
+| [200 OK](#deactivatepurchasingworkflowsv1-http-200) | Fields `active`, `id` | [`WorkflowWorkflowStatusToggleResponse`](models-internal-workflow.md#internal-workflow-workflowstatustoggleresponse) | [`*WorkflowWorkflowStatusToggleResponse`](../../models.gen.go#L3504) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deactivatepurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="deactivatepurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="deactivatepurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -189,7 +189,7 @@ GetPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsGetRe
 
 ### Request body
 
-Pass a [`PurchasingV1WorkflowsGetRequest`](../../models.gen.go#L2958) as `request`.
+Pass a [`PurchasingV1WorkflowsGetRequest`](../../models.gen.go#L2979) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -225,7 +225,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getpurchasingworkflowsv1-http-200) | Fields `account`, `active`, `createdAt` and 10 more | [`Workflow`](models-workflow.md#workflow) | [`*Workflow`](../../api.gen.go#L14002) |
+| [200 OK](#getpurchasingworkflowsv1-http-200) | Fields `account`, `active`, `createdAt` and 10 more | [`Workflow`](models-workflow.md#workflow) | [`*Workflow`](../../api.gen.go#L14227) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getpurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getpurchasingworkflowsv1-http-404"></a> A resource was not found. Check the error body for the resource involved. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="getpurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -281,7 +281,7 @@ ListPurchasingWorkflowsV1(ctx context.Context, request PurchasingV1WorkflowsList
 
 ### Request body
 
-Pass a [`PurchasingV1WorkflowsListRequest`](../../models.gen.go#L2961) as `request`.
+Pass a [`PurchasingV1WorkflowsListRequest`](../../models.gen.go#L2982) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -357,7 +357,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listpurchasingworkflowsv1-http-200) | List in `workflows` | [`WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*WorkflowWorkflowListResponse`](../../models.gen.go#L3480) |
+| [200 OK](#listpurchasingworkflowsv1-http-200) | List in `workflows` | [`WorkflowWorkflowListResponse`](models-internal-workflow.md#internal-workflow-workflowlistresponse) | [`*WorkflowWorkflowListResponse`](../../models.gen.go#L3501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listpurchasingworkflowsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [429 Too Many Requests](../errors.md#http-429) | <a name="listpurchasingworkflowsv1-http-429"></a> The request exceeded a rate limit. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [500 Internal Server Error](../errors.md#http-500) | <a name="listpurchasingworkflowsv1-http-500"></a> Syrve Cloud encountered an internal error. See the error details for the reported cause. | [`ApiPurchasingPkgResponseErrorResponse`](models-apipurchasing-pkg-response.md#apipurchasing-pkg-response-errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

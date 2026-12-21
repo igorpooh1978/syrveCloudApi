@@ -6,7 +6,7 @@
 
 ## modifierrestrictionsdto
 
-OpenAPI `ModifierRestrictionsDto`. Go [`ModifierRestrictionsDto`](../../api.gen.go#L7977).
+OpenAPI `ModifierRestrictionsDto`. Go [`ModifierRestrictionsDto`](../../api.gen.go#L8082).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `ModifierRestrictionsDto`. Go [`ModifierRestrictionsDto`](../../api.gen.
 
 ## modifierrestrictionsdto2
 
-OpenAPI `ModifierRestrictionsDto2`. Go [`ModifierRestrictionsDto2`](../../api.gen.go#L7995).
+OpenAPI `ModifierRestrictionsDto2`. Go [`ModifierRestrictionsDto2`](../../api.gen.go#L8100).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ OpenAPI `ModifierRestrictionsDto2`. Go [`ModifierRestrictionsDto2`](../../api.ge
 
 ## modifierschema
 
-OpenAPI `ModifierSchema`. Go [`ModifierSchema`](../../api.gen.go#L8013).
+OpenAPI `ModifierSchema`. Go [`ModifierSchema`](../../api.gen.go#L8118).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -40,7 +40,7 @@ OpenAPI `ModifierSchema`. Go [`ModifierSchema`](../../api.gen.go#L8013).
 
 ## modifierschemalistrequest
 
-OpenAPI `ModifierSchemaListRequest`. Go [`ModifierSchemaListRequest`](../../api.gen.go#L8025).
+OpenAPI `ModifierSchemaListRequest`. Go [`ModifierSchemaListRequest`](../../api.gen.go#L8130).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -54,7 +54,7 @@ Used by
 
 ## modifierschemalistresponse
 
-OpenAPI `ModifierSchemaListResponse`. Go [`ModifierSchemaListResponse`](../../api.gen.go#L8037).
+OpenAPI `ModifierSchemaListResponse`. Go [`ModifierSchemaListResponse`](../../api.gen.go#L8142).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

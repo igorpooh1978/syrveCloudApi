@@ -6,7 +6,7 @@
 
 ## filtercondition
 
-OpenAPI `FilterCondition`. Go [`FilterCondition`](../../api.gen.go#L5448).
+OpenAPI `FilterCondition`. Go [`FilterCondition`](../../api.gen.go#L5505).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ OpenAPI `FilterCondition`. Go [`FilterCondition`](../../api.gen.go#L5448).
 
 ## filterconditionv1
 
-OpenAPI `FilterConditionV1`. Go [`FilterConditionV1`](../../api.gen.go#L5460).
+OpenAPI `FilterConditionV1`. Go [`FilterConditionV1`](../../api.gen.go#L5517).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

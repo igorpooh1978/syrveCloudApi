@@ -6,7 +6,7 @@
 
 ## corporationsettings
 
-OpenAPI `CorporationSettings`. Go [`CorporationSettings`](../../api.gen.go#L3434).
+OpenAPI `CorporationSettings`. Go [`CorporationSettings`](../../api.gen.go#L3458).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

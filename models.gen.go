@@ -1559,6 +1559,9 @@ type EntitiesPayInOutTypeFilter = InternalEntitiesPayInOutTypeFilter
 // EntitiesPlaceTypeFilter is the short SDK name for InternalEntitiesPlaceTypeFilter.
 type EntitiesPlaceTypeFilter = InternalEntitiesPlaceTypeFilter
 
+// EntitiesPriceCategoryFilter is the short SDK name for InternalEntitiesPriceCategoryFilter.
+type EntitiesPriceCategoryFilter = InternalEntitiesPriceCategoryFilter
+
 // EntitiesProducerFilter is the short SDK name for InternalEntitiesProducerFilter.
 type EntitiesProducerFilter = InternalEntitiesProducerFilter
 
@@ -2090,6 +2093,9 @@ type InventoryV1ConceptionsListRequest = InventoryV1ConceptionsListJSONRequestBo
 // InventoryV1CostingsCalculateRequest is the short SDK name for InventoryV1CostingsCalculateJSONRequestBody.
 type InventoryV1CostingsCalculateRequest = InventoryV1CostingsCalculateJSONRequestBody
 
+// InventoryV1CostingsSlidingAvgListRequest is the short SDK name for InventoryV1CostingsSlidingAvgListJSONRequestBody.
+type InventoryV1CostingsSlidingAvgListRequest = InventoryV1CostingsSlidingAvgListJSONRequestBody
+
 // InventoryV1CounteragentsCreateRequest is the short SDK name for InventoryV1CounteragentsCreateJSONRequestBody.
 type InventoryV1CounteragentsCreateRequest = InventoryV1CounteragentsCreateJSONRequestBody
 
@@ -2114,6 +2120,9 @@ type InventoryV1CounteragentsPricelistUpdateRequest = InventoryV1CounteragentsPr
 // InventoryV1CounteragentsUpdateRequest is the short SDK name for InventoryV1CounteragentsUpdateJSONRequestBody.
 type InventoryV1CounteragentsUpdateRequest = InventoryV1CounteragentsUpdateJSONRequestBody
 
+// InventoryV1DepartmentUnCodeListRequest is the short SDK name for InventoryV1DepartmentUnCodeListJSONRequestBody.
+type InventoryV1DepartmentUnCodeListRequest = InventoryV1DepartmentUnCodeListJSONRequestBody
+
 // InventoryV1DisassembleDocumentCancelRequest is the short SDK name for InventoryV1DisassembleDocumentCancelJSONRequestBody.
 type InventoryV1DisassembleDocumentCancelRequest = InventoryV1DisassembleDocumentCancelJSONRequestBody
 
@@ -2134,6 +2143,9 @@ type InventoryV1DisassembleDocumentUnpostRequest = InventoryV1DisassembleDocumen
 
 // InventoryV1DisassembleDocumentUpdateRequest is the short SDK name for InventoryV1DisassembleDocumentUpdateJSONRequestBody.
 type InventoryV1DisassembleDocumentUpdateRequest = InventoryV1DisassembleDocumentUpdateJSONRequestBody
+
+// InventoryV1HierarchyGetRequest is the short SDK name for InventoryV1HierarchyGetJSONRequestBody.
+type InventoryV1HierarchyGetRequest = InventoryV1HierarchyGetJSONRequestBody
 
 // InventoryV1IncomingInventoryCancelRequest is the short SDK name for InventoryV1IncomingInventoryCancelJSONRequestBody.
 type InventoryV1IncomingInventoryCancelRequest = InventoryV1IncomingInventoryCancelJSONRequestBody
@@ -2170,6 +2182,9 @@ type InventoryV1IncomingInvoiceListRequest = InventoryV1IncomingInvoiceListJSONR
 
 // InventoryV1IncomingInvoiceModifyAddPaymentRequest is the short SDK name for InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody.
 type InventoryV1IncomingInvoiceModifyAddPaymentRequest = InventoryV1IncomingInvoiceModifyAddPaymentJSONRequestBody
+
+// InventoryV1IncomingInvoiceModifyCancelPaymentRequest is the short SDK name for InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody.
+type InventoryV1IncomingInvoiceModifyCancelPaymentRequest = InventoryV1IncomingInvoiceModifyCancelPaymentJSONRequestBody
 
 // InventoryV1IncomingInvoicePatchSetPaymentDateRequest is the short SDK name for InventoryV1IncomingInvoicePatchSetPaymentDateJSONRequestBody.
 type InventoryV1IncomingInvoicePatchSetPaymentDateRequest = InventoryV1IncomingInvoicePatchSetPaymentDateJSONRequestBody
@@ -2458,6 +2473,9 @@ type InventoryV2IncomingInvoiceListRequest = InventoryV2IncomingInvoiceListJSONR
 
 // InventoryV2IncomingInvoiceModifyAddPaymentRequest is the short SDK name for InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody.
 type InventoryV2IncomingInvoiceModifyAddPaymentRequest = InventoryV2IncomingInvoiceModifyAddPaymentJSONRequestBody
+
+// InventoryV2IncomingInvoiceModifyCancelPaymentRequest is the short SDK name for InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody.
+type InventoryV2IncomingInvoiceModifyCancelPaymentRequest = InventoryV2IncomingInvoiceModifyCancelPaymentJSONRequestBody
 
 // InventoryV2IncomingInvoicePatchSetPaymentDateRequest is the short SDK name for InventoryV2IncomingInvoicePatchSetPaymentDateJSONRequestBody.
 type InventoryV2IncomingInvoicePatchSetPaymentDateRequest = InventoryV2IncomingInvoicePatchSetPaymentDateJSONRequestBody
@@ -2761,6 +2779,9 @@ type NomenclatureV1PayInOutTypeListRequest = NomenclatureV1PayInOutTypeListJSONR
 
 // NomenclatureV1PlaceTypeListRequest is the short SDK name for NomenclatureV1PlaceTypeListJSONRequestBody.
 type NomenclatureV1PlaceTypeListRequest = NomenclatureV1PlaceTypeListJSONRequestBody
+
+// NomenclatureV1PriceCategoryListRequest is the short SDK name for NomenclatureV1PriceCategoryListJSONRequestBody.
+type NomenclatureV1PriceCategoryListRequest = NomenclatureV1PriceCategoryListJSONRequestBody
 
 // NomenclatureV1ProducerListRequest is the short SDK name for NomenclatureV1ProducerListJSONRequestBody.
 type NomenclatureV1ProducerListRequest = NomenclatureV1ProducerListJSONRequestBody

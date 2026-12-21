@@ -6,7 +6,7 @@
 
 ## externalmenucategory
 
-OpenAPI `ExternalMenuCategory`. Go [`ExternalMenuCategory`](../../api.gen.go#L4652).
+OpenAPI `ExternalMenuCategory`. Go [`ExternalMenuCategory`](../../api.gen.go#L4709).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ OpenAPI `ExternalMenuCategory`. Go [`ExternalMenuCategory`](../../api.gen.go#L46
 
 ## externalmenucategory2
 
-OpenAPI `ExternalMenuCategory2`. Go [`ExternalMenuCategory2`](../../api.gen.go#L4694).
+OpenAPI `ExternalMenuCategory2`. Go [`ExternalMenuCategory2`](../../api.gen.go#L4751).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -45,7 +45,7 @@ OpenAPI `ExternalMenuCategory2`. Go [`ExternalMenuCategory2`](../../api.gen.go#L
 
 ## externalmenucategory3
 
-OpenAPI `ExternalMenuCategory3`. Go [`ExternalMenuCategory3`](../../api.gen.go#L4733).
+OpenAPI `ExternalMenuCategory3`. Go [`ExternalMenuCategory3`](../../api.gen.go#L4790).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ OpenAPI `ExternalMenuCategory3`. Go [`ExternalMenuCategory3`](../../api.gen.go#L
 
 ## externalmenucomboitem
 
-OpenAPI `ExternalMenuComboItem`. Go [`ExternalMenuComboItem`](../../api.gen.go#L4777).
+OpenAPI `ExternalMenuComboItem`. Go [`ExternalMenuComboItem`](../../api.gen.go#L4834).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -81,7 +81,7 @@ OpenAPI `ExternalMenuComboItem`. Go [`ExternalMenuComboItem`](../../api.gen.go#L
 
 ## externalmenucomboitemsize
 
-OpenAPI `ExternalMenuComboItemSize`. Go [`ExternalMenuComboItemSize`](../../api.gen.go#L4813).
+OpenAPI `ExternalMenuComboItemSize`. Go [`ExternalMenuComboItemSize`](../../api.gen.go#L4870).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -93,7 +93,7 @@ OpenAPI `ExternalMenuComboItemSize`. Go [`ExternalMenuComboItemSize`](../../api.
 
 ## externalmenuitem
 
-OpenAPI `ExternalMenuItem`. Go [`ExternalMenuItem`](../../api.gen.go#L4831).
+OpenAPI `ExternalMenuItem`. Go [`ExternalMenuItem`](../../api.gen.go#L4888).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -125,7 +125,7 @@ OpenAPI `ExternalMenuItem`. Go [`ExternalMenuItem`](../../api.gen.go#L4831).
 
 ## externalmenuitem2
 
-OpenAPI `ExternalMenuItem2`. Go [`ExternalMenuItem2`](../../api.gen.go#L4915).
+OpenAPI `ExternalMenuItem2`. Go [`ExternalMenuItem2`](../../api.gen.go#L4972).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -157,7 +157,7 @@ OpenAPI `ExternalMenuItem2`. Go [`ExternalMenuItem2`](../../api.gen.go#L4915).
 
 ## externalmenuitemsize
 
-OpenAPI `ExternalMenuItemSize`. Go [`ExternalMenuItemSize`](../../api.gen.go#L4999).
+OpenAPI `ExternalMenuItemSize`. Go [`ExternalMenuItemSize`](../../api.gen.go#L5056).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -177,7 +177,7 @@ OpenAPI `ExternalMenuItemSize`. Go [`ExternalMenuItemSize`](../../api.gen.go#L49
 
 ## externalmenuitemsize2
 
-OpenAPI `ExternalMenuItemSize2`. Go [`ExternalMenuItemSize2`](../../api.gen.go#L5041).
+OpenAPI `ExternalMenuItemSize2`. Go [`ExternalMenuItemSize2`](../../api.gen.go#L5098).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -196,7 +196,7 @@ OpenAPI `ExternalMenuItemSize2`. Go [`ExternalMenuItemSize2`](../../api.gen.go#L
 
 ## externalmenumodifiergroup
 
-OpenAPI `ExternalMenuModifierGroup`. Go [`ExternalMenuModifierGroup`](../../api.gen.go#L5080).
+OpenAPI `ExternalMenuModifierGroup`. Go [`ExternalMenuModifierGroup`](../../api.gen.go#L5137).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ OpenAPI `ExternalMenuModifierGroup`. Go [`ExternalMenuModifierGroup`](../../api.
 
 ## externalmenumodifiergroup2
 
-OpenAPI `ExternalMenuModifierGroup2`. Go [`ExternalMenuModifierGroup2`](../../api.gen.go#L5123).
+OpenAPI `ExternalMenuModifierGroup2`. Go [`ExternalMenuModifierGroup2`](../../api.gen.go#L5180).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -228,7 +228,7 @@ OpenAPI `ExternalMenuModifierGroup2`. Go [`ExternalMenuModifierGroup2`](../../ap
 
 ## externalmenumodifieritem
 
-OpenAPI `ExternalMenuModifierItem`. Go [`ExternalMenuModifierItem`](../../api.gen.go#L5166).
+OpenAPI `ExternalMenuModifierItem`. Go [`ExternalMenuModifierItem`](../../api.gen.go#L5223).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -258,7 +258,7 @@ OpenAPI `ExternalMenuModifierItem`. Go [`ExternalMenuModifierItem`](../../api.ge
 
 ## externalmenumodifieritem2
 
-OpenAPI `ExternalMenuModifierItem2`. Go [`ExternalMenuModifierItem2`](../../api.gen.go#L5238).
+OpenAPI `ExternalMenuModifierItem2`. Go [`ExternalMenuModifierItem2`](../../api.gen.go#L5295).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ OpenAPI `ExternalMenuModifierItem2`. Go [`ExternalMenuModifierItem2`](../../api.
 
 ## externalmenupricebydepartmentsdto
 
-OpenAPI `ExternalMenuPriceByDepartmentsDto`. Go [`ExternalMenuPriceByDepartmentsDto`](../../api.gen.go#L5310).
+OpenAPI `ExternalMenuPriceByDepartmentsDto`. Go [`ExternalMenuPriceByDepartmentsDto`](../../api.gen.go#L5367).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -298,7 +298,7 @@ OpenAPI `ExternalMenuPriceByDepartmentsDto`. Go [`ExternalMenuPriceByDepartments
 
 ## externalmenuv2
 
-OpenAPI `ExternalMenuV2`. Go [`ExternalMenuV2`](../../api.gen.go#L5322).
+OpenAPI `ExternalMenuV2`. Go [`ExternalMenuV2`](../../api.gen.go#L5379).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -316,7 +316,7 @@ OpenAPI `ExternalMenuV2`. Go [`ExternalMenuV2`](../../api.gen.go#L5322).
 
 ## externalmenuv3
 
-OpenAPI `ExternalMenuV3`. Go [`ExternalMenuV3`](../../api.gen.go#L5358).
+OpenAPI `ExternalMenuV3`. Go [`ExternalMenuV3`](../../api.gen.go#L5415).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -337,7 +337,7 @@ OpenAPI `ExternalMenuV3`. Go [`ExternalMenuV3`](../../api.gen.go#L5358).
 
 ## externalmenuv4
 
-OpenAPI `ExternalMenuV4`. Go [`ExternalMenuV4`](../../api.gen.go#L5403).
+OpenAPI `ExternalMenuV4`. Go [`ExternalMenuV4`](../../api.gen.go#L5460).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

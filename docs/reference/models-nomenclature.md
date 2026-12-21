@@ -252,7 +252,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Nomenclature.SizePrice`. Go [`Contrac
 
 ## nomenclaturecategorycreaterequest
 
-OpenAPI `NomenclatureCategoryCreateRequest`. Go [`NomenclatureCategoryCreateRequest`](../../api.gen.go#L8052).
+OpenAPI `NomenclatureCategoryCreateRequest`. Go [`NomenclatureCategoryCreateRequest`](../../api.gen.go#L8157).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -264,7 +264,7 @@ Used by
 
 ## nomenclaturecategorydeleterequest
 
-OpenAPI `NomenclatureCategoryDeleteRequest`. Go [`NomenclatureCategoryDeleteRequest`](../../api.gen.go#L8058).
+OpenAPI `NomenclatureCategoryDeleteRequest`. Go [`NomenclatureCategoryDeleteRequest`](../../api.gen.go#L8163).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -276,7 +276,7 @@ Used by
 
 ## nomenclaturecategorylistrequest
 
-OpenAPI `NomenclatureCategoryListRequest`. Go [`NomenclatureCategoryListRequest`](../../api.gen.go#L8064).
+OpenAPI `NomenclatureCategoryListRequest`. Go [`NomenclatureCategoryListRequest`](../../api.gen.go#L8169).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -291,7 +291,7 @@ Used by
 
 ## nomenclaturecategorylistresponse
 
-OpenAPI `NomenclatureCategoryListResponse`. Go [`NomenclatureCategoryListResponse`](../../api.gen.go#L8079).
+OpenAPI `NomenclatureCategoryListResponse`. Go [`NomenclatureCategoryListResponse`](../../api.gen.go#L8184).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -306,7 +306,7 @@ Used by
 
 ## nomenclaturecategoryresponse
 
-OpenAPI `NomenclatureCategoryResponse`. Go [`NomenclatureCategoryResponse`](../../api.gen.go#L8094).
+OpenAPI `NomenclatureCategoryResponse`. Go [`NomenclatureCategoryResponse`](../../api.gen.go#L8199).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -316,7 +316,7 @@ OpenAPI `NomenclatureCategoryResponse`. Go [`NomenclatureCategoryResponse`](../.
 
 ## nomenclaturecategoryrestorerequest
 
-OpenAPI `NomenclatureCategoryRestoreRequest`. Go [`NomenclatureCategoryRestoreRequest`](../../api.gen.go#L8106).
+OpenAPI `NomenclatureCategoryRestoreRequest`. Go [`NomenclatureCategoryRestoreRequest`](../../api.gen.go#L8211).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -328,7 +328,7 @@ Used by
 
 ## nomenclaturecategoryupdaterequest
 
-OpenAPI `NomenclatureCategoryUpdateRequest`. Go [`NomenclatureCategoryUpdateRequest`](../../api.gen.go#L8112).
+OpenAPI `NomenclatureCategoryUpdateRequest`. Go [`NomenclatureCategoryUpdateRequest`](../../api.gen.go#L8217).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -341,7 +341,7 @@ Used by
 
 ## nomenclaturecategorywriteresponse
 
-OpenAPI `NomenclatureCategoryWriteResponse`. Go [`NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121).
+OpenAPI `NomenclatureCategoryWriteResponse`. Go [`NomenclatureCategoryWriteResponse`](../../api.gen.go#L8226).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -356,7 +356,7 @@ Used by
 
 ## nomenclaturegroupcreaterequest
 
-OpenAPI `NomenclatureGroupCreateRequest`. Go [`NomenclatureGroupCreateRequest`](../../api.gen.go#L8127).
+OpenAPI `NomenclatureGroupCreateRequest`. Go [`NomenclatureGroupCreateRequest`](../../api.gen.go#L8232).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -392,7 +392,7 @@ Used by
 
 ## nomenclaturegroupcreateresponse
 
-OpenAPI `NomenclatureGroupCreateResponse`. Go [`NomenclatureGroupCreateResponse`](../../api.gen.go#L8202).
+OpenAPI `NomenclatureGroupCreateResponse`. Go [`NomenclatureGroupCreateResponse`](../../api.gen.go#L8307).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -406,7 +406,7 @@ Used by
 
 ## nomenclaturegroupcustomcategory
 
-OpenAPI `NomenclatureGroupCustomCategory`. Go [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8211).
+OpenAPI `NomenclatureGroupCustomCategory`. Go [`NomenclatureGroupCustomCategory`](../../api.gen.go#L8316).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -415,7 +415,7 @@ OpenAPI `NomenclatureGroupCustomCategory`. Go [`NomenclatureGroupCustomCategory`
 
 ## nomenclaturegroupdeleterequest
 
-OpenAPI `NomenclatureGroupDeleteRequest`. Go [`NomenclatureGroupDeleteRequest`](../../api.gen.go#L8220).
+OpenAPI `NomenclatureGroupDeleteRequest`. Go [`NomenclatureGroupDeleteRequest`](../../api.gen.go#L8325).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -428,7 +428,7 @@ Used by
 
 ## nomenclaturegroupdeleteresponse
 
-OpenAPI `NomenclatureGroupDeleteResponse`. Go [`NomenclatureGroupDeleteResponse`](../../api.gen.go#L8226).
+OpenAPI `NomenclatureGroupDeleteResponse`. Go [`NomenclatureGroupDeleteResponse`](../../api.gen.go#L8331).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -441,7 +441,7 @@ Used by
 
 ## nomenclaturegroupdepartmentfilter
 
-OpenAPI `NomenclatureGroupDepartmentFilter`. Go [`NomenclatureGroupDepartmentFilter`](../../api.gen.go#L8232).
+OpenAPI `NomenclatureGroupDepartmentFilter`. Go [`NomenclatureGroupDepartmentFilter`](../../api.gen.go#L8337).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -450,7 +450,7 @@ OpenAPI `NomenclatureGroupDepartmentFilter`. Go [`NomenclatureGroupDepartmentFil
 
 ## nomenclaturegrouplistrequest
 
-OpenAPI `NomenclatureGroupListRequest`. Go [`NomenclatureGroupListRequest`](../../api.gen.go#L8241).
+OpenAPI `NomenclatureGroupListRequest`. Go [`NomenclatureGroupListRequest`](../../api.gen.go#L8346).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -465,7 +465,7 @@ Used by
 
 ## nomenclaturegrouplistresponse
 
-OpenAPI `NomenclatureGroupListResponse`. Go [`NomenclatureGroupListResponse`](../../api.gen.go#L8253).
+OpenAPI `NomenclatureGroupListResponse`. Go [`NomenclatureGroupListResponse`](../../api.gen.go#L8358).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -478,7 +478,7 @@ Used by
 
 ## nomenclaturegroupmarkupsetting
 
-OpenAPI `NomenclatureGroupMarkupSetting`. Go [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8259).
+OpenAPI `NomenclatureGroupMarkupSetting`. Go [`NomenclatureGroupMarkupSetting`](../../api.gen.go#L8364).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -487,7 +487,7 @@ OpenAPI `NomenclatureGroupMarkupSetting`. Go [`NomenclatureGroupMarkupSetting`](
 
 ## nomenclaturegrouporganizationfilter
 
-OpenAPI `NomenclatureGroupOrganizationFilter`. Go [`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8268).
+OpenAPI `NomenclatureGroupOrganizationFilter`. Go [`NomenclatureGroupOrganizationFilter`](../../api.gen.go#L8373).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -496,7 +496,7 @@ OpenAPI `NomenclatureGroupOrganizationFilter`. Go [`NomenclatureGroupOrganizatio
 
 ## nomenclaturegroupresponse
 
-OpenAPI `NomenclatureGroupResponse`. Go [`NomenclatureGroupResponse`](../../api.gen.go#L8289).
+OpenAPI `NomenclatureGroupResponse`. Go [`NomenclatureGroupResponse`](../../api.gen.go#L8394).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -539,7 +539,7 @@ OpenAPI `NomenclatureGroupResponse`. Go [`NomenclatureGroupResponse`](../../api.
 
 ## nomenclaturegrouprgbcolor
 
-OpenAPI `NomenclatureGroupRGBColor`. Go [`NomenclatureGroupRGBColor`](../../api.gen.go#L8277).
+OpenAPI `NomenclatureGroupRGBColor`. Go [`NomenclatureGroupRGBColor`](../../api.gen.go#L8382).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -549,7 +549,7 @@ OpenAPI `NomenclatureGroupRGBColor`. Go [`NomenclatureGroupRGBColor`](../../api.
 
 ## nomenclaturegroupstorebalancelevel
 
-OpenAPI `NomenclatureGroupStoreBalanceLevel`. Go [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8400).
+OpenAPI `NomenclatureGroupStoreBalanceLevel`. Go [`NomenclatureGroupStoreBalanceLevel`](../../api.gen.go#L8505).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -559,7 +559,7 @@ OpenAPI `NomenclatureGroupStoreBalanceLevel`. Go [`NomenclatureGroupStoreBalance
 
 ## nomenclaturegroupundeleterequest
 
-OpenAPI `NomenclatureGroupUndeleteRequest`. Go [`NomenclatureGroupUndeleteRequest`](../../api.gen.go#L8412).
+OpenAPI `NomenclatureGroupUndeleteRequest`. Go [`NomenclatureGroupUndeleteRequest`](../../api.gen.go#L8517).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -573,7 +573,7 @@ Used by
 
 ## nomenclaturegroupundeleteresponse
 
-OpenAPI `NomenclatureGroupUndeleteResponse`. Go [`NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8421).
+OpenAPI `NomenclatureGroupUndeleteResponse`. Go [`NomenclatureGroupUndeleteResponse`](../../api.gen.go#L8526).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -586,7 +586,7 @@ Used by
 
 ## nomenclaturegroupupdaterequest
 
-OpenAPI `NomenclatureGroupUpdateRequest`. Go [`NomenclatureGroupUpdateRequest`](../../api.gen.go#L8427).
+OpenAPI `NomenclatureGroupUpdateRequest`. Go [`NomenclatureGroupUpdateRequest`](../../api.gen.go#L8532).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -621,7 +621,7 @@ Used by
 
 ## nomenclaturegroupupdateresponse
 
-OpenAPI `NomenclatureGroupUpdateResponse`. Go [`NomenclatureGroupUpdateResponse`](../../api.gen.go#L8499).
+OpenAPI `NomenclatureGroupUpdateResponse`. Go [`NomenclatureGroupUpdateResponse`](../../api.gen.go#L8604).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -635,7 +635,7 @@ Used by
 
 ## nomenclatureproductbarcode
 
-OpenAPI `NomenclatureProductBarcode`. Go [`NomenclatureProductBarcode`](../../api.gen.go#L8508).
+OpenAPI `NomenclatureProductBarcode`. Go [`NomenclatureProductBarcode`](../../api.gen.go#L8613).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -645,7 +645,7 @@ OpenAPI `NomenclatureProductBarcode`. Go [`NomenclatureProductBarcode`](../../ap
 
 ## nomenclatureproductchildmodifier
 
-OpenAPI `NomenclatureProductChildModifier`. Go [`NomenclatureProductChildModifier`](../../api.gen.go#L8520).
+OpenAPI `NomenclatureProductChildModifier`. Go [`NomenclatureProductChildModifier`](../../api.gen.go#L8625).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -662,7 +662,7 @@ OpenAPI `NomenclatureProductChildModifier`. Go [`NomenclatureProductChildModifie
 
 ## nomenclatureproductcontainer
 
-OpenAPI `NomenclatureProductContainer`. Go [`NomenclatureProductContainer`](../../api.gen.go#L8553).
+OpenAPI `NomenclatureProductContainer`. Go [`NomenclatureProductContainer`](../../api.gen.go#L8658).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -681,7 +681,7 @@ OpenAPI `NomenclatureProductContainer`. Go [`NomenclatureProductContainer`](../.
 
 ## nomenclatureproductcreaterequest
 
-OpenAPI `NomenclatureProductCreateRequest`. Go [`NomenclatureProductCreateRequest`](../../api.gen.go#L8592).
+OpenAPI `NomenclatureProductCreateRequest`. Go [`NomenclatureProductCreateRequest`](../../api.gen.go#L8697).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -696,7 +696,7 @@ OpenAPI `NomenclatureProductCreateRequest`. Go [`NomenclatureProductCreateReques
 | `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
 | `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
 | `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
-| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | optional | — |
 | `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
 | `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
 | `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
@@ -705,7 +705,6 @@ OpenAPI `NomenclatureProductCreateRequest`. Go [`NomenclatureProductCreateReques
 | `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
 | `cookingType` | Type of `cooking`. | `string` | optional | — |
 | `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
-| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
 | `defaultCourse` | Data for default / course. | `integer` | optional | — |
 | `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
 | `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
@@ -783,7 +782,7 @@ Used by
 
 ## nomenclatureproductcreateresponse
 
-OpenAPI `NomenclatureProductCreateResponse`. Go [`NomenclatureProductCreateResponse`](../../api.gen.go#L8865).
+OpenAPI `NomenclatureProductCreateResponse`. Go [`NomenclatureProductCreateResponse`](../../api.gen.go#L8967).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -798,7 +797,7 @@ Used by
 
 ## nomenclatureproductcustomcategory
 
-OpenAPI `NomenclatureProductCustomCategory`. Go [`NomenclatureProductCustomCategory`](../../api.gen.go#L8877).
+OpenAPI `NomenclatureProductCustomCategory`. Go [`NomenclatureProductCustomCategory`](../../api.gen.go#L8979).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -807,7 +806,7 @@ OpenAPI `NomenclatureProductCustomCategory`. Go [`NomenclatureProductCustomCateg
 
 ## nomenclatureproductdaytime
 
-OpenAPI `NomenclatureProductDayTime`. Go [`NomenclatureProductDayTime`](../../api.gen.go#L8886).
+OpenAPI `NomenclatureProductDayTime`. Go [`NomenclatureProductDayTime`](../../api.gen.go#L8988).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -815,7 +814,7 @@ OpenAPI `NomenclatureProductDayTime`. Go [`NomenclatureProductDayTime`](../../ap
 
 ## nomenclatureproductdeleterequest
 
-OpenAPI `NomenclatureProductDeleteRequest`. Go [`NomenclatureProductDeleteRequest`](../../api.gen.go#L8892).
+OpenAPI `NomenclatureProductDeleteRequest`. Go [`NomenclatureProductDeleteRequest`](../../api.gen.go#L8994).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -828,7 +827,7 @@ Used by
 
 ## nomenclatureproductdeleteresponse
 
-OpenAPI `NomenclatureProductDeleteResponse`. Go [`NomenclatureProductDeleteResponse`](../../api.gen.go#L8898).
+OpenAPI `NomenclatureProductDeleteResponse`. Go [`NomenclatureProductDeleteResponse`](../../api.gen.go#L9000).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -841,7 +840,7 @@ Used by
 
 ## nomenclatureproductimage
 
-OpenAPI `NomenclatureProductImage`. Go [`NomenclatureProductImage`](../../api.gen.go#L8904).
+OpenAPI `NomenclatureProductImage`. Go [`NomenclatureProductImage`](../../api.gen.go#L9006).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -852,7 +851,7 @@ OpenAPI `NomenclatureProductImage`. Go [`NomenclatureProductImage`](../../api.ge
 
 ## nomenclatureproductlistrequest
 
-OpenAPI `NomenclatureProductListRequest`. Go [`NomenclatureProductListRequest`](../../api.gen.go#L8919).
+OpenAPI `NomenclatureProductListRequest`. Go [`NomenclatureProductListRequest`](../../api.gen.go#L9021).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -867,7 +866,7 @@ Used by
 
 ## nomenclatureproductlistresponse
 
-OpenAPI `NomenclatureProductListResponse`. Go [`NomenclatureProductListResponse`](../../api.gen.go#L8931).
+OpenAPI `NomenclatureProductListResponse`. Go [`NomenclatureProductListResponse`](../../api.gen.go#L9033).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -883,7 +882,7 @@ Used by
 
 ## nomenclatureproductmarkupsetting
 
-OpenAPI `NomenclatureProductMarkupSetting`. Go [`NomenclatureProductMarkupSetting`](../../api.gen.go#L8946).
+OpenAPI `NomenclatureProductMarkupSetting`. Go [`NomenclatureProductMarkupSetting`](../../api.gen.go#L9048).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -892,7 +891,7 @@ OpenAPI `NomenclatureProductMarkupSetting`. Go [`NomenclatureProductMarkupSettin
 
 ## nomenclatureproductmodifier
 
-OpenAPI `NomenclatureProductModifier`. Go [`NomenclatureProductModifier`](../../api.gen.go#L8955).
+OpenAPI `NomenclatureProductModifier`. Go [`NomenclatureProductModifier`](../../api.gen.go#L9057).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -909,7 +908,7 @@ OpenAPI `NomenclatureProductModifier`. Go [`NomenclatureProductModifier`](../../
 
 ## nomenclatureproductmodifierschemaredefinition
 
-OpenAPI `NomenclatureProductModifierSchemaRedefinition`. Go [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L8988).
+OpenAPI `NomenclatureProductModifierSchemaRedefinition`. Go [`NomenclatureProductModifierSchemaRedefinition`](../../api.gen.go#L9090).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -922,7 +921,7 @@ OpenAPI `NomenclatureProductModifierSchemaRedefinition`. Go [`NomenclatureProduc
 
 ## nomenclatureproductnutritionvalue
 
-OpenAPI `NomenclatureProductNutritionValue`. Go [`NomenclatureProductNutritionValue`](../../api.gen.go#L9009).
+OpenAPI `NomenclatureProductNutritionValue`. Go [`NomenclatureProductNutritionValue`](../../api.gen.go#L9111).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -936,7 +935,7 @@ OpenAPI `NomenclatureProductNutritionValue`. Go [`NomenclatureProductNutritionVa
 
 ## nomenclatureproductrate
 
-OpenAPI `NomenclatureProductRate`. Go [`NomenclatureProductRate`](../../api.gen.go#L9045).
+OpenAPI `NomenclatureProductRate`. Go [`NomenclatureProductRate`](../../api.gen.go#L9147).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -945,7 +944,7 @@ OpenAPI `NomenclatureProductRate`. Go [`NomenclatureProductRate`](../../api.gen.
 
 ## nomenclatureproductrateinterval
 
-OpenAPI `NomenclatureProductRateInterval`. Go [`NomenclatureProductRateInterval`](../../api.gen.go#L9054).
+OpenAPI `NomenclatureProductRateInterval`. Go [`NomenclatureProductRateInterval`](../../api.gen.go#L9156).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -955,7 +954,7 @@ OpenAPI `NomenclatureProductRateInterval`. Go [`NomenclatureProductRateInterval`
 
 ## nomenclatureproductrateschedule
 
-OpenAPI `NomenclatureProductRateSchedule`. Go [`NomenclatureProductRateSchedule`](../../api.gen.go#L9066).
+OpenAPI `NomenclatureProductRateSchedule`. Go [`NomenclatureProductRateSchedule`](../../api.gen.go#L9168).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -963,7 +962,7 @@ OpenAPI `NomenclatureProductRateSchedule`. Go [`NomenclatureProductRateSchedule`
 
 ## nomenclatureproductresponse
 
-OpenAPI `NomenclatureProductResponse`. Go [`NomenclatureProductResponse`](../../api.gen.go#L9072).
+OpenAPI `NomenclatureProductResponse`. Go [`NomenclatureProductResponse`](../../api.gen.go#L9174).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -990,7 +989,6 @@ OpenAPI `NomenclatureProductResponse`. Go [`NomenclatureProductResponse`](../../
 | `createdAt` | When the record was created. | `string` | optional | — |
 | `createdByUserId` | ID of created / `by` / user. | `string` (`uuid`) | optional | — |
 | `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
-| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
 | `defaultCourse` | Data for default / course. | `integer` | optional | — |
 | `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
 | `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
@@ -1073,7 +1071,7 @@ OpenAPI `NomenclatureProductResponse`. Go [`NomenclatureProductResponse`](../../
 
 ## nomenclatureproductrgbcolor
 
-OpenAPI `NomenclatureProductRGBColor`. Go [`NomenclatureProductRGBColor`](../../api.gen.go#L9033).
+OpenAPI `NomenclatureProductRGBColor`. Go [`NomenclatureProductRGBColor`](../../api.gen.go#L9135).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1083,7 +1081,7 @@ OpenAPI `NomenclatureProductRGBColor`. Go [`NomenclatureProductRGBColor`](../../
 
 ## nomenclatureproductsizefactors
 
-OpenAPI `NomenclatureProductSizeFactors`. Go [`NomenclatureProductSizeFactors`](../../api.gen.go#L9384).
+OpenAPI `NomenclatureProductSizeFactors`. Go [`NomenclatureProductSizeFactors`](../../api.gen.go#L9483).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1091,7 +1089,7 @@ OpenAPI `NomenclatureProductSizeFactors`. Go [`NomenclatureProductSizeFactors`](
 
 ## nomenclatureproductstorebalancelevel
 
-OpenAPI `NomenclatureProductStoreBalanceLevel`. Go [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9390).
+OpenAPI `NomenclatureProductStoreBalanceLevel`. Go [`NomenclatureProductStoreBalanceLevel`](../../api.gen.go#L9489).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1101,7 +1099,7 @@ OpenAPI `NomenclatureProductStoreBalanceLevel`. Go [`NomenclatureProductStoreBal
 
 ## nomenclatureproductundeleterequest
 
-OpenAPI `NomenclatureProductUndeleteRequest`. Go [`NomenclatureProductUndeleteRequest`](../../api.gen.go#L9402).
+OpenAPI `NomenclatureProductUndeleteRequest`. Go [`NomenclatureProductUndeleteRequest`](../../api.gen.go#L9501).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1114,7 +1112,7 @@ Used by
 
 ## nomenclatureproductundeleteresponse
 
-OpenAPI `NomenclatureProductUndeleteResponse`. Go [`NomenclatureProductUndeleteResponse`](../../api.gen.go#L9408).
+OpenAPI `NomenclatureProductUndeleteResponse`. Go [`NomenclatureProductUndeleteResponse`](../../api.gen.go#L9507).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1127,7 +1125,7 @@ Used by
 
 ## nomenclatureproductupdatebarcodesrequest
 
-OpenAPI `NomenclatureProductUpdateBarcodesRequest`. Go [`NomenclatureProductUpdateBarcodesRequest`](../../api.gen.go#L9414).
+OpenAPI `NomenclatureProductUpdateBarcodesRequest`. Go [`NomenclatureProductUpdateBarcodesRequest`](../../api.gen.go#L9513).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1141,7 +1139,7 @@ Used by
 
 ## nomenclatureproductupdatebarcodesresponse
 
-OpenAPI `NomenclatureProductUpdateBarcodesResponse`. Go [`NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9423).
+OpenAPI `NomenclatureProductUpdateBarcodesResponse`. Go [`NomenclatureProductUpdateBarcodesResponse`](../../api.gen.go#L9522).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1155,7 +1153,7 @@ Used by
 
 ## nomenclatureproductupdaterequest
 
-OpenAPI `NomenclatureProductUpdateRequest`. Go [`NomenclatureProductUpdateRequest`](../../api.gen.go#L9432).
+OpenAPI `NomenclatureProductUpdateRequest`. Go [`NomenclatureProductUpdateRequest`](../../api.gen.go#L9531).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -1170,7 +1168,7 @@ OpenAPI `NomenclatureProductUpdateRequest`. Go [`NomenclatureProductUpdateReques
 | `canSetOpenPrice` | Whether staff can enter the price at the point of sale. | `boolean` | optional | — |
 | `categoryId` | ID of category. | `string` (`uuid`) | optional | — |
 | `chequePrintable` | Whether the item is printed on the receipt. | `boolean` | optional | — |
-| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | required | — |
+| `code` | Required POS shortcut code. The schema allows zero to eight digits. | `string` | optional | — |
 | `coldLossPercent` | Percentage for `cold` / loss. | `number` | optional | — |
 | `color` | Color associated with the record. | `allOf` ([`NomenclatureProductRGBColor`](models-nomenclature.md#nomenclatureproductrgbcolor)) | optional | — |
 | `containers` | See the OpenAPI schema description for details. | array of [`NomenclatureProductContainer`](models-nomenclature.md#nomenclatureproductcontainer) | optional | — |
@@ -1179,7 +1177,6 @@ OpenAPI `NomenclatureProductUpdateRequest`. Go [`NomenclatureProductUpdateReques
 | `cookingTimePeak` | Data for `cooking` / time / `peak`. | `integer` | optional | — |
 | `cookingType` | Type of `cooking`. | `string` | optional | — |
 | `customCategories` | Categories defined for this catalog or menu. | array of [`NomenclatureProductCustomCategory`](models-nomenclature.md#nomenclatureproductcustomcategory) | optional | — |
-| `defaultContainerId` | ID of default / container. | `string` (`uuid`) | optional | — |
 | `defaultCourse` | Data for default / course. | `integer` | optional | — |
 | `defaultIncludedInMenu` | Flag for default / `included` / `in` / menu. | `boolean` | optional | — |
 | `defaultMaximumStoreBalanceLevel` | Data for default / maximum / store / balance / `level`. | `number` | optional | — |
@@ -1257,7 +1254,7 @@ Used by
 
 ## nomenclatureproductupdateresponse
 
-OpenAPI `NomenclatureProductUpdateResponse`. Go [`NomenclatureProductUpdateResponse`](../../api.gen.go#L9705).
+OpenAPI `NomenclatureProductUpdateResponse`. Go [`NomenclatureProductUpdateResponse`](../../api.gen.go#L9801).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

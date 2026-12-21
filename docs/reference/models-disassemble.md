@@ -6,7 +6,7 @@
 
 ## disassembledocumentcreateitem
 
-OpenAPI `DisassembleDocumentCreateItem`. Go [`DisassembleDocumentCreateItem`](../../api.gen.go#L3896).
+OpenAPI `DisassembleDocumentCreateItem`. Go [`DisassembleDocumentCreateItem`](../../api.gen.go#L3950).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -18,7 +18,7 @@ OpenAPI `DisassembleDocumentCreateItem`. Go [`DisassembleDocumentCreateItem`](..
 
 ## disassembledocumentcreaterequest
 
-OpenAPI `DisassembleDocumentCreateRequest`. Go [`DisassembleDocumentCreateRequest`](../../api.gen.go#L3914).
+OpenAPI `DisassembleDocumentCreateRequest`. Go [`DisassembleDocumentCreateRequest`](../../api.gen.go#L3968).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -41,7 +41,7 @@ Used by
 
 ## disassembledocumentcreaterequestv2
 
-OpenAPI `DisassembleDocumentCreateRequestV2`. Go [`DisassembleDocumentCreateRequestV2`](../../api.gen.go#L3953).
+OpenAPI `DisassembleDocumentCreateRequestV2`. Go [`DisassembleDocumentCreateRequestV2`](../../api.gen.go#L4007).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ Used by
 
 ## disassembledocumentgetitem
 
-OpenAPI `DisassembleDocumentGetItem`. Go [`DisassembleDocumentGetItem`](../../api.gen.go#L3992).
+OpenAPI `DisassembleDocumentGetItem`. Go [`DisassembleDocumentGetItem`](../../api.gen.go#L4046).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -76,7 +76,7 @@ OpenAPI `DisassembleDocumentGetItem`. Go [`DisassembleDocumentGetItem`](../../ap
 
 ## disassembledocumentgetresponse
 
-OpenAPI `DisassembleDocumentGetResponse`. Go [`DisassembleDocumentGetResponse`](../../api.gen.go#L4010).
+OpenAPI `DisassembleDocumentGetResponse`. Go [`DisassembleDocumentGetResponse`](../../api.gen.go#L4064).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Used by
 
 ## disassembledocumentgetresponsev2
 
-OpenAPI `DisassembleDocumentGetResponseV2`. Go [`DisassembleDocumentGetResponseV2`](../../api.gen.go#L4064).
+OpenAPI `DisassembleDocumentGetResponseV2`. Go [`DisassembleDocumentGetResponseV2`](../../api.gen.go#L4118).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -132,7 +132,7 @@ Used by
 
 ## disassembledocumentlistitem
 
-OpenAPI `DisassembleDocumentListItem`. Go [`DisassembleDocumentListItem`](../../api.gen.go#L4118).
+OpenAPI `DisassembleDocumentListItem`. Go [`DisassembleDocumentListItem`](../../api.gen.go#L4172).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -161,7 +161,7 @@ Used by
 
 ## disassembledocumentlistitemv2
 
-OpenAPI `DisassembleDocumentListItemV2`. Go [`DisassembleDocumentListItemV2`](../../api.gen.go#L4175).
+OpenAPI `DisassembleDocumentListItemV2`. Go [`DisassembleDocumentListItemV2`](../../api.gen.go#L4229).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -190,7 +190,7 @@ Used by
 
 ## disassembledocumentsaveresponse
 
-OpenAPI `DisassembleDocumentSaveResponse`. Go [`DisassembleDocumentSaveResponse`](../../api.gen.go#L4232).
+OpenAPI `DisassembleDocumentSaveResponse`. Go [`DisassembleDocumentSaveResponse`](../../api.gen.go#L4286).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -212,7 +212,7 @@ Used by
 
 ## disassembledocumentupdaterequest
 
-OpenAPI `DisassembleDocumentUpdateRequest`. Go [`DisassembleDocumentUpdateRequest`](../../api.gen.go#L4244).
+OpenAPI `DisassembleDocumentUpdateRequest`. Go [`DisassembleDocumentUpdateRequest`](../../api.gen.go#L4298).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -235,7 +235,7 @@ Used by
 
 ## disassembledocumentupdaterequestv2
 
-OpenAPI `DisassembleDocumentUpdateRequestV2`. Go [`DisassembleDocumentUpdateRequestV2`](../../api.gen.go#L4283).
+OpenAPI `DisassembleDocumentUpdateRequestV2`. Go [`DisassembleDocumentUpdateRequestV2`](../../api.gen.go#L4337).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

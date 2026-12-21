@@ -73,7 +73,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeessalaryv1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 9 more | [`SalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalaryResponse`](../../models.gen.go#L3009) |
+| [200 OK](#getemployeessalaryv1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 9 more | [`SalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalaryResponse`](../../models.gen.go#L3030) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeessalaryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeessalaryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeessalaryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -215,7 +215,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listemployeessalariesv1-http-200) | List in `items` | [`SalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*SalaryListResponse`](../../models.gen.go#L3006) |
+| [200 OK](#listemployeessalariesv1-http-200) | List in `items` | [`SalaryListResponse`](models-internal-salary.md#internal-salary-salarylistresponse) | [`*SalaryListResponse`](../../models.gen.go#L3027) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listemployeessalariesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listemployeessalariesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listemployeessalariesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -317,7 +317,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#setemployeessalaryv1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 9 more | [`SalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalaryResponse`](../../models.gen.go#L3009) |
+| [200 OK](#setemployeessalaryv1-http-200) | Fields `created`, `dateFrom`, `dateTo` and 9 more | [`SalaryResponse`](models-internal-salary.md#internal-salary-salaryresponse) | [`*SalaryResponse`](../../models.gen.go#L3030) |
 | [400 Bad Request](../errors.md#http-400) | <a name="setemployeessalaryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="setemployeessalaryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="setemployeessalaryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

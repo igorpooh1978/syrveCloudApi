@@ -6,7 +6,7 @@
 
 ## legaladdress
 
-OpenAPI `LegalAddress`. Go [`LegalAddress`](../../api.gen.go#L7785).
+OpenAPI `LegalAddress`. Go [`LegalAddress`](../../api.gen.go#L7890).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

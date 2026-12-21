@@ -76,7 +76,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesreportspersonalv1-http-200) | Fields `dateFrom`, `dateTo`, `employeeId` and 3 more | [`ReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*ReportsPersonalReportResponse`](../../models.gen.go#L2985) |
+| [200 OK](#getemployeesreportspersonalv1-http-200) | Fields `dateFrom`, `dateTo`, `employeeId` and 3 more | [`ReportsPersonalReportResponse`](models-internal-reports.md#internal-reports-personalreportresponse) | [`*ReportsPersonalReportResponse`](../../models.gen.go#L3006) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportspersonalv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportspersonalv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportspersonalv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -169,7 +169,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Fields `accrualsSum`, `advancesSum`, `closingBalance` and 8 more | [`ReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*ReportsTransactionTotalsResponse`](../../models.gen.go#L2997) |
+| [200 OK](#getemployeesreportstransactiontotalsv1-http-200) | Fields `accrualsSum`, `advancesSum`, `closingBalance` and 8 more | [`ReportsTransactionTotalsResponse`](models-internal-reports.md#internal-reports-transactiontotalsresponse) | [`*ReportsTransactionTotalsResponse`](../../models.gen.go#L3018) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getemployeesreportstransactiontotalsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getemployeesreportstransactiontotalsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getemployeesreportstransactiontotalsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

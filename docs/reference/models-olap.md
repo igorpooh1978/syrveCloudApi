@@ -6,7 +6,7 @@
 
 ## olapcolumn
 
-OpenAPI `OlapColumn`. Go [`OlapColumn`](../../api.gen.go#L9786).
+OpenAPI `OlapColumn`. Go [`OlapColumn`](../../api.gen.go#L9882).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Used by
 
 ## olapfilterdoc
 
-OpenAPI `OlapFilterDoc`. Go [`OlapFilterDoc`](../../api.gen.go#L9810).
+OpenAPI `OlapFilterDoc`. Go [`OlapFilterDoc`](../../api.gen.go#L9906).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -39,7 +39,7 @@ OpenAPI `OlapFilterDoc`. Go [`OlapFilterDoc`](../../api.gen.go#L9810).
 
 ## olappreset
 
-OpenAPI `OlapPreset`. Go [`OlapPreset`](../../api.gen.go#L9837).
+OpenAPI `OlapPreset`. Go [`OlapPreset`](../../api.gen.go#L9933).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -52,7 +52,7 @@ Used by
 
 ## olappresetreportrequest
 
-OpenAPI `OlapPresetReportRequest`. Go [`OlapPresetReportRequest`](../../api.gen.go#L9846).
+OpenAPI `OlapPresetReportRequest`. Go [`OlapPresetReportRequest`](../../api.gen.go#L9942).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -66,7 +66,7 @@ Used by
 
 ## olappresetslistrequest
 
-OpenAPI `OlapPresetsListRequest`. Go [`OlapPresetsListRequest`](../../api.gen.go#L9858).
+OpenAPI `OlapPresetsListRequest`. Go [`OlapPresetsListRequest`](../../api.gen.go#L9954).
 
 JSON type is `object`.
 

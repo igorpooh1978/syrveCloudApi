@@ -32,11 +32,13 @@ CancelFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceCancelParams` when calling `conn.FinanceV1OutgoingServiceCancelWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="cancelfinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceCancelRequest`](../../models.gen.go#L1749) as `request`.
+Pass a [`FinanceV1OutgoingServiceCancelRequest`](../../models.gen.go#L1752) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -77,7 +79,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
+| [200 OK](#cancelfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10809) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelfinanceoutgoingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelfinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelfinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -121,11 +123,13 @@ CreateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceCreateParams` when calling `conn.FinanceV1OutgoingServiceCreateWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="createfinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceCreateRequest`](../../models.gen.go#L1752) as `request`.
+Pass a [`FinanceV1OutgoingServiceCreateRequest`](../../models.gen.go#L1755) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -187,7 +191,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceoutgoingservicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
+| [201 Created](#createfinanceoutgoingservicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10809) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinanceoutgoingservicev1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createfinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -231,11 +235,13 @@ GetFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServic
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceGetParams` when calling `conn.FinanceV1OutgoingServiceGetWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="getfinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceGetRequest`](../../models.gen.go#L1755) as `request`.
+Pass a [`FinanceV1OutgoingServiceGetRequest`](../../models.gen.go#L1758) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -276,7 +282,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceoutgoingservicev1-http-200) | Fields `comment`, `conception`, `contractDate` and 17 more | [`OutgoingServiceGetResponse`](models-outgoing.md#outgoingservicegetresponse) | [`*OutgoingServiceGetResponse`](../../api.gen.go#L10590) |
+| [200 OK](#getfinanceoutgoingservicev1-http-200) | Fields `comment`, `conception`, `contractDate` and 17 more | [`OutgoingServiceGetResponse`](models-outgoing.md#outgoingservicegetresponse) | [`*OutgoingServiceGetResponse`](../../api.gen.go#L10692) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinanceoutgoingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="getfinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -339,11 +345,13 @@ ListFinanceOutgoingServicesV1(ctx context.Context, request FinanceV1OutgoingServ
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceListParams` when calling `conn.FinanceV1OutgoingServiceListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceoutgoingservicesv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceListRequest`](../../models.gen.go#L1758) as `request`.
+Pass a [`FinanceV1OutgoingServiceListRequest`](../../models.gen.go#L1761) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -427,11 +435,13 @@ PostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingServi
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServicePostParams` when calling `conn.FinanceV1OutgoingServicePostWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="postfinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServicePostRequest`](../../models.gen.go#L1761) as `request`.
+Pass a [`FinanceV1OutgoingServicePostRequest`](../../models.gen.go#L1764) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -472,7 +482,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
+| [200 OK](#postfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10809) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postfinanceoutgoingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postfinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postfinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -516,11 +526,13 @@ UnpostFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceUnpostParams` when calling `conn.FinanceV1OutgoingServiceUnpostWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="unpostfinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceUnpostRequest`](../../models.gen.go#L1764) as `request`.
+Pass a [`FinanceV1OutgoingServiceUnpostRequest`](../../models.gen.go#L1767) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -561,7 +573,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
+| [200 OK](#unpostfinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10809) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostfinanceoutgoingservicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostfinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostfinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -605,11 +617,13 @@ UpdateFinanceOutgoingServiceV1(ctx context.Context, request FinanceV1OutgoingSer
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1OutgoingServiceUpdateParams` when calling `conn.FinanceV1OutgoingServiceUpdateWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="updatefinanceoutgoingservicev1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1OutgoingServiceUpdateRequest`](../../models.gen.go#L1767) as `request`.
+Pass a [`FinanceV1OutgoingServiceUpdateRequest`](../../models.gen.go#L1770) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -673,7 +687,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10707) |
+| [200 OK](#updatefinanceoutgoingservicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`OutgoingServiceSaveResponse`](models-outgoing.md#outgoingservicesaveresponse) | [`*OutgoingServiceSaveResponse`](../../api.gen.go#L10809) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceoutgoingservicev1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceoutgoingservicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updatefinanceoutgoingservicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

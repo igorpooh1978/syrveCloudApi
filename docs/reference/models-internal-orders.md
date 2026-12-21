@@ -6,7 +6,7 @@
 
 ## internal-orders-createorderrequest
 
-OpenAPI `internal_orders.CreateOrderRequest`. Go [`OrdersCreateOrderRequest`](../../models.gen.go#L2886).
+OpenAPI `internal_orders.CreateOrderRequest`. Go [`OrdersCreateOrderRequest`](../../models.gen.go#L2907).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Used by
 
 ## internal-orders-createorderresponse
 
-OpenAPI `internal_orders.CreateOrderResponse`. Go [`OrdersCreateOrderResponse`](../../models.gen.go#L2889).
+OpenAPI `internal_orders.CreateOrderResponse`. Go [`OrdersCreateOrderResponse`](../../models.gen.go#L2910).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -36,7 +36,7 @@ Used by
 
 ## internal-orders-ordergetrequest
 
-OpenAPI `internal_orders.OrderGetRequest`. Go [`OrdersOrderGetRequest`](../../models.gen.go#L2892).
+OpenAPI `internal_orders.OrderGetRequest`. Go [`OrdersOrderGetRequest`](../../models.gen.go#L2913).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -49,7 +49,7 @@ Used by
 
 ## internal-orders-orderlistfilters
 
-OpenAPI `internal_orders.OrderListFilters`. Go [`OrdersOrderListFilters`](../../models.gen.go#L2895).
+OpenAPI `internal_orders.OrderListFilters`. Go [`OrdersOrderListFilters`](../../models.gen.go#L2916).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -64,7 +64,7 @@ OpenAPI `internal_orders.OrderListFilters`. Go [`OrdersOrderListFilters`](../../
 
 ## internal-orders-orderlistrequest
 
-OpenAPI `internal_orders.OrderListRequest`. Go [`OrdersOrderListRequest`](../../models.gen.go#L2898).
+OpenAPI `internal_orders.OrderListRequest`. Go [`OrdersOrderListRequest`](../../models.gen.go#L2919).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -79,7 +79,7 @@ Used by
 
 ## internal-orders-orderlistresponse
 
-OpenAPI `internal_orders.OrderListResponse`. Go [`OrdersOrderListResponse`](../../models.gen.go#L2901).
+OpenAPI `internal_orders.OrderListResponse`. Go [`OrdersOrderListResponse`](../../models.gen.go#L2922).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ Used by
 
 ## internal-orders-orderproductsaddrequest
 
-OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`OrdersOrderProductsAddRequest`](../../models.gen.go#L2904).
+OpenAPI `internal_orders.OrderProductsAddRequest`. Go [`OrdersOrderProductsAddRequest`](../../models.gen.go#L2925).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -104,7 +104,7 @@ Used by
 
 ## internal-orders-ordersupplierselectrequest
 
-OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`OrdersOrderSupplierSelectRequest`](../../models.gen.go#L2907).
+OpenAPI `internal_orders.OrderSupplierSelectRequest`. Go [`OrdersOrderSupplierSelectRequest`](../../models.gen.go#L2928).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -117,7 +117,7 @@ Used by
 
 ## internal-orders-orderunitsselectrequest
 
-OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`OrdersOrderUnitsSelectRequest`](../../models.gen.go#L2910).
+OpenAPI `internal_orders.OrderUnitsSelectRequest`. Go [`OrdersOrderUnitsSelectRequest`](../../models.gen.go#L2931).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -130,7 +130,7 @@ Used by
 
 ## internal-orders-orderunitsselectunit
 
-OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`OrdersOrderUnitsSelectUnit`](../../models.gen.go#L2913).
+OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`OrdersOrderUnitsSelectUnit`](../../models.gen.go#L2934).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -140,7 +140,7 @@ OpenAPI `internal_orders.OrderUnitsSelectUnit`. Go [`OrdersOrderUnitsSelectUnit`
 
 ## internal-orders-taskstatusrequest
 
-OpenAPI `internal_orders.TaskStatusRequest`. Go [`OrdersTaskStatusRequest`](../../models.gen.go#L2916).
+OpenAPI `internal_orders.TaskStatusRequest`. Go [`OrdersTaskStatusRequest`](../../models.gen.go#L2937).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -152,7 +152,7 @@ Used by
 
 ## internal-orders-taskstatusresponse
 
-OpenAPI `internal_orders.TaskStatusResponse`. Go [`OrdersTaskStatusResponse`](../../models.gen.go#L2919).
+OpenAPI `internal_orders.TaskStatusResponse`. Go [`OrdersTaskStatusResponse`](../../models.gen.go#L2940).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

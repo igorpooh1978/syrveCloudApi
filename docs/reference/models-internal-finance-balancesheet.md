@@ -6,7 +6,7 @@
 
 ## internal-finance-balancesheet-balanceitem
 
-OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`FinanceBalancesheetBalanceItem`](../../models.gen.go#L1620).
+OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`FinanceBalancesheetBalanceItem`](../../models.gen.go#L1623).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -15,7 +15,7 @@ OpenAPI `internal_finance_balancesheet.BalanceItem`. Go [`FinanceBalancesheetBal
 
 ## internal-finance-balancesheet-balancesheetlistrequest
 
-OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`FinanceBalancesheetBalanceSheetListRequest`](../../models.gen.go#L1623).
+OpenAPI `internal_finance_balancesheet.BalanceSheetListRequest`. Go [`FinanceBalancesheetBalanceSheetListRequest`](../../models.gen.go#L1626).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -28,7 +28,7 @@ Used by
 
 ## internal-finance-balancesheet-balancesheetlistresponse
 
-OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1626).
+OpenAPI `internal_finance_balancesheet.BalanceSheetListResponse`. Go [`FinanceBalancesheetBalanceSheetListResponse`](../../models.gen.go#L1629).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

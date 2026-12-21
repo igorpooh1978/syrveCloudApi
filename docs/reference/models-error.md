@@ -6,7 +6,7 @@
 
 ## errorresponse
 
-OpenAPI `ErrorResponse`. Go [`ErrorResponse`](../../api.gen.go#L4550).
+OpenAPI `ErrorResponse`. Go [`ErrorResponse`](../../api.gen.go#L4607).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

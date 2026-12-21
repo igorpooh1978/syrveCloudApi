@@ -35,7 +35,7 @@ GetCancelCausesV1(ctx context.Context, request *V1CancelCausesRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V1CancelCausesRequest`](../../models.gen.go#L3090) as `request`.
+Pass a [`*V1CancelCausesRequest`](../../models.gen.go#L3111) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -127,7 +127,7 @@ GetDeliveriesOrderTypesV1(ctx context.Context, request *V1DeliveriesOrderTypesRe
 
 ### Request body
 
-Pass a [`*V1DeliveriesOrderTypesRequest`](../../models.gen.go#L3192) as `request`.
+Pass a [`*V1DeliveriesOrderTypesRequest`](../../models.gen.go#L3213) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -225,7 +225,7 @@ GetDiscountsV1(ctx context.Context, request *V1DiscountsRequest, timeoutSeconds 
 
 ### Request body
 
-Pass a [`*V1DiscountsRequest`](../../models.gen.go#L3219) as `request`.
+Pass a [`*V1DiscountsRequest`](../../models.gen.go#L3240) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -338,7 +338,7 @@ GetPaymentTypesV1(ctx context.Context, request *V1PaymentTypesRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V1PaymentTypesRequest`](../../models.gen.go#L3387) as `request`.
+Pass a [`*V1PaymentTypesRequest`](../../models.gen.go#L3408) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -442,7 +442,7 @@ GetRemovalTypesV1(ctx context.Context, request *V1RemovalTypesRequest, timeoutSe
 
 ### Request body
 
-Pass a [`*V1RemovalTypesRequest`](../../models.gen.go#L3393) as `request`.
+Pass a [`*V1RemovalTypesRequest`](../../models.gen.go#L3414) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

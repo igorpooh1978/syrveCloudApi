@@ -30,7 +30,7 @@ GetCommandStatusV1(ctx context.Context, request *V1CommandsStatusRequest, timeou
 
 ### Request body
 
-Pass a [`*V1CommandsStatusRequest`](../../models.gen.go#L3102) as `request`.
+Pass a [`*V1CommandsStatusRequest`](../../models.gen.go#L3123) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

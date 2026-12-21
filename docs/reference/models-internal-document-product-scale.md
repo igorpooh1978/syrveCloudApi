@@ -6,7 +6,7 @@
 
 ## internal-document-product-scale-filter
 
-OpenAPI `internal_document_product_scale.Filter`. Go [`ProductScaleFilter`](../../models.gen.go#L2928).
+OpenAPI `internal_document_product_scale.Filter`. Go [`ProductScaleFilter`](../../models.gen.go#L2949).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

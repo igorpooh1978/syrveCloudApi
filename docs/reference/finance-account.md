@@ -31,11 +31,13 @@ CreateFinanceAccountV1(ctx context.Context, request FinanceV1AccountCreateReques
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountCreateParams` when calling `conn.FinanceV1AccountCreateWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="createfinanceaccountv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1671) as `request`.
+Pass a [`FinanceV1AccountCreateRequest`](../../models.gen.go#L1674) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -84,7 +86,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createfinanceaccountv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
+| [201 Created](#createfinanceaccountv1-http-201) | Resource created with fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1608) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -145,11 +147,13 @@ DeleteFinanceAccountV1(ctx context.Context, request FinanceV1AccountDeleteReques
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountDeleteParams` when calling `conn.FinanceV1AccountDeleteWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="deletefinanceaccountv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1674) as `request`.
+Pass a [`FinanceV1AccountDeleteRequest`](../../models.gen.go#L1677) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -187,7 +191,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletefinanceaccountv1-http-200) | Fields `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1593) |
+| [200 OK](#deletefinanceaccountv1-http-200) | Fields `id`, `isDeleted` | [`FinanceAccountsAccountDeleteResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountdeleteresponse) | [`*FinanceAccountsAccountDeleteResponse`](../../models.gen.go#L1596) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -234,11 +238,13 @@ GetFinanceAccountV1(ctx context.Context, request FinanceV1AccountGetRequest, tim
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountGetParams` when calling `conn.FinanceV1AccountGetWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="getfinanceaccountv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountGetRequest`](../../models.gen.go#L1677) as `request`.
+Pass a [`FinanceV1AccountGetRequest`](../../models.gen.go#L1680) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -276,7 +282,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getfinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
+| [200 OK](#getfinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1608) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getfinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getfinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getfinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -335,11 +341,13 @@ ListFinanceAccountsV1(ctx context.Context, request FinanceV1AccountListRequest, 
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountListParams` when calling `conn.FinanceV1AccountListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceaccountsv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountListRequest`](../../models.gen.go#L1680) as `request`.
+Pass a [`FinanceV1AccountListRequest`](../../models.gen.go#L1683) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -421,7 +429,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccountsv1-http-200) | Fields `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1602) |
+| [200 OK](#listfinanceaccountsv1-http-200) | Fields `accounts`, `count` | [`FinanceAccountsAccountListResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountlistresponse) | [`*FinanceAccountsAccountListResponse`](../../models.gen.go#L1605) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceaccountsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceaccountsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceaccountsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -468,11 +476,13 @@ RestoreFinanceAccountV1(ctx context.Context, request FinanceV1AccountRestoreRequ
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountRestoreParams` when calling `conn.FinanceV1AccountRestoreWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="restorefinanceaccountv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1686) as `request`.
+Pass a [`FinanceV1AccountRestoreRequest`](../../models.gen.go#L1689) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -512,7 +522,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorefinanceaccountv1-http-200) | Fields `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1611) |
+| [200 OK](#restorefinanceaccountv1-http-200) | Fields `id`, `isDeleted`, `restoreDescendants` | [`FinanceAccountsAccountRestoreResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountrestoreresponse) | [`*FinanceAccountsAccountRestoreResponse`](../../models.gen.go#L1614) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -560,11 +570,13 @@ UpdateFinanceAccountV1(ctx context.Context, request FinanceV1AccountUpdateReques
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountUpdateParams` when calling `conn.FinanceV1AccountUpdateWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="updatefinanceaccountv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1695) as `request`.
+Pass a [`FinanceV1AccountUpdateRequest`](../../models.gen.go#L1698) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -614,7 +626,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatefinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1605) |
+| [200 OK](#updatefinanceaccountv1-http-200) | Fields `code`, `createdAt`, `deletedAt` and 11 more | [`FinanceAccountsAccountResponse`](models-internal-finance-accounts.md#internal-finance-accounts-accountresponse) | [`*FinanceAccountsAccountResponse`](../../models.gen.go#L1608) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatefinanceaccountv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatefinanceaccountv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatefinanceaccountv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

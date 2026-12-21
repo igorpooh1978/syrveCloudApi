@@ -294,6 +294,46 @@ func checkReferenceExample(t *testing.T, label, section string, typ reflect.Type
 	}
 }
 
+func TestFinanceProtocolHeaderPreservesTimeoutMethods(t *testing.T) {
+	calls := 0
+	conn := paginationConnection(t, "/api/finance/v1/account/list", func(w http.ResponseWriter, r *http.Request) {
+		calls++
+		timeout, version := "19", ""
+		if calls == 2 {
+			timeout, version = "15", "6.3.1136.0"
+		}
+		if r.Header.Get("Timeout") != timeout || r.Header.Get("X-Resto-Protocol-Version") != version {
+			t.Errorf("unexpected finance request headers on call %d", calls)
+		}
+		sendJSON(w, http.StatusOK, `{"accounts":[],"count":0}`)
+	})
+	ctx := t.Context()
+	req := syrve.FinanceV1AccountListRequest{Limit: 1}
+	if result, err := conn.ListFinanceAccountsV1(ctx, req, new(19)); err != nil || result == nil {
+		t.Fatalf("typed account list got %v, %v", result, err)
+	}
+	params := &syrve.FinanceV1AccountListParams{Timeout: new(15), XRestoProtocolVersion: new("6.3.1136.0")}
+	if resp, err := conn.FinanceV1AccountListWithResponse(ctx, params, req); err != nil || resp.JSON200 == nil {
+		t.Fatalf("wire account list got %v, %v", resp, err)
+	}
+}
+
+func TestOptionalProductCodeIsOmitted(t *testing.T) {
+	for _, request := range []any{syrve.NomenclatureProductCreateRequest{}, syrve.NomenclatureProductUpdateRequest{}} {
+		body, err := json.Marshal(request)
+		if err != nil {
+			t.Fatal(err)
+		}
+		var fields map[string]json.RawMessage
+		if err := json.Unmarshal(body, &fields); err != nil {
+			t.Fatal(err)
+		}
+		if _, ok := fields["code"]; ok {
+			t.Errorf("%T unexpectedly sent a zero product code", request)
+		}
+	}
+}
+
 func TestTypedMethodsReturnCreatedAndEmptyResponses(t *testing.T) {
 	server := httptest.NewTLSServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		switch r.URL.Path {

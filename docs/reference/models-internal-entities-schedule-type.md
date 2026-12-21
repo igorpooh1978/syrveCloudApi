@@ -6,7 +6,7 @@
 
 ## internal-entities-schedule-type-filter
 
-OpenAPI `internal_entities_schedule_type.Filter`. Go [`EntitiesScheduleTypeFilter`](../../models.gen.go#L1572).
+OpenAPI `internal_entities_schedule_type.Filter`. Go [`EntitiesScheduleTypeFilter`](../../models.gen.go#L1575).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -4853,6 +4853,27 @@ func (c *Connection) CalculateInventoryCostingsV1(ctx context.Context, request I
 	return nil, unexpectedStatus("POST /api/inventory/v1/costings/calculate", resp.StatusCode())
 }
 
+// ListInventoryCostingsSlidingAvgsV1 sends POST /api/inventory/v1/costings/sliding_avg/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryCostingsSlidingAvgsV1(ctx context.Context, request InventoryV1CostingsSlidingAvgListRequest, timeoutSeconds *int) (*SlidingAvgCostListResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV1CostingsSlidingAvgListWithResponse(ctx, &InventoryV1CostingsSlidingAvgListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v1/costings/sliding_avg/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v1/costings/sliding_avg/list", resp.StatusCode())
+}
+
 // CreateInventoryCounteragentsV1 sends POST /api/inventory/v1/counteragents/create using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) CreateInventoryCounteragentsV1(ctx context.Context, request InventoryV1CounteragentsCreateRequest, timeoutSeconds *int) (*SaveCounteragentResponse, error) {
@@ -5021,6 +5042,27 @@ func (c *Connection) UpdateInventoryCounteragentsV1(ctx context.Context, request
 	return nil, unexpectedStatus("POST /api/inventory/v1/counteragents/update", resp.StatusCode())
 }
 
+// ListInventoryDepartmentUnCodesV1 sends POST /api/inventory/v1/department-un-code/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListInventoryDepartmentUnCodesV1(ctx context.Context, request InventoryV1DepartmentUnCodeListRequest, timeoutSeconds *int) (*DepartmentUnCodeListResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV1DepartmentUnCodeListWithResponse(ctx, &InventoryV1DepartmentUnCodeListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v1/department-un-code/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v1/department-un-code/list", resp.StatusCode())
+}
+
 // CancelInventoryDisassembleDocumentV1 sends POST /api/inventory/v1/disassemble_document/cancel using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 //
@@ -5176,6 +5218,27 @@ func (c *Connection) UpdateInventoryDisassembleDocumentV1(ctx context.Context, r
 		return resp.JSON200, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v1/disassemble_document/update", resp.StatusCode())
+}
+
+// GetInventoryHierarchyV1 sends POST /api/inventory/v1/hierarchy/get using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) GetInventoryHierarchyV1(ctx context.Context, request InventoryV1HierarchyGetRequest, timeoutSeconds *int) (*HierarchyGetResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV1HierarchyGetWithResponse(ctx, &InventoryV1HierarchyGetParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v1/hierarchy/get", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v1/hierarchy/get", resp.StatusCode())
 }
 
 // CancelInventoryIncomingInventoryV1 sends POST /api/inventory/v1/incoming_inventory/cancel using the authenticated connection.
@@ -5434,6 +5497,27 @@ func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV1(ctx context.Cont
 		return resp.JSON201, nil
 	}
 	return nil, unexpectedStatus("POST /api/inventory/v1/incoming_invoice/modify/add_payment", resp.StatusCode())
+}
+
+// CancelInventoryIncomingInvoiceModifyPaymentV1 sends POST /api/inventory/v1/incoming_invoice/modify/cancel_payment using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CancelInventoryIncomingInvoiceModifyPaymentV1(ctx context.Context, request InventoryV1IncomingInvoiceModifyCancelPaymentRequest, timeoutSeconds *int) (*CancelPaymentResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV1IncomingInvoiceModifyCancelPaymentWithResponse(ctx, &InventoryV1IncomingInvoiceModifyCancelPaymentParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v1/incoming_invoice/modify/cancel_payment", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v1/incoming_invoice/modify/cancel_payment", resp.StatusCode())
 }
 
 // SetInventoryIncomingInvoicePatchPaymentDateV1 sends POST /api/inventory/v1/incoming_invoice/patch/set_payment_date using the authenticated connection.
@@ -7508,6 +7592,27 @@ func (c *Connection) AddInventoryIncomingInvoiceModifyPaymentV2(ctx context.Cont
 	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/modify/add_payment", resp.StatusCode())
 }
 
+// CancelInventoryIncomingInvoiceModifyPaymentV2 sends POST /api/inventory/v2/incoming_invoice/modify/cancel_payment using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) CancelInventoryIncomingInvoiceModifyPaymentV2(ctx context.Context, request InventoryV2IncomingInvoiceModifyCancelPaymentRequest, timeoutSeconds *int) (*CancelPaymentResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.InventoryV2IncomingInvoiceModifyCancelPaymentWithResponse(ctx, &InventoryV2IncomingInvoiceModifyCancelPaymentParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/inventory/v2/incoming_invoice/modify/cancel_payment", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/inventory/v2/incoming_invoice/modify/cancel_payment", resp.StatusCode())
+}
+
 // SetInventoryIncomingInvoicePatchPaymentDateV2 sends POST /api/inventory/v2/incoming_invoice/patch/set_payment_date using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) SetInventoryIncomingInvoicePatchPaymentDateV2(ctx context.Context, request InventoryV2IncomingInvoicePatchSetPaymentDateRequest, timeoutSeconds *int) (*SetPaymentDateResponse, error) {
@@ -9577,6 +9682,27 @@ func (c *Connection) ListNomenclaturePlaceTypesV1(ctx context.Context, request N
 	return nil, unexpectedStatus("POST /api/nomenclature/v1/place-type/list", resp.StatusCode())
 }
 
+// ListNomenclaturePriceCategoriesV1 sends POST /api/nomenclature/v1/price-category/list using the authenticated connection.
+// A nil timeoutSeconds uses the default server timeout of 15 seconds.
+func (c *Connection) ListNomenclaturePriceCategoriesV1(ctx context.Context, request NomenclatureV1PriceCategoryListRequest, timeoutSeconds *int) (*PriceCategoryListResponse, error) {
+	seconds, err := requestTimeout(timeoutSeconds)
+	if err != nil {
+		return nil, err
+	}
+	resp, err := c.NomenclatureV1PriceCategoryListWithResponse(ctx, &NomenclatureV1PriceCategoryListParams{Timeout: &seconds}, request)
+	if err != nil {
+		return nil, err
+	}
+	switch resp.StatusCode() {
+	case 200:
+		if resp.JSON200 == nil {
+			return nil, responseError("POST /api/nomenclature/v1/price-category/list", 200)
+		}
+		return resp.JSON200, nil
+	}
+	return nil, unexpectedStatus("POST /api/nomenclature/v1/price-category/list", resp.StatusCode())
+}
+
 // ListNomenclatureProducersV1 sends POST /api/nomenclature/v1/producer/list using the authenticated connection.
 // A nil timeoutSeconds uses the default server timeout of 15 seconds.
 func (c *Connection) ListNomenclatureProducersV1(ctx context.Context, request NomenclatureV1ProducerListRequest, timeoutSeconds *int) (*ProducerListResponse, error) {
@@ -10991,6 +11117,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v1/conceptions/get":                                    {},
 	"POST /api/inventory/v1/conceptions/list":                                   {},
 	"POST /api/inventory/v1/costings/calculate":                                 {},
+	"POST /api/inventory/v1/costings/sliding_avg/list":                          {},
 	"POST /api/inventory/v1/counteragents/create":                               {},
 	"POST /api/inventory/v1/counteragents/get":                                  {},
 	"POST /api/inventory/v1/counteragents/list":                                 {},
@@ -10999,6 +11126,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v1/counteragents/pricelist/list":                       {},
 	"POST /api/inventory/v1/counteragents/pricelist/update":                     {},
 	"POST /api/inventory/v1/counteragents/update":                               {},
+	"POST /api/inventory/v1/department-un-code/list":                            {},
 	"POST /api/inventory/v1/disassemble_document/cancel":                        {},
 	"POST /api/inventory/v1/disassemble_document/create":                        {},
 	"POST /api/inventory/v1/disassemble_document/get":                           {},
@@ -11006,6 +11134,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v1/disassemble_document/post":                          {},
 	"POST /api/inventory/v1/disassemble_document/unpost":                        {},
 	"POST /api/inventory/v1/disassemble_document/update":                        {},
+	"POST /api/inventory/v1/hierarchy/get":                                      {},
 	"POST /api/inventory/v1/incoming_inventory/cancel":                          {},
 	"POST /api/inventory/v1/incoming_inventory/create":                          {},
 	"POST /api/inventory/v1/incoming_inventory/get":                             {},
@@ -11018,6 +11147,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v1/incoming_invoice/get":                               {},
 	"POST /api/inventory/v1/incoming_invoice/list":                              {},
 	"POST /api/inventory/v1/incoming_invoice/modify/add_payment":                {},
+	"POST /api/inventory/v1/incoming_invoice/modify/cancel_payment":             {},
 	"POST /api/inventory/v1/incoming_invoice/patch/set_payment_date":            {},
 	"POST /api/inventory/v1/incoming_invoice/post":                              {},
 	"POST /api/inventory/v1/incoming_invoice/unpost":                            {},
@@ -11114,6 +11244,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/inventory/v2/incoming_invoice/get":                               {},
 	"POST /api/inventory/v2/incoming_invoice/list":                              {},
 	"POST /api/inventory/v2/incoming_invoice/modify/add_payment":                {},
+	"POST /api/inventory/v2/incoming_invoice/modify/cancel_payment":             {},
 	"POST /api/inventory/v2/incoming_invoice/patch/set_payment_date":            {},
 	"POST /api/inventory/v2/incoming_invoice/post":                              {},
 	"POST /api/inventory/v2/incoming_invoice/restore":                           {},
@@ -11211,6 +11342,7 @@ var documentedHTTPRoutes = map[string]struct{}{
 	"POST /api/nomenclature/v1/outer_economic_activity_nomenclature_codes/list": {},
 	"POST /api/nomenclature/v1/pay-in-out-type/list":                            {},
 	"POST /api/nomenclature/v1/place-type/list":                                 {},
+	"POST /api/nomenclature/v1/price-category/list":                             {},
 	"POST /api/nomenclature/v1/producer/list":                                   {},
 	"POST /api/nomenclature/v1/product-scale/create":                            {},
 	"POST /api/nomenclature/v1/product-scale/delete":                            {},

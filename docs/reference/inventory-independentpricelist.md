@@ -33,7 +33,7 @@ CreateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Request body
 
-Pass a [`InventoryV1IndependentPriceListCreateRequest`](../../models.gen.go#L2208) as `request`.
+Pass a [`InventoryV1IndependentPriceListCreateRequest`](../../models.gen.go#L2223) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -77,7 +77,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#createinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
+| [200 OK](#createinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7272) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -125,7 +125,7 @@ DeleteInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Request body
 
-Pass a [`InventoryV1IndependentPriceListDeleteRequest`](../../models.gen.go#L2211) as `request`.
+Pass a [`InventoryV1IndependentPriceListDeleteRequest`](../../models.gen.go#L2226) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -164,7 +164,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryindependentpricelistv1-http-200) | Fields `priceListId` | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L7086) |
+| [200 OK](#deleteinventoryindependentpricelistv1-http-200) | Fields `priceListId` | [`IndependentPriceListDeleteResponse`](models-independent.md#independentpricelistdeleteresponse) | [`*IndependentPriceListDeleteResponse`](../../api.gen.go#L7191) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deleteinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -212,7 +212,7 @@ ListInventoryIndependentPriceListsV1(ctx context.Context, request InventoryV1Ind
 
 ### Request body
 
-Pass a [`InventoryV1IndependentPriceListListRequest`](../../models.gen.go#L2214) as `request`.
+Pass a [`InventoryV1IndependentPriceListListRequest`](../../models.gen.go#L2229) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -290,7 +290,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventoryindependentpricelistsv1-http-200) | Fields `date`, `dateFrom`, `dateTo` and 2 more | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7137) |
+| [200 OK](#listinventoryindependentpricelistsv1-http-200) | Fields `date`, `dateFrom`, `dateTo` and 2 more | [`IndependentPriceListListResponse`](models-independent.md#independentpricelistlistresponse) | [`*IndependentPriceListListResponse`](../../api.gen.go#L7242) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventoryindependentpricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventoryindependentpricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listinventoryindependentpricelistsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -353,7 +353,7 @@ UpdateInventoryIndependentPriceListV1(ctx context.Context, request InventoryV1In
 
 ### Request body
 
-Pass a [`InventoryV1IndependentPriceListUpdateRequest`](../../models.gen.go#L2217) as `request`.
+Pass a [`InventoryV1IndependentPriceListUpdateRequest`](../../models.gen.go#L2232) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -397,7 +397,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7167) |
+| [200 OK](#updateinventoryindependentpricelistv1-http-200) | Fields `messages`, `priceListId` | [`IndependentPriceListSaveResponse`](models-independent.md#independentpricelistsaveresponse) | [`*IndependentPriceListSaveResponse`](../../api.gen.go#L7272) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryindependentpricelistv1-http-400"></a> Syrve rejected the request data or the contents of the price list. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryindependentpricelistv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryindependentpricelistv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -46,7 +46,7 @@ CancelInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentCancelRequest`](../../models.gen.go#L2361) as `request`.
+Pass a [`InventoryV1TransformationDocumentCancelRequest`](../../models.gen.go#L2376) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -87,7 +87,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13816) |
+| [200 OK](#cancelinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L14041) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -137,7 +137,7 @@ CreateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentCreateRequest`](../../models.gen.go#L2364) as `request`.
+Pass a [`InventoryV1TransformationDocumentCreateRequest`](../../models.gen.go#L2379) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -202,7 +202,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorytransformationdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13816) |
+| [201 Created](#createinventorytransformationdocumentv1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L14041) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorytransformationdocumentv1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -252,7 +252,7 @@ GetInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1Tra
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentGetRequest`](../../models.gen.go#L2367) as `request`.
+Pass a [`InventoryV1TransformationDocumentGetRequest`](../../models.gen.go#L2382) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -293,7 +293,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorytransformationdocumentv1-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [`*TransformationDocumentGetResponse`](../../api.gen.go#L13696) |
+| [200 OK](#getinventorytransformationdocumentv1-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`TransformationDocumentGetResponse`](models-transformation.md#transformationdocumentgetresponse) | [`*TransformationDocumentGetResponse`](../../api.gen.go#L13921) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -362,7 +362,7 @@ ListInventoryTransformationDocumentsV1(ctx context.Context, request InventoryV1T
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentListRequest`](../../models.gen.go#L2370) as `request`.
+Pass a [`InventoryV1TransformationDocumentListRequest`](../../models.gen.go#L2385) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -456,7 +456,7 @@ PostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1Tr
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentPostRequest`](../../models.gen.go#L2373) as `request`.
+Pass a [`InventoryV1TransformationDocumentPostRequest`](../../models.gen.go#L2388) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -497,7 +497,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13816) |
+| [200 OK](#postinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L14041) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -547,7 +547,7 @@ UnpostInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentUnpostRequest`](../../models.gen.go#L2376) as `request`.
+Pass a [`InventoryV1TransformationDocumentUnpostRequest`](../../models.gen.go#L2391) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -588,7 +588,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13816) |
+| [200 OK](#unpostinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L14041) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorytransformationdocumentv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -638,7 +638,7 @@ UpdateInventoryTransformationDocumentV1(ctx context.Context, request InventoryV1
 
 ### Request body
 
-Pass a [`InventoryV1TransformationDocumentUpdateRequest`](../../models.gen.go#L2379) as `request`.
+Pass a [`InventoryV1TransformationDocumentUpdateRequest`](../../models.gen.go#L2394) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -705,7 +705,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L13816) |
+| [200 OK](#updateinventorytransformationdocumentv1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`TransformationDocumentSaveResponse`](models-transformation.md#transformationdocumentsaveresponse) | [`*TransformationDocumentSaveResponse`](../../api.gen.go#L14041) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorytransformationdocumentv1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorytransformationdocumentv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorytransformationdocumentv1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -754,7 +754,7 @@ CreateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentCreateRequest`](../../models.gen.go#L2622) as `request`.
+Pass a [`InventoryV2TransformationDocumentCreateRequest`](../../models.gen.go#L2640) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -819,7 +819,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventorytransformationdocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [201 Created](#createinventorytransformationdocumentv2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventorytransformationdocumentv2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="createinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -867,7 +867,7 @@ DeleteInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentDeleteRequest`](../../models.gen.go#L2625) as `request`.
+Pass a [`InventoryV2TransformationDocumentDeleteRequest`](../../models.gen.go#L2643) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -908,7 +908,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [200 OK](#deleteinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventorytransformationdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -956,7 +956,7 @@ GetInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2Tra
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentGetRequest`](../../models.gen.go#L2628) as `request`.
+Pass a [`InventoryV2TransformationDocumentGetRequest`](../../models.gen.go#L2646) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -997,7 +997,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventorytransformationdocumentv2-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [`*SubstitutionRecordGetResponse`](../../api.gen.go#L13156) |
+| [200 OK](#getinventorytransformationdocumentv2-http-200) | Fields `amount`, `amountUnit`, `assemblyChartWriteoff` and 16 more | [`SubstitutionRecordGetResponse`](models-substitution.md#substitutionrecordgetresponse) | [`*SubstitutionRecordGetResponse`](../../api.gen.go#L13381) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventorytransformationdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="getinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1064,7 +1064,7 @@ ListInventoryTransformationDocumentsV2(ctx context.Context, request InventoryV2T
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentListRequest`](../../models.gen.go#L2631) as `request`.
+Pass a [`InventoryV2TransformationDocumentListRequest`](../../models.gen.go#L2649) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1156,7 +1156,7 @@ PostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2Tr
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentPostRequest`](../../models.gen.go#L2634) as `request`.
+Pass a [`InventoryV2TransformationDocumentPostRequest`](../../models.gen.go#L2652) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1197,7 +1197,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [200 OK](#postinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventorytransformationdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1245,7 +1245,7 @@ RestoreInventoryTransformationDocumentV2(ctx context.Context, request InventoryV
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentRestoreRequest`](../../models.gen.go#L2637) as `request`.
+Pass a [`InventoryV2TransformationDocumentRestoreRequest`](../../models.gen.go#L2655) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1286,7 +1286,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restoreinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [200 OK](#restoreinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restoreinventorytransformationdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1334,7 +1334,7 @@ UnpostInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentUnpostRequest`](../../models.gen.go#L2640) as `request`.
+Pass a [`InventoryV2TransformationDocumentUnpostRequest`](../../models.gen.go#L2658) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1375,7 +1375,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [200 OK](#unpostinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventorytransformationdocumentv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1423,7 +1423,7 @@ UpdateInventoryTransformationDocumentV2(ctx context.Context, request InventoryV2
 
 ### Request body
 
-Pass a [`InventoryV2TransformationDocumentUpdateRequest`](../../models.gen.go#L2643) as `request`.
+Pass a [`InventoryV2TransformationDocumentUpdateRequest`](../../models.gen.go#L2661) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1490,7 +1490,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13276) |
+| [200 OK](#updateinventorytransformationdocumentv2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`SubstitutionRecordSaveResponse`](models-substitution.md#substitutionrecordsaveresponse) | [`*SubstitutionRecordSaveResponse`](../../api.gen.go#L13501) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventorytransformationdocumentv2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventorytransformationdocumentv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="updateinventorytransformationdocumentv2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

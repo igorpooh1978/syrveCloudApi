@@ -27,11 +27,13 @@ ListFinanceItemCategoriesV1(ctx context.Context, request FinanceV1ItemCategoryLi
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1ItemCategoryListParams` when calling `conn.FinanceV1ItemCategoryListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceitemcategoriesv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1ItemCategoryListRequest`](../../models.gen.go#L1746) as `request`.
+Pass a [`FinanceV1ItemCategoryListRequest`](../../models.gen.go#L1749) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -108,7 +110,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceitemcategoriesv1-http-200) | List in `items` | [`ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [`*ItemCategoryListResponse`](../../api.gen.go#L7650) |
+| [200 OK](#listfinanceitemcategoriesv1-http-200) | List in `items` | [`ItemCategoryListResponse`](models-item.md#itemcategorylistresponse) | [`*ItemCategoryListResponse`](../../api.gen.go#L7755) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinanceitemcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinanceitemcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinanceitemcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -160,11 +162,13 @@ ListFinanceTaxCategoriesV1(ctx context.Context, request FinanceV1TaxCategoryList
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1TaxCategoryListParams` when calling `conn.FinanceV1TaxCategoryListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinancetaxcategoriesv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1TaxCategoryListRequest`](../../models.gen.go#L1770) as `request`.
+Pass a [`FinanceV1TaxCategoryListRequest`](../../models.gen.go#L1773) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -241,7 +245,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinancetaxcategoriesv1-http-200) | List in `items` | [`TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [`*TaxCategoryListResponse`](../../api.gen.go#L13471) |
+| [200 OK](#listfinancetaxcategoriesv1-http-200) | List in `items` | [`TaxCategoryListResponse`](models-tax.md#taxcategorylistresponse) | [`*TaxCategoryListResponse`](../../api.gen.go#L13696) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listfinancetaxcategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listfinancetaxcategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listfinancetaxcategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

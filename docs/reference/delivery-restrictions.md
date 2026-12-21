@@ -33,7 +33,7 @@ GetDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictionsRe
 
 ### Request body
 
-Pass a [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L3216) as `request`.
+Pass a [`*V1DeliveryRestrictionsRequest`](../../models.gen.go#L3237) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 
@@ -186,7 +186,7 @@ AllowedDeliveryRestrictionsV1(ctx context.Context, request *V1DeliveryRestrictio
 
 ### Request body
 
-Pass a [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L3213) as `request`.
+Pass a [`*V1DeliveryRestrictionsAllowedRequest`](../../models.gen.go#L3234) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

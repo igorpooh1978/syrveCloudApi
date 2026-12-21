@@ -1,6 +1,6 @@
 # Syrve Cloud SDK operations
 
-477 operations, 1126 schemas, and 8 webhook event types.
+483 operations, 1143 schemas, and 8 webhook event types.
 
 Open a group to find links to request and response models. The status links open the corresponding response details.
 

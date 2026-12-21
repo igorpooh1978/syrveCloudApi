@@ -6,7 +6,7 @@
 
 ## overridetaxesdto
 
-OpenAPI `OverrideTaxesDto`. Go [`OverrideTaxesDto`](../../api.gen.go#L10764).
+OpenAPI `OverrideTaxesDto`. Go [`OverrideTaxesDto`](../../api.gen.go#L10866).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

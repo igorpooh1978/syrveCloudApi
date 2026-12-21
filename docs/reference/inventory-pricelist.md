@@ -30,7 +30,7 @@ ListInventoryPriceListsV1(ctx context.Context, request InventoryV1PriceListListR
 
 ### Request body
 
-Pass a [`InventoryV1PriceListListRequest`](../../models.gen.go#L2286) as `request`.
+Pass a [`InventoryV1PriceListListRequest`](../../models.gen.go#L2301) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -76,7 +76,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listinventorypricelistsv1-http-200) | Fields `deletedItemIds`, `items`, `targetDate` and 1 more | [`PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [`*PriceListDeltaResponse`](../../api.gen.go#L11157) |
+| [200 OK](#listinventorypricelistsv1-http-200) | Fields `deletedItemIds`, `items`, `targetDate` and 1 more | [`PriceListDeltaResponse`](models-price.md#pricelistdeltaresponse) | [`*PriceListDeltaResponse`](../../api.gen.go#L11334) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listinventorypricelistsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listinventorypricelistsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listinventorypricelistsv1-http-403"></a> The selected organization is outside the API key's scope. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

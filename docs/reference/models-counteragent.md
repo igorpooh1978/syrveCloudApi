@@ -6,7 +6,7 @@
 
 ## counteragent
 
-OpenAPI `Counteragent`. Go [`Counteragent`](../../api.gen.go#L3533).
+OpenAPI `Counteragent`. Go [`Counteragent`](../../api.gen.go#L3557).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

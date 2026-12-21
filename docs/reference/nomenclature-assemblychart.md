@@ -50,7 +50,7 @@ CreateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Request body
 
-Pass a [`NomenclatureV1AssemblyChartCreateRequest`](../../models.gen.go#L2691) as `request`.
+Pass a [`NomenclatureV1AssemblyChartCreateRequest`](../../models.gen.go#L2709) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -106,7 +106,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv1-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [201 Created](#createnomenclatureassemblychartv1-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -155,7 +155,7 @@ DeleteNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Request body
 
-Pass a [`NomenclatureV1AssemblyChartDeleteRequest`](../../models.gen.go#L2694) as `request`.
+Pass a [`NomenclatureV1AssemblyChartDeleteRequest`](../../models.gen.go#L2712) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -191,7 +191,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [200 OK](#deletenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -240,7 +240,7 @@ GetNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Assemb
 
 ### Request body
 
-Pass a [`NomenclatureV1AssemblyChartGetRequest`](../../models.gen.go#L2697) as `request`.
+Pass a [`NomenclatureV1AssemblyChartGetRequest`](../../models.gen.go#L2715) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -276,7 +276,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv1-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [200 OK](#getnomenclatureassemblychartv1-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2944) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -345,7 +345,7 @@ ListNomenclatureAssemblyChartsV1(ctx context.Context, request NomenclatureV1Asse
 
 ### Request body
 
-Pass a [`NomenclatureV1AssemblyChartListRequest`](../../models.gen.go#L2700) as `request`.
+Pass a [`NomenclatureV1AssemblyChartListRequest`](../../models.gen.go#L2718) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -391,7 +391,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv1-http-200) | Fields `count`, `items` | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7875) |
+| [200 OK](#listnomenclatureassemblychartsv1-http-200) | Fields `count`, `items` | [`ListResponse`](models-list.md#listresponse) | [`*ListResponse`](../../api.gen.go#L7980) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -449,7 +449,7 @@ UpdateNomenclatureAssemblyChartV1(ctx context.Context, request NomenclatureV1Ass
 
 ### Request body
 
-Pass a [`NomenclatureV1AssemblyChartUpdateRequest`](../../models.gen.go#L2703) as `request`.
+Pass a [`NomenclatureV1AssemblyChartUpdateRequest`](../../models.gen.go#L2721) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -505,7 +505,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [200 OK](#updatenomenclatureassemblychartv1-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -552,7 +552,7 @@ GetNomenclatureAssemblyChartAssembledV2(ctx context.Context, request Nomenclatur
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartAssembledRequest`](../../models.gen.go#L2811) as `request`.
+Pass a [`NomenclatureV2AssemblyChartAssembledRequest`](../../models.gen.go#L2832) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -592,7 +592,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartassembledv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [200 OK](#getnomenclatureassemblychartassembledv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2944) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartassembledv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartassembledv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartassembledv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -659,7 +659,7 @@ CreateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartCreateRequest`](../../models.gen.go#L2814) as `request`.
+Pass a [`NomenclatureV2AssemblyChartCreateRequest`](../../models.gen.go#L2835) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -715,7 +715,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv2-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [201 Created](#createnomenclatureassemblychartv2-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -762,7 +762,7 @@ DeleteNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartDeleteRequest`](../../models.gen.go#L2817) as `request`.
+Pass a [`NomenclatureV2AssemblyChartDeleteRequest`](../../models.gen.go#L2838) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -798,7 +798,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [200 OK](#deletenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -845,7 +845,7 @@ GetNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Assemb
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartGetRequest`](../../models.gen.go#L2820) as `request`.
+Pass a [`NomenclatureV2AssemblyChartGetRequest`](../../models.gen.go#L2841) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -881,7 +881,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2938) |
+| [200 OK](#getnomenclatureassemblychartv2-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponse`](models-assembly.md#assemblychartresponse) | [`*AssemblyChartResponse`](../../api.gen.go#L2944) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -948,7 +948,7 @@ ListNomenclatureAssemblyChartsV2(ctx context.Context, request NomenclatureV2Asse
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartListRequest`](../../models.gen.go#L2823) as `request`.
+Pass a [`NomenclatureV2AssemblyChartListRequest`](../../models.gen.go#L2844) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -989,7 +989,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv2-http-200) | Fields `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` and 2 more | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2899) |
+| [200 OK](#listnomenclatureassemblychartsv2-http-200) | Fields `deletedAssemblyChartIds`, `deletedPreparedChartIds`, `items` and 2 more | [`AssemblyChartListResponse`](models-assembly.md#assemblychartlistresponse) | [`*AssemblyChartListResponse`](../../api.gen.go#L2905) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1050,7 +1050,7 @@ GetNomenclatureAssemblyChartPreparedV2(ctx context.Context, request Nomenclature
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartPreparedRequest`](../../models.gen.go#L2826) as `request`.
+Pass a [`NomenclatureV2AssemblyChartPreparedRequest`](../../models.gen.go#L2847) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1090,7 +1090,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartpreparedv2-http-200) | Fields `assembledQuantity`, `dateFrom`, `dateTo` and 5 more | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L10965) |
+| [200 OK](#getnomenclatureassemblychartpreparedv2-http-200) | Fields `assembledQuantity`, `dateFrom`, `dateTo` and 5 more | [`PreparedChartDto`](models-prepared.md#preparedchartdto) | [`*PreparedChartDto`](../../api.gen.go#L11067) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartpreparedv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartpreparedv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartpreparedv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1151,7 +1151,7 @@ GetNomenclatureAssemblyChartTreeV2(ctx context.Context, request NomenclatureV2As
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartTreeRequest`](../../models.gen.go#L2829) as `request`.
+Pass a [`NomenclatureV2AssemblyChartTreeRequest`](../../models.gen.go#L2850) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1191,7 +1191,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblycharttreev2-http-200) | Fields `assembledQuantity`, `hasChart`, `id` and 9 more | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3163) |
+| [200 OK](#getnomenclatureassemblycharttreev2-http-200) | Fields `assembledQuantity`, `hasChart`, `id` and 9 more | [`ChartTreeNodeDto`](models-chart.md#charttreenodedto) | [`*ChartTreeNodeDto`](../../api.gen.go#L3187) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblycharttreev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblycharttreev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblycharttreev2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1253,7 +1253,7 @@ UpdateNomenclatureAssemblyChartV2(ctx context.Context, request NomenclatureV2Ass
 
 ### Request body
 
-Pass a [`NomenclatureV2AssemblyChartUpdateRequest`](../../models.gen.go#L2832) as `request`.
+Pass a [`NomenclatureV2AssemblyChartUpdateRequest`](../../models.gen.go#L2853) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1309,7 +1309,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2635) |
+| [200 OK](#updatenomenclatureassemblychartv2-http-200) | Fields `id` | [`AssemblyChartCommonResponse`](models-assembly.md#assemblychartcommonresponse) | [`*AssemblyChartCommonResponse`](../../api.gen.go#L2641) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1356,7 +1356,7 @@ CreateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartCreateRequest`](../../models.gen.go#L2868) as `request`.
+Pass a [`NomenclatureV3AssemblyChartCreateRequest`](../../models.gen.go#L2889) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1412,7 +1412,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclatureassemblychartv3-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [201 Created](#createnomenclatureassemblychartv3-http-201) | Resource created with fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1459,7 +1459,7 @@ DeleteNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartDeleteRequest`](../../models.gen.go#L2871) as `request`.
+Pass a [`NomenclatureV3AssemblyChartDeleteRequest`](../../models.gen.go#L2892) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1495,7 +1495,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [200 OK](#deletenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1542,7 +1542,7 @@ GetNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Assemb
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartGetRequest`](../../models.gen.go#L2874) as `request`.
+Pass a [`NomenclatureV3AssemblyChartGetRequest`](../../models.gen.go#L2895) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1578,7 +1578,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartv3-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2983) |
+| [200 OK](#getnomenclatureassemblychartv3-http-200) | Fields `appearance`, `assembledQuantity`, `dateFrom` and 11 more | [`AssemblyChartResponseV3`](models-assembly.md#assemblychartresponsev3) | [`*AssemblyChartResponseV3`](../../api.gen.go#L2989) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1645,7 +1645,7 @@ ListNomenclatureAssemblyChartsV3(ctx context.Context, request NomenclatureV3Asse
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartListRequest`](../../models.gen.go#L2877) as `request`.
+Pass a [`NomenclatureV3AssemblyChartListRequest`](../../models.gen.go#L2898) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1719,7 +1719,7 @@ for page, err := range conn.IterNomenclatureAssemblyChartsV3Pages(ctx, request, 
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclatureassemblychartsv3-http-200) | Fields `count`, `deletedAssemblyChartIds`, `items` and 2 more | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2920) |
+| [200 OK](#listnomenclatureassemblychartsv3-http-200) | Fields `count`, `deletedAssemblyChartIds`, `items` and 2 more | [`AssemblyChartListResponseV3`](models-assembly.md#assemblychartlistresponsev3) | [`*AssemblyChartListResponseV3`](../../api.gen.go#L2926) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclatureassemblychartsv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclatureassemblychartsv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclatureassemblychartsv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1778,7 +1778,7 @@ GetNomenclatureAssemblyChartResolveV3(ctx context.Context, request NomenclatureV
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartResolveRequest`](../../models.gen.go#L2880) as `request`.
+Pass a [`NomenclatureV3AssemblyChartResolveRequest`](../../models.gen.go#L2901) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1819,7 +1819,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getnomenclatureassemblychartresolvev3-http-200) | Fields `assembled`, `prepared`, `tree` and 1 more | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L11904) |
+| [200 OK](#getnomenclatureassemblychartresolvev3-http-200) | Fields `assembled`, `prepared`, `tree` and 1 more | [`ResolveResponseV3`](models-resolve.md#resolveresponsev3) | [`*ResolveResponseV3`](../../api.gen.go#L12081) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getnomenclatureassemblychartresolvev3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="getnomenclatureassemblychartresolvev3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="getnomenclatureassemblychartresolvev3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1868,7 +1868,7 @@ UpdateNomenclatureAssemblyChartV3(ctx context.Context, request NomenclatureV3Ass
 
 ### Request body
 
-Pass a [`NomenclatureV3AssemblyChartUpdateRequest`](../../models.gen.go#L2883) as `request`.
+Pass a [`NomenclatureV3AssemblyChartUpdateRequest`](../../models.gen.go#L2904) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1924,7 +1924,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2641) |
+| [200 OK](#updatenomenclatureassemblychartv3-http-200) | Fields `id` | [`AssemblyChartCommonResponseV3`](models-assembly.md#assemblychartcommonresponsev3) | [`*AssemblyChartCommonResponseV3`](../../api.gen.go#L2647) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclatureassemblychartv3-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclatureassemblychartv3-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclatureassemblychartv3-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

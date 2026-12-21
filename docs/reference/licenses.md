@@ -30,7 +30,7 @@ ListLicensesV2(ctx context.Context, request *LicensesV2ListRequest, timeoutSecon
 
 ### Request body
 
-Pass a [`*LicensesV2ListRequest`](../../models.gen.go#L2664) as `request`.
+Pass a [`*LicensesV2ListRequest`](../../models.gen.go#L2682) as `request`.
 
 Pass `nil` to omit the body. Required fields in the table apply when you send JSON.
 

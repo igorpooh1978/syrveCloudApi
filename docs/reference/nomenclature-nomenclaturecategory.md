@@ -34,7 +34,7 @@ CreateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Request body
 
-Pass a [`NomenclatureV1CategoryCreateRequest`](../../models.gen.go#L2706) as `request`.
+Pass a [`NomenclatureV1CategoryCreateRequest`](../../models.gen.go#L2724) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -70,7 +70,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createnomenclaturecategoryv1-http-201) | Resource created with fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
+| [201 Created](#createnomenclaturecategoryv1-http-201) | Resource created with fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createnomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createnomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createnomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -117,7 +117,7 @@ DeleteNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Request body
 
-Pass a [`NomenclatureV1CategoryDeleteRequest`](../../models.gen.go#L2709) as `request`.
+Pass a [`NomenclatureV1CategoryDeleteRequest`](../../models.gen.go#L2727) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -153,7 +153,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deletenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
+| [200 OK](#deletenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deletenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deletenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="deletenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -200,7 +200,7 @@ ListNomenclatureCategoriesV1(ctx context.Context, request NomenclatureV1Category
 
 ### Request body
 
-Pass a [`NomenclatureV1CategoryListRequest`](../../models.gen.go#L2712) as `request`.
+Pass a [`NomenclatureV1CategoryListRequest`](../../models.gen.go#L2730) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -279,7 +279,7 @@ fmt.Println(len(records))
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listnomenclaturecategoriesv1-http-200) | List in `items` | [`NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [`*NomenclatureCategoryListResponse`](../../api.gen.go#L8079) |
+| [200 OK](#listnomenclaturecategoriesv1-http-200) | List in `items` | [`NomenclatureCategoryListResponse`](models-nomenclature.md#nomenclaturecategorylistresponse) | [`*NomenclatureCategoryListResponse`](../../api.gen.go#L8184) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listnomenclaturecategoriesv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listnomenclaturecategoriesv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listnomenclaturecategoriesv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -336,7 +336,7 @@ RestoreNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Categor
 
 ### Request body
 
-Pass a [`NomenclatureV1CategoryRestoreRequest`](../../models.gen.go#L2715) as `request`.
+Pass a [`NomenclatureV1CategoryRestoreRequest`](../../models.gen.go#L2733) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -372,7 +372,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restorenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
+| [200 OK](#restorenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restorenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restorenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="restorenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -419,7 +419,7 @@ UpdateNomenclatureCategoryV1(ctx context.Context, request NomenclatureV1Category
 
 ### Request body
 
-Pass a [`NomenclatureV1CategoryUpdateRequest`](../../models.gen.go#L2718) as `request`.
+Pass a [`NomenclatureV1CategoryUpdateRequest`](../../models.gen.go#L2736) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -456,7 +456,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updatenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8121) |
+| [200 OK](#updatenomenclaturecategoryv1-http-200) | Fields `id` | [`NomenclatureCategoryWriteResponse`](models-nomenclature.md#nomenclaturecategorywriteresponse) | [`*NomenclatureCategoryWriteResponse`](../../api.gen.go#L8226) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updatenomenclaturecategoryv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updatenomenclaturecategoryv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updatenomenclaturecategoryv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

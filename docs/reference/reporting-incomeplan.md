@@ -30,7 +30,7 @@ ListReportingIncomePlansV1(ctx context.Context, request ReportingV1IncomePlanLis
 
 ### Request body
 
-Pass a [`ReportingV1IncomePlanListRequest`](../../models.gen.go#L2964) as `request`.
+Pass a [`ReportingV1IncomePlanListRequest`](../../models.gen.go#L2985) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -72,7 +72,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listreportingincomeplansv1-http-200) | List in `items` | [`GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [`*GetIncomePlanResponse`](../../api.gen.go#L5574) |
+| [200 OK](#listreportingincomeplansv1-http-200) | List in `items` | [`GetIncomePlanResponse`](models-get.md#getincomeplanresponse) | [`*GetIncomePlanResponse`](../../api.gen.go#L5631) |
 | [400 Bad Request](../errors.md#http-400) | <a name="listreportingincomeplansv1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="listreportingincomeplansv1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="listreportingincomeplansv1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

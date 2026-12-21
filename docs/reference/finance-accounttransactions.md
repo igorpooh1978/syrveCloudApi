@@ -26,11 +26,13 @@ ListFinanceAccountTransactionsV1(ctx context.Context, request FinanceV1AccountTr
 
 `Timeout` is an optional header in seconds. Pass `nil` to send 15.
 
+Syrve documents `X-Resto-Protocol-Version` for older RMS versions. Set `XRestoProtocolVersion` in `FinanceV1AccountTransactionsListParams` when calling `conn.FinanceV1AccountTransactionsListWithResponse`. [RMS header example](../client.md#rms-protocol-version).
+
 <a name="listfinanceaccounttransactionsv1-request"></a>
 
 ### Request body
 
-Pass a [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1689) as `request`.
+Pass a [`FinanceV1AccountTransactionsListRequest`](../../models.gen.go#L1692) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -41,6 +43,7 @@ The JSON model is [`AccountTransactionsListRequest`](models-account.md#accounttr
 | `accountId` | ID of account. | `string` | required | — |
 | `from` | Data for from. | `string` | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` | required | — |
+| `returnFullDetails` | Flag for return / `full` / `details`. | `boolean` | optional | — |
 | `to` | Data for to. | `string` | required | — |
 
 ### Example body
@@ -74,7 +77,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Fields `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2386) |
+| [200 OK](#listfinanceaccounttransactionsv1-http-200) | Fields `items`, `startBalance`, `sumTotal` | [`AccountTransactionsResponse`](models-account.md#accounttransactionsresponse) | [`*AccountTransactionsResponse`](../../api.gen.go#L2389) |
 
 The table covers statuses listed for this route in OpenAPI. `Connection` returns other non-2xx responses as [`APIError`](../errors.md#apierror-fields).
 [Handling errors and unexpected responses](../errors.md#handling-results).

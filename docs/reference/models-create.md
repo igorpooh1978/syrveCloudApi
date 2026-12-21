@@ -6,7 +6,7 @@
 
 ## createcounteragentrequest
 
-OpenAPI `CreateCounteragentRequest`. Go [`CreateCounteragentRequest`](../../api.gen.go#L3590).
+OpenAPI `CreateCounteragentRequest`. Go [`CreateCounteragentRequest`](../../api.gen.go#L3614).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -53,7 +53,7 @@ Used by
 
 ## createrequest
 
-OpenAPI `CreateRequest`. Go [`CreateRequest`](../../api.gen.go#L3701).
+OpenAPI `CreateRequest`. Go [`CreateRequest`](../../api.gen.go#L3725).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -84,7 +84,7 @@ Used by
 
 ## createrequestv3
 
-OpenAPI `CreateRequestV3`. Go [`CreateRequestV3`](../../api.gen.go#L3761).
+OpenAPI `CreateRequestV3`. Go [`CreateRequestV3`](../../api.gen.go#L3785).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## kindenum
 
-OpenAPI `KindEnum`. Go [`KindEnum`](../../api.gen.go#L7770).
+OpenAPI `KindEnum`. Go [`KindEnum`](../../api.gen.go#L7875).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

@@ -6,7 +6,7 @@
 
 ## retrieveexternalmenurequestdto
 
-OpenAPI `RetrieveExternalMenuRequestDto`. Go [`RetrieveExternalMenuRequestDto`](../../api.gen.go#L11928).
+OpenAPI `RetrieveExternalMenuRequestDto`. Go [`RetrieveExternalMenuRequestDto`](../../api.gen.go#L12105).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

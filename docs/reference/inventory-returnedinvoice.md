@@ -46,7 +46,7 @@ CancelInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1Returne
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceCancelRequest`](../../models.gen.go#L2310) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceCancelRequest`](../../models.gen.go#L2325) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -87,7 +87,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#cancelinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#cancelinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="cancelinventoryreturnedinvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="cancelinventoryreturnedinvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="cancelinventoryreturnedinvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -135,7 +135,7 @@ CreateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1Returne
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceCreateRequest`](../../models.gen.go#L2313) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceCreateRequest`](../../models.gen.go#L2328) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -193,7 +193,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryreturnedinvoicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [201 Created](#createinventoryreturnedinvoicev1-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryreturnedinvoicev1-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryreturnedinvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventoryreturnedinvoicev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -242,7 +242,7 @@ GetInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedIn
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceGetRequest`](../../models.gen.go#L2316) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceGetRequest`](../../models.gen.go#L2331) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -283,7 +283,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryreturnedinvoicev1-http-200) | Fields `comment`, `conception`, `counteragent` and 12 more | [`ReturnedInvoiceGetResponse`](models-returned.md#returnedinvoicegetresponse) | [`*ReturnedInvoiceGetResponse`](../../api.gen.go#L12082) |
+| [200 OK](#getinventoryreturnedinvoicev1-http-200) | Fields `comment`, `conception`, `counteragent` and 12 more | [`ReturnedInvoiceGetResponse`](models-returned.md#returnedinvoicegetresponse) | [`*ReturnedInvoiceGetResponse`](../../api.gen.go#L12259) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryreturnedinvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryreturnedinvoicev1-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
@@ -343,7 +343,7 @@ ListInventoryReturnedInvoicesV1(ctx context.Context, request InventoryV1Returned
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceListRequest`](../../models.gen.go#L2319) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceListRequest`](../../models.gen.go#L2334) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -431,7 +431,7 @@ PostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1ReturnedI
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoicePostRequest`](../../models.gen.go#L2322) as `request`.
+Pass a [`InventoryV1ReturnedInvoicePostRequest`](../../models.gen.go#L2337) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -472,7 +472,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#postinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventoryreturnedinvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryreturnedinvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryreturnedinvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -520,7 +520,7 @@ UnpostInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1Returne
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceUnpostRequest`](../../models.gen.go#L2325) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceUnpostRequest`](../../models.gen.go#L2340) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -561,7 +561,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#unpostinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryreturnedinvoicev1-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryreturnedinvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryreturnedinvoicev1-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -609,7 +609,7 @@ UpdateInventoryReturnedInvoiceV1(ctx context.Context, request InventoryV1Returne
 
 ### Request body
 
-Pass a [`InventoryV1ReturnedInvoiceUpdateRequest`](../../models.gen.go#L2328) as `request`.
+Pass a [`InventoryV1ReturnedInvoiceUpdateRequest`](../../models.gen.go#L2343) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -669,7 +669,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#updateinventoryreturnedinvoicev1-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryreturnedinvoicev1-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryreturnedinvoicev1-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryreturnedinvoicev1-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -719,7 +719,7 @@ CreateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2Returne
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceCreateRequest`](../../models.gen.go#L2571) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceCreateRequest`](../../models.gen.go#L2589) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -777,7 +777,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [201 Created](#createinventoryreturnedinvoicev2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [201 Created](#createinventoryreturnedinvoicev2-http-201) | Resource created with fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="createinventoryreturnedinvoicev2-http-400"></a> Validation failed, the body is missing, or the JSON could not be parsed. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="createinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="createinventoryreturnedinvoicev2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -826,7 +826,7 @@ DeleteInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2Returne
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceDeleteRequest`](../../models.gen.go#L2574) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceDeleteRequest`](../../models.gen.go#L2592) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -867,7 +867,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#deleteinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#deleteinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="deleteinventoryreturnedinvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="deleteinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="deleteinventoryreturnedinvoicev2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -915,7 +915,7 @@ GetInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedIn
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceGetRequest`](../../models.gen.go#L2577) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceGetRequest`](../../models.gen.go#L2595) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -956,7 +956,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#getinventoryreturnedinvoicev2-http-200) | Fields `comment`, `conception`, `counteragent` and 12 more | [`ReturnedInvoiceGetResponse`](models-returned.md#returnedinvoicegetresponse) | [`*ReturnedInvoiceGetResponse`](../../api.gen.go#L12082) |
+| [200 OK](#getinventoryreturnedinvoicev2-http-200) | Fields `comment`, `conception`, `counteragent` and 12 more | [`ReturnedInvoiceGetResponse`](models-returned.md#returnedinvoicegetresponse) | [`*ReturnedInvoiceGetResponse`](../../api.gen.go#L12259) |
 | [400 Bad Request](../errors.md#http-400) | <a name="getinventoryreturnedinvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [404 Not Found](../errors.md#http-404) | <a name="getinventoryreturnedinvoicev2-http-404"></a> Resource not found (document). Check its ID and organization. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 
@@ -1016,7 +1016,7 @@ ListInventoryReturnedInvoicesV2(ctx context.Context, request InventoryV2Returned
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceListRequest`](../../models.gen.go#L2580) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceListRequest`](../../models.gen.go#L2598) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1104,7 +1104,7 @@ PostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2ReturnedI
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoicePostRequest`](../../models.gen.go#L2583) as `request`.
+Pass a [`InventoryV2ReturnedInvoicePostRequest`](../../models.gen.go#L2601) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1145,7 +1145,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#postinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#postinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="postinventoryreturnedinvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="postinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="postinventoryreturnedinvoicev2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1193,7 +1193,7 @@ RestoreInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2Return
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceRestoreRequest`](../../models.gen.go#L2586) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceRestoreRequest`](../../models.gen.go#L2604) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1234,7 +1234,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#restoreinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#restoreinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="restoreinventoryreturnedinvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="restoreinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="restoreinventoryreturnedinvoicev2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1282,7 +1282,7 @@ UnpostInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2Returne
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceUnpostRequest`](../../models.gen.go#L2589) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceUnpostRequest`](../../models.gen.go#L2607) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1323,7 +1323,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#unpostinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#unpostinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="unpostinventoryreturnedinvoicev2-http-400"></a> Syrve rejected the request format, parameters, or data. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="unpostinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [405 Method Not Allowed](../errors.md#http-405) | <a name="unpostinventoryreturnedinvoicev2-http-405"></a> This route does not accept the HTTP method used. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
@@ -1371,7 +1371,7 @@ UpdateInventoryReturnedInvoiceV2(ctx context.Context, request InventoryV2Returne
 
 ### Request body
 
-Pass a [`InventoryV2ReturnedInvoiceUpdateRequest`](../../models.gen.go#L2592) as `request`.
+Pass a [`InventoryV2ReturnedInvoiceUpdateRequest`](../../models.gen.go#L2610) as `request`.
 
 OpenAPI requires a JSON body.
 
@@ -1431,7 +1431,7 @@ if err != nil {
 
 | HTTP | Condition | Syrve response body | Go result |
 | --- | --- | --- | --- |
-| [200 OK](#updateinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12193) |
+| [200 OK](#updateinventoryreturnedinvoicev2-http-200) | Fields `documentId`, `documentNumber`, `message` | [`ReturnedInvoiceSaveResponse`](models-returned.md#returnedinvoicesaveresponse) | [`*ReturnedInvoiceSaveResponse`](../../api.gen.go#L12370) |
 | [400 Bad Request](../errors.md#http-400) | <a name="updateinventoryreturnedinvoicev2-http-400"></a> Validation failed, the JSON is missing or invalid, or the document was not found. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [401 Unauthorized](../errors.md#http-401) | <a name="updateinventoryreturnedinvoicev2-http-401"></a> The token is missing, invalid, or expired, or the API key no longer has access. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |
 | [403 Forbidden](../errors.md#http-403) | <a name="updateinventoryreturnedinvoicev2-http-403"></a> The API key or organization cannot perform this operation. | [`ErrorResponse`](models-error.md#errorresponse) | `nil` and [`*APIError`](../errors.md#apierror-fields) |

@@ -6,7 +6,7 @@
 
 ## savecounteragentresponse
 
-OpenAPI `SaveCounteragentResponse`. Go [`SaveCounteragentResponse`](../../api.gen.go#L12556).
+OpenAPI `SaveCounteragentResponse`. Go [`SaveCounteragentResponse`](../../api.gen.go#L12733).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

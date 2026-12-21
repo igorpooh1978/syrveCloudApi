@@ -4,9 +4,72 @@
 
 [All models](models.md) · [All operations](../operations.md)
 
+## pricecategory
+
+OpenAPI `PriceCategory`. Go [`PriceCategory`](../../api.gen.go#L11172).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `assignableManually` | See the OpenAPI schema description for details. | `boolean` | optional | — |
+| `code` | Code for the record in its catalog. See the error model for codes returned in errors. | `string` | optional | — |
+| `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | optional | — |
+| `isDeleted` | Whether the record is marked as deleted. | `boolean` | optional | — |
+| `name` | Display name of the record. | `string` | optional | — |
+| `pricingStrategy` | Data for `pricing` / strategy. | `allOf` ([`PriceCategoryPricingStrategy`](models-price.md#pricecategorypricingstrategy)) | optional | — |
+| `revision` | Record revision used for incremental synchronization. | `integer` | optional | — |
+
+## pricecategorylistrequest
+
+OpenAPI `PriceCategoryListRequest`. Go [`PriceCategoryListRequest`](../../api.gen.go#L11196).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `filters` | Conditions that select records. | array of [`EntitiesPriceCategoryFilter`](models-internal-entities-price-category.md#internal-entities-price-category-filter) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
+
+Used by
+
+- [`ListNomenclaturePriceCategoriesV1` Request](nomenclature-directories.md#listnomenclaturepricecategoriesv1-request)
+
+## pricecategorylistresponse
+
+OpenAPI `PriceCategoryListResponse`. Go [`PriceCategoryListResponse`](../../api.gen.go#L11208).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `items` | Entries in the collection. See the linked model for each entry. | array of [`PriceCategory`](models-price.md#pricecategory) | optional | — |
+| `limit` | Maximum number of records on a page. | `integer` | optional | `minimum=1`, `maximum=1000` |
+| `offset` | Number of records to skip from the start. Zero starts at the first record. | `integer` | optional | `minimum=0` |
+| `totalCount` | Total number of matching records across all pages. | `integer` | optional | — |
+
+Used by
+
+- [`ListNomenclaturePriceCategoriesV1` HTTP 200](nomenclature-directories.md#listnomenclaturepricecategoriesv1-http-200)
+
+## pricecategorypricingstrategy
+
+OpenAPI `PriceCategoryPricingStrategy`. Go [`PriceCategoryPricingStrategy`](../../api.gen.go#L11223).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `delta` | See the OpenAPI schema description for details. | `number` | optional | — |
+| `percent` | Data for percent. | `number` | optional | — |
+| `roundRule` | See the OpenAPI schema description for details. | `allOf` ([`PriceCategoryRoundRule`](models-price.md#pricecategoryroundrule)) | optional | — |
+| `type` | Type of record or operation. See the model for supported values. | `string` | optional | — |
+
+## pricecategoryroundrule
+
+OpenAPI `PriceCategoryRoundRule`. Go [`PriceCategoryRoundRule`](../../api.gen.go#L11238).
+
+| JSON field | Description | Type | Presence | Constraints |
+| --- | --- | --- | --- | --- |
+| `precision` | See the OpenAPI schema description for details. | `number` | optional | — |
+| `roundMode` | See the OpenAPI schema description for details. | `string` | optional | — |
+
 ## priceitem
 
-OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L11070).
+OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L11247).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -16,7 +79,7 @@ OpenAPI `PriceItem`. Go [`PriceItem`](../../api.gen.go#L11070).
 
 ## priceitemv2
 
-OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L11082).
+OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L11259).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -26,7 +89,7 @@ OpenAPI `PriceItemV2`. Go [`PriceItemV2`](../../api.gen.go#L11082).
 
 ## pricelistdeltaitem
 
-OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L11094).
+OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L11271).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -43,7 +106,7 @@ OpenAPI `PriceListDeltaItem`. Go [`PriceListDeltaItem`](../../api.gen.go#L11094)
 
 ## pricelistdeltarequest
 
-OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L11127).
+OpenAPI `PriceListDeltaRequest`. Go [`PriceListDeltaRequest`](../../api.gen.go#L11304).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -63,7 +126,7 @@ Used by
 
 ## pricelistdeltaresponse
 
-OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go#L11157).
+OpenAPI `PriceListDeltaResponse`. Go [`PriceListDeltaResponse`](../../api.gen.go#L11334).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
@@ -79,7 +142,7 @@ Used by
 
 ## pricelistitem
 
-OpenAPI `PriceListItem`. Go [`PriceListItem`](../../api.gen.go#L11178).
+OpenAPI `PriceListItem`. Go [`PriceListItem`](../../api.gen.go#L11355).
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
