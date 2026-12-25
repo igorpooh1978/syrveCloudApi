@@ -9,6 +9,8 @@
 
 ### Changed
 
+- `ComboSize.sizeId` and `ComboSizePrice.comboSizeId` are optional and nullable. The Go fields now use `nullable.Nullable[uuid.UUID]` to distinguish a missing field, JSON null, and an ID. For an explicit ID, use `nullable.NewNullableWithValue(id)`.
+- Ten RMS response wrappers now reference assembly version 9.9.5.4. Their JSON shapes are the same, and the published Go names and documentation anchors for 9.9.4.2 and 9.9.5.2 still work.
 - The wire client accepts `X-Resto-Protocol-Version` for 34 finance operations. Existing convenience methods and iterators still accept a timeout in seconds. [RMS header example](docs/client.md#rms-protocol-version)
 - Eight invoice payment operations now document HTTP 409 when transactions are unavailable. The stock balance list supports `excludedDocumentId` and documents HTTP 404 when that document is missing.
 - Finance transaction lists accept `returnFullDetails`. Transaction and organization responses include department IDs, and incoming invoice lists expose additional document fields.

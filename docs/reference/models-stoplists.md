@@ -124,7 +124,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.StopLists.StopListsResponse`. Go [`Co
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupStopLists` | List of terminal / group / `stop` / `lists`. | array of [`ContractsStopListsTerminalGroupStopListItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 

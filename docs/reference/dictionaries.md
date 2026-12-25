@@ -183,7 +183,7 @@ List in `orderTypes`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 
@@ -281,7 +281,7 @@ List in `discounts`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 

@@ -18,7 +18,7 @@ FORMER_OPERATION_GROUPS = {
     "Pricing.PriceList": "pricing-pricelist.md",
 }
 RMS_WRAPPER_PREFIX = "iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper"
-PUBLISHED_RMS_WRAPPER_VERSION = "9.9.4.2"
+PUBLISHED_RMS_WRAPPER_VERSIONS = ("9.9.4.2", "9.9.5.2")
 
 
 VERBS = {
@@ -814,9 +814,10 @@ def generate_model_pages(schemas, positions, schema_names, operation_links, usag
             go_name = schema_names.get(name, name)
             lines.extend([f"## {model_anchor(name)}", "", f"OpenAPI `{name}`. Go {type_link(go_name, positions)}.", ""])
             if name.startswith(RMS_WRAPPER_PREFIX):
-                legacy = re.sub(r"Version=[0-9.]+,", f"Version={PUBLISHED_RMS_WRAPPER_VERSION},", name)
-                if legacy != name:
-                    lines.extend([named_anchor(model_anchor(legacy)), ""])
+                for version in PUBLISHED_RMS_WRAPPER_VERSIONS:
+                    legacy = re.sub(r"Version=[0-9.]+,", f"Version={version},", name)
+                    if legacy not in schemas:
+                        lines.extend([named_anchor(model_anchor(legacy)), ""])
             fields = field_table(schema, schemas, positions, schema_names, links, operation_links, model=name)
             if fields:
                 lines.extend(fields)

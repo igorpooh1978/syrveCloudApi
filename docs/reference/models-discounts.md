@@ -53,7 +53,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Discounts.DiscountsResponse`. Go [`Co
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `discounts` | Discounts applied to or available for the record. | array of [`ContractsDiscountsDiscountCardTypeInfoItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
