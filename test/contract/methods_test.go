@@ -294,6 +294,45 @@ func checkReferenceExample(t *testing.T, label, section string, typ reflect.Type
 	}
 }
 
+func TestComboSizeIDsRoundTrip(t *testing.T) {
+	tests := []struct {
+		name  string
+		value string
+	}{
+		{name: "omitted"},
+		{name: "null", value: "null"},
+		{name: "UUID", value: `"00000000-0000-4000-8000-000000000001"`},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			var sizeField, priceField string
+			if tt.value != "" {
+				sizeField = `,"sizeId":` + tt.value
+				priceField = `"comboSizeId":` + tt.value
+			}
+			input := `{"size":{"name":"Medium"` + sizeField + `},"price":{` + priceField + `}}`
+			var reply struct {
+				Size  syrve.ContractsNomenclatureV3ComboSize      `json:"size"`
+				Price syrve.ContractsNomenclatureV3ComboSizePrice `json:"price"`
+			}
+			if err := json.Unmarshal([]byte(input), &reply); err != nil {
+				t.Fatal(err)
+			}
+			body, err := json.Marshal(reply)
+			if err != nil {
+				t.Fatal(err)
+			}
+			var fields map[string]map[string]json.RawMessage
+			if err := json.Unmarshal(body, &fields); err != nil {
+				t.Fatal(err)
+			}
+			if size, price := string(fields["size"]["sizeId"]), string(fields["price"]["comboSizeId"]); size != tt.value || price != tt.value {
+				t.Fatalf("got sizeId %q and comboSizeId %q, want %q for both", size, price, tt.value)
+			}
+		})
+	}
+}
+
 func TestFinanceProtocolHeaderPreservesTimeoutMethods(t *testing.T) {
 	calls := 0
 	conn := paginationConnection(t, "/api/finance/v1/account/list", func(w http.ResponseWriter, r *http.Request) {

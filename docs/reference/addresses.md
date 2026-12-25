@@ -89,7 +89,7 @@ Cities in `cities`.
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `cities` | See the OpenAPI schema description for details. | array of [`ContractsAddressCityItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
 
 The following JSON uses example values.
@@ -188,7 +188,7 @@ Regions in `regions`.
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `regions` | See the OpenAPI schema description for details. | array of [`ContractsAddressRegionItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 The following JSON uses example values.
 

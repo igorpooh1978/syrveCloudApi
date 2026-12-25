@@ -44,7 +44,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.OrderTypes.OrderTypesResponse`. Go [`
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `orderTypes` | List of order / `types`. | array of [`ContractsOrderTypesOrderTypeItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 

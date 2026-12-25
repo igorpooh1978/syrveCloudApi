@@ -72,7 +72,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSize`. Go [`Contr
 | `isHidden` | Whether the record is hidden. | `boolean` | optional | `default=False` |
 | `name` | Display name of the record. | `string` | required | — |
 | `shortName` | Name of `short`. | `string` | optional, nullable | `default=None` |
-| `sizeId` | ID of the item's size. | `string` (`uuid`) | required | — |
+| `sizeId` | ID of the item's size. | `string` (`uuid`) | optional, nullable | — |
 
 ## iikotransport-publicapi-contracts-nomenclaturev3-combosizeprice
 
@@ -80,7 +80,7 @@ OpenAPI `iikoTransport.PublicApi.Contracts.NomenclatureV3.ComboSizePrice`. Go [`
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
-| `comboSizeId` | ID of combo / size. | `string` (`uuid`) | required | — |
+| `comboSizeId` | ID of combo / size. | `string` (`uuid`) | optional, nullable | — |
 | `price` | Price of the item in this document or catalog. | `number` (`double`) | optional, nullable | `default=None` |
 | `productSizeId` | ID of the product size. | `string` (`uuid`) | optional, nullable | `default=None` |
 

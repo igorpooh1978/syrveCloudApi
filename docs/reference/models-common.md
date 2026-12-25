@@ -76,110 +76,130 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Common.PriceCategory`. Go [`Contracts
 | `id` | Syrve Cloud ID of this record. | `string` (`uuid`) | required | — |
 | `name` | Display name of the record. | `string` | optional, nullable | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressCityItems`](../../models.gen.go#L75).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.City, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressCityItems`](../../models.gen.go#L75).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-city-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsAddressCity`](models-address.md#iikotransport-publicapi-contracts-address-city) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressRegionItems`](../../models.gen.go#L84).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Address.Region, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsAddressRegionItems`](../../models.gen.go#L84).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-address-region-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsAddressRegion`](models-address.md#iikotransport-publicapi-contracts-address-region) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsDiscountsDiscountCardTypeInfoItems`](../../models.gen.go#L684).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Discounts.DiscountCardTypeInfo, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsDiscountsDiscountCardTypeInfoItems`](../../models.gen.go#L684).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-discounts-discountcardtypeinfo-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsDiscountsDiscountCardTypeInfo`](models-discounts.md#iikotransport-publicapi-contracts-discounts-discountcardtypeinfo) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesActiveCourierLocationItems`](../../models.gen.go#L699).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.ActiveCourierLocation, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesActiveCourierLocationItems`](../../models.gen.go#L699).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-activecourierlocation-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsEmployeesActiveCourierLocation`](models-employees.md#iikotransport-publicapi-contracts-employees-activecourierlocation) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesCourierLocationsItems`](../../models.gen.go#L726).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.CourierLocations, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesCourierLocationsItems`](../../models.gen.go#L726).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-courierlocations-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsEmployeesCourierLocations`](models-employees.md#iikotransport-publicapi-contracts-employees-courierlocations) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeItems`](../../models.gen.go#L747).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.Employee, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeItems`](../../models.gen.go#L747).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employee-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsEmployeesEmployee`](models-employees.md#iikotransport-publicapi-contracts-employees-employee) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeWithCheckedRoleItems`](../../models.gen.go#L753).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Employees.EmployeeWithCheckedRole, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsEmployeesEmployeeWithCheckedRoleItems`](../../models.gen.go#L753).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-employees-employeewithcheckedrole-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsEmployeesEmployeeWithCheckedRole`](models-employees.md#iikotransport-publicapi-contracts-employees-employeewithcheckedrole) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsOrderTypesOrderTypeItems`](../../models.gen.go#L1074).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.OrderTypes.OrderType, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsOrderTypesOrderTypeItems`](../../models.gen.go#L1074).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-ordertypes-ordertype-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsOrderTypesOrderType`](models-ordertypes.md#iikotransport-publicapi-contracts-ordertypes-ordertype) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsStopListsTerminalGroupStopListItems`](../../models.gen.go#L1293).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.StopLists.TerminalGroupStopList, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsStopListsTerminalGroupStopListItems`](../../models.gen.go#L1293).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `items` | Entries in the collection. See the linked model for each entry. | array of [`ContractsStopListsTerminalGroupStopList`](models-stoplists.md#iikotransport-publicapi-contracts-stoplists-terminalgroupstoplist) | required | — |
 | `organizationId` | ID of the organization that owns the record or receives the request. See [GetOrganizations](organizations.md#getorganizations). | `string` (`uuid`) | required | — |
 
-## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null
+## iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null
 
-OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.5.2, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsTerminalsTerminalGroupItems`](../../models.gen.go#L1368).
+OpenAPI `iikoTransport.PublicApi.Contracts.Common.RmsItemsResponseWrapper`1[[iikoTransport.PublicApi.Contracts.Terminals.TerminalGroup, iikoTransport.PublicApi.Contracts, Version=9.9.5.4, Culture=neutral, PublicKeyToken=null]]`. Go [`ContractsTerminalsTerminalGroupItems`](../../models.gen.go#L1368).
 
 <a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-4-2-culture-neutral-publickeytoken-null"></a>
+
+<a name="iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null"></a>
 
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |

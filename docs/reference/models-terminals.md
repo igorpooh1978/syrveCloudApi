@@ -114,8 +114,8 @@ OpenAPI `iikoTransport.PublicApi.Contracts.Terminals.TerminalGroupsResponse`. Go
 | JSON field | Description | Type | Presence | Constraints |
 | --- | --- | --- | --- | --- |
 | `correlationId` | Request identifier for tracing and support. | `string` (`uuid`) | required | — |
-| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
-| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-2-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroups` | List of terminal / `groups`. | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
+| `terminalGroupsInSleep` | List of terminal / `groups` / `in` / `sleep`. See [AwakeTerminalGroupsV1](terminal-groups.md#awaketerminalgroupsv1). | array of [`ContractsTerminalsTerminalGroupItems`](models-common.md#iikotransport-publicapi-contracts-common-rmsitemsresponsewrapper-1-iikotransport-publicapi-contracts-terminals-terminalgroup-iikotransport-publicapi-contracts-version-9-9-5-4-culture-neutral-publickeytoken-null) | required | — |
 
 Used by
 
